@@ -1,0 +1,83 @@
+name: Verify Erdos #142 SA-1 4N/7 Bounds
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify-erdos142-sa:
+    name: Lean 4.36.0 & Exact-Q 3-Mode (Python ${{ matrix.python-version }})
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ["3.11", "3.12", "3.13"]
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
+
+      - name: Set up Python ${{ matrix.python-version }}
+        uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5
+        with:
+          python-version: ${{ matrix.python-version }}
+
+      - name: Cache Lean 4.36.0 toolchain
+        id: cache-lean4
+        uses: actions/cache@0057852bfaa89a56745cba8c7296529d2fc39830 # v4.3.0
+        with:
+          path: ${{ runner.tool_cache }}/lean-4.36.0
+          key: lean4-v4.36.0-${{ runner.os }}-${{ runner.arch }}-2b7ab1ed
+
+      - name: Install Lean 4.36.0 from SHA-256-verified official release
+        if: steps.cache-lean4.outputs.cache-hit != 'true'
+        env:
+          LEAN_TARBALL_URL: "https://github.com/leanprover/lean4/releases/download/v4.36.0/lean-4.36.0-linux.tar.zst"
+          LEAN_TARBALL_SHA256: "2b7ab1ed8b92d2e6abfaf41344823b510064dbc9c0260cac73eb496ab2dea6eb"
+          LEAN_DIR: ${{ runner.tool_cache }}/lean-4.36.0
+          TMP_ARCHIVE: ${{ runner.temp }}/lean-4.36.0-linux.tar.zst
+        run: |
+          set -euo pipefail
+          [ "$(uname -m)" = "x86_64" ]
+          curl --proto '=https' --tlsv1.2 -fsSL --retry 3 --retry-delay 5 \
+            -o "$TMP_ARCHIVE" "$LEAN_TARBALL_URL"
+          printf '%s  %s\n' "$LEAN_TARBALL_SHA256" "$TMP_ARCHIVE" | sha256sum -c -
+          mkdir -p "$LEAN_DIR"
+          tar --zstd -xf "$TMP_ARCHIVE" --strip-components=1 -C "$LEAN_DIR"
+          rm -f "$TMP_ARCHIVE"
+
+      - name: Add Lean 4.36.0 to PATH
+        env:
+          LEAN_DIR: ${{ runner.tool_cache }}/lean-4.36.0
+        run: |
+          echo "$LEAN_DIR/bin" >> "$GITHUB_PATH"
+          "$LEAN_DIR/bin/lean" --version | grep -Fq "version 4.36.0"
+
+      - name: Build Erdos142SA Lean library and verify axioms
+        working-directory: studies/erdos142_sa_4n7_bounds/lean
+        run: |
+          set -euo pipefail
+          lake build
+          lake env lean VerifyAxioms.lean
+
+      - name: Verify 3-mode parity on verify_erdos142_sa.py and test_erdos142_sa_4n7.py
+        working-directory: studies/erdos142_sa_4n7_bounds
+        run: |
+          set -euo pipefail
+          export PYTHONDONTWRITEBYTECODE=1
+          python3 -I -B verify_erdos142_sa.py > "${RUNNER_TEMP}/sa1.json"
+          python3 -I -O -B verify_erdos142_sa.py > "${RUNNER_TEMP}/sa2.json"
+          python3 -I -B -W error verify_erdos142_sa.py > "${RUNNER_TEMP}/sa3.json"
+          cmp -s "${RUNNER_TEMP}/sa1.json" "${RUNNER_TEMP}/sa2.json"
+          cmp -s "${RUNNER_TEMP}/sa1.json" "${RUNNER_TEMP}/sa3.json"
+          cat "${RUNNER_TEMP}/sa1.json"
+          for flags in "-I -B" "-I -O -B" "-I -B -W error"; do
+            python3 $flags test_erdos142_sa_4n7.py
+          done

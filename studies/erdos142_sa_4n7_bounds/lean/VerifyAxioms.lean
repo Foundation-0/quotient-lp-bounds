@@ -1,0 +1,9 @@
+import Erdos142SA.SheraliAdams142
+
+#print axioms Erdos142SA.SheraliAdams142.deg1_lp_fractional_two_thirds
+#print axioms Erdos142SA.SheraliAdams142.sa_tree_soundness
+#print axioms Erdos142SA.SheraliAdams142.sa1_bound_N11
+#print axioms Erdos142SA.SheraliAdams142.sa1_bound_N12
+#print axioms Erdos142SA.SheraliAdams142.sa1_bound_N14
+#print axioms Erdos142SA.SheraliAdams142.sa_strict_improvement_at_11
+#print axioms Erdos142SA.SheraliAdams142.nonvacuity_sherali_adams142
