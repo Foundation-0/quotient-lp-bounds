@@ -1,0 +1,7 @@
+name = "Erdos142SA"
+version = "0.1.0"
+defaultTargets = ["Erdos142SA"]
+
+[[lean_lib]]
+name = "Erdos142SA"
+globs = ["Erdos142SA.*"]
