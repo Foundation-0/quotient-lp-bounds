@@ -1,0 +1,7 @@
+name = "FlagDual"
+version = "0.1.0"
+defaultTargets = ["FlagDual"]
+
+[[lean_lib]]
+name = "FlagDual"
+globs = ["FlagDual.*"]
