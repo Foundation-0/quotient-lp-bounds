@@ -3,6 +3,14 @@
 
 Uses Python stdlib Fraction arithmetic only (zero floating-point, zero bare asserts).
 
+Scope (honest label): generic exact-Q SOS/Farkas infeasibility-certificate
+verification plus PSD block verification. The checked object is an affine row
+system (EQ_ROWS / LE_ROWS) over a rational box (BOUNDS) together with PSD blocks
+(BLOCKS); `gap > 0` certifies that this encoded row system has no solution in the
+box. Nothing here is Ramsey-specific: there is no flag-algebra reduction table,
+no graph census, no external certificate file, and no unconditional Ramsey bound
+is established by this verifier.
+
 Soundness binding (RAMSEY_DUAL_V2 hardening over the earlier draft format):
 every BLOCK carries an explicit monomial basis over the certificate variables.
 The verifier expands sum_b m_b(x)^T Z_b m_b(x) exactly, requires the expansion
@@ -14,9 +22,31 @@ PSD blocks can no longer be paired with an arbitrary objective constant.
 
 Because each Z_b is PSD, the SOS is nonnegative on all of R^n; an affine
 function bounded below on R^n is constant, so a valid affine SOS reduction is
-necessarily constant and the SDP_SUM sparse vector is zero. The final check
-ties the certified nonnegative SOS slack to the objective gap exactly at the
-box optimizer x*: gap == eq_residual(x*) + le_residual(x*) - SOS(x*).
+necessarily constant and the SDP_SUM sparse vector is zero.
+
+The final gap identity is an EXACT ALGEBRAIC CONSISTENCY CHECK, not an
+independent non-algebraic check. Writing rhs0 = sum_eq y*b - sum_le y*b and
+a0 = sum_eq y*v - sum_le y*v for the row accumulations, the parser builds
+rhs = rhs0 - SOS_const and vec_a = a0 + SOS_vec, while row-wise evaluation gives
+eq_residual(x) + le_residual(x) = rhs0 - a0.x and the affine SOS gives
+SOS(x) = SOS_const + SOS_vec.x. Hence for EVERY x (in particular at the box
+optimizer x*, the maximizer of vec_a.x over the box):
+
+    rhs - vec_a.x = eq_residual(x) + le_residual(x) - SOS(x)
+
+so `gap == eq_residual(x*) + le_residual(x*) - SOS(x*)` is the same rational
+number re-associated in a different order, and it holds by construction once
+the SDP binding check has passed. Its role is witness evaluation / consistency:
+it confirms that the accumulated objective (rhs, vec_a) agrees exactly, in Q,
+with the per-row dual residuals and the per-monomial SOS value at the explicit
+witness point x*. It contributes no evidence independent of the PSD oracle
+checks (DD / LDLT), the affine SOS-to-SDP_SUM binding, y >= 0 on LE rows, and
+gap > 0, and it cannot detect an internally consistent forgery.
+
+Those other checks carry the soundness content: for any box point satisfying the
+EQ rows and the LE rows, eq_residual = 0, le_residual <= 0 and SOS >= 0, so
+rhs - vec_a.x <= 0 and therefore gap = rhs - max_box vec_a.x <= 0. A strictly
+positive gap thus refutes feasibility of the encoded row system on the box.
 """
 from __future__ import annotations
 

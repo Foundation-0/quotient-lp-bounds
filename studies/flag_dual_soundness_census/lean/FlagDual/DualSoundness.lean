@@ -61,13 +61,38 @@ def witnessPsd (b : Nat) : Int := if b = 0 then 3 else 5
 def witnessS (r : Nat) : Int := if r = 0 then 2 else 1
 def witnessG (r : Nat) : Int := if r = 0 then 4 else 2
 
-/-- Non-vacuity witness for Theorem 3 (dual bound, Farkas infeasibility, negative-slack obstruction). -/
+/-- Non-vacuity witness for Theorem 3: the dual-bound conjunct is obtained by
+    instantiating `theorem3_sos_dual_bound` at `nBlocks = nSlack = 2`, `C = 100`,
+    `psd = witnessPsd`, `s = witnessS`, `g = witnessG` (identity hypothesis `rfl`),
+    and the negative-slack conjunct by instantiating
+    `theorem3_negative_slack_obstruction` at `C = 100`, `s0 = -3`, `g0 = 4`.
+    Only the side conditions and the bare numeric comparisons are `decide`d. -/
 theorem nonvacuity_theorem3_dual :
     ((100 - sumTo 2 witnessPsd - sumTo 2 (fun r => witnessS r * witnessG r) ≤ (100 : Int)) ∧
      (∀ b, b < 2 → 0 ≤ witnessPsd b) ∧
      (∀ r, r < 2 → 0 ≤ witnessS r ∧ 0 ≤ witnessG r)) ∧
     ((7 : Int) < (10 : Int)) ∧
     ((-3 : Int) < 0 ∧ (0 : Int) < 4 ∧ (100 : Int) < 100 - (-3) * 4) := by
-  decide
+  have hpsd : ∀ b, b < 2 → 0 ≤ witnessPsd b := by
+    intro b hb
+    have hb' : b = 0 ∨ b = 1 := by omega
+    rcases hb' with rfl | rfl <;> decide
+  have hs : ∀ r, r < 2 → 0 ≤ witnessS r := by
+    intro r hr
+    have hr' : r = 0 ∨ r = 1 := by omega
+    rcases hr' with rfl | rfl <;> decide
+  have hg : ∀ r, r < 2 → 0 ≤ witnessG r := by
+    intro r hr
+    have hr' : r = 0 ∨ r = 1 := by omega
+    rcases hr' with rfl | rfl <;> decide
+  have hbound :
+      100 - sumTo 2 witnessPsd - sumTo 2 (fun r => witnessS r * witnessG r) ≤ (100 : Int) :=
+    theorem3_sos_dual_bound 2 2 (100 : Int)
+      (100 - sumTo 2 witnessPsd - sumTo 2 (fun r => witnessS r * witnessG r))
+      witnessPsd witnessS witnessG rfl hpsd hs hg
+  have hneg : (100 : Int) < 100 - (-3) * 4 :=
+    theorem3_negative_slack_obstruction 100 (-3) 4 (by decide) (by decide)
+  exact ⟨⟨hbound, hpsd, fun r hr => ⟨hs r hr, hg r hr⟩⟩, by decide,
+    ⟨by decide, by decide, hneg⟩⟩
 
 end FlagDual.DualSoundness
