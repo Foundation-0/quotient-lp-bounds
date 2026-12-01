@@ -665,7 +665,12 @@ theorem sa1_bound_N14 (x : Nat → Int) (hx : is3APFree 14 x) :
     7 * sumTo 14 x ≤ 4 * 14 := by
   exact sa_tree_soundness 14 1301 cert14 x hx rfl
 
-theorem sa_strict_improvement_at_11 :
+/-- Pure arithmetic comparisons at N = 11: `44 < 66` and `42 ≤ 44`
+    (i.e. `4 * 11 < 2 * 3 * 11` and `7 * 6 ≤ 4 * 11`). This is a numeric fact
+    only: it is NOT a proof that the SA-1 bound strictly improves the degree-1
+    LP bound, and it does not mention certificates. The kernel-checked SA-1
+    bounds are `sa1_bound_N11`, `sa1_bound_N12`, `sa1_bound_N14`. -/
+theorem sa1_arithmetic_facts_at_11 :
     4 * (11 : Int) < 2 * 3 * 11 ∧ 7 * 6 ≤ 4 * 11 :=
   ⟨by decide, by decide⟩
 

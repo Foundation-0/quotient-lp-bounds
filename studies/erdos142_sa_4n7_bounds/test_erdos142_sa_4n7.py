@@ -2,11 +2,18 @@
 
 from __future__ import annotations
 
+import contextlib
+import io
 from fractions import Fraction
 import json
+import os
 from pathlib import Path
+import shutil
+import subprocess
 import sys
+import tempfile
 import unittest
+from unittest.mock import patch
 
 sys.dont_write_bytecode = True
 
@@ -14,6 +21,7 @@ HERE = Path(__file__).resolve().parent
 if str(HERE) not in sys.path:
     sys.path.insert(0, str(HERE))
 
+import verify_erdos142_sa as mod
 from verify_erdos142_sa import (
     check_zero_floats,
     exact_r3_exhaustive,
@@ -138,6 +146,77 @@ class TestErdos142SA4N7(unittest.TestCase):
             verify_sa1_dual_certificate(11, [[["ap", 0, 1, 2], [-1, 1]]])
         with self.assertRaises(ValueError):
             verify_sa1_dual_certificate(11, [[["ap", 0, 1, 2], [1, 0]]])
+
+    def test_lean_axioms_fail_closed_and_static_mode(self) -> None:
+        with patch.object(mod.shutil, "which", return_value=None):
+            with self.assertRaisesRegex(RuntimeError, "LAKE_NOT_IN_PATH"):
+                mod.check_lean_axioms()
+            info = mod.check_lean_axioms(allow_no_lean=True)
+            self.assertIs(info["lean_checked"], False)
+
+            buf = io.StringIO()
+            with contextlib.redirect_stdout(buf):
+                rc = mod.main([])
+            self.assertEqual(rc, 1)
+            summary = json.loads(buf.getvalue())
+            self.assertIs(summary["overall_pass"], False)
+            self.assertIs(summary["lean"]["lean_checked"], False)
+
+            buf = io.StringIO()
+            with contextlib.redirect_stdout(buf):
+                rc = mod.main(["--allow-no-lean"])
+            self.assertEqual(rc, 0)
+            summary = json.loads(buf.getvalue())
+            self.assertIs(summary["overall_pass"], False)
+            self.assertIs(summary["lean"]["lean_checked"], False)
+            self.assertEqual(summary["mode"], "static_no_lean")
+
+    def test_axiom_allowlist_enforcement(self) -> None:
+        clean = "\n".join(
+            f"'{name}' depends on axioms: [propext, Quot.sound]" for name in mod.EXPECTED_THEOREMS
+        )
+        profiles = mod.parse_axiom_output(clean)
+        self.assertEqual(len(profiles), len(mod.EXPECTED_THEOREMS))
+        mod.enforce_axiom_allowlist(profiles)
+
+        no_axioms = f"'{mod.EXPECTED_THEOREMS[0]}' does not depend on any axioms"
+        self.assertEqual(
+            mod.parse_axiom_output(no_axioms), {mod.EXPECTED_THEOREMS[0]: frozenset()}
+        )
+
+        for forbidden in ("Classical.choice", "sorryAx", "Lean.ofReduceBool", "Lean.trustCompiler"):
+            bad = clean.replace(
+                f"'{mod.EXPECTED_THEOREMS[1]}' depends on axioms: [propext, Quot.sound]",
+                f"'{mod.EXPECTED_THEOREMS[1]}' depends on axioms: [propext, Quot.sound, {forbidden}]",
+            )
+            with self.assertRaisesRegex(ValueError, "FORBIDDEN_AXIOM"):
+                mod.enforce_axiom_allowlist(mod.parse_axiom_output(bad))
+
+        missing = "\n".join(
+            f"'{name}' depends on axioms: [propext]" for name in mod.EXPECTED_THEOREMS[1:]
+        )
+        with self.assertRaisesRegex(ValueError, "MISSING_THEOREM_AXIOMS"):
+            mod.enforce_axiom_allowlist(mod.parse_axiom_output(missing))
+
+        with self.assertRaisesRegex(ValueError, "DUPLICATE_AXIOM_PROFILE"):
+            mod.parse_axiom_output(clean + "\n" + clean.splitlines()[0])
+
+    @unittest.skipIf(shutil.which("lake") is None, "lake not in PATH")
+    def test_lean_axioms_isolated_build_integration(self) -> None:
+        env = dict(os.environ)
+        env["PYTHONDONTWRITEBYTECODE"] = "1"
+        with tempfile.TemporaryDirectory(prefix="erdos142_lean_") as tmp:
+            build_dir = Path(tmp) / "lean"
+            shutil.copytree(HERE / "lean", build_dir, ignore=shutil.ignore_patterns(".lake"))
+            proc = subprocess.run(
+                ["lake", "build"], cwd=str(build_dir), env=env, capture_output=True, text=True, timeout=240, check=False
+            )
+            self.assertEqual(proc.returncode, 0, proc.stdout + proc.stderr)
+            info = mod.check_lean_axioms(lean_dir=build_dir)
+            self.assertIs(info["lean_checked"], True)
+            self.assertEqual(info["theorems_checked"], len(mod.EXPECTED_THEOREMS))
+            self.assertEqual(info["classical_choice"], 0)
+            self.assertEqual(info["sorry_ax"], 0)
 
 
 if __name__ == "__main__":

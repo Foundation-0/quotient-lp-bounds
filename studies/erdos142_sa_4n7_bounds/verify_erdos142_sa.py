@@ -2,18 +2,31 @@
 
 Checks:
 1. Zero-float AST hygiene across all Python files in the study.
-2. Lean 4.36.0 axiom profile (`[propext, Quot.sound]` only, zero `Classical.choice` or `sorryAx`).
-3. Exact-Q SA-1 dual certificates for N=10..18, 21 against both the primary verifier
-   and an independent zero-shared-code dual column-sum oracle.
-4. Exhaustive exact r_3(N) for N=10..18 and witness check for N=21.
+2. Lean 4.36.0 axiom profile: strict allowlist {propext, Quot.sound} across ALL
+   expected exported theorem names. Fail-closed when `lake` is absent from PATH
+   (overall_pass=false, nonzero exit) unless the explicit --allow-no-lean static
+   mode flag is passed; static mode sets lean_checked=false and never reports
+   overall_pass=true.
+3. Exact-Q SA-1 dual certificates for N=11..18, 21 (plus N=10 as a below-ceiling
+   weak-duality control) against both the primary verifier and an independent
+   zero-shared-code dual column-sum oracle.
+4. Exhaustive exact r_3(N) and 3-AP-free witness verification for N=10..18 only.
+   N=21 is dual-certificate-only: there is NO exhaustive r_3 or witness check
+   for N=21.
+
+Scope: the 4N/7 bounds are Lean-kernel-checked only for N=11, 12, 14
+(sa1_bound_N11, sa1_bound_N12, sa1_bound_N14). All other N values are
+oracle-checked by the exact-Q Python dual certificates, not by Lean.
 """
 
 from __future__ import annotations
 
+import argparse
 import ast
 from fractions import Fraction
 import json
 from pathlib import Path
+import re
 import shutil
 import subprocess
 import sys
@@ -22,6 +35,21 @@ sys.dont_write_bytecode = True
 
 HERE = Path(__file__).resolve().parent
 LEAN_DIR = HERE / "lean"
+
+ALLOWED_AXIOMS = frozenset({"propext", "Quot.sound"})
+EXPECTED_THEOREMS = (
+    "Erdos142SA.SheraliAdams142.deg1_lp_fractional_two_thirds",
+    "Erdos142SA.SheraliAdams142.sa_tree_soundness",
+    "Erdos142SA.SheraliAdams142.sa1_bound_N11",
+    "Erdos142SA.SheraliAdams142.sa1_bound_N12",
+    "Erdos142SA.SheraliAdams142.sa1_bound_N14",
+    "Erdos142SA.SheraliAdams142.sa1_arithmetic_facts_at_11",
+    "Erdos142SA.SheraliAdams142.nonvacuity_sherali_adams142",
+)
+
+_AXIOM_LINE_RE = re.compile(
+    r"^'([^']+)' (?:depends on axioms: \[([^\]]*)\]|does not depend on any axioms)\s*$"
+)
 
 
 def _require_int(val: object, name: str) -> int:
@@ -220,36 +248,82 @@ def check_zero_floats() -> list[str]:
     return checked
 
 
-def check_lean_axioms() -> dict[str, object]:
+def parse_axiom_output(text: str) -> dict[str, frozenset[str]]:
+    """Parse `#print axioms` output into theorem -> axiom-set profiles."""
+    profiles: dict[str, frozenset[str]] = {}
+    for ln in text.splitlines():
+        m = _AXIOM_LINE_RE.match(ln.strip())
+        if m is None:
+            continue
+        name = m.group(1)
+        axioms = frozenset(a.strip() for a in (m.group(2) or "").split(",") if a.strip())
+        if name in profiles:
+            raise ValueError(f"DUPLICATE_AXIOM_PROFILE:{name}")
+        profiles[name] = axioms
+    return profiles
+
+
+def enforce_axiom_allowlist(profiles: dict[str, frozenset[str]]) -> None:
+    """Require every expected theorem present and every axiom in {propext, Quot.sound}."""
+    for name in EXPECTED_THEOREMS:
+        if name not in profiles:
+            raise ValueError(f"MISSING_THEOREM_AXIOMS:{name}")
+    for name, axioms in profiles.items():
+        for ax in sorted(axioms):
+            if ax not in ALLOWED_AXIOMS:
+                raise ValueError(f"FORBIDDEN_AXIOM:{name}:{ax}")
+
+
+def check_lean_axioms(allow_no_lean: bool = False, lean_dir: Path | None = None) -> dict[str, object]:
+    """Strict axiom-allowlist check; fail-closed when lake is absent.
+
+    Without --allow-no-lean, a missing `lake` raises (overall_pass=false,
+    nonzero exit). With allow_no_lean=True, returns lean_checked=False for
+    Python-only static mode; the caller must not report overall_pass=true.
+    """
     lake_bin = shutil.which("lake")
     if lake_bin is None:
-        return {"lean_checked": False, "reason": "lake not in PATH"}
+        if allow_no_lean:
+            return {"lean_checked": False, "reason": "lake not in PATH (--allow-no-lean static mode)"}
+        raise RuntimeError("LAKE_NOT_IN_PATH: Lean axiom check is mandatory (pass --allow-no-lean for static mode)")
+    target = LEAN_DIR if lean_dir is None else lean_dir
     proc = subprocess.run(
         [lake_bin, "env", "lean", "VerifyAxioms.lean"],
-        cwd=str(LEAN_DIR),
+        cwd=str(target),
         capture_output=True,
         text=True,
         check=False,
     )
     if proc.returncode != 0:
         raise RuntimeError(f"LEAN_AXIOM_CHECK_FAILED: {proc.stderr or proc.stdout}")
-    combined = proc.stdout + "\n" + proc.stderr
-    for forbidden in ("Classical.choice", "sorryAx", "Lean.ofReduceBool", "Lean.trustCompiler"):
-        if forbidden in combined:
-            raise RuntimeError(f"FORBIDDEN_AXIOM_DETECTED: {forbidden}")
-    axiom_lines = [
-        ln.strip()
-        for ln in combined.splitlines()
-        if "depends on axioms:" in ln or "does not depend on any axioms" in ln
-    ]
-    if len(axiom_lines) < 7:
-        raise RuntimeError(f"UNEXPECTED_AXIOM_LINE_COUNT: {len(axiom_lines)}")
-    return {"lean_checked": True, "theorems_checked": len(axiom_lines), "classical_choice": 0, "sorry_ax": 0}
+    profiles = parse_axiom_output(proc.stdout + "\n" + proc.stderr)
+    enforce_axiom_allowlist(profiles)
+    return {
+        "lean_checked": True,
+        "theorems_checked": len(EXPECTED_THEOREMS),
+        "allowed_axioms": sorted(ALLOWED_AXIOMS),
+        "classical_choice": 0,
+        "sorry_ax": 0,
+    }
 
 
-def main() -> None:
+def main(argv: list[str] | None = None) -> int:
+    parser = argparse.ArgumentParser(description="Exact-Q Erdos #142 SA-1 4N/7 verifier")
+    parser.add_argument(
+        "--allow-no-lean",
+        action="store_true",
+        help="Static mode: skip the Lean axiom check when lake is absent; never reports overall_pass=true",
+    )
+    args = parser.parse_args(argv)
+
     float_files = check_zero_floats()
-    lean_info = check_lean_axioms()
+    lean_error: str | None = None
+    try:
+        lean_info = check_lean_axioms(allow_no_lean=args.allow_no_lean)
+    except (RuntimeError, ValueError) as exc:
+        lean_info = {"lean_checked": False, "error": str(exc)}
+        lean_error = str(exc)
+
     certs = json.loads((HERE / "sa1_dual_certs.json").read_text(encoding="utf-8"))
     rows: dict[str, dict[str, object]] = {}
     for n_str in sorted(certs.keys(), key=lambda s: int(s)):
@@ -268,15 +342,23 @@ def main() -> None:
             "le_4n_7": res["le_4n_7"],
             "nonzero_multipliers": res["nonzero_multipliers"],
         }
-    summary = {
+    overall = lean_info.get("lean_checked") is True
+    summary: dict[str, object] = {
         "study": "erdos142-sa-4n7-bounds",
-        "overall_pass": True,
+        "overall_pass": overall,
         "zero_float_files": float_files,
         "lean": lean_info,
         "results": rows,
     }
+    if args.allow_no_lean and lean_error is None and not overall:
+        summary["mode"] = "static_no_lean"
     print(json.dumps(summary, indent=2, sort_keys=True))
+    if overall:
+        return 0
+    if args.allow_no_lean and lean_error is None:
+        return 0
+    return 1
 
 
 if __name__ == "__main__":
-    main()
+    raise SystemExit(main())
