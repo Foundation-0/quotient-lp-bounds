@@ -1,6 +1,9 @@
 /-
-Theorem 3: Exact Sum-of-Squares Dual-Bound Certificate Soundness
-(SOS Dual-Bound Closure) & RAMSEY_DUAL_V1 Farkas Infeasibility (pure Init, Int).
+Theorem 3: Abstract integer-arithmetic lemmas modelling the SOS dual-bound
+argument (pure Init, Int). These are basic logic/arithmetic facts about Int
+(sum closure, transitivity, sign rules); they are NOT formally linked to the
+RAMSEY_DUAL certificate format or to the Python verifier, and they do not by
+themselves establish soundness of any concrete Ramsey dual certificate.
 -/
 
 namespace FlagDual.DualSoundness
@@ -19,9 +22,10 @@ theorem sumTo_nonneg (n : Nat) (f : Nat → Int)
     simp only [sumTo]
     exact Int.add_nonneg (ih (fun i hi => h i (Nat.lt_succ_of_lt hi))) (h k (Nat.lt_succ_self k))
 
-/-- Theorem 3a (Law-5 Dual-Bound Soundness):
+/-- Theorem 3a (abstract dual-bound closure, integer arithmetic only):
     If obj = C - sum_b psd_b - sum_r (s_r * g_r) with psd_b >= 0, s_r >= 0, g_r >= 0,
-    then obj <= C unconditionally. -/
+    then obj <= C. This models the shape of an SOS dual-bound argument over Int;
+    it does not reference any certificate format or concrete Ramsey instance. -/
 theorem theorem3_sos_dual_bound (nBlocks nSlack : Nat)
     (C obj : Int) (psd : Nat → Int) (s g : Nat → Int)
     (hid : obj = C - sumTo nBlocks psd - sumTo nSlack (fun r => s r * g r))
@@ -36,16 +40,17 @@ theorem theorem3_sos_dual_bound (nBlocks nSlack : Nat)
     exact Int.mul_nonneg (hs r hr) (hg r hr)
   omega
 
-/-- Theorem 3b (RAMSEY_DUAL_V1 Farkas Infeasibility):
-    If a^T x >= rhs (from dual multipliers + PSD blocks) and a^T x <= upper (from box bounds)
-    with upper < rhs, then no primal vector x can exist. -/
+/-- Theorem 3b (abstract Farkas-infeasibility step, `omega` on three integers):
+    If rhs <= ax and ax <= upper with upper < rhs, then False. This is the
+    transitivity contradiction used by a Farkas argument, stated for arbitrary
+    integers; it carries no formal connection to RAMSEY_DUAL certificates. -/
 theorem theorem3_farkas_infeasible (ax rhs upper : Int)
     (hlower : rhs ≤ ax) (hupper : ax ≤ upper) (hgap : upper < rhs) : False := by
   omega
 
-/-- Theorem 3c (Negative-Slack Non-Soundness Obstruction):
-    If even a single slack multiplier s_0 < 0 with g_0 > 0, the dual identity
-    obj = C - s_0 * g_0 can strictly exceed C (obj > C). -/
+/-- Theorem 3c (negative-slack sign obstruction, integer arithmetic only):
+    If s_0 < 0 and g_0 > 0, then C < C - s_0 * g_0. A single negative slack
+    multiplier breaks the dual-bound closure shape; arithmetic fact only. -/
 theorem theorem3_negative_slack_obstruction (C s0 g0 : Int)
     (hs : s0 < 0) (hg : 0 < g0) :
     C < C - s0 * g0 := by

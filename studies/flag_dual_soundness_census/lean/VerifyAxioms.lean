@@ -1,0 +1,10 @@
+import FlagDual
+
+#print axioms FlagDual.DualSoundness.sumTo_nonneg
+#print axioms FlagDual.DualSoundness.theorem3_sos_dual_bound
+#print axioms FlagDual.DualSoundness.theorem3_farkas_infeasible
+#print axioms FlagDual.DualSoundness.theorem3_negative_slack_obstruction
+#print axioms FlagDual.DualSoundness.nonvacuity_theorem3_dual
+#print axioms FlagDual.CensusBoundary.theorem4_conditional_ramsey_bound
+#print axioms FlagDual.CensusBoundary.theorem4_census_boundary_obstruction
+#print axioms FlagDual.CensusBoundary.nonvacuity_theorem4_census
