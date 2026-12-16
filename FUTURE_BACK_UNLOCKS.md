@@ -151,13 +151,10 @@ $d=9$.
   holds for every complex configuration, symmetric or not, and symmetrisation loses nothing. An integer Rayleigh vector and a
   Collatz–Wielandt cap bracket it exactly. The upper end is a 278-node witness in $w=z^2$, made of 74 and 63 conjugate pairs on the
   circle and four interior nodes placed by Newton's identities, with Schur–Cohn exact. 554 through 557 are **open**.
-- **Growth of $W^*$ at fixed radius.** $W^*(M,1/2)/4^M$ decreases strictly from $M=2$ and stays above $32/15$ through $M=10$
-  (exact brackets). The Perron vector carries geometric tails $4^{-k}$ at both ends, which suggests
-  $W^*\sim2r^M\,r^2/(r^2-1)$ at fixed $r$. That agrees with $C_M=2$ as $r\to\infty$, but the limit is sampled, not proved. The
-  integer optima are not geometric, since $4\times144=576$ already exceeds the $d=9$ witness.
+- **Growth at fixed radius.** At $0<t=\varepsilon^2<1$ write $a_i=t^i$, $b_i=t^{M-i}$, $K_{ij}=t^{|i-j|}$ and $C_{ij}=r^{|i-j|}$ off the diagonal with $C_{ii}=0$. The exact identity $t^MC=ab^t+ba^t-t^M(K+I)$ leaves a rank-two term whose positive eigenvalue is $\sum_{i=0}^M t^{2i}+(M+1)t^M$. The Poisson kernel bounds the last term in norm by $2t^M/(1-t)$. Therefore **$\varepsilon^{2M}W^*\to2/(1-\varepsilon^4)$**. At half radius the ratio starts at 2, peaks at $M=2$ and decreases strictly to $32/15$. At $2/3$ the peak moves to $M=3$. The [proof](https://github.com/Foundation-0/math0/blob/e0f3d6e239562ca2340baf8896d6c123b906e033/studies/tao-isp-fejer-riesz-companion/DISK_LIMIT.md) includes bounds for every order and the [certificate](https://github.com/Foundation-0/math0/blob/e0f3d6e239562ca2340baf8896d6c123b906e033/studies/tao-isp-fejer-riesz-companion/DISK_LIMIT_CERT.json) gives 60 rational brackets through $M=20$ at $1/3,1/2,2/3$.
+- **The open half disc at $d=9$.** Keep the same 74 and 63 pairs and recompute the residual quartic at $r=40001/10000$. All four Schur inequalities remain strict. Hence $554\le D^*_{\rm int}\le558$ holds even with $|u|<1/2$. A search allowing 276 or 277 squared nodes did not improve the upper bound. The continuous limit leaves the integer gap open.
 
 | Next | Question | Kill gate and null control |
 |---|---|---|
 | $d=9$ integer cover | Exclude 552–555 middle slots by a sign cover in the style of the six-group $d=7$ certificate, or find a witness | Zero padding makes feasibility upward closed, so excluding 555 suffices; the cover must reproduce the 143 exclusion at $d=7$ |
-| Fixed-$r$ asymptotics | Prove $W^*(M,\varepsilon)/r^M\to2r^2/(r^2-1)$ from the quadrinomial of §1 | Must reduce to $C_M=2$ as $r\to\infty$ and match the certified brackets through $M=10$ |
 | Lean, chain gap | Formalise $R_+-L=d(D-2d+2)-1$ under exact anchors and Definition 14.3 as a flag separation | The gap-three reading must fail on the right shift exactly at $j=i+2$ |
