@@ -1,0 +1,270 @@
+{
+  "checks": {
+    "check1_prefix_suffix": {
+      "identity_checks": 325,
+      "name": "prefix_suffix_eq_two_prefix_sub_total",
+      "range_checks": 50,
+      "sequences": 50
+    },
+    "check2_uncrossing": {
+      "edge_load_checks": 120,
+      "instances": 20,
+      "name": "schrijver_seymour_winkler_uncrossing_exchange",
+      "opposite_disjoint_counterexample_checked": true,
+      "oriented_samples_pointwise_nonincreasing": true,
+      "original_samples_peak_nonincreasing": true,
+      "outside_symdiff_invariant": true,
+      "relation_kinds": [
+        "nested",
+        "disjoint"
+      ],
+      "variable_driven_to_bound": true
+    },
+    "check3_minimax_small": {
+      "D_STAR_M1": "1/2",
+      "D_STAR_M2_grid": "1",
+      "D_STAR_M3_grid": "1",
+      "m1_grid_max_per_q": {
+        "10": "1/2",
+        "2": "1/2",
+        "3": "1/3",
+        "4": "1/2",
+        "5": "2/5",
+        "6": "1/2",
+        "8": "1/2"
+      },
+      "m2_grid_max_per_q": {
+        "10": "1",
+        "2": "1",
+        "3": "2/3",
+        "4": "1",
+        "5": "4/5",
+        "6": "1",
+        "8": "1"
+      },
+      "m2_grid_witness": [
+        [
+          "1/2",
+          "1/2"
+        ],
+        [
+          "1/2",
+          "1/2"
+        ]
+      ],
+      "m3_grid_max_per_q": {
+        "10": "1",
+        "2": "1",
+        "3": "2/3",
+        "4": "1",
+        "5": "4/5",
+        "6": "1",
+        "8": "1"
+      },
+      "m3_grid_witness": [
+        [
+          "0",
+          "0"
+        ],
+        [
+          "1/2",
+          "1/2"
+        ],
+        [
+          "1/2",
+          "1/2"
+        ]
+      ],
+      "m3_grid_witness_q": 2,
+      "name": "exact_finite_m_minimax",
+      "q_values": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        8,
+        10
+      ],
+      "specific": {
+        "m2_asym_23_13": {
+          "D": "2/3",
+          "mask": 1,
+          "pairs": [
+            [
+              "2/3",
+              "1/3"
+            ],
+            [
+              "1/3",
+              "2/3"
+            ]
+          ],
+          "z": [
+            "1/3",
+            "-1/3"
+          ]
+        },
+        "m2_halves": {
+          "D": "1",
+          "mask": 0,
+          "pairs": [
+            [
+              "1/2",
+              "1/2"
+            ],
+            [
+              "1/2",
+              "1/2"
+            ]
+          ],
+          "z": [
+            "-1/2",
+            "-1/2"
+          ]
+        },
+        "m2_one_zero_half": {
+          "D": "1/2",
+          "mask": 1,
+          "pairs": [
+            [
+              "1",
+              "0"
+            ],
+            [
+              "1/2",
+              "1/2"
+            ]
+          ],
+          "z": [
+            "0",
+            "-1/2"
+          ]
+        },
+        "m3_asym": {
+          "D": "1/2",
+          "mask": 5,
+          "pairs": [
+            [
+              "2/3",
+              "1/3"
+            ],
+            [
+              "1/3",
+              "2/3"
+            ],
+            [
+              "1/2",
+              "1/2"
+            ]
+          ],
+          "z": [
+            "1/3",
+            "-1/3",
+            "1/2"
+          ]
+        },
+        "m3_halves": {
+          "D": "1/2",
+          "mask": 2,
+          "pairs": [
+            [
+              "1/2",
+              "1/2"
+            ],
+            [
+              "1/2",
+              "1/2"
+            ],
+            [
+              "1/2",
+              "1/2"
+            ]
+          ],
+          "z": [
+            "-1/2",
+            "1/2",
+            "-1/2"
+          ]
+        },
+        "m3_zero_pad_halves": {
+          "D": "1",
+          "mask": 0,
+          "pairs": [
+            [
+              "0",
+              "0"
+            ],
+            [
+              "1/2",
+              "1/2"
+            ],
+            [
+              "1/2",
+              "1/2"
+            ]
+          ],
+          "z": [
+            "0",
+            "-1/2",
+            "-1/2"
+          ]
+        }
+      }
+    },
+    "check4_greedy_and_search": {
+      "GREEDY_LE_3_2_VERIFIED": true,
+      "greedy_max_D_over_200": "7/5",
+      "greedy_prefix_checks": 1484,
+      "instances_200_opt_max": "9/10",
+      "max_observed_minimax": "1",
+      "max_witness_pairs": [
+        [
+          "1/2",
+          "1/2"
+        ],
+        [
+          "1/4",
+          "3/4"
+        ],
+        [
+          "1/2",
+          "1/2"
+        ],
+        [
+          "1/4",
+          "3/4"
+        ],
+        [
+          "1/2",
+          "1/2"
+        ]
+      ],
+      "mesh_1_10_best_per_m": {
+        "10": "1",
+        "5": "9/10",
+        "6": "1",
+        "7": "9/10",
+        "8": "9/10",
+        "9": "9/10"
+      },
+      "mesh_1_10_samples": 960,
+      "name": "greedy_3_2_upper_and_lower_witness_search",
+      "structured_instances": 1446
+    }
+  },
+  "checks_passed": 4,
+  "d_star_m1": "1/2",
+  "d_star_m2": "1",
+  "d_star_m3_grid": "1",
+  "exceeds_one_observed": false,
+  "greedy_le_3_2_verified": true,
+  "max_observed_minimax": "1",
+  "notes": [
+    "m=1 and m=2 values are analytic; m=3 value is the exhaustive grid maximum over the listed denominators.",
+    "The m=2 halves witness has exact D value 1.",
+    "max_observed covers the 200 greedy instances, structured templates, padded witnesses, and the 1/10 mesh search."
+  ],
+  "uncrossing_verified": true,
+  "verdict": "PASS"
+}
