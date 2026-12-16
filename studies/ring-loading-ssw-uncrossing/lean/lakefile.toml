@@ -1,0 +1,7 @@
+name = "RingLoading"
+version = "0.1.0"
+defaultTargets = ["RingLoading"]
+
+[[lean_lib]]
+name = "RingLoading"
+globs = ["RingLoading.*"]
