@@ -122,7 +122,42 @@ checked by someone other than me before anything is built on it.
 | Target | Question | Kill gate and null control |
 |---|---|---|
 | KMS verifier | Port §1 under `studies/`: the quadrinomial, Chebyshev degree and Blaschke-weight identities for $M=1,\dots,12$ | Exact identity modulo $V(z)$ for every $M$; three isolated replays bit-identical |
-| Breaking $C_M=2$ | Can a non-normal Hessenberg, tridiagonal or comrade realisation reach $D/r^M\to c<2$ under the same operator-norm budget, or is $2$ a wall for every block shape? | A realisation with $c<2$; restricted to $1\times1$ blocks it must reproduce $W^*$ exactly |
+| Breaking $C_M=2$ | **Answered in §6: yes, the sharp constant is $2/4^M$.** Can a non-normal Hessenberg, tridiagonal or comrade realisation reach $D/r^M\to c<2$ under the same operator-norm budget, or is $2$ a wall for every block shape? | A realisation with $c<2$; restricted to $1\times1$ blocks it must reproduce $W^*$ exactly |
 | Norm-budget LP/SOCP | Minimise $D$ subject to $\sum_k\lvert a_k\rvert^2r^k\le1$ per block | Must beat $W^*$ for $M\ge4$ and must not beat it with $1\times1$ blocks |
 | Odd-dimension sharpness | $n=3$ is settled ($2M+4=6$ is attained). Is $2M+4$ attained just below $\varepsilon=1$ for $n=5,7$, and does $D^*_{\mathrm{int}}(2M+1,\varepsilon)=D^*_{\mathrm{int}}(2M+2,\varepsilon)$ hold for $M\ge2$? (For $n=7$, $d=5$, global numerics return to $c_5=c_7=0$, $c_6=3/8$; sampled.) | A configuration on either side of the wall |
 | Lean 4, pure `Init` | `PureQCompanionShielding.lean` (Cayley–Hamilton $Y^D=0$, rank $dD$, $D=38$ and $D=42$), `BauerVertexM1.lean`, `SchurCohnOddWall.lean`; names provisional | No `sorry`; axioms within `propext` and `Quot.sound`; the skew-block control must fail |
+
+## 6. Beyond companion blocks (exact, verifiers in math0#135)
+
+The [beyond-companion study](https://github.com/Foundation-0/math0/tree/ec2f363fc18001c99240999467dda27345257672/studies/tao-isp-fejer-riesz-companion/beyond-companion)
+and its [independent cross-check](https://github.com/Foundation-0/math0/blob/ec2f363fc18001c99240999467dda27345257672/studies/tao-isp-fejer-riesz-companion/beyond-companion/CROSSCHECK_AND_D9.md)
+now sit in math0#135 with two standalone rational verifiers. Three isolated replays of each are bit-identical, at
+certificates `75c4f8ff…` and `3c2d6753…`. They settle the first strike in §5 and move the discrete walls of §4 to
+$d=9$.
+
+- **$C_M=2$ is not a wall.** In the strict benchmark $\lVert Y-A_0\rVert<2\varepsilon$, required uniformly over nilpotent
+  contractions, the ring trace of $F^{2M}$ gives $n>2(2\varepsilon)^{-2M}=(2/4^M)\,r^M$. Balanced packets with arbitrary
+  nonzero links meet it, so $\lim_{\varepsilon\to0}(D_{\min}-2)/r^M=2/4^M$. With every link pinned at $\varepsilon$, an overlapping
+  two-band construction works for any $c>2/(3M)$, which still beats 2. The constant 2 belongs to the scalar disc and
+  hence to this LP, not to the operator problem. The §3 column test is sufficient but not necessary; it rejects every
+  balanced packet count on the grid.
+- **Tao's strong pair, read exactly.** Definition 14.3 needs a gap of two in the Krylov chain, $R_+-L\ge2$. Tao's
+  example after the definition puts it as $i<j-1$. The study had three in one sentence. With exact anchors
+  $R_+-L=d(D-2d+2)-1\equiv-1\pmod d$, so for $d\ge4$ the minimum is $2d-1$ either way, and at $d=6,\ \varepsilon=1/2$ the
+  ladder is 8 for the algebraic core, 11 for the strong pair, 13 for the whole-row test of §15 and 38 for the scalar disc.
+- **Odd $d$ at $\varepsilon=1/2$.** $D^*_{\mathrm{int}}(3,5,7)=10,38,146$ on the closed disc and $12,38,146$ just below it.
+- **$d=9$, new.** $554\le D^*_{\mathrm{int}}(9,1/2)\le558$. The lower end is this repository's dual in disguise. For real
+  $c$, the harmonic extension of $|\sum c_as^a|^2$ is nonnegative on the disc, so the Toeplitz bound $n\ge W^*(4,1/2)=551.7978\ldots$
+  holds for every complex configuration, symmetric or not, and symmetrisation loses nothing. An integer Rayleigh vector and a
+  Collatz–Wielandt cap bracket it exactly. The upper end is a 278-node witness in $w=z^2$, made of 74 and 63 conjugate pairs on the
+  circle and four interior nodes placed by Newton's identities, with Schur–Cohn exact. 554 through 557 are **open**.
+- **Growth of $W^*$ at fixed radius.** $W^*(M,1/2)/4^M$ decreases strictly from $M=2$ and stays above $32/15$ through $M=10$
+  (exact brackets). The Perron vector carries geometric tails $4^{-k}$ at both ends, which suggests
+  $W^*\sim2r^M\,r^2/(r^2-1)$ at fixed $r$. That agrees with $C_M=2$ as $r\to\infty$, but the limit is sampled, not proved. The
+  integer optima are not geometric, since $4\times144=576$ already exceeds the $d=9$ witness.
+
+| Next | Question | Kill gate and null control |
+|---|---|---|
+| $d=9$ integer cover | Exclude 552–555 middle slots by a sign cover in the style of the six-group $d=7$ certificate, or find a witness | Zero padding makes feasibility upward closed, so excluding 555 suffices; the cover must reproduce the 143 exclusion at $d=7$ |
+| Fixed-$r$ asymptotics | Prove $W^*(M,\varepsilon)/r^M\to2r^2/(r^2-1)$ from the quadrinomial of §1 | Must reduce to $C_M=2$ as $r\to\infty$ and match the certified brackets through $M=10$ |
+| Lean, chain gap | Formalise $R_+-L=d(D-2d+2)-1$ under exact anchors and Definition 14.3 as a flag separation | The gap-three reading must fail on the right shift exactly at $j=i+2$ |
