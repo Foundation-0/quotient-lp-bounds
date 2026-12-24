@@ -443,9 +443,67 @@ def check_rejections():
         check("rejects", ok, name)
 
 
+def repair_bounds(z, m, edges):
+    """Each free pair occurs twice in the matrix pairing."""
+    weights = [abs(z[i][j]) for i, j in edges]
+    gap = -pair(z, m)
+    return (gap / (2 * max(weights)), gap**2 / (4 * sum(x*x for x in weights)),
+            gap / (2 * sum(weights)))
+
+
+def signed_shift(a):
+    n = len(a)
+    return [[(-1 if (i == 0) != (j == 0) else 1) * a[i-1][j-1]
+             for j in range(n)] for i in range(n)]
+
+
+def bracket(bound, base, square, lo):
+    """lo/1000 < bound/(base - sqrt(square)) < (lo+1)/1000."""
+    left = base - 1000 * bound / lo
+    right = base - 1000 * bound / (lo + 1)
+    return 0 < left < right < base and left**2 < square < right**2 < base**2
+
+
+def check_repairs():
+    r, t = F(3, 4), F(5, 6)
+    for n, m, z, hidden, expected, base, square, lo in [
+            (4, c4(r, r, r, -r), sos(c4_terms(r)), C4_HIDDEN,
+             (F(1, 6), F(1, 144), F(1, 24)), r, F(1, 2), 971),
+            (5, c5(t), sos(c5_terms(t)), C5_HIDDEN,
+             (F(11, 96), F(121, 43848), F(11, 468)), t - F(1, 4), F(5, 16), 966)]:
+        edges = [(i, (i+1) % n) for i in range(n)]
+        bounds = repair_bounds(z, m, edges)
+        check(f"cycle {n} repair", psd(z) and vanishes(z, hidden) and bounds == expected
+              and bracket(bounds[2], base, square, lo), f"{bounds}, ratio in ({lo},{lo+1})/1000")
+        if n == 4:
+            z = sos([(F(16), c4_terms(r)[0][1]), (F(25), c4_terms(F(3, 5))[1][1])])
+        orbit = [z]
+        for _ in range(n-1):
+            orbit.append(signed_shift(orbit[-1]))
+        avg = [[sum(a[i][j] for a in orbit) / n for j in range(n)] for i in range(n)]
+        before = repair_bounds(z, m, edges)
+        after = repair_bounds(avg, m, edges)
+        target = ((F(4, 27), F(4, 729)) if n == 4 else (F(55, 468), F(605, 219024)))
+        check(f"cycle {n} Reynolds", signed_shift(m) == m and signed_shift(avg) == avg
+              and all(psd(a) and vanishes(a, hidden) and pair(a, m) == pair(z, m)
+                      for a in orbit + [avg])
+              and after[:2] == target and after[0] == n * after[2]
+              and after[0] > before[0] and after[1] > before[1] and after[2] == before[2],
+              f"{before} to {after}")
+
+    t = F(3, 5)
+    z = sos(curl_terms(t))
+    m = block(equi(F(0)), curl(t), equi(F(0)))
+    edges = [(i, j+3) for i in range(3) for j in range(3) if i != j]
+    bounds = repair_bounds(z, m, edges)
+    check("fixed blocks repair", psd(z) and vanishes(z, [(i, i+3) for i in range(3)])
+          and bounds[0] == F(2, 15) and bounds[2] == F(1, 45)
+          and bracket(bounds[2], t, F(1, 3), 981), f"{bounds}, ratio in (981,982)/1000")
+
+
 def main():
     for f in (check_c4, check_c5, check_sym, check_curl, check_toeplitz, check_negative,
-              check_rejections):
+              check_rejections, check_repairs):
         f()
     print(f"{sum(RESULTS)}/{len(RESULTS)} checks passed")
     return 0 if all(RESULTS) else 1

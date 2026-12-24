@@ -25,6 +25,8 @@ DECL = re.compile(r"^(?:@\[[^\]]*\]\s*)?(?:theorem|def|abbrev|structure|instance
 
 # (module, original text, changed text, declaration that must fail)
 LEAN_FAULTS = [
+    ("Holder", "55/468 ≤ l1 D", "56/468 ≤ l1 D", "c5_repair"),
+    ("Holder", "vec [-v 4, v 0", "vec [v 4, v 0", "c5_repair"),
     ("Core", "s * (trace (sosMat l) - frobInner (sosMat l) M) ≤ trace (sosMat l) := by",
      "s * (trace (sosMat l) + frobInner (sosMat l) M) ≤ trace (sosMat l) := by",
      "dual_frob_and_shrinkage_bounds"),
@@ -73,6 +75,9 @@ LEAN_FAULTS = [
 
 # (original text, changed text, check that must fail)
 ORACLE_FAULTS = [
+    ("(-1 if (i == 0)", "(1 if (i == 0)", "cycle 5 Reynolds"),
+    ("F(5, 16), 966", "F(5, 16), 967", "cycle 5 repair"),
+    ("gap / (2 * sum(weights))", "gap / sum(weights)", "fixed blocks repair"),
     ("return 2 + 2 * a * b * c * d - (", "return 2 - 2 * a * b * c * d - (", "c4 identity"),
     ("+ big_p - big_q) / (2 * (q - p))", "+ big_q - big_p) / (2 * (q - p))", "c4 criterion"),
     ("(F(1), [-q, F(0), q, F(-1)])", "(F(1), [q, F(0), q, F(-1)])", "c4 certificate q=3/4"),

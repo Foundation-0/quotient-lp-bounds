@@ -16,6 +16,27 @@ Now let `Z` be zero on every hidden cell. The pairing then uses observed cells o
 
 `ExactTest.lean` proves that elimination with exact fractions decides whether a rational matrix is positive definite or semidefinite (`isPd_iff`, `isPsd_iff`). The Lean kernel runs this test on the numerical examples.
 
+## How far the observed entries must move
+
+Write `D = X - M` on the pairs we can change and count each pair once. Let `A` be the entries of the certificate on those pairs and `g = -⟨Z,M⟩ > 0`. Hölder’s inequality gives
+
+```
+g ≤ 2 Σ Aₑ Dₑ ≤ 2 min(‖A‖∞ ‖D‖₁, ‖A‖₁ ‖D‖∞)
+g² ≤ 4 Σ Aₑ² Σ Dₑ²
+```
+
+The three norms measure the largest change, the sum of absolute changes and the Euclidean length. `Holder.elliptope` counts both entries of each pair. Averaging certificates over symmetries of the data preserves the pairing. By convexity, none of the three norms of the certificate increases (`Holder.average_pairing`, `Holder.reynolds`).
+
+On the five cycle at `5/6`, the shift sends the last coordinate to the first and flips its sign. Averaging the five shifts leaves the pairing at `-55/81`. The lower bound on the sum rises from `11/96` to `55/468`, five times the bound on the largest change. The bound on the squared length rises from `121/43848` to `605/219024` (`Holder.c5_repair`).
+
+The oracle compares the largest change bound to the distance to each uniform threshold. Squaring positive rational endpoints gives strict brackets for the ratio. In the last row the two diagonal blocks stay fixed.
+
+| Data | Bound | Reference distance | Ratio |
+| :--- | :--- | :--- | :--- |
+| Four cycle | `1/24` | `3/4 - 1/√2` | 97.1% to 97.2% |
+| Five cycle | `11/468` | `5/6 - (1+√5)/4` | 96.6% to 96.7% |
+| Cyclic cross block, K₃,₃ minus a matching | `1/45` | `3/5 - 1/√3` | 98.1% to 98.2% |
+
 ## Cycles
 
 The observed correlations run around a cycle and the chords are hidden.
@@ -77,10 +98,10 @@ python3 -I -B test_planted_faults.py
 ```
 
 * `lake build` treats every compiler warning as an error.
-* `Audit.lean` reads all declarations from the compiled library: 166 theorems, 78 definitions and 877 declarations in total (including generated ones) in 7 modules. It prints the axioms of every theorem. It fails if one uses an axiom besides `propext`, `Classical.choice` and `Quot.sound`, if a count changes, or if a main statement no longer matches.
+* `Audit.lean` reads all declarations from the compiled library: 179 theorems, 86 definitions and 950 declarations in total (including generated ones) in 8 modules. It prints the axioms of every theorem. It fails if one uses an axiom besides `propext`, `Classical.choice` and `Quot.sound`, if a count changes, or if a main statement no longer matches.
 * `leanchecker --fresh` checks the library and everything it imports again with the Lean kernel.
-* `verify_psd_corr_completion.py` checks the matrices and certificates again in exact fractions, without Lean. It runs 40 checks, and its output is the same under `-O` and `-W error`.
-* `test_planted_faults.py` changes one constant, sign or weight at a time, 22 times in the Lean files and 10 times in the Python file. Each change must be rejected at the place it affects.
+* `verify_psd_corr_completion.py` checks the matrices and certificates again in exact fractions, without Lean. It runs 45 checks, and its output is the same under `-O` and `-W error`.
+* `test_planted_faults.py` changes one constant, sign or weight at a time, 24 times in the Lean files and 13 times in the Python file. Each change must be rejected at the place it affects.
 
 ## Modules
 

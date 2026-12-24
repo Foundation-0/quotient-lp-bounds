@@ -26,7 +26,7 @@ def extraAxioms (name : Name) : CommandElabM (List Name) := do
 
 /-- Recorded numbers: written theorems, written definitions and structures, all compiled
 declarations (including generated ones), modules. -/
-def expected : Nat × Nat × Nat × Nat := (166, 78, 877, 7)
+def expected : Nat × Nat × Nat × Nat := (179, 86, 950, 8)
 
 run_cmd do
   let env ← getEnv
