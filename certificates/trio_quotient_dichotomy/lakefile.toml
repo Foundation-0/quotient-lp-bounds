@@ -1,0 +1,9 @@
+name = "trio_quotient_dichotomy"
+version = "0.1.0"
+defaultTargets = ["QuotientDichotomy"]
+
+[leanOptions]
+linter.unusedSectionVars = false
+
+[[lean_lib]]
+name = "QuotientDichotomy"
