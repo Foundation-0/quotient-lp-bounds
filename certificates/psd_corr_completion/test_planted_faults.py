@@ -3,6 +3,7 @@
 
 Lean faults: a changed copy of one module is compiled against the built library.
 It must fail, and an error must fall inside the declaration named for the fault.
+The copy ends after that declaration, since later proofs cannot change the verdict.
 Oracle faults: a changed copy of the exact checker must exit 1 and print FAIL for
 the check named for the fault. Unchanged copies must pass, so a broken setup
 cannot count as a rejection. Run after `lake build`. Exit status 0 means every
@@ -108,6 +109,20 @@ def compile_lean(text, path):
     return res.returncode, failed
 
 
+def cut_after(text, decl):
+    """The text up to the end of the named declaration, or None if it is missing."""
+    lines = text.splitlines(keepends=True)
+    start = None
+    for i, line in enumerate(lines):
+        hit = DECL.match(line)
+        if start is None:
+            if hit and hit.group(1) == decl:
+                start = i
+        elif hit or line.startswith(("/-", "end ", "section", "@[")):
+            return "".join(lines[:i])
+    return None if start is None else text
+
+
 def lean_control(module, tmp):
     code, failed = compile_lean((LIB / f"{module}.lean").read_text(encoding="utf-8"),
                                 tmp / f"control_{module}.lean")
@@ -119,7 +134,10 @@ def lean_fault(index, tmp):
     text = (LIB / f"{module}.lean").read_text(encoding="utf-8")
     if text.count(old) != 1:
         return False, f"lean {module}: text to change occurs {text.count(old)} times: {old}"
-    code, failed = compile_lean(text.replace(old, new), tmp / f"fault_{index}.lean")
+    changed = cut_after(text.replace(old, new), decl)
+    if changed is None or new not in changed:
+        return False, f"lean {module}: change is not before the end of {decl}"
+    code, failed = compile_lean(changed, tmp / f"fault_{index}.lean")
     return code != 0 and decl in failed, f"lean {decl}: {old.strip()} -> {new.strip()}"
 
 
@@ -142,9 +160,10 @@ def oracle_fault(index, tmp):
 
 def main():
     modules = sorted({f[0] for f in LEAN_FAULTS})
+    # Lean uses several threads per file, so more workers are slower
     with tempfile.TemporaryDirectory() as folder:
         tmp = Path(folder)
-        with ThreadPoolExecutor(max_workers=min(6, os.cpu_count() or 1)) as pool:
+        with ThreadPoolExecutor(max_workers=min(4, os.cpu_count() or 1)) as pool:
             controls = [pool.submit(lean_control, m, tmp) for m in modules]
             controls.append(pool.submit(oracle_control, tmp))
             faults = [pool.submit(lean_fault, i, tmp) for i in range(len(LEAN_FAULTS))]
