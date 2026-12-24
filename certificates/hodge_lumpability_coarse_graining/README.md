@@ -57,7 +57,7 @@ Names are in the namespace `DeepCoarseGraining`, or in `DeepCoarseGraining.Chain
 | `hodge_split`, `hodge_unique` | `P = P_rev + P_curl`, and the split is unique |
 | `hodge_orthogonal`, `hodge_pythagoras` | The parts are orthogonal, so the squared norms add |
 | `jensen_contraction` | A chain does not increase the norm weighted by an invariant weight |
-| `weighted_cs`, `hs_cs`, `hsq_mul_le` | Cauchy-Schwarz, and `|X Y|^2 <= |X|^2 |Y|^2` |
+| `weighted_cs`, `hs_cs`, `hsq_mul_le` | Cauchy-Schwarz, and `\|X Y\|^2 <= \|X\|^2 \|Y\|^2` |
 
 ### Defect calculus
 
@@ -67,13 +67,13 @@ These hold for every square rational matrix `P`, every positive weight and every
 |---|---|
 | `defect_two` | `E_2 = L_bwd L_fwd` |
 | `hodge_block`, `hodge_block_parts` | `S E_2 R = (A*A - B*B) + (A*B - B*A)`, the self-adjoint and skew-adjoint parts |
-| `trace_law` | `tr E_2 = |A|^2 - |B|^2` |
-| `parallelogram_law` | `(|L_fwd|^2 + |L_bwd|^2) / 2 = |A|^2 + |B|^2` |
-| `asymmetry_law` | `(|L_fwd|^2 - |L_bwd|^2) / 4 = <A, B>` |
-| `product_bound` | `|E_2|^2 <= (|A|^2 + |B|^2)^2 - 4 <A, B>^2` |
+| `trace_law` | `tr E_2 = \|A\|^2 - \|B\|^2` |
+| `parallelogram_law` | `(\|L_fwd\|^2 + \|L_bwd\|^2) / 2 = \|A\|^2 + \|B\|^2` |
+| `asymmetry_law` | `(\|L_fwd\|^2 - \|L_bwd\|^2) / 4 = <A, B>` |
+| `product_bound` | `\|E_2\|^2 <= (\|A\|^2 + \|B\|^2)^2 - 4 <A, B>^2` |
 | `commute_iff_leaks_zero`, `leaks_zero_iff_defects` | `P` commutes with `Q` iff `A = 0` and `B = 0`, iff both one-step defects vanish |
 | `Lfwd_zero_iff` | Forward lumpability is exactly `B = -A` |
-| `trace_curlScale` | With the curl scaled by `g`: `tr E_2 = |A|^2 - g^2 |B|^2`, for every chain |
+| `trace_curlScale` | With the curl scaled by `g`: `tr E_2 = \|A\|^2 - g^2 \|B\|^2`, for every chain |
 | `curl_cancellation` | If `B = -A` or `B = A`, then `E_2` scales by exactly `1 - g^2` |
 
 ### Many steps
@@ -81,7 +81,7 @@ These hold for every square rational matrix `P`, every positive weight and every
 | Lean theorem | Statement |
 |---|---|
 | `renewal_identity` | For every `t >= 2`: `E_t` is the sum over `j + r <= t - 2` of `(R P S)^j L_bwd (Q' P Q')^r L_fwd (R P^(t-2-j-r) S)` |
-| `rollout_bound` | `|E_t|^2 <= (t (t - 1) / 2)^2 |L_bwd|^2 |L_fwd|^2` for every chain with an invariant weight |
+| `rollout_bound` | `\|E_t\|^2 <= (t (t - 1) / 2)^2 \|L_bwd\|^2 \|L_fwd\|^2` for every chain with an invariant weight |
 | `rollout_bound_mixing` | If `Q' P Q'` contracts by `rho`, the weight `t (t - 1) / 2` improves to the sum of `rho^r` over `j + r <= t - 2` |
 | `defect_zero_of_lumpable` | If either one-step defect vanishes, so does `E_t` for all `t >= 2` |
 
@@ -132,9 +132,9 @@ Only the two-sided merge is idempotent in one pass for every chain. The stabiliz
 | Lean theorem | Example | Values |
 |---|---|---|
 | `cycle4_witness` | Directed 4-cycle, only curl | `tr E_2 = -1` |
-| `fwd_witness`, `fwd_scaling`, `fwd_all_times` | Forward lumpable, `B = -A`, neither part lumpable | `|A|^2 = |B|^2 = 3/140`, `E_t = 0`, but the reversible part has trace `3/140` |
-| `late_witness` | The defect first appears at step 3 | `|L_fwd|^2 = 2/9`, `|L_bwd|^2 = 8/27`, `E_2 = 0`, `E_3 != 0` |
-| `blind_witness` | The reversible part alone suggests a wrong merge | `A = 0`, `|B|^2 = 4/9`, `tr E_2 = -4/9`, `chi^2 = 3/14` |
+| `fwd_witness`, `fwd_scaling`, `fwd_all_times` | Forward lumpable, `B = -A`, neither part lumpable | `\|A\|^2 = \|B\|^2 = 3/140`, `E_t = 0`, but the reversible part has trace `3/140` |
+| `late_witness` | The defect first appears at step 3 | `\|L_fwd\|^2 = 2/9`, `\|L_bwd\|^2 = 8/27`, `E_2 = 0`, `E_3 != 0` |
+| `blind_witness` | The reversible part alone suggests a wrong merge | `A = 0`, `\|B\|^2 = 4/9`, `tr E_2 = -4/9`, `chi^2 = 3/14` |
 | `freq_greedy`, `freq_exact` | The most frequent neighbouring pair is the wrong one to merge | Pair `{2,3}` has frequency `3/11`, `chi^2 = 63/176`, `tr E_2 = -99/196`. Pair `{0,1}` never occurs and merges exactly |
 | `bracket_excess`, `bracket_quotient` | 12 states, matched opening and closing symbols | Cutting where the next symbol is most uncertain costs `1/3` bit per symbol. Cutting after the closing symbol costs `0`. After merging, only closing symbols branch |
 
