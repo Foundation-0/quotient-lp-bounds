@@ -5,3 +5,4 @@ import ExcursionDeficit.UniformBound
 import ExcursionDeficit.Composition
 import ExcursionDeficit.Sharpness
 import ExcursionDeficit.Examples
+import ExcursionDeficit.CollatzExcursion
