@@ -1,0 +1,6 @@
+{"version": "1.3.0",
+ "packagesDir": ".lake/packages",
+ "packages": [],
+ "name": "psd_corr_completion",
+ "lakeDir": ".lake",
+ "fixedToolchain": false}
