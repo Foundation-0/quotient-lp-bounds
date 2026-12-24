@@ -1,0 +1,7 @@
+name = "deficit_credit"
+version = "0.1.0"
+defaultTargets = ["DeficitCredit"]
+
+[[lean_lib]]
+name = "DeficitCredit"
+globs = ["DeficitCredit", "DeficitCredit.*"]
