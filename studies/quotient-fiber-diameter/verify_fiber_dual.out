@@ -1,0 +1,6 @@
+PASS affine cube primal=10 dual=10 gap=0
+PASS translated rational cube primal=15/2 dual=15/2 gap=0
+PASS constant target and corner slice diameter=0
+PASS unbounded-domain control
+PASS graph diameter=4 midpoint_error=2 shortfalls=4,5,6 midpoint_unsound
+PASS all exact rational certificates CPU-only
