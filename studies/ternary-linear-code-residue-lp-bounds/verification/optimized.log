@@ -1,0 +1,26 @@
+Snapshot PASS 34 HTTP receipts, 29646 Grassl entries, 5088 cells, 3588 open
+PG(4,3) cap <= 20 PASS, 168 basis-containing sections, 3 orbits, 348449 affine nodes
+special [79,6,51] PASS, line gaps 76, >=256 and 918/5, terminal gap 414
+Exact optima PASS 3588 ordinary, B1=B2=0 on all supplied ordinary witnesses, 161 with residual zeros, 72 strict LP drops
+Rounding PASS 7 cells with additional A zeros, 2161 with B zeros
+DAG PASS 59 auxiliary nodes, max auxiliary depth 3
+gauss PASS 13 cases, 491 rank histograms, 35 rays
+fourier PASS 54 cases, 2430 rank histograms, 237 rays
+johnson PASS 3 cases, 187 rank histograms, 15 rays
+Methods {'Extend': 8, 'Fourier': 54, 'Gauss': 13, 'Johnson': 3, 'LP': 368, 'Lines': 1, 'Primal': 19, 'Puncture': 2, 'Res': 17}
+Strict Grassl improvements 485 {'N0': 385, 'N1': 100}
+Exact vs table lower [(57, 35, 6), (79, 51, 5), (99, 62, 7), (108, 68, 7), (111, 70, 7)]
+Cubic PASS 57 7 35 min branch gap 32688 extension bound 76626/37
+Cubic PASS 99 8 62 min branch gap 115614 extension bound 124173/23
+Cubic PASS 108 8 68 min branch gap 136872 extension bound 5451
+Cubic PASS 111 8 70 min branch gap 13122 extension bound -
+Enumerated generator matrices PASS [(57, 6, 36), (79, 5, 52), (99, 7, 62), (108, 7, 69), (111, 7, 71)]
+REJECT unit change in multiplier - dual constant
+REJECT remove essential A16 exclusion - dual column (49, 27, 15, 16)
+REJECT forward reference to [33,26,5] - unproved or forward reference (33, 26, 5)
+REJECT residual at boundary - residual hypothesis
+REJECT omit a rank separator - rank branch open (52, 38, 9, 2, (531441, 2125764, 2125764))
+REJECT negative Fourier multiplier - invalid multiplier
+REJECT duplicate DAG entry - duplicate dependency
+PASS arithmetic and seven semantic mutation tests
+SHA256SUMS PASS

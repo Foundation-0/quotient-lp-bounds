@@ -1,0 +1,2284 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.1//EN" "http://www.w3.org/TR/xhtml11/DTD/xhtml11.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+<meta http-equiv="Content-Language" content="en" />
+<meta http-equiv="Content-Style-Type" content="text/css" />
+<meta name="author" content="Rudolf Schürer" />
+<link rel="stylesheet" href="mint-style.css" type="text/css" />
+<link rel="shortcut icon" href="/favicon.ico" type="image/x-icon" />
+<link rel="icon" href="/favicon.ico" type="image/x-icon" />
+<link rel="stylesheet" href="table_color.css.php" type="text/css" /><title>MinT - Maximal-n-Table for Linear [s,&#160;n,&#160;d]-Codes over F_3  — Upper bound on n</title>
+</head>
+
+<body>
+<div id="menu">
+<ul>
+<li><a href="index.php?i=c" title="Go to the MinT start page">MinT</a></li>
+<li><a href="table.php?i=c" accesskey="a" title="Generate a table of optimal parameters">T<span class="access">a</span>ble</a>
+  <ul>
+  <li><a href="table.php" title="Generate a table of optimal net parameters">Nets and Sequences</a></li>
+  <li><a href="table.php?i=c" title="Generate a table of optimal code parameters">Linear Codes</a></li>
+  <li><a href="table.php?i=o" title="Generate a table of optimal OA parameters">Orthogonal Arrays</a></li>
+  <li><a href="table.php?i=x" title="Generate a table of optimal OOA parameters">Advanced</a></li>
+  </ul>
+</li>
+<li><a href="query.php?i=c" accesskey="e" title="Determine bounds on parameters depending on other parameters">D<span class="access">e</span>tails</a>
+  <ul>
+  <li><a href="query.php" title="Determine bounds on net parameters depending on other parameters">Nets and Sequences</a></li>
+  <li><a href="query.php?i=c" title="Determine bounds on code parameters depending on other parameters">Linear Codes</a></li>
+  <li><a href="query.php?i=o" title="Determine bounds on OA parameters depending on other parameters">Orthogonal Arrays</a></li>
+  <li><a href="query.php?i=x" title="Determine bounds on OOA nparameters depending on other parameters">Advanced</a></li>
+  </ul>
+</li>
+<li><a href="more.php" title="Additional information">More</a>
+  <ul>
+    <li><a href="dl.php" title="A list of all methods currently known by MinT">List all Methods</a></li>
+    <li><a href="glossary.php" title="A glossary explaining important mathematical objects used in MinT">Glossary</a></li>
+    <li><a href="rate_charts.php" title="Charts showing the information rate and relative distance of all codes known to MinT">Charts of Code Rates</a></li>
+  </ul>
+</li>
+<li><a href="info.php" title="Information about the MinT database project">Info</a>
+  <ul>
+    <li><a href="publications.php" title="A list of publications about MinT">Publications</a></li>
+    <li><a href="history.php" title="The most recent additions to the MinT database">History</a></li>
+    <li><a href="impressum.php" title="The impressum (contact information)">Impressum</a></li>
+    <li><a href="about.php" title="Information about the MinT database project">About MinT</a></li>
+  </ul>
+</li>
+</ul>
+<div></div>
+</div>
+<div id="main">
+<h2>Maximal-<i>n</i>-Table for Linear [<i>s</i>,&#160;<span style="color: #060"><i>n</i></span>,&#160;<i>d</i>]-<a class="glossary" title="Look up the term “code” in the glossary" href="glossary.php#GCode">Codes</a> over <b>F</b><sub>3</sub>  — Upper bound on <i>n</i></h2>
+<p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p>	<table border="0" cellspacing="0" style="margin-left: auto; margin-right: auto;">
+	<tr align="center">
+		<td><a class="button" href="table.php?i=c&amp;b=3&amp;col=1&amp;mode=bd&amp;opt=&amp;de=1&amp;p=sdn&amp;minx=1&amp;maxx=101&amp;miny=1&amp;maxy=21" title="Move window to the home position"><img src="images/home.png" alt="[home]" width="27" height="27" /></a></td>
+		<td><a class="button" href="table.php?i=c&amp;b=3&amp;col=1&amp;mode=bd&amp;opt=&amp;de=1&amp;p=sdn&amp;minx=20&amp;maxx=120&amp;miny=19&amp;maxy=39" title="Move window 10 cells up"><img src="images/up_s.png" alt="[up]" width="27" height="27" /></a> <a class="button" href="table.php?i=c&amp;b=3&amp;col=1&amp;mode=bd&amp;opt=&amp;de=1&amp;p=sdn&amp;minx=20&amp;maxx=120&amp;miny=1&amp;maxy=21" title="Move window 28 cells up"><img src="images/up_d.png" alt="[fast up]" width="27" height="27" /></a> <a class="button" href="table.php?i=c&amp;b=3&amp;col=1&amp;mode=bd&amp;opt=&amp;de=1&amp;p=sdn&amp;minx=20&amp;maxx=120&amp;miny=1&amp;maxy=21" title="Move window to the top"><img src="images/up_e.png" alt="[top]" width="27" height="27" /></a></td>
+		<td><a class="button" href="table.php?i=c&amp;b=3&amp;col=1&amp;mode=bd&amp;opt=&amp;de=1&amp;p=dsn&amp;minx=29&amp;miny=20&amp;dx=101&amp;dy=21" title="Transpose table"><img src="images/transpose.png" alt="T" width="15" height="15" /></a></td></tr>
+	<tr valign="middle"><td><a class="button" href="table.php?i=c&amp;b=3&amp;col=1&amp;mode=bd&amp;opt=&amp;de=1&amp;p=sdn&amp;minx=1&amp;maxx=101&amp;miny=29&amp;maxy=49" title="Move window 19 cells to the left"><img src="images/left_s.png" alt="[left]" width="27" height="27" /></a><br /><a class="button" href="table.php?i=c&amp;b=3&amp;col=1&amp;mode=bd&amp;opt=&amp;de=1&amp;p=sdn&amp;minx=1&amp;maxx=101&amp;miny=29&amp;maxy=49" title="Move window 19 cells to the left"><img src="images/left_d.png" alt="[fast left]" width="27" height="27" /></a><br /><a class="button" href="table.php?i=c&amp;b=3&amp;col=1&amp;mode=bd&amp;opt=&amp;de=1&amp;p=sdn&amp;minx=1&amp;maxx=101&amp;miny=29&amp;maxy=49" title="Move window to the far left"><img src="images/left_e.png" alt="[far left]" width="27" height="27" /></a></td>
+	<td align="center">
+
+	<table class="mint" title="Click on an entry to obtain detailed information">
+	<colgroup width="0*"></colgroup>
+	<colgroup span="101" width="1*"></colgroup>
+<colgroup class="s" width="0*"></colgroup>	<thead>
+<tr align="center"><th align="right"><i>s</i>&#160;=</th><th>20</th><th>21</th><th>22</th><th>23</th><th>24</th><th>25</th><th>26</th><th>27</th><th>28</th><th>29</th><th>30</th><th>31</th><th>32</th><th>33</th><th>34</th><th>35</th><th>36</th><th>37</th><th>38</th><th>39</th><th>40</th><th>41</th><th>42</th><th>43</th><th>44</th><th>45</th><th>46</th><th>47</th><th>48</th><th>49</th><th>50</th><th>51</th><th>52</th><th>53</th><th>54</th><th>55</th><th>56</th><th>57</th><th>58</th><th>59</th><th>60</th><th>61</th><th>62</th><th>63</th><th>64</th><th>65</th><th>66</th><th>67</th><th>68</th><th>69</th><th>70</th><th>71</th><th>72</th><th>73</th><th>74</th><th>75</th><th>76</th><th>77</th><th>78</th><th>79</th><th>80</th><th>81</th><th>82</th><th>83</th><th>84</th><th>85</th><th>86</th><th>87</th><th>88</th><th>89</th><th>90</th><th>91</th><th>92</th><th>93</th><th>94</th><th>95</th><th>96</th><th>97</th><th>98</th><th>99</th><th>100</th><th>101</th><th>102</th><th>103</th><th>104</th><th>105</th><th>106</th><th>107</th><th>108</th><th>109</th><th>110</th><th>111</th><th>112</th><th>113</th><th>114</th><th>115</th><th>116</th><th>117</th><th>118</th><th>119</th><th>120</th><th class="s">∞</th></tr></thead><tbody>
+<tr><th align="left"><i>d</i>&#160;=&#160;29</th><td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="c0"><a href="query.php?i=c&amp;b=3&amp;s=28&amp;d=29&amp;p=sdn&amp;de=1">0</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=29&amp;d=29&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=30&amp;d=29&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=31&amp;d=29&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=32&amp;d=29&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=33&amp;d=29&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=34&amp;d=29&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=35&amp;d=29&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=36&amp;d=29&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=37&amp;d=29&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=38&amp;d=29&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c2"><a href="query.php?i=c&amp;b=3&amp;s=39&amp;d=29&amp;p=sdn&amp;de=1">2</a></td>
+<td class="c2"><a href="query.php?i=c&amp;b=3&amp;s=40&amp;d=29&amp;p=sdn&amp;de=1">2</a></td>
+<td class="c2"><a href="query.php?i=c&amp;b=3&amp;s=41&amp;d=29&amp;p=sdn&amp;de=1">2</a></td>
+<td class="c2"><a href="query.php?i=c&amp;b=3&amp;s=42&amp;d=29&amp;p=sdn&amp;de=1">2</a></td>
+<td class="c3"><a href="query.php?i=c&amp;b=3&amp;s=43&amp;d=29&amp;p=sdn&amp;de=1">3</a></td>
+<td class="c3"><a href="query.php?i=c&amp;b=3&amp;s=44&amp;d=29&amp;p=sdn&amp;de=1">3</a></td>
+<td class="c4"><a href="query.php?i=c&amp;b=3&amp;s=45&amp;d=29&amp;p=sdn&amp;de=1">4</a></td>
+<td class="c5"><a href="query.php?i=c&amp;b=3&amp;s=46&amp;d=29&amp;p=sdn&amp;de=1">5</a></td>
+<td class="c5"><a href="query.php?i=c&amp;b=3&amp;s=47&amp;d=29&amp;p=sdn&amp;de=1">5</a></td>
+<td class="c6"><a href="query.php?i=c&amp;b=3&amp;s=48&amp;d=29&amp;p=sdn&amp;de=1">6</a></td>
+<td class="c7"><a href="query.php?i=c&amp;b=3&amp;s=49&amp;d=29&amp;p=sdn&amp;de=1">7</a></td>
+<td class="c8"><a href="query.php?i=c&amp;b=3&amp;s=50&amp;d=29&amp;p=sdn&amp;de=1">8</a></td>
+<td class="c9"><a href="query.php?i=c&amp;b=3&amp;s=51&amp;d=29&amp;p=sdn&amp;de=1">9</a></td>
+<td class="c10"><a href="query.php?i=c&amp;b=3&amp;s=52&amp;d=29&amp;p=sdn&amp;de=1">10</a></td>
+<td class="c10"><a href="query.php?i=c&amp;b=3&amp;s=53&amp;d=29&amp;p=sdn&amp;de=1">10</a></td>
+<td class="c11"><a href="query.php?i=c&amp;b=3&amp;s=54&amp;d=29&amp;p=sdn&amp;de=1">11</a></td>
+<td class="c0"><a href="query.php?i=c&amp;b=3&amp;s=55&amp;d=29&amp;p=sdn&amp;de=1">12</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=56&amp;d=29&amp;p=sdn&amp;de=1">13</a></td>
+<td class="c2"><a href="query.php?i=c&amp;b=3&amp;s=57&amp;d=29&amp;p=sdn&amp;de=1">14</a></td>
+<td class="c3"><a href="query.php?i=c&amp;b=3&amp;s=58&amp;d=29&amp;p=sdn&amp;de=1">15</a></td>
+<td class="c4"><a href="query.php?i=c&amp;b=3&amp;s=59&amp;d=29&amp;p=sdn&amp;de=1">16</a></td>
+<td class="c5"><a href="query.php?i=c&amp;b=3&amp;s=60&amp;d=29&amp;p=sdn&amp;de=1">17</a></td>
+<td class="c6"><a href="query.php?i=c&amp;b=3&amp;s=61&amp;d=29&amp;p=sdn&amp;de=1">18</a></td>
+<td class="c6"><a href="query.php?i=c&amp;b=3&amp;s=62&amp;d=29&amp;p=sdn&amp;de=1">18</a></td>
+<td class="c7"><a href="query.php?i=c&amp;b=3&amp;s=63&amp;d=29&amp;p=sdn&amp;de=1">19</a></td>
+<td class="c8"><a href="query.php?i=c&amp;b=3&amp;s=64&amp;d=29&amp;p=sdn&amp;de=1">20</a></td>
+<td class="c9"><a href="query.php?i=c&amp;b=3&amp;s=65&amp;d=29&amp;p=sdn&amp;de=1">21</a></td>
+<td class="c10"><a href="query.php?i=c&amp;b=3&amp;s=66&amp;d=29&amp;p=sdn&amp;de=1">22</a></td>
+<td class="c11"><a href="query.php?i=c&amp;b=3&amp;s=67&amp;d=29&amp;p=sdn&amp;de=1">23</a></td>
+<td class="c0"><a href="query.php?i=c&amp;b=3&amp;s=68&amp;d=29&amp;p=sdn&amp;de=1">24</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=69&amp;d=29&amp;p=sdn&amp;de=1">25</a></td>
+<td class="c2"><a href="query.php?i=c&amp;b=3&amp;s=70&amp;d=29&amp;p=sdn&amp;de=1">26</a></td>
+<td class="c3"><a href="query.php?i=c&amp;b=3&amp;s=71&amp;d=29&amp;p=sdn&amp;de=1">27</a></td>
+<td class="c4"><a href="query.php?i=c&amp;b=3&amp;s=72&amp;d=29&amp;p=sdn&amp;de=1">28</a></td>
+<td class="c5"><a href="query.php?i=c&amp;b=3&amp;s=73&amp;d=29&amp;p=sdn&amp;de=1">29</a></td>
+<td class="c6"><a href="query.php?i=c&amp;b=3&amp;s=74&amp;d=29&amp;p=sdn&amp;de=1">30</a></td>
+<td class="c7"><a href="query.php?i=c&amp;b=3&amp;s=75&amp;d=29&amp;p=sdn&amp;de=1">31</a></td>
+<td class="c8"><a href="query.php?i=c&amp;b=3&amp;s=76&amp;d=29&amp;p=sdn&amp;de=1">32</a></td>
+<td class="c9"><a href="query.php?i=c&amp;b=3&amp;s=77&amp;d=29&amp;p=sdn&amp;de=1">33</a></td>
+<td class="c10"><a href="query.php?i=c&amp;b=3&amp;s=78&amp;d=29&amp;p=sdn&amp;de=1">34</a></td>
+<td class="c10"><a href="query.php?i=c&amp;b=3&amp;s=79&amp;d=29&amp;p=sdn&amp;de=1">34</a></td>
+<td class="c11"><a href="query.php?i=c&amp;b=3&amp;s=80&amp;d=29&amp;p=sdn&amp;de=1">35</a></td>
+<td class="c0"><a href="query.php?i=c&amp;b=3&amp;s=81&amp;d=29&amp;p=sdn&amp;de=1">36</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=82&amp;d=29&amp;p=sdn&amp;de=1">37</a></td>
+<td class="c2"><a href="query.php?i=c&amp;b=3&amp;s=83&amp;d=29&amp;p=sdn&amp;de=1">38</a></td>
+<td class="c3"><a href="query.php?i=c&amp;b=3&amp;s=84&amp;d=29&amp;p=sdn&amp;de=1">39</a></td>
+<td class="c4"><a href="query.php?i=c&amp;b=3&amp;s=85&amp;d=29&amp;p=sdn&amp;de=1">40</a></td>
+<td class="c5"><a href="query.php?i=c&amp;b=3&amp;s=86&amp;d=29&amp;p=sdn&amp;de=1">41</a></td>
+<td class="c6"><a href="query.php?i=c&amp;b=3&amp;s=87&amp;d=29&amp;p=sdn&amp;de=1">42</a></td>
+<td class="c7"><a href="query.php?i=c&amp;b=3&amp;s=88&amp;d=29&amp;p=sdn&amp;de=1">43</a></td>
+<td class="c8"><a href="query.php?i=c&amp;b=3&amp;s=89&amp;d=29&amp;p=sdn&amp;de=1">44</a></td>
+<td class="c9"><a href="query.php?i=c&amp;b=3&amp;s=90&amp;d=29&amp;p=sdn&amp;de=1">45</a></td>
+<td class="c9"><a href="query.php?i=c&amp;b=3&amp;s=91&amp;d=29&amp;p=sdn&amp;de=1">45</a></td>
+<td class="c10"><a href="query.php?i=c&amp;b=3&amp;s=92&amp;d=29&amp;p=sdn&amp;de=1">46</a></td>
+<td class="c11"><a href="query.php?i=c&amp;b=3&amp;s=93&amp;d=29&amp;p=sdn&amp;de=1">47</a></td>
+<td class="c0"><a href="query.php?i=c&amp;b=3&amp;s=94&amp;d=29&amp;p=sdn&amp;de=1">48</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=95&amp;d=29&amp;p=sdn&amp;de=1">49</a></td>
+<td class="c2"><a href="query.php?i=c&amp;b=3&amp;s=96&amp;d=29&amp;p=sdn&amp;de=1">50</a></td>
+<td class="c3"><a href="query.php?i=c&amp;b=3&amp;s=97&amp;d=29&amp;p=sdn&amp;de=1">51</a></td>
+<td class="c4"><a href="query.php?i=c&amp;b=3&amp;s=98&amp;d=29&amp;p=sdn&amp;de=1">52</a></td>
+<td class="c5"><a href="query.php?i=c&amp;b=3&amp;s=99&amp;d=29&amp;p=sdn&amp;de=1">53</a></td>
+<td class="c6"><a href="query.php?i=c&amp;b=3&amp;s=100&amp;d=29&amp;p=sdn&amp;de=1">54</a></td>
+<td class="c6"><a href="query.php?i=c&amp;b=3&amp;s=101&amp;d=29&amp;p=sdn&amp;de=1">54</a></td>
+<td class="c7"><a href="query.php?i=c&amp;b=3&amp;s=102&amp;d=29&amp;p=sdn&amp;de=1">55</a></td>
+<td class="c8"><a href="query.php?i=c&amp;b=3&amp;s=103&amp;d=29&amp;p=sdn&amp;de=1">56</a></td>
+<td class="c9"><a href="query.php?i=c&amp;b=3&amp;s=104&amp;d=29&amp;p=sdn&amp;de=1">57</a></td>
+<td class="c10"><a href="query.php?i=c&amp;b=3&amp;s=105&amp;d=29&amp;p=sdn&amp;de=1">58</a></td>
+<td class="c11"><a href="query.php?i=c&amp;b=3&amp;s=106&amp;d=29&amp;p=sdn&amp;de=1">59</a></td>
+<td class="c0"><a href="query.php?i=c&amp;b=3&amp;s=107&amp;d=29&amp;p=sdn&amp;de=1">60</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=108&amp;d=29&amp;p=sdn&amp;de=1">61</a></td>
+<td class="c2"><a href="query.php?i=c&amp;b=3&amp;s=109&amp;d=29&amp;p=sdn&amp;de=1">62</a></td>
+<td class="c2"><a href="query.php?i=c&amp;b=3&amp;s=110&amp;d=29&amp;p=sdn&amp;de=1">62</a></td>
+<td class="c3"><a href="query.php?i=c&amp;b=3&amp;s=111&amp;d=29&amp;p=sdn&amp;de=1">63</a></td>
+<td class="c4"><a href="query.php?i=c&amp;b=3&amp;s=112&amp;d=29&amp;p=sdn&amp;de=1">64</a></td>
+<td class="c5"><a href="query.php?i=c&amp;b=3&amp;s=113&amp;d=29&amp;p=sdn&amp;de=1">65</a></td>
+<td class="c6"><a href="query.php?i=c&amp;b=3&amp;s=114&amp;d=29&amp;p=sdn&amp;de=1">66</a></td>
+<td class="c7"><a href="query.php?i=c&amp;b=3&amp;s=115&amp;d=29&amp;p=sdn&amp;de=1">67</a></td>
+<td class="c8"><a href="query.php?i=c&amp;b=3&amp;s=116&amp;d=29&amp;p=sdn&amp;de=1">68</a></td>
+<td class="c9"><a href="query.php?i=c&amp;b=3&amp;s=117&amp;d=29&amp;p=sdn&amp;de=1">69</a></td>
+<td class="c10"><a href="query.php?i=c&amp;b=3&amp;s=118&amp;d=29&amp;p=sdn&amp;de=1">70</a></td>
+<td class="c11"><a href="query.php?i=c&amp;b=3&amp;s=119&amp;d=29&amp;p=sdn&amp;de=1">71</a></td>
+<td class="c0"><a href="query.php?i=c&amp;b=3&amp;s=120&amp;d=29&amp;p=sdn&amp;de=1">72</a></td>
+<td class="s c5"><a href="query.php?i=c&amp;b=3&amp;s=inf&amp;d=29&amp;p=sdn&amp;de=1">∞</a></td>
+</tr>
+<tr><th align="left"><i>d</i>&#160;=&#160;30</th><td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="c0"><a href="query.php?i=c&amp;b=3&amp;s=29&amp;d=30&amp;p=sdn&amp;de=1">0</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=30&amp;d=30&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=31&amp;d=30&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=32&amp;d=30&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=33&amp;d=30&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=34&amp;d=30&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=35&amp;d=30&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=36&amp;d=30&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=37&amp;d=30&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=38&amp;d=30&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=39&amp;d=30&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c2"><a href="query.php?i=c&amp;b=3&amp;s=40&amp;d=30&amp;p=sdn&amp;de=1">2</a></td>
+<td class="c2"><a href="query.php?i=c&amp;b=3&amp;s=41&amp;d=30&amp;p=sdn&amp;de=1">2</a></td>
+<td class="c2"><a href="query.php?i=c&amp;b=3&amp;s=42&amp;d=30&amp;p=sdn&amp;de=1">2</a></td>
+<td class="c2"><a href="query.php?i=c&amp;b=3&amp;s=43&amp;d=30&amp;p=sdn&amp;de=1">2</a></td>
+<td class="c3"><a href="query.php?i=c&amp;b=3&amp;s=44&amp;d=30&amp;p=sdn&amp;de=1">3</a></td>
+<td class="c3"><a href="query.php?i=c&amp;b=3&amp;s=45&amp;d=30&amp;p=sdn&amp;de=1">3</a></td>
+<td class="c4"><a href="query.php?i=c&amp;b=3&amp;s=46&amp;d=30&amp;p=sdn&amp;de=1">4</a></td>
+<td class="c5"><a href="query.php?i=c&amp;b=3&amp;s=47&amp;d=30&amp;p=sdn&amp;de=1">5</a></td>
+<td class="c5"><a href="query.php?i=c&amp;b=3&amp;s=48&amp;d=30&amp;p=sdn&amp;de=1">5</a></td>
+<td class="c6"><a href="query.php?i=c&amp;b=3&amp;s=49&amp;d=30&amp;p=sdn&amp;de=1">6</a></td>
+<td class="c7"><a href="query.php?i=c&amp;b=3&amp;s=50&amp;d=30&amp;p=sdn&amp;de=1">7</a></td>
+<td class="c8"><a href="query.php?i=c&amp;b=3&amp;s=51&amp;d=30&amp;p=sdn&amp;de=1">8</a></td>
+<td class="c9"><a href="query.php?i=c&amp;b=3&amp;s=52&amp;d=30&amp;p=sdn&amp;de=1">9</a></td>
+<td class="c10"><a href="query.php?i=c&amp;b=3&amp;s=53&amp;d=30&amp;p=sdn&amp;de=1">10</a></td>
+<td class="c10"><a href="query.php?i=c&amp;b=3&amp;s=54&amp;d=30&amp;p=sdn&amp;de=1">10</a></td>
+<td class="c11"><a href="query.php?i=c&amp;b=3&amp;s=55&amp;d=30&amp;p=sdn&amp;de=1">11</a></td>
+<td class="c0"><a href="query.php?i=c&amp;b=3&amp;s=56&amp;d=30&amp;p=sdn&amp;de=1">12</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=57&amp;d=30&amp;p=sdn&amp;de=1">13</a></td>
+<td class="c2"><a href="query.php?i=c&amp;b=3&amp;s=58&amp;d=30&amp;p=sdn&amp;de=1">14</a></td>
+<td class="c3"><a href="query.php?i=c&amp;b=3&amp;s=59&amp;d=30&amp;p=sdn&amp;de=1">15</a></td>
+<td class="c4"><a href="query.php?i=c&amp;b=3&amp;s=60&amp;d=30&amp;p=sdn&amp;de=1">16</a></td>
+<td class="c4"><a href="query.php?i=c&amp;b=3&amp;s=61&amp;d=30&amp;p=sdn&amp;de=1">16</a></td>
+<td class="c5"><a href="query.php?i=c&amp;b=3&amp;s=62&amp;d=30&amp;p=sdn&amp;de=1">17</a></td>
+<td class="c6"><a href="query.php?i=c&amp;b=3&amp;s=63&amp;d=30&amp;p=sdn&amp;de=1">18</a></td>
+<td class="c7"><a href="query.php?i=c&amp;b=3&amp;s=64&amp;d=30&amp;p=sdn&amp;de=1">19</a></td>
+<td class="c8"><a href="query.php?i=c&amp;b=3&amp;s=65&amp;d=30&amp;p=sdn&amp;de=1">20</a></td>
+<td class="c9"><a href="query.php?i=c&amp;b=3&amp;s=66&amp;d=30&amp;p=sdn&amp;de=1">21</a></td>
+<td class="c10"><a href="query.php?i=c&amp;b=3&amp;s=67&amp;d=30&amp;p=sdn&amp;de=1">22</a></td>
+<td class="c11"><a href="query.php?i=c&amp;b=3&amp;s=68&amp;d=30&amp;p=sdn&amp;de=1">23</a></td>
+<td class="c0"><a href="query.php?i=c&amp;b=3&amp;s=69&amp;d=30&amp;p=sdn&amp;de=1">24</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=70&amp;d=30&amp;p=sdn&amp;de=1">25</a></td>
+<td class="c2"><a href="query.php?i=c&amp;b=3&amp;s=71&amp;d=30&amp;p=sdn&amp;de=1">26</a></td>
+<td class="c3"><a href="query.php?i=c&amp;b=3&amp;s=72&amp;d=30&amp;p=sdn&amp;de=1">27</a></td>
+<td class="c3"><a href="query.php?i=c&amp;b=3&amp;s=73&amp;d=30&amp;p=sdn&amp;de=1">27</a></td>
+<td class="c4"><a href="query.php?i=c&amp;b=3&amp;s=74&amp;d=30&amp;p=sdn&amp;de=1">28</a></td>
+<td class="c5"><a href="query.php?i=c&amp;b=3&amp;s=75&amp;d=30&amp;p=sdn&amp;de=1">29</a></td>
+<td class="c6"><a href="query.php?i=c&amp;b=3&amp;s=76&amp;d=30&amp;p=sdn&amp;de=1">30</a></td>
+<td class="c7"><a href="query.php?i=c&amp;b=3&amp;s=77&amp;d=30&amp;p=sdn&amp;de=1">31</a></td>
+<td class="c8"><a href="query.php?i=c&amp;b=3&amp;s=78&amp;d=30&amp;p=sdn&amp;de=1">32</a></td>
+<td class="c9"><a href="query.php?i=c&amp;b=3&amp;s=79&amp;d=30&amp;p=sdn&amp;de=1">33</a></td>
+<td class="c10"><a href="query.php?i=c&amp;b=3&amp;s=80&amp;d=30&amp;p=sdn&amp;de=1">34</a></td>
+<td class="c11"><a href="query.php?i=c&amp;b=3&amp;s=81&amp;d=30&amp;p=sdn&amp;de=1">35</a></td>
+<td class="c0"><a href="query.php?i=c&amp;b=3&amp;s=82&amp;d=30&amp;p=sdn&amp;de=1">36</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=83&amp;d=30&amp;p=sdn&amp;de=1">37</a></td>
+<td class="c2"><a href="query.php?i=c&amp;b=3&amp;s=84&amp;d=30&amp;p=sdn&amp;de=1">38</a></td>
+<td class="c2"><a href="query.php?i=c&amp;b=3&amp;s=85&amp;d=30&amp;p=sdn&amp;de=1">38</a></td>
+<td class="c3"><a href="query.php?i=c&amp;b=3&amp;s=86&amp;d=30&amp;p=sdn&amp;de=1">39</a></td>
+<td class="c4"><a href="query.php?i=c&amp;b=3&amp;s=87&amp;d=30&amp;p=sdn&amp;de=1">40</a></td>
+<td class="c5"><a href="query.php?i=c&amp;b=3&amp;s=88&amp;d=30&amp;p=sdn&amp;de=1">41</a></td>
+<td class="c6"><a href="query.php?i=c&amp;b=3&amp;s=89&amp;d=30&amp;p=sdn&amp;de=1">42</a></td>
+<td class="c7"><a href="query.php?i=c&amp;b=3&amp;s=90&amp;d=30&amp;p=sdn&amp;de=1">43</a></td>
+<td class="c8"><a href="query.php?i=c&amp;b=3&amp;s=91&amp;d=30&amp;p=sdn&amp;de=1">44</a></td>
+<td class="c9"><a href="query.php?i=c&amp;b=3&amp;s=92&amp;d=30&amp;p=sdn&amp;de=1">45</a></td>
+<td class="c10"><a href="query.php?i=c&amp;b=3&amp;s=93&amp;d=30&amp;p=sdn&amp;de=1">46</a></td>
+<td class="c11"><a href="query.php?i=c&amp;b=3&amp;s=94&amp;d=30&amp;p=sdn&amp;de=1">47</a></td>
+<td class="c0"><a href="query.php?i=c&amp;b=3&amp;s=95&amp;d=30&amp;p=sdn&amp;de=1">48</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=96&amp;d=30&amp;p=sdn&amp;de=1">49</a></td>
+<td class="c2"><a href="query.php?i=c&amp;b=3&amp;s=97&amp;d=30&amp;p=sdn&amp;de=1">50</a></td>
+<td class="c2"><a href="query.php?i=c&amp;b=3&amp;s=98&amp;d=30&amp;p=sdn&amp;de=1">50</a></td>
+<td class="c3"><a href="query.php?i=c&amp;b=3&amp;s=99&amp;d=30&amp;p=sdn&amp;de=1">51</a></td>
+<td class="c4"><a href="query.php?i=c&amp;b=3&amp;s=100&amp;d=30&amp;p=sdn&amp;de=1">52</a></td>
+<td class="c5"><a href="query.php?i=c&amp;b=3&amp;s=101&amp;d=30&amp;p=sdn&amp;de=1">53</a></td>
+<td class="c6"><a href="query.php?i=c&amp;b=3&amp;s=102&amp;d=30&amp;p=sdn&amp;de=1">54</a></td>
+<td class="c7"><a href="query.php?i=c&amp;b=3&amp;s=103&amp;d=30&amp;p=sdn&amp;de=1">55</a></td>
+<td class="c8"><a href="query.php?i=c&amp;b=3&amp;s=104&amp;d=30&amp;p=sdn&amp;de=1">56</a></td>
+<td class="c9"><a href="query.php?i=c&amp;b=3&amp;s=105&amp;d=30&amp;p=sdn&amp;de=1">57</a></td>
+<td class="c10"><a href="query.php?i=c&amp;b=3&amp;s=106&amp;d=30&amp;p=sdn&amp;de=1">58</a></td>
+<td class="c11"><a href="query.php?i=c&amp;b=3&amp;s=107&amp;d=30&amp;p=sdn&amp;de=1">59</a></td>
+<td class="c0"><a href="query.php?i=c&amp;b=3&amp;s=108&amp;d=30&amp;p=sdn&amp;de=1">60</a></td>
+<td class="c0"><a href="query.php?i=c&amp;b=3&amp;s=109&amp;d=30&amp;p=sdn&amp;de=1">60</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=110&amp;d=30&amp;p=sdn&amp;de=1">61</a></td>
+<td class="c2"><a href="query.php?i=c&amp;b=3&amp;s=111&amp;d=30&amp;p=sdn&amp;de=1">62</a></td>
+<td class="c3"><a href="query.php?i=c&amp;b=3&amp;s=112&amp;d=30&amp;p=sdn&amp;de=1">63</a></td>
+<td class="c4"><a href="query.php?i=c&amp;b=3&amp;s=113&amp;d=30&amp;p=sdn&amp;de=1">64</a></td>
+<td class="c5"><a href="query.php?i=c&amp;b=3&amp;s=114&amp;d=30&amp;p=sdn&amp;de=1">65</a></td>
+<td class="c6"><a href="query.php?i=c&amp;b=3&amp;s=115&amp;d=30&amp;p=sdn&amp;de=1">66</a></td>
+<td class="c7"><a href="query.php?i=c&amp;b=3&amp;s=116&amp;d=30&amp;p=sdn&amp;de=1">67</a></td>
+<td class="c8"><a href="query.php?i=c&amp;b=3&amp;s=117&amp;d=30&amp;p=sdn&amp;de=1">68</a></td>
+<td class="c9"><a href="query.php?i=c&amp;b=3&amp;s=118&amp;d=30&amp;p=sdn&amp;de=1">69</a></td>
+<td class="c10"><a href="query.php?i=c&amp;b=3&amp;s=119&amp;d=30&amp;p=sdn&amp;de=1">70</a></td>
+<td class="c11"><a href="query.php?i=c&amp;b=3&amp;s=120&amp;d=30&amp;p=sdn&amp;de=1">71</a></td>
+<td class="s c5"><a href="query.php?i=c&amp;b=3&amp;s=inf&amp;d=30&amp;p=sdn&amp;de=1">∞</a></td>
+</tr>
+<tr><th align="left"><i>d</i>&#160;=&#160;31</th><td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="c0"><a href="query.php?i=c&amp;b=3&amp;s=30&amp;d=31&amp;p=sdn&amp;de=1">0</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=31&amp;d=31&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=32&amp;d=31&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=33&amp;d=31&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=34&amp;d=31&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=35&amp;d=31&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=36&amp;d=31&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=37&amp;d=31&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=38&amp;d=31&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=39&amp;d=31&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=40&amp;d=31&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=41&amp;d=31&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c2"><a href="query.php?i=c&amp;b=3&amp;s=42&amp;d=31&amp;p=sdn&amp;de=1">2</a></td>
+<td class="c2"><a href="query.php?i=c&amp;b=3&amp;s=43&amp;d=31&amp;p=sdn&amp;de=1">2</a></td>
+<td class="c2"><a href="query.php?i=c&amp;b=3&amp;s=44&amp;d=31&amp;p=sdn&amp;de=1">2</a></td>
+<td class="c2"><a href="query.php?i=c&amp;b=3&amp;s=45&amp;d=31&amp;p=sdn&amp;de=1">2</a></td>
+<td class="c3"><a href="query.php?i=c&amp;b=3&amp;s=46&amp;d=31&amp;p=sdn&amp;de=1">3</a></td>
+<td class="c3"><a href="query.php?i=c&amp;b=3&amp;s=47&amp;d=31&amp;p=sdn&amp;de=1">3</a></td>
+<td class="c4"><a href="query.php?i=c&amp;b=3&amp;s=48&amp;d=31&amp;p=sdn&amp;de=1">4</a></td>
+<td class="c5"><a href="query.php?i=c&amp;b=3&amp;s=49&amp;d=31&amp;p=sdn&amp;de=1">5</a></td>
+<td class="c5"><a href="query.php?i=c&amp;b=3&amp;s=50&amp;d=31&amp;p=sdn&amp;de=1">5</a></td>
+<td class="c6"><a href="query.php?i=c&amp;b=3&amp;s=51&amp;d=31&amp;p=sdn&amp;de=1">6</a></td>
+<td class="c7"><a href="query.php?i=c&amp;b=3&amp;s=52&amp;d=31&amp;p=sdn&amp;de=1">7</a></td>
+<td class="c8"><a href="query.php?i=c&amp;b=3&amp;s=53&amp;d=31&amp;p=sdn&amp;de=1">8</a></td>
+<td class="c9"><a href="query.php?i=c&amp;b=3&amp;s=54&amp;d=31&amp;p=sdn&amp;de=1">9</a></td>
+<td class="c10"><a href="query.php?i=c&amp;b=3&amp;s=55&amp;d=31&amp;p=sdn&amp;de=1">10</a></td>
+<td class="c10"><a href="query.php?i=c&amp;b=3&amp;s=56&amp;d=31&amp;p=sdn&amp;de=1">10</a></td>
+<td class="c11"><a href="query.php?i=c&amp;b=3&amp;s=57&amp;d=31&amp;p=sdn&amp;de=1">11</a></td>
+<td class="c0"><a href="query.php?i=c&amp;b=3&amp;s=58&amp;d=31&amp;p=sdn&amp;de=1">12</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=59&amp;d=31&amp;p=sdn&amp;de=1">13</a></td>
+<td class="c2"><a href="query.php?i=c&amp;b=3&amp;s=60&amp;d=31&amp;p=sdn&amp;de=1">14</a></td>
+<td class="c3"><a href="query.php?i=c&amp;b=3&amp;s=61&amp;d=31&amp;p=sdn&amp;de=1">15</a></td>
+<td class="c4"><a href="query.php?i=c&amp;b=3&amp;s=62&amp;d=31&amp;p=sdn&amp;de=1">16</a></td>
+<td class="c5"><a href="query.php?i=c&amp;b=3&amp;s=63&amp;d=31&amp;p=sdn&amp;de=1">17</a></td>
+<td class="c6"><a href="query.php?i=c&amp;b=3&amp;s=64&amp;d=31&amp;p=sdn&amp;de=1">18</a></td>
+<td class="c6"><a href="query.php?i=c&amp;b=3&amp;s=65&amp;d=31&amp;p=sdn&amp;de=1">18</a></td>
+<td class="c7"><a href="query.php?i=c&amp;b=3&amp;s=66&amp;d=31&amp;p=sdn&amp;de=1">19</a></td>
+<td class="c8"><a href="query.php?i=c&amp;b=3&amp;s=67&amp;d=31&amp;p=sdn&amp;de=1">20</a></td>
+<td class="c9"><a href="query.php?i=c&amp;b=3&amp;s=68&amp;d=31&amp;p=sdn&amp;de=1">21</a></td>
+<td class="c10"><a href="query.php?i=c&amp;b=3&amp;s=69&amp;d=31&amp;p=sdn&amp;de=1">22</a></td>
+<td class="c11"><a href="query.php?i=c&amp;b=3&amp;s=70&amp;d=31&amp;p=sdn&amp;de=1">23</a></td>
+<td class="c0"><a href="query.php?i=c&amp;b=3&amp;s=71&amp;d=31&amp;p=sdn&amp;de=1">24</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=72&amp;d=31&amp;p=sdn&amp;de=1">25</a></td>
+<td class="c2"><a href="query.php?i=c&amp;b=3&amp;s=73&amp;d=31&amp;p=sdn&amp;de=1">26</a></td>
+<td class="c3"><a href="query.php?i=c&amp;b=3&amp;s=74&amp;d=31&amp;p=sdn&amp;de=1">27</a></td>
+<td class="c4"><a href="query.php?i=c&amp;b=3&amp;s=75&amp;d=31&amp;p=sdn&amp;de=1">28</a></td>
+<td class="c5"><a href="query.php?i=c&amp;b=3&amp;s=76&amp;d=31&amp;p=sdn&amp;de=1">29</a></td>
+<td class="c6"><a href="query.php?i=c&amp;b=3&amp;s=77&amp;d=31&amp;p=sdn&amp;de=1">30</a></td>
+<td class="c6"><a href="query.php?i=c&amp;b=3&amp;s=78&amp;d=31&amp;p=sdn&amp;de=1">30</a></td>
+<td class="c7"><a href="query.php?i=c&amp;b=3&amp;s=79&amp;d=31&amp;p=sdn&amp;de=1">31</a></td>
+<td class="c8"><a href="query.php?i=c&amp;b=3&amp;s=80&amp;d=31&amp;p=sdn&amp;de=1">32</a></td>
+<td class="c9"><a href="query.php?i=c&amp;b=3&amp;s=81&amp;d=31&amp;p=sdn&amp;de=1">33</a></td>
+<td class="c10"><a href="query.php?i=c&amp;b=3&amp;s=82&amp;d=31&amp;p=sdn&amp;de=1">34</a></td>
+<td class="c11"><a href="query.php?i=c&amp;b=3&amp;s=83&amp;d=31&amp;p=sdn&amp;de=1">35</a></td>
+<td class="c0"><a href="query.php?i=c&amp;b=3&amp;s=84&amp;d=31&amp;p=sdn&amp;de=1">36</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=85&amp;d=31&amp;p=sdn&amp;de=1">37</a></td>
+<td class="c2"><a href="query.php?i=c&amp;b=3&amp;s=86&amp;d=31&amp;p=sdn&amp;de=1">38</a></td>
+<td class="c3"><a href="query.php?i=c&amp;b=3&amp;s=87&amp;d=31&amp;p=sdn&amp;de=1">39</a></td>
+<td class="c4"><a href="query.php?i=c&amp;b=3&amp;s=88&amp;d=31&amp;p=sdn&amp;de=1">40</a></td>
+<td class="c5"><a href="query.php?i=c&amp;b=3&amp;s=89&amp;d=31&amp;p=sdn&amp;de=1">41</a></td>
+<td class="c6"><a href="query.php?i=c&amp;b=3&amp;s=90&amp;d=31&amp;p=sdn&amp;de=1">42</a></td>
+<td class="c7"><a href="query.php?i=c&amp;b=3&amp;s=91&amp;d=31&amp;p=sdn&amp;de=1">43</a></td>
+<td class="c7"><a href="query.php?i=c&amp;b=3&amp;s=92&amp;d=31&amp;p=sdn&amp;de=1">43</a></td>
+<td class="c8"><a href="query.php?i=c&amp;b=3&amp;s=93&amp;d=31&amp;p=sdn&amp;de=1">44</a></td>
+<td class="c9"><a href="query.php?i=c&amp;b=3&amp;s=94&amp;d=31&amp;p=sdn&amp;de=1">45</a></td>
+<td class="c10"><a href="query.php?i=c&amp;b=3&amp;s=95&amp;d=31&amp;p=sdn&amp;de=1">46</a></td>
+<td class="c11"><a href="query.php?i=c&amp;b=3&amp;s=96&amp;d=31&amp;p=sdn&amp;de=1">47</a></td>
+<td class="c0"><a href="query.php?i=c&amp;b=3&amp;s=97&amp;d=31&amp;p=sdn&amp;de=1">48</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=98&amp;d=31&amp;p=sdn&amp;de=1">49</a></td>
+<td class="c2"><a href="query.php?i=c&amp;b=3&amp;s=99&amp;d=31&amp;p=sdn&amp;de=1">50</a></td>
+<td class="c3"><a href="query.php?i=c&amp;b=3&amp;s=100&amp;d=31&amp;p=sdn&amp;de=1">51</a></td>
+<td class="c4"><a href="query.php?i=c&amp;b=3&amp;s=101&amp;d=31&amp;p=sdn&amp;de=1">52</a></td>
+<td class="c5"><a href="query.php?i=c&amp;b=3&amp;s=102&amp;d=31&amp;p=sdn&amp;de=1">53</a></td>
+<td class="c6"><a href="query.php?i=c&amp;b=3&amp;s=103&amp;d=31&amp;p=sdn&amp;de=1">54</a></td>
+<td class="c6"><a href="query.php?i=c&amp;b=3&amp;s=104&amp;d=31&amp;p=sdn&amp;de=1">54</a></td>
+<td class="c7"><a href="query.php?i=c&amp;b=3&amp;s=105&amp;d=31&amp;p=sdn&amp;de=1">55</a></td>
+<td class="c8"><a href="query.php?i=c&amp;b=3&amp;s=106&amp;d=31&amp;p=sdn&amp;de=1">56</a></td>
+<td class="c9"><a href="query.php?i=c&amp;b=3&amp;s=107&amp;d=31&amp;p=sdn&amp;de=1">57</a></td>
+<td class="c10"><a href="query.php?i=c&amp;b=3&amp;s=108&amp;d=31&amp;p=sdn&amp;de=1">58</a></td>
+<td class="c11"><a href="query.php?i=c&amp;b=3&amp;s=109&amp;d=31&amp;p=sdn&amp;de=1">59</a></td>
+<td class="c0"><a href="query.php?i=c&amp;b=3&amp;s=110&amp;d=31&amp;p=sdn&amp;de=1">60</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=111&amp;d=31&amp;p=sdn&amp;de=1">61</a></td>
+<td class="c2"><a href="query.php?i=c&amp;b=3&amp;s=112&amp;d=31&amp;p=sdn&amp;de=1">62</a></td>
+<td class="c2"><a href="query.php?i=c&amp;b=3&amp;s=113&amp;d=31&amp;p=sdn&amp;de=1">62</a></td>
+<td class="c3"><a href="query.php?i=c&amp;b=3&amp;s=114&amp;d=31&amp;p=sdn&amp;de=1">63</a></td>
+<td class="c4"><a href="query.php?i=c&amp;b=3&amp;s=115&amp;d=31&amp;p=sdn&amp;de=1">64</a></td>
+<td class="c5"><a href="query.php?i=c&amp;b=3&amp;s=116&amp;d=31&amp;p=sdn&amp;de=1">65</a></td>
+<td class="c6"><a href="query.php?i=c&amp;b=3&amp;s=117&amp;d=31&amp;p=sdn&amp;de=1">66</a></td>
+<td class="c7"><a href="query.php?i=c&amp;b=3&amp;s=118&amp;d=31&amp;p=sdn&amp;de=1">67</a></td>
+<td class="c8"><a href="query.php?i=c&amp;b=3&amp;s=119&amp;d=31&amp;p=sdn&amp;de=1">68</a></td>
+<td class="c9"><a href="query.php?i=c&amp;b=3&amp;s=120&amp;d=31&amp;p=sdn&amp;de=1">69</a></td>
+<td class="s c5"><a href="query.php?i=c&amp;b=3&amp;s=inf&amp;d=31&amp;p=sdn&amp;de=1">∞</a></td>
+</tr>
+<tr><th align="left"><i>d</i>&#160;=&#160;32</th><td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="c0"><a href="query.php?i=c&amp;b=3&amp;s=31&amp;d=32&amp;p=sdn&amp;de=1">0</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=32&amp;d=32&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=33&amp;d=32&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=34&amp;d=32&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=35&amp;d=32&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=36&amp;d=32&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=37&amp;d=32&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=38&amp;d=32&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=39&amp;d=32&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=40&amp;d=32&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=41&amp;d=32&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=42&amp;d=32&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c2"><a href="query.php?i=c&amp;b=3&amp;s=43&amp;d=32&amp;p=sdn&amp;de=1">2</a></td>
+<td class="c2"><a href="query.php?i=c&amp;b=3&amp;s=44&amp;d=32&amp;p=sdn&amp;de=1">2</a></td>
+<td class="c2"><a href="query.php?i=c&amp;b=3&amp;s=45&amp;d=32&amp;p=sdn&amp;de=1">2</a></td>
+<td class="c2"><a href="query.php?i=c&amp;b=3&amp;s=46&amp;d=32&amp;p=sdn&amp;de=1">2</a></td>
+<td class="c3"><a href="query.php?i=c&amp;b=3&amp;s=47&amp;d=32&amp;p=sdn&amp;de=1">3</a></td>
+<td class="c3"><a href="query.php?i=c&amp;b=3&amp;s=48&amp;d=32&amp;p=sdn&amp;de=1">3</a></td>
+<td class="c4"><a href="query.php?i=c&amp;b=3&amp;s=49&amp;d=32&amp;p=sdn&amp;de=1">4</a></td>
+<td class="c4"><a href="query.php?i=c&amp;b=3&amp;s=50&amp;d=32&amp;p=sdn&amp;de=1">4</a></td>
+<td class="c5"><a href="query.php?i=c&amp;b=3&amp;s=51&amp;d=32&amp;p=sdn&amp;de=1">5</a></td>
+<td class="c6"><a href="query.php?i=c&amp;b=3&amp;s=52&amp;d=32&amp;p=sdn&amp;de=1">6</a></td>
+<td class="c7"><a href="query.php?i=c&amp;b=3&amp;s=53&amp;d=32&amp;p=sdn&amp;de=1">7</a></td>
+<td class="c8"><a href="query.php?i=c&amp;b=3&amp;s=54&amp;d=32&amp;p=sdn&amp;de=1">8</a></td>
+<td class="c8"><a href="query.php?i=c&amp;b=3&amp;s=55&amp;d=32&amp;p=sdn&amp;de=1">8</a></td>
+<td class="c9"><a href="query.php?i=c&amp;b=3&amp;s=56&amp;d=32&amp;p=sdn&amp;de=1">9</a></td>
+<td class="c10"><a href="query.php?i=c&amp;b=3&amp;s=57&amp;d=32&amp;p=sdn&amp;de=1">10</a></td>
+<td class="c11"><a href="query.php?i=c&amp;b=3&amp;s=58&amp;d=32&amp;p=sdn&amp;de=1">11</a></td>
+<td class="c0"><a href="query.php?i=c&amp;b=3&amp;s=59&amp;d=32&amp;p=sdn&amp;de=1">12</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=60&amp;d=32&amp;p=sdn&amp;de=1">13</a></td>
+<td class="c2"><a href="query.php?i=c&amp;b=3&amp;s=61&amp;d=32&amp;p=sdn&amp;de=1">14</a></td>
+<td class="c3"><a href="query.php?i=c&amp;b=3&amp;s=62&amp;d=32&amp;p=sdn&amp;de=1">15</a></td>
+<td class="c4"><a href="query.php?i=c&amp;b=3&amp;s=63&amp;d=32&amp;p=sdn&amp;de=1">16</a></td>
+<td class="c4"><a href="query.php?i=c&amp;b=3&amp;s=64&amp;d=32&amp;p=sdn&amp;de=1">16</a></td>
+<td class="c5"><a href="query.php?i=c&amp;b=3&amp;s=65&amp;d=32&amp;p=sdn&amp;de=1">17</a></td>
+<td class="c6"><a href="query.php?i=c&amp;b=3&amp;s=66&amp;d=32&amp;p=sdn&amp;de=1">18</a></td>
+<td class="c7"><a href="query.php?i=c&amp;b=3&amp;s=67&amp;d=32&amp;p=sdn&amp;de=1">19</a></td>
+<td class="c8"><a href="query.php?i=c&amp;b=3&amp;s=68&amp;d=32&amp;p=sdn&amp;de=1">20</a></td>
+<td class="c9"><a href="query.php?i=c&amp;b=3&amp;s=69&amp;d=32&amp;p=sdn&amp;de=1">21</a></td>
+<td class="c10"><a href="query.php?i=c&amp;b=3&amp;s=70&amp;d=32&amp;p=sdn&amp;de=1">22</a></td>
+<td class="c11"><a href="query.php?i=c&amp;b=3&amp;s=71&amp;d=32&amp;p=sdn&amp;de=1">23</a></td>
+<td class="c0"><a href="query.php?i=c&amp;b=3&amp;s=72&amp;d=32&amp;p=sdn&amp;de=1">24</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=73&amp;d=32&amp;p=sdn&amp;de=1">25</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=74&amp;d=32&amp;p=sdn&amp;de=1">25</a></td>
+<td class="c2"><a href="query.php?i=c&amp;b=3&amp;s=75&amp;d=32&amp;p=sdn&amp;de=1">26</a></td>
+<td class="c3"><a href="query.php?i=c&amp;b=3&amp;s=76&amp;d=32&amp;p=sdn&amp;de=1">27</a></td>
+<td class="c4"><a href="query.php?i=c&amp;b=3&amp;s=77&amp;d=32&amp;p=sdn&amp;de=1">28</a></td>
+<td class="c5"><a href="query.php?i=c&amp;b=3&amp;s=78&amp;d=32&amp;p=sdn&amp;de=1">29</a></td>
+<td class="c6"><a href="query.php?i=c&amp;b=3&amp;s=79&amp;d=32&amp;p=sdn&amp;de=1">30</a></td>
+<td class="c7"><a href="query.php?i=c&amp;b=3&amp;s=80&amp;d=32&amp;p=sdn&amp;de=1">31</a></td>
+<td class="c8"><a href="query.php?i=c&amp;b=3&amp;s=81&amp;d=32&amp;p=sdn&amp;de=1">32</a></td>
+<td class="c9"><a href="query.php?i=c&amp;b=3&amp;s=82&amp;d=32&amp;p=sdn&amp;de=1">33</a></td>
+<td class="c10"><a href="query.php?i=c&amp;b=3&amp;s=83&amp;d=32&amp;p=sdn&amp;de=1">34</a></td>
+<td class="c11"><a href="query.php?i=c&amp;b=3&amp;s=84&amp;d=32&amp;p=sdn&amp;de=1">35</a></td>
+<td class="c11"><a href="query.php?i=c&amp;b=3&amp;s=85&amp;d=32&amp;p=sdn&amp;de=1">35</a></td>
+<td class="c0"><a href="query.php?i=c&amp;b=3&amp;s=86&amp;d=32&amp;p=sdn&amp;de=1">36</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=87&amp;d=32&amp;p=sdn&amp;de=1">37</a></td>
+<td class="c2"><a href="query.php?i=c&amp;b=3&amp;s=88&amp;d=32&amp;p=sdn&amp;de=1">38</a></td>
+<td class="c3"><a href="query.php?i=c&amp;b=3&amp;s=89&amp;d=32&amp;p=sdn&amp;de=1">39</a></td>
+<td class="c4"><a href="query.php?i=c&amp;b=3&amp;s=90&amp;d=32&amp;p=sdn&amp;de=1">40</a></td>
+<td class="c5"><a href="query.php?i=c&amp;b=3&amp;s=91&amp;d=32&amp;p=sdn&amp;de=1">41</a></td>
+<td class="c6"><a href="query.php?i=c&amp;b=3&amp;s=92&amp;d=32&amp;p=sdn&amp;de=1">42</a></td>
+<td class="c7"><a href="query.php?i=c&amp;b=3&amp;s=93&amp;d=32&amp;p=sdn&amp;de=1">43</a></td>
+<td class="c8"><a href="query.php?i=c&amp;b=3&amp;s=94&amp;d=32&amp;p=sdn&amp;de=1">44</a></td>
+<td class="c9"><a href="query.php?i=c&amp;b=3&amp;s=95&amp;d=32&amp;p=sdn&amp;de=1">45</a></td>
+<td class="c10"><a href="query.php?i=c&amp;b=3&amp;s=96&amp;d=32&amp;p=sdn&amp;de=1">46</a></td>
+<td class="c11"><a href="query.php?i=c&amp;b=3&amp;s=97&amp;d=32&amp;p=sdn&amp;de=1">47</a></td>
+<td class="c11"><a href="query.php?i=c&amp;b=3&amp;s=98&amp;d=32&amp;p=sdn&amp;de=1">47</a></td>
+<td class="c0"><a href="query.php?i=c&amp;b=3&amp;s=99&amp;d=32&amp;p=sdn&amp;de=1">48</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=100&amp;d=32&amp;p=sdn&amp;de=1">49</a></td>
+<td class="c2"><a href="query.php?i=c&amp;b=3&amp;s=101&amp;d=32&amp;p=sdn&amp;de=1">50</a></td>
+<td class="c3"><a href="query.php?i=c&amp;b=3&amp;s=102&amp;d=32&amp;p=sdn&amp;de=1">51</a></td>
+<td class="c4"><a href="query.php?i=c&amp;b=3&amp;s=103&amp;d=32&amp;p=sdn&amp;de=1">52</a></td>
+<td class="c5"><a href="query.php?i=c&amp;b=3&amp;s=104&amp;d=32&amp;p=sdn&amp;de=1">53</a></td>
+<td class="c6"><a href="query.php?i=c&amp;b=3&amp;s=105&amp;d=32&amp;p=sdn&amp;de=1">54</a></td>
+<td class="c7"><a href="query.php?i=c&amp;b=3&amp;s=106&amp;d=32&amp;p=sdn&amp;de=1">55</a></td>
+<td class="c8"><a href="query.php?i=c&amp;b=3&amp;s=107&amp;d=32&amp;p=sdn&amp;de=1">56</a></td>
+<td class="c9"><a href="query.php?i=c&amp;b=3&amp;s=108&amp;d=32&amp;p=sdn&amp;de=1">57</a></td>
+<td class="c10"><a href="query.php?i=c&amp;b=3&amp;s=109&amp;d=32&amp;p=sdn&amp;de=1">58</a></td>
+<td class="c10"><a href="query.php?i=c&amp;b=3&amp;s=110&amp;d=32&amp;p=sdn&amp;de=1">58</a></td>
+<td class="c11"><a href="query.php?i=c&amp;b=3&amp;s=111&amp;d=32&amp;p=sdn&amp;de=1">59</a></td>
+<td class="c0"><a href="query.php?i=c&amp;b=3&amp;s=112&amp;d=32&amp;p=sdn&amp;de=1">60</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=113&amp;d=32&amp;p=sdn&amp;de=1">61</a></td>
+<td class="c2"><a href="query.php?i=c&amp;b=3&amp;s=114&amp;d=32&amp;p=sdn&amp;de=1">62</a></td>
+<td class="c3"><a href="query.php?i=c&amp;b=3&amp;s=115&amp;d=32&amp;p=sdn&amp;de=1">63</a></td>
+<td class="c4"><a href="query.php?i=c&amp;b=3&amp;s=116&amp;d=32&amp;p=sdn&amp;de=1">64</a></td>
+<td class="c5"><a href="query.php?i=c&amp;b=3&amp;s=117&amp;d=32&amp;p=sdn&amp;de=1">65</a></td>
+<td class="c6"><a href="query.php?i=c&amp;b=3&amp;s=118&amp;d=32&amp;p=sdn&amp;de=1">66</a></td>
+<td class="c7"><a href="query.php?i=c&amp;b=3&amp;s=119&amp;d=32&amp;p=sdn&amp;de=1">67</a></td>
+<td class="c8"><a href="query.php?i=c&amp;b=3&amp;s=120&amp;d=32&amp;p=sdn&amp;de=1">68</a></td>
+<td class="s c5"><a href="query.php?i=c&amp;b=3&amp;s=inf&amp;d=32&amp;p=sdn&amp;de=1">∞</a></td>
+</tr>
+<tr><th align="left"><i>d</i>&#160;=&#160;33</th><td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="c0"><a href="query.php?i=c&amp;b=3&amp;s=32&amp;d=33&amp;p=sdn&amp;de=1">0</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=33&amp;d=33&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=34&amp;d=33&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=35&amp;d=33&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=36&amp;d=33&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=37&amp;d=33&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=38&amp;d=33&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=39&amp;d=33&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=40&amp;d=33&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=41&amp;d=33&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=42&amp;d=33&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=43&amp;d=33&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c2"><a href="query.php?i=c&amp;b=3&amp;s=44&amp;d=33&amp;p=sdn&amp;de=1">2</a></td>
+<td class="c2"><a href="query.php?i=c&amp;b=3&amp;s=45&amp;d=33&amp;p=sdn&amp;de=1">2</a></td>
+<td class="c2"><a href="query.php?i=c&amp;b=3&amp;s=46&amp;d=33&amp;p=sdn&amp;de=1">2</a></td>
+<td class="c2"><a href="query.php?i=c&amp;b=3&amp;s=47&amp;d=33&amp;p=sdn&amp;de=1">2</a></td>
+<td class="c3"><a href="query.php?i=c&amp;b=3&amp;s=48&amp;d=33&amp;p=sdn&amp;de=1">3</a></td>
+<td class="c3"><a href="query.php?i=c&amp;b=3&amp;s=49&amp;d=33&amp;p=sdn&amp;de=1">3</a></td>
+<td class="c4"><a href="query.php?i=c&amp;b=3&amp;s=50&amp;d=33&amp;p=sdn&amp;de=1">4</a></td>
+<td class="c4"><a href="query.php?i=c&amp;b=3&amp;s=51&amp;d=33&amp;p=sdn&amp;de=1">4</a></td>
+<td class="c5"><a href="query.php?i=c&amp;b=3&amp;s=52&amp;d=33&amp;p=sdn&amp;de=1">5</a></td>
+<td class="c6"><a href="query.php?i=c&amp;b=3&amp;s=53&amp;d=33&amp;p=sdn&amp;de=1">6</a></td>
+<td class="c7"><a href="query.php?i=c&amp;b=3&amp;s=54&amp;d=33&amp;p=sdn&amp;de=1">7</a></td>
+<td class="c7"><a href="query.php?i=c&amp;b=3&amp;s=55&amp;d=33&amp;p=sdn&amp;de=1">7</a></td>
+<td class="c8"><a href="query.php?i=c&amp;b=3&amp;s=56&amp;d=33&amp;p=sdn&amp;de=1">8</a></td>
+<td class="c9"><a href="query.php?i=c&amp;b=3&amp;s=57&amp;d=33&amp;p=sdn&amp;de=1">9</a></td>
+<td class="c10"><a href="query.php?i=c&amp;b=3&amp;s=58&amp;d=33&amp;p=sdn&amp;de=1">10</a></td>
+<td class="c11"><a href="query.php?i=c&amp;b=3&amp;s=59&amp;d=33&amp;p=sdn&amp;de=1">11</a></td>
+<td class="c0"><a href="query.php?i=c&amp;b=3&amp;s=60&amp;d=33&amp;p=sdn&amp;de=1">12</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=61&amp;d=33&amp;p=sdn&amp;de=1">13</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=62&amp;d=33&amp;p=sdn&amp;de=1">13</a></td>
+<td class="c2"><a href="query.php?i=c&amp;b=3&amp;s=63&amp;d=33&amp;p=sdn&amp;de=1">14</a></td>
+<td class="c3"><a href="query.php?i=c&amp;b=3&amp;s=64&amp;d=33&amp;p=sdn&amp;de=1">15</a></td>
+<td class="c4"><a href="query.php?i=c&amp;b=3&amp;s=65&amp;d=33&amp;p=sdn&amp;de=1">16</a></td>
+<td class="c5"><a href="query.php?i=c&amp;b=3&amp;s=66&amp;d=33&amp;p=sdn&amp;de=1">17</a></td>
+<td class="c6"><a href="query.php?i=c&amp;b=3&amp;s=67&amp;d=33&amp;p=sdn&amp;de=1">18</a></td>
+<td class="c7"><a href="query.php?i=c&amp;b=3&amp;s=68&amp;d=33&amp;p=sdn&amp;de=1">19</a></td>
+<td class="c7"><a href="query.php?i=c&amp;b=3&amp;s=69&amp;d=33&amp;p=sdn&amp;de=1">19</a></td>
+<td class="c8"><a href="query.php?i=c&amp;b=3&amp;s=70&amp;d=33&amp;p=sdn&amp;de=1">20</a></td>
+<td class="c9"><a href="query.php?i=c&amp;b=3&amp;s=71&amp;d=33&amp;p=sdn&amp;de=1">21</a></td>
+<td class="c10"><a href="query.php?i=c&amp;b=3&amp;s=72&amp;d=33&amp;p=sdn&amp;de=1">22</a></td>
+<td class="c11"><a href="query.php?i=c&amp;b=3&amp;s=73&amp;d=33&amp;p=sdn&amp;de=1">23</a></td>
+<td class="c0"><a href="query.php?i=c&amp;b=3&amp;s=74&amp;d=33&amp;p=sdn&amp;de=1">24</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=75&amp;d=33&amp;p=sdn&amp;de=1">25</a></td>
+<td class="c2"><a href="query.php?i=c&amp;b=3&amp;s=76&amp;d=33&amp;p=sdn&amp;de=1">26</a></td>
+<td class="c3"><a href="query.php?i=c&amp;b=3&amp;s=77&amp;d=33&amp;p=sdn&amp;de=1">27</a></td>
+<td class="c4"><a href="query.php?i=c&amp;b=3&amp;s=78&amp;d=33&amp;p=sdn&amp;de=1">28</a></td>
+<td class="c5"><a href="query.php?i=c&amp;b=3&amp;s=79&amp;d=33&amp;p=sdn&amp;de=1">29</a></td>
+<td class="c5"><a href="query.php?i=c&amp;b=3&amp;s=80&amp;d=33&amp;p=sdn&amp;de=1">29</a></td>
+<td class="c6"><a href="query.php?i=c&amp;b=3&amp;s=81&amp;d=33&amp;p=sdn&amp;de=1">30</a></td>
+<td class="c7"><a href="query.php?i=c&amp;b=3&amp;s=82&amp;d=33&amp;p=sdn&amp;de=1">31</a></td>
+<td class="c8"><a href="query.php?i=c&amp;b=3&amp;s=83&amp;d=33&amp;p=sdn&amp;de=1">32</a></td>
+<td class="c9"><a href="query.php?i=c&amp;b=3&amp;s=84&amp;d=33&amp;p=sdn&amp;de=1">33</a></td>
+<td class="c10"><a href="query.php?i=c&amp;b=3&amp;s=85&amp;d=33&amp;p=sdn&amp;de=1">34</a></td>
+<td class="c11"><a href="query.php?i=c&amp;b=3&amp;s=86&amp;d=33&amp;p=sdn&amp;de=1">35</a></td>
+<td class="c0"><a href="query.php?i=c&amp;b=3&amp;s=87&amp;d=33&amp;p=sdn&amp;de=1">36</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=88&amp;d=33&amp;p=sdn&amp;de=1">37</a></td>
+<td class="c2"><a href="query.php?i=c&amp;b=3&amp;s=89&amp;d=33&amp;p=sdn&amp;de=1">38</a></td>
+<td class="c3"><a href="query.php?i=c&amp;b=3&amp;s=90&amp;d=33&amp;p=sdn&amp;de=1">39</a></td>
+<td class="c3"><a href="query.php?i=c&amp;b=3&amp;s=91&amp;d=33&amp;p=sdn&amp;de=1">39</a></td>
+<td class="c4"><a href="query.php?i=c&amp;b=3&amp;s=92&amp;d=33&amp;p=sdn&amp;de=1">40</a></td>
+<td class="c5"><a href="query.php?i=c&amp;b=3&amp;s=93&amp;d=33&amp;p=sdn&amp;de=1">41</a></td>
+<td class="c6"><a href="query.php?i=c&amp;b=3&amp;s=94&amp;d=33&amp;p=sdn&amp;de=1">42</a></td>
+<td class="c7"><a href="query.php?i=c&amp;b=3&amp;s=95&amp;d=33&amp;p=sdn&amp;de=1">43</a></td>
+<td class="c8"><a href="query.php?i=c&amp;b=3&amp;s=96&amp;d=33&amp;p=sdn&amp;de=1">44</a></td>
+<td class="c9"><a href="query.php?i=c&amp;b=3&amp;s=97&amp;d=33&amp;p=sdn&amp;de=1">45</a></td>
+<td class="c10"><a href="query.php?i=c&amp;b=3&amp;s=98&amp;d=33&amp;p=sdn&amp;de=1">46</a></td>
+<td class="c11"><a href="query.php?i=c&amp;b=3&amp;s=99&amp;d=33&amp;p=sdn&amp;de=1">47</a></td>
+<td class="c0"><a href="query.php?i=c&amp;b=3&amp;s=100&amp;d=33&amp;p=sdn&amp;de=1">48</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=101&amp;d=33&amp;p=sdn&amp;de=1">49</a></td>
+<td class="c2"><a href="query.php?i=c&amp;b=3&amp;s=102&amp;d=33&amp;p=sdn&amp;de=1">50</a></td>
+<td class="c3"><a href="query.php?i=c&amp;b=3&amp;s=103&amp;d=33&amp;p=sdn&amp;de=1">51</a></td>
+<td class="c4"><a href="query.php?i=c&amp;b=3&amp;s=104&amp;d=33&amp;p=sdn&amp;de=1">52</a></td>
+<td class="c4"><a href="query.php?i=c&amp;b=3&amp;s=105&amp;d=33&amp;p=sdn&amp;de=1">52</a></td>
+<td class="c5"><a href="query.php?i=c&amp;b=3&amp;s=106&amp;d=33&amp;p=sdn&amp;de=1">53</a></td>
+<td class="c6"><a href="query.php?i=c&amp;b=3&amp;s=107&amp;d=33&amp;p=sdn&amp;de=1">54</a></td>
+<td class="c7"><a href="query.php?i=c&amp;b=3&amp;s=108&amp;d=33&amp;p=sdn&amp;de=1">55</a></td>
+<td class="c8"><a href="query.php?i=c&amp;b=3&amp;s=109&amp;d=33&amp;p=sdn&amp;de=1">56</a></td>
+<td class="c9"><a href="query.php?i=c&amp;b=3&amp;s=110&amp;d=33&amp;p=sdn&amp;de=1">57</a></td>
+<td class="c10"><a href="query.php?i=c&amp;b=3&amp;s=111&amp;d=33&amp;p=sdn&amp;de=1">58</a></td>
+<td class="c11"><a href="query.php?i=c&amp;b=3&amp;s=112&amp;d=33&amp;p=sdn&amp;de=1">59</a></td>
+<td class="c0"><a href="query.php?i=c&amp;b=3&amp;s=113&amp;d=33&amp;p=sdn&amp;de=1">60</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=114&amp;d=33&amp;p=sdn&amp;de=1">61</a></td>
+<td class="c2"><a href="query.php?i=c&amp;b=3&amp;s=115&amp;d=33&amp;p=sdn&amp;de=1">62</a></td>
+<td class="c2"><a href="query.php?i=c&amp;b=3&amp;s=116&amp;d=33&amp;p=sdn&amp;de=1">62</a></td>
+<td class="c3"><a href="query.php?i=c&amp;b=3&amp;s=117&amp;d=33&amp;p=sdn&amp;de=1">63</a></td>
+<td class="c4"><a href="query.php?i=c&amp;b=3&amp;s=118&amp;d=33&amp;p=sdn&amp;de=1">64</a></td>
+<td class="c5"><a href="query.php?i=c&amp;b=3&amp;s=119&amp;d=33&amp;p=sdn&amp;de=1">65</a></td>
+<td class="c6"><a href="query.php?i=c&amp;b=3&amp;s=120&amp;d=33&amp;p=sdn&amp;de=1">66</a></td>
+<td class="s c5"><a href="query.php?i=c&amp;b=3&amp;s=inf&amp;d=33&amp;p=sdn&amp;de=1">∞</a></td>
+</tr>
+<tr><th align="left"><i>d</i>&#160;=&#160;34</th><td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="c0"><a href="query.php?i=c&amp;b=3&amp;s=33&amp;d=34&amp;p=sdn&amp;de=1">0</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=34&amp;d=34&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=35&amp;d=34&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=36&amp;d=34&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=37&amp;d=34&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=38&amp;d=34&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=39&amp;d=34&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=40&amp;d=34&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=41&amp;d=34&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=42&amp;d=34&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=43&amp;d=34&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=44&amp;d=34&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=45&amp;d=34&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c2"><a href="query.php?i=c&amp;b=3&amp;s=46&amp;d=34&amp;p=sdn&amp;de=1">2</a></td>
+<td class="c2"><a href="query.php?i=c&amp;b=3&amp;s=47&amp;d=34&amp;p=sdn&amp;de=1">2</a></td>
+<td class="c2"><a href="query.php?i=c&amp;b=3&amp;s=48&amp;d=34&amp;p=sdn&amp;de=1">2</a></td>
+<td class="c2"><a href="query.php?i=c&amp;b=3&amp;s=49&amp;d=34&amp;p=sdn&amp;de=1">2</a></td>
+<td class="c3"><a href="query.php?i=c&amp;b=3&amp;s=50&amp;d=34&amp;p=sdn&amp;de=1">3</a></td>
+<td class="c3"><a href="query.php?i=c&amp;b=3&amp;s=51&amp;d=34&amp;p=sdn&amp;de=1">3</a></td>
+<td class="c4"><a href="query.php?i=c&amp;b=3&amp;s=52&amp;d=34&amp;p=sdn&amp;de=1">4</a></td>
+<td class="c5"><a href="query.php?i=c&amp;b=3&amp;s=53&amp;d=34&amp;p=sdn&amp;de=1">5</a></td>
+<td class="c6"><a href="query.php?i=c&amp;b=3&amp;s=54&amp;d=34&amp;p=sdn&amp;de=1">6</a></td>
+<td class="c6"><a href="query.php?i=c&amp;b=3&amp;s=55&amp;d=34&amp;p=sdn&amp;de=1">6</a></td>
+<td class="c7"><a href="query.php?i=c&amp;b=3&amp;s=56&amp;d=34&amp;p=sdn&amp;de=1">7</a></td>
+<td class="c8"><a href="query.php?i=c&amp;b=3&amp;s=57&amp;d=34&amp;p=sdn&amp;de=1">8</a></td>
+<td class="c8"><a href="query.php?i=c&amp;b=3&amp;s=58&amp;d=34&amp;p=sdn&amp;de=1">8</a></td>
+<td class="c9"><a href="query.php?i=c&amp;b=3&amp;s=59&amp;d=34&amp;p=sdn&amp;de=1">9</a></td>
+<td class="c10"><a href="query.php?i=c&amp;b=3&amp;s=60&amp;d=34&amp;p=sdn&amp;de=1">10</a></td>
+<td class="c11"><a href="query.php?i=c&amp;b=3&amp;s=61&amp;d=34&amp;p=sdn&amp;de=1">11</a></td>
+<td class="c0"><a href="query.php?i=c&amp;b=3&amp;s=62&amp;d=34&amp;p=sdn&amp;de=1">12</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=63&amp;d=34&amp;p=sdn&amp;de=1">13</a></td>
+<td class="c2"><a href="query.php?i=c&amp;b=3&amp;s=64&amp;d=34&amp;p=sdn&amp;de=1">14</a></td>
+<td class="c3"><a href="query.php?i=c&amp;b=3&amp;s=65&amp;d=34&amp;p=sdn&amp;de=1">15</a></td>
+<td class="c4"><a href="query.php?i=c&amp;b=3&amp;s=66&amp;d=34&amp;p=sdn&amp;de=1">16</a></td>
+<td class="c4"><a href="query.php?i=c&amp;b=3&amp;s=67&amp;d=34&amp;p=sdn&amp;de=1">16</a></td>
+<td class="c5"><a href="query.php?i=c&amp;b=3&amp;s=68&amp;d=34&amp;p=sdn&amp;de=1">17</a></td>
+<td class="c6"><a href="query.php?i=c&amp;b=3&amp;s=69&amp;d=34&amp;p=sdn&amp;de=1">18</a></td>
+<td class="c7"><a href="query.php?i=c&amp;b=3&amp;s=70&amp;d=34&amp;p=sdn&amp;de=1">19</a></td>
+<td class="c8"><a href="query.php?i=c&amp;b=3&amp;s=71&amp;d=34&amp;p=sdn&amp;de=1">20</a></td>
+<td class="c9"><a href="query.php?i=c&amp;b=3&amp;s=72&amp;d=34&amp;p=sdn&amp;de=1">21</a></td>
+<td class="c10"><a href="query.php?i=c&amp;b=3&amp;s=73&amp;d=34&amp;p=sdn&amp;de=1">22</a></td>
+<td class="c10"><a href="query.php?i=c&amp;b=3&amp;s=74&amp;d=34&amp;p=sdn&amp;de=1">22</a></td>
+<td class="c11"><a href="query.php?i=c&amp;b=3&amp;s=75&amp;d=34&amp;p=sdn&amp;de=1">23</a></td>
+<td class="c0"><a href="query.php?i=c&amp;b=3&amp;s=76&amp;d=34&amp;p=sdn&amp;de=1">24</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=77&amp;d=34&amp;p=sdn&amp;de=1">25</a></td>
+<td class="c2"><a href="query.php?i=c&amp;b=3&amp;s=78&amp;d=34&amp;p=sdn&amp;de=1">26</a></td>
+<td class="c3"><a href="query.php?i=c&amp;b=3&amp;s=79&amp;d=34&amp;p=sdn&amp;de=1">27</a></td>
+<td class="c4"><a href="query.php?i=c&amp;b=3&amp;s=80&amp;d=34&amp;p=sdn&amp;de=1">28</a></td>
+<td class="c5"><a href="query.php?i=c&amp;b=3&amp;s=81&amp;d=34&amp;p=sdn&amp;de=1">29</a></td>
+<td class="c6"><a href="query.php?i=c&amp;b=3&amp;s=82&amp;d=34&amp;p=sdn&amp;de=1">30</a></td>
+<td class="c7"><a href="query.php?i=c&amp;b=3&amp;s=83&amp;d=34&amp;p=sdn&amp;de=1">31</a></td>
+<td class="c8"><a href="query.php?i=c&amp;b=3&amp;s=84&amp;d=34&amp;p=sdn&amp;de=1">32</a></td>
+<td class="c8"><a href="query.php?i=c&amp;b=3&amp;s=85&amp;d=34&amp;p=sdn&amp;de=1">32</a></td>
+<td class="c9"><a href="query.php?i=c&amp;b=3&amp;s=86&amp;d=34&amp;p=sdn&amp;de=1">33</a></td>
+<td class="c10"><a href="query.php?i=c&amp;b=3&amp;s=87&amp;d=34&amp;p=sdn&amp;de=1">34</a></td>
+<td class="c11"><a href="query.php?i=c&amp;b=3&amp;s=88&amp;d=34&amp;p=sdn&amp;de=1">35</a></td>
+<td class="c0"><a href="query.php?i=c&amp;b=3&amp;s=89&amp;d=34&amp;p=sdn&amp;de=1">36</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=90&amp;d=34&amp;p=sdn&amp;de=1">37</a></td>
+<td class="c2"><a href="query.php?i=c&amp;b=3&amp;s=91&amp;d=34&amp;p=sdn&amp;de=1">38</a></td>
+<td class="c3"><a href="query.php?i=c&amp;b=3&amp;s=92&amp;d=34&amp;p=sdn&amp;de=1">39</a></td>
+<td class="c4"><a href="query.php?i=c&amp;b=3&amp;s=93&amp;d=34&amp;p=sdn&amp;de=1">40</a></td>
+<td class="c5"><a href="query.php?i=c&amp;b=3&amp;s=94&amp;d=34&amp;p=sdn&amp;de=1">41</a></td>
+<td class="c6"><a href="query.php?i=c&amp;b=3&amp;s=95&amp;d=34&amp;p=sdn&amp;de=1">42</a></td>
+<td class="c7"><a href="query.php?i=c&amp;b=3&amp;s=96&amp;d=34&amp;p=sdn&amp;de=1">43</a></td>
+<td class="c8"><a href="query.php?i=c&amp;b=3&amp;s=97&amp;d=34&amp;p=sdn&amp;de=1">44</a></td>
+<td class="c8"><a href="query.php?i=c&amp;b=3&amp;s=98&amp;d=34&amp;p=sdn&amp;de=1">44</a></td>
+<td class="c9"><a href="query.php?i=c&amp;b=3&amp;s=99&amp;d=34&amp;p=sdn&amp;de=1">45</a></td>
+<td class="c10"><a href="query.php?i=c&amp;b=3&amp;s=100&amp;d=34&amp;p=sdn&amp;de=1">46</a></td>
+<td class="c11"><a href="query.php?i=c&amp;b=3&amp;s=101&amp;d=34&amp;p=sdn&amp;de=1">47</a></td>
+<td class="c0"><a href="query.php?i=c&amp;b=3&amp;s=102&amp;d=34&amp;p=sdn&amp;de=1">48</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=103&amp;d=34&amp;p=sdn&amp;de=1">49</a></td>
+<td class="c2"><a href="query.php?i=c&amp;b=3&amp;s=104&amp;d=34&amp;p=sdn&amp;de=1">50</a></td>
+<td class="c3"><a href="query.php?i=c&amp;b=3&amp;s=105&amp;d=34&amp;p=sdn&amp;de=1">51</a></td>
+<td class="c4"><a href="query.php?i=c&amp;b=3&amp;s=106&amp;d=34&amp;p=sdn&amp;de=1">52</a></td>
+<td class="c5"><a href="query.php?i=c&amp;b=3&amp;s=107&amp;d=34&amp;p=sdn&amp;de=1">53</a></td>
+<td class="c6"><a href="query.php?i=c&amp;b=3&amp;s=108&amp;d=34&amp;p=sdn&amp;de=1">54</a></td>
+<td class="c7"><a href="query.php?i=c&amp;b=3&amp;s=109&amp;d=34&amp;p=sdn&amp;de=1">55</a></td>
+<td class="c8"><a href="query.php?i=c&amp;b=3&amp;s=110&amp;d=34&amp;p=sdn&amp;de=1">56</a></td>
+<td class="c8"><a href="query.php?i=c&amp;b=3&amp;s=111&amp;d=34&amp;p=sdn&amp;de=1">56</a></td>
+<td class="c9"><a href="query.php?i=c&amp;b=3&amp;s=112&amp;d=34&amp;p=sdn&amp;de=1">57</a></td>
+<td class="c10"><a href="query.php?i=c&amp;b=3&amp;s=113&amp;d=34&amp;p=sdn&amp;de=1">58</a></td>
+<td class="c11"><a href="query.php?i=c&amp;b=3&amp;s=114&amp;d=34&amp;p=sdn&amp;de=1">59</a></td>
+<td class="c0"><a href="query.php?i=c&amp;b=3&amp;s=115&amp;d=34&amp;p=sdn&amp;de=1">60</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=116&amp;d=34&amp;p=sdn&amp;de=1">61</a></td>
+<td class="c2"><a href="query.php?i=c&amp;b=3&amp;s=117&amp;d=34&amp;p=sdn&amp;de=1">62</a></td>
+<td class="c3"><a href="query.php?i=c&amp;b=3&amp;s=118&amp;d=34&amp;p=sdn&amp;de=1">63</a></td>
+<td class="c4"><a href="query.php?i=c&amp;b=3&amp;s=119&amp;d=34&amp;p=sdn&amp;de=1">64</a></td>
+<td class="c5"><a href="query.php?i=c&amp;b=3&amp;s=120&amp;d=34&amp;p=sdn&amp;de=1">65</a></td>
+<td class="s c5"><a href="query.php?i=c&amp;b=3&amp;s=inf&amp;d=34&amp;p=sdn&amp;de=1">∞</a></td>
+</tr>
+<tr><th align="left"><i>d</i>&#160;=&#160;35</th><td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="c0"><a href="query.php?i=c&amp;b=3&amp;s=34&amp;d=35&amp;p=sdn&amp;de=1">0</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=35&amp;d=35&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=36&amp;d=35&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=37&amp;d=35&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=38&amp;d=35&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=39&amp;d=35&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=40&amp;d=35&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=41&amp;d=35&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=42&amp;d=35&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=43&amp;d=35&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=44&amp;d=35&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=45&amp;d=35&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=46&amp;d=35&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c2"><a href="query.php?i=c&amp;b=3&amp;s=47&amp;d=35&amp;p=sdn&amp;de=1">2</a></td>
+<td class="c2"><a href="query.php?i=c&amp;b=3&amp;s=48&amp;d=35&amp;p=sdn&amp;de=1">2</a></td>
+<td class="c2"><a href="query.php?i=c&amp;b=3&amp;s=49&amp;d=35&amp;p=sdn&amp;de=1">2</a></td>
+<td class="c2"><a href="query.php?i=c&amp;b=3&amp;s=50&amp;d=35&amp;p=sdn&amp;de=1">2</a></td>
+<td class="c3"><a href="query.php?i=c&amp;b=3&amp;s=51&amp;d=35&amp;p=sdn&amp;de=1">3</a></td>
+<td class="c3"><a href="query.php?i=c&amp;b=3&amp;s=52&amp;d=35&amp;p=sdn&amp;de=1">3</a></td>
+<td class="c4"><a href="query.php?i=c&amp;b=3&amp;s=53&amp;d=35&amp;p=sdn&amp;de=1">4</a></td>
+<td class="c5"><a href="query.php?i=c&amp;b=3&amp;s=54&amp;d=35&amp;p=sdn&amp;de=1">5</a></td>
+<td class="c6"><a href="query.php?i=c&amp;b=3&amp;s=55&amp;d=35&amp;p=sdn&amp;de=1">6</a></td>
+<td class="c6"><a href="query.php?i=c&amp;b=3&amp;s=56&amp;d=35&amp;p=sdn&amp;de=1">6</a></td>
+<td class="c7"><a href="query.php?i=c&amp;b=3&amp;s=57&amp;d=35&amp;p=sdn&amp;de=1">7</a></td>
+<td class="c8"><a href="query.php?i=c&amp;b=3&amp;s=58&amp;d=35&amp;p=sdn&amp;de=1">8</a></td>
+<td class="c8"><a href="query.php?i=c&amp;b=3&amp;s=59&amp;d=35&amp;p=sdn&amp;de=1">8</a></td>
+<td class="c9"><a href="query.php?i=c&amp;b=3&amp;s=60&amp;d=35&amp;p=sdn&amp;de=1">9</a></td>
+<td class="c10"><a href="query.php?i=c&amp;b=3&amp;s=61&amp;d=35&amp;p=sdn&amp;de=1">10</a></td>
+<td class="c11"><a href="query.php?i=c&amp;b=3&amp;s=62&amp;d=35&amp;p=sdn&amp;de=1">11</a></td>
+<td class="c0"><a href="query.php?i=c&amp;b=3&amp;s=63&amp;d=35&amp;p=sdn&amp;de=1">12</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=64&amp;d=35&amp;p=sdn&amp;de=1">13</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=65&amp;d=35&amp;p=sdn&amp;de=1">13</a></td>
+<td class="c2"><a href="query.php?i=c&amp;b=3&amp;s=66&amp;d=35&amp;p=sdn&amp;de=1">14</a></td>
+<td class="c3"><a href="query.php?i=c&amp;b=3&amp;s=67&amp;d=35&amp;p=sdn&amp;de=1">15</a></td>
+<td class="c4"><a href="query.php?i=c&amp;b=3&amp;s=68&amp;d=35&amp;p=sdn&amp;de=1">16</a></td>
+<td class="c5"><a href="query.php?i=c&amp;b=3&amp;s=69&amp;d=35&amp;p=sdn&amp;de=1">17</a></td>
+<td class="c6"><a href="query.php?i=c&amp;b=3&amp;s=70&amp;d=35&amp;p=sdn&amp;de=1">18</a></td>
+<td class="c7"><a href="query.php?i=c&amp;b=3&amp;s=71&amp;d=35&amp;p=sdn&amp;de=1">19</a></td>
+<td class="c7"><a href="query.php?i=c&amp;b=3&amp;s=72&amp;d=35&amp;p=sdn&amp;de=1">19</a></td>
+<td class="c8"><a href="query.php?i=c&amp;b=3&amp;s=73&amp;d=35&amp;p=sdn&amp;de=1">20</a></td>
+<td class="c9"><a href="query.php?i=c&amp;b=3&amp;s=74&amp;d=35&amp;p=sdn&amp;de=1">21</a></td>
+<td class="c10"><a href="query.php?i=c&amp;b=3&amp;s=75&amp;d=35&amp;p=sdn&amp;de=1">22</a></td>
+<td class="c11"><a href="query.php?i=c&amp;b=3&amp;s=76&amp;d=35&amp;p=sdn&amp;de=1">23</a></td>
+<td class="c0"><a href="query.php?i=c&amp;b=3&amp;s=77&amp;d=35&amp;p=sdn&amp;de=1">24</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=78&amp;d=35&amp;p=sdn&amp;de=1">25</a></td>
+<td class="c2"><a href="query.php?i=c&amp;b=3&amp;s=79&amp;d=35&amp;p=sdn&amp;de=1">26</a></td>
+<td class="c3"><a href="query.php?i=c&amp;b=3&amp;s=80&amp;d=35&amp;p=sdn&amp;de=1">27</a></td>
+<td class="c4"><a href="query.php?i=c&amp;b=3&amp;s=81&amp;d=35&amp;p=sdn&amp;de=1">28</a></td>
+<td class="c4"><a href="query.php?i=c&amp;b=3&amp;s=82&amp;d=35&amp;p=sdn&amp;de=1">28</a></td>
+<td class="c5"><a href="query.php?i=c&amp;b=3&amp;s=83&amp;d=35&amp;p=sdn&amp;de=1">29</a></td>
+<td class="c6"><a href="query.php?i=c&amp;b=3&amp;s=84&amp;d=35&amp;p=sdn&amp;de=1">30</a></td>
+<td class="c7"><a href="query.php?i=c&amp;b=3&amp;s=85&amp;d=35&amp;p=sdn&amp;de=1">31</a></td>
+<td class="c8"><a href="query.php?i=c&amp;b=3&amp;s=86&amp;d=35&amp;p=sdn&amp;de=1">32</a></td>
+<td class="c9"><a href="query.php?i=c&amp;b=3&amp;s=87&amp;d=35&amp;p=sdn&amp;de=1">33</a></td>
+<td class="c10"><a href="query.php?i=c&amp;b=3&amp;s=88&amp;d=35&amp;p=sdn&amp;de=1">34</a></td>
+<td class="c11"><a href="query.php?i=c&amp;b=3&amp;s=89&amp;d=35&amp;p=sdn&amp;de=1">35</a></td>
+<td class="c0"><a href="query.php?i=c&amp;b=3&amp;s=90&amp;d=35&amp;p=sdn&amp;de=1">36</a></td>
+<td class="c0"><a href="query.php?i=c&amp;b=3&amp;s=91&amp;d=35&amp;p=sdn&amp;de=1">36</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=92&amp;d=35&amp;p=sdn&amp;de=1">37</a></td>
+<td class="c2"><a href="query.php?i=c&amp;b=3&amp;s=93&amp;d=35&amp;p=sdn&amp;de=1">38</a></td>
+<td class="c3"><a href="query.php?i=c&amp;b=3&amp;s=94&amp;d=35&amp;p=sdn&amp;de=1">39</a></td>
+<td class="c4"><a href="query.php?i=c&amp;b=3&amp;s=95&amp;d=35&amp;p=sdn&amp;de=1">40</a></td>
+<td class="c5"><a href="query.php?i=c&amp;b=3&amp;s=96&amp;d=35&amp;p=sdn&amp;de=1">41</a></td>
+<td class="c6"><a href="query.php?i=c&amp;b=3&amp;s=97&amp;d=35&amp;p=sdn&amp;de=1">42</a></td>
+<td class="c7"><a href="query.php?i=c&amp;b=3&amp;s=98&amp;d=35&amp;p=sdn&amp;de=1">43</a></td>
+<td class="c8"><a href="query.php?i=c&amp;b=3&amp;s=99&amp;d=35&amp;p=sdn&amp;de=1">44</a></td>
+<td class="c9"><a href="query.php?i=c&amp;b=3&amp;s=100&amp;d=35&amp;p=sdn&amp;de=1">45</a></td>
+<td class="c10"><a href="query.php?i=c&amp;b=3&amp;s=101&amp;d=35&amp;p=sdn&amp;de=1">46</a></td>
+<td class="c11"><a href="query.php?i=c&amp;b=3&amp;s=102&amp;d=35&amp;p=sdn&amp;de=1">47</a></td>
+<td class="c0"><a href="query.php?i=c&amp;b=3&amp;s=103&amp;d=35&amp;p=sdn&amp;de=1">48</a></td>
+<td class="c0"><a href="query.php?i=c&amp;b=3&amp;s=104&amp;d=35&amp;p=sdn&amp;de=1">48</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=105&amp;d=35&amp;p=sdn&amp;de=1">49</a></td>
+<td class="c2"><a href="query.php?i=c&amp;b=3&amp;s=106&amp;d=35&amp;p=sdn&amp;de=1">50</a></td>
+<td class="c3"><a href="query.php?i=c&amp;b=3&amp;s=107&amp;d=35&amp;p=sdn&amp;de=1">51</a></td>
+<td class="c4"><a href="query.php?i=c&amp;b=3&amp;s=108&amp;d=35&amp;p=sdn&amp;de=1">52</a></td>
+<td class="c5"><a href="query.php?i=c&amp;b=3&amp;s=109&amp;d=35&amp;p=sdn&amp;de=1">53</a></td>
+<td class="c6"><a href="query.php?i=c&amp;b=3&amp;s=110&amp;d=35&amp;p=sdn&amp;de=1">54</a></td>
+<td class="c7"><a href="query.php?i=c&amp;b=3&amp;s=111&amp;d=35&amp;p=sdn&amp;de=1">55</a></td>
+<td class="c8"><a href="query.php?i=c&amp;b=3&amp;s=112&amp;d=35&amp;p=sdn&amp;de=1">56</a></td>
+<td class="c9"><a href="query.php?i=c&amp;b=3&amp;s=113&amp;d=35&amp;p=sdn&amp;de=1">57</a></td>
+<td class="c10"><a href="query.php?i=c&amp;b=3&amp;s=114&amp;d=35&amp;p=sdn&amp;de=1">58</a></td>
+<td class="c11"><a href="query.php?i=c&amp;b=3&amp;s=115&amp;d=35&amp;p=sdn&amp;de=1">59</a></td>
+<td class="c0"><a href="query.php?i=c&amp;b=3&amp;s=116&amp;d=35&amp;p=sdn&amp;de=1">60</a></td>
+<td class="c0"><a href="query.php?i=c&amp;b=3&amp;s=117&amp;d=35&amp;p=sdn&amp;de=1">60</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=118&amp;d=35&amp;p=sdn&amp;de=1">61</a></td>
+<td class="c2"><a href="query.php?i=c&amp;b=3&amp;s=119&amp;d=35&amp;p=sdn&amp;de=1">62</a></td>
+<td class="c3"><a href="query.php?i=c&amp;b=3&amp;s=120&amp;d=35&amp;p=sdn&amp;de=1">63</a></td>
+<td class="s c5"><a href="query.php?i=c&amp;b=3&amp;s=inf&amp;d=35&amp;p=sdn&amp;de=1">∞</a></td>
+</tr>
+<tr><th align="left"><i>d</i>&#160;=&#160;36</th><td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="c0"><a href="query.php?i=c&amp;b=3&amp;s=35&amp;d=36&amp;p=sdn&amp;de=1">0</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=36&amp;d=36&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=37&amp;d=36&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=38&amp;d=36&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=39&amp;d=36&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=40&amp;d=36&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=41&amp;d=36&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=42&amp;d=36&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=43&amp;d=36&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=44&amp;d=36&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=45&amp;d=36&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=46&amp;d=36&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=47&amp;d=36&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c2"><a href="query.php?i=c&amp;b=3&amp;s=48&amp;d=36&amp;p=sdn&amp;de=1">2</a></td>
+<td class="c2"><a href="query.php?i=c&amp;b=3&amp;s=49&amp;d=36&amp;p=sdn&amp;de=1">2</a></td>
+<td class="c2"><a href="query.php?i=c&amp;b=3&amp;s=50&amp;d=36&amp;p=sdn&amp;de=1">2</a></td>
+<td class="c2"><a href="query.php?i=c&amp;b=3&amp;s=51&amp;d=36&amp;p=sdn&amp;de=1">2</a></td>
+<td class="c3"><a href="query.php?i=c&amp;b=3&amp;s=52&amp;d=36&amp;p=sdn&amp;de=1">3</a></td>
+<td class="c3"><a href="query.php?i=c&amp;b=3&amp;s=53&amp;d=36&amp;p=sdn&amp;de=1">3</a></td>
+<td class="c4"><a href="query.php?i=c&amp;b=3&amp;s=54&amp;d=36&amp;p=sdn&amp;de=1">4</a></td>
+<td class="c5"><a href="query.php?i=c&amp;b=3&amp;s=55&amp;d=36&amp;p=sdn&amp;de=1">5</a></td>
+<td class="c6"><a href="query.php?i=c&amp;b=3&amp;s=56&amp;d=36&amp;p=sdn&amp;de=1">6</a></td>
+<td class="c6"><a href="query.php?i=c&amp;b=3&amp;s=57&amp;d=36&amp;p=sdn&amp;de=1">6</a></td>
+<td class="c6"><a href="query.php?i=c&amp;b=3&amp;s=58&amp;d=36&amp;p=sdn&amp;de=1">6</a></td>
+<td class="c7"><a href="query.php?i=c&amp;b=3&amp;s=59&amp;d=36&amp;p=sdn&amp;de=1">7</a></td>
+<td class="c8"><a href="query.php?i=c&amp;b=3&amp;s=60&amp;d=36&amp;p=sdn&amp;de=1">8</a></td>
+<td class="c9"><a href="query.php?i=c&amp;b=3&amp;s=61&amp;d=36&amp;p=sdn&amp;de=1">9</a></td>
+<td class="c9"><a href="query.php?i=c&amp;b=3&amp;s=62&amp;d=36&amp;p=sdn&amp;de=1">9</a></td>
+<td class="c10"><a href="query.php?i=c&amp;b=3&amp;s=63&amp;d=36&amp;p=sdn&amp;de=1">10</a></td>
+<td class="c11"><a href="query.php?i=c&amp;b=3&amp;s=64&amp;d=36&amp;p=sdn&amp;de=1">11</a></td>
+<td class="c0"><a href="query.php?i=c&amp;b=3&amp;s=65&amp;d=36&amp;p=sdn&amp;de=1">12</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=66&amp;d=36&amp;p=sdn&amp;de=1">13</a></td>
+<td class="c2"><a href="query.php?i=c&amp;b=3&amp;s=67&amp;d=36&amp;p=sdn&amp;de=1">14</a></td>
+<td class="c3"><a href="query.php?i=c&amp;b=3&amp;s=68&amp;d=36&amp;p=sdn&amp;de=1">15</a></td>
+<td class="c3"><a href="query.php?i=c&amp;b=3&amp;s=69&amp;d=36&amp;p=sdn&amp;de=1">15</a></td>
+<td class="c4"><a href="query.php?i=c&amp;b=3&amp;s=70&amp;d=36&amp;p=sdn&amp;de=1">16</a></td>
+<td class="c5"><a href="query.php?i=c&amp;b=3&amp;s=71&amp;d=36&amp;p=sdn&amp;de=1">17</a></td>
+<td class="c6"><a href="query.php?i=c&amp;b=3&amp;s=72&amp;d=36&amp;p=sdn&amp;de=1">18</a></td>
+<td class="c7"><a href="query.php?i=c&amp;b=3&amp;s=73&amp;d=36&amp;p=sdn&amp;de=1">19</a></td>
+<td class="c8"><a href="query.php?i=c&amp;b=3&amp;s=74&amp;d=36&amp;p=sdn&amp;de=1">20</a></td>
+<td class="c9"><a href="query.php?i=c&amp;b=3&amp;s=75&amp;d=36&amp;p=sdn&amp;de=1">21</a></td>
+<td class="c10"><a href="query.php?i=c&amp;b=3&amp;s=76&amp;d=36&amp;p=sdn&amp;de=1">22</a></td>
+<td class="c10"><a href="query.php?i=c&amp;b=3&amp;s=77&amp;d=36&amp;p=sdn&amp;de=1">22</a></td>
+<td class="c11"><a href="query.php?i=c&amp;b=3&amp;s=78&amp;d=36&amp;p=sdn&amp;de=1">23</a></td>
+<td class="c0"><a href="query.php?i=c&amp;b=3&amp;s=79&amp;d=36&amp;p=sdn&amp;de=1">24</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=80&amp;d=36&amp;p=sdn&amp;de=1">25</a></td>
+<td class="c2"><a href="query.php?i=c&amp;b=3&amp;s=81&amp;d=36&amp;p=sdn&amp;de=1">26</a></td>
+<td class="c3"><a href="query.php?i=c&amp;b=3&amp;s=82&amp;d=36&amp;p=sdn&amp;de=1">27</a></td>
+<td class="c4"><a href="query.php?i=c&amp;b=3&amp;s=83&amp;d=36&amp;p=sdn&amp;de=1">28</a></td>
+<td class="c5"><a href="query.php?i=c&amp;b=3&amp;s=84&amp;d=36&amp;p=sdn&amp;de=1">29</a></td>
+<td class="c6"><a href="query.php?i=c&amp;b=3&amp;s=85&amp;d=36&amp;p=sdn&amp;de=1">30</a></td>
+<td class="c7"><a href="query.php?i=c&amp;b=3&amp;s=86&amp;d=36&amp;p=sdn&amp;de=1">31</a></td>
+<td class="c7"><a href="query.php?i=c&amp;b=3&amp;s=87&amp;d=36&amp;p=sdn&amp;de=1">31</a></td>
+<td class="c8"><a href="query.php?i=c&amp;b=3&amp;s=88&amp;d=36&amp;p=sdn&amp;de=1">32</a></td>
+<td class="c9"><a href="query.php?i=c&amp;b=3&amp;s=89&amp;d=36&amp;p=sdn&amp;de=1">33</a></td>
+<td class="c10"><a href="query.php?i=c&amp;b=3&amp;s=90&amp;d=36&amp;p=sdn&amp;de=1">34</a></td>
+<td class="c11"><a href="query.php?i=c&amp;b=3&amp;s=91&amp;d=36&amp;p=sdn&amp;de=1">35</a></td>
+<td class="c0"><a href="query.php?i=c&amp;b=3&amp;s=92&amp;d=36&amp;p=sdn&amp;de=1">36</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=93&amp;d=36&amp;p=sdn&amp;de=1">37</a></td>
+<td class="c2"><a href="query.php?i=c&amp;b=3&amp;s=94&amp;d=36&amp;p=sdn&amp;de=1">38</a></td>
+<td class="c3"><a href="query.php?i=c&amp;b=3&amp;s=95&amp;d=36&amp;p=sdn&amp;de=1">39</a></td>
+<td class="c4"><a href="query.php?i=c&amp;b=3&amp;s=96&amp;d=36&amp;p=sdn&amp;de=1">40</a></td>
+<td class="c5"><a href="query.php?i=c&amp;b=3&amp;s=97&amp;d=36&amp;p=sdn&amp;de=1">41</a></td>
+<td class="c5"><a href="query.php?i=c&amp;b=3&amp;s=98&amp;d=36&amp;p=sdn&amp;de=1">41</a></td>
+<td class="c6"><a href="query.php?i=c&amp;b=3&amp;s=99&amp;d=36&amp;p=sdn&amp;de=1">42</a></td>
+<td class="c7"><a href="query.php?i=c&amp;b=3&amp;s=100&amp;d=36&amp;p=sdn&amp;de=1">43</a></td>
+<td class="c8"><a href="query.php?i=c&amp;b=3&amp;s=101&amp;d=36&amp;p=sdn&amp;de=1">44</a></td>
+<td class="c9"><a href="query.php?i=c&amp;b=3&amp;s=102&amp;d=36&amp;p=sdn&amp;de=1">45</a></td>
+<td class="c10"><a href="query.php?i=c&amp;b=3&amp;s=103&amp;d=36&amp;p=sdn&amp;de=1">46</a></td>
+<td class="c11"><a href="query.php?i=c&amp;b=3&amp;s=104&amp;d=36&amp;p=sdn&amp;de=1">47</a></td>
+<td class="c0"><a href="query.php?i=c&amp;b=3&amp;s=105&amp;d=36&amp;p=sdn&amp;de=1">48</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=106&amp;d=36&amp;p=sdn&amp;de=1">49</a></td>
+<td class="c2"><a href="query.php?i=c&amp;b=3&amp;s=107&amp;d=36&amp;p=sdn&amp;de=1">50</a></td>
+<td class="c3"><a href="query.php?i=c&amp;b=3&amp;s=108&amp;d=36&amp;p=sdn&amp;de=1">51</a></td>
+<td class="c4"><a href="query.php?i=c&amp;b=3&amp;s=109&amp;d=36&amp;p=sdn&amp;de=1">52</a></td>
+<td class="c5"><a href="query.php?i=c&amp;b=3&amp;s=110&amp;d=36&amp;p=sdn&amp;de=1">53</a></td>
+<td class="c5"><a href="query.php?i=c&amp;b=3&amp;s=111&amp;d=36&amp;p=sdn&amp;de=1">53</a></td>
+<td class="c6"><a href="query.php?i=c&amp;b=3&amp;s=112&amp;d=36&amp;p=sdn&amp;de=1">54</a></td>
+<td class="c7"><a href="query.php?i=c&amp;b=3&amp;s=113&amp;d=36&amp;p=sdn&amp;de=1">55</a></td>
+<td class="c8"><a href="query.php?i=c&amp;b=3&amp;s=114&amp;d=36&amp;p=sdn&amp;de=1">56</a></td>
+<td class="c9"><a href="query.php?i=c&amp;b=3&amp;s=115&amp;d=36&amp;p=sdn&amp;de=1">57</a></td>
+<td class="c10"><a href="query.php?i=c&amp;b=3&amp;s=116&amp;d=36&amp;p=sdn&amp;de=1">58</a></td>
+<td class="c11"><a href="query.php?i=c&amp;b=3&amp;s=117&amp;d=36&amp;p=sdn&amp;de=1">59</a></td>
+<td class="c0"><a href="query.php?i=c&amp;b=3&amp;s=118&amp;d=36&amp;p=sdn&amp;de=1">60</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=119&amp;d=36&amp;p=sdn&amp;de=1">61</a></td>
+<td class="c2"><a href="query.php?i=c&amp;b=3&amp;s=120&amp;d=36&amp;p=sdn&amp;de=1">62</a></td>
+<td class="s c5"><a href="query.php?i=c&amp;b=3&amp;s=inf&amp;d=36&amp;p=sdn&amp;de=1">∞</a></td>
+</tr>
+<tr><th align="left"><i>d</i>&#160;=&#160;37</th><td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="c0"><a href="query.php?i=c&amp;b=3&amp;s=36&amp;d=37&amp;p=sdn&amp;de=1">0</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=37&amp;d=37&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=38&amp;d=37&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=39&amp;d=37&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=40&amp;d=37&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=41&amp;d=37&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=42&amp;d=37&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=43&amp;d=37&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=44&amp;d=37&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=45&amp;d=37&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=46&amp;d=37&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=47&amp;d=37&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=48&amp;d=37&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=49&amp;d=37&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c2"><a href="query.php?i=c&amp;b=3&amp;s=50&amp;d=37&amp;p=sdn&amp;de=1">2</a></td>
+<td class="c2"><a href="query.php?i=c&amp;b=3&amp;s=51&amp;d=37&amp;p=sdn&amp;de=1">2</a></td>
+<td class="c2"><a href="query.php?i=c&amp;b=3&amp;s=52&amp;d=37&amp;p=sdn&amp;de=1">2</a></td>
+<td class="c2"><a href="query.php?i=c&amp;b=3&amp;s=53&amp;d=37&amp;p=sdn&amp;de=1">2</a></td>
+<td class="c2"><a href="query.php?i=c&amp;b=3&amp;s=54&amp;d=37&amp;p=sdn&amp;de=1">2</a></td>
+<td class="c3"><a href="query.php?i=c&amp;b=3&amp;s=55&amp;d=37&amp;p=sdn&amp;de=1">3</a></td>
+<td class="c3"><a href="query.php?i=c&amp;b=3&amp;s=56&amp;d=37&amp;p=sdn&amp;de=1">3</a></td>
+<td class="c4"><a href="query.php?i=c&amp;b=3&amp;s=57&amp;d=37&amp;p=sdn&amp;de=1">4</a></td>
+<td class="c4"><a href="query.php?i=c&amp;b=3&amp;s=58&amp;d=37&amp;p=sdn&amp;de=1">4</a></td>
+<td class="c5"><a href="query.php?i=c&amp;b=3&amp;s=59&amp;d=37&amp;p=sdn&amp;de=1">5</a></td>
+<td class="c6"><a href="query.php?i=c&amp;b=3&amp;s=60&amp;d=37&amp;p=sdn&amp;de=1">6</a></td>
+<td class="c7"><a href="query.php?i=c&amp;b=3&amp;s=61&amp;d=37&amp;p=sdn&amp;de=1">7</a></td>
+<td class="c7"><a href="query.php?i=c&amp;b=3&amp;s=62&amp;d=37&amp;p=sdn&amp;de=1">7</a></td>
+<td class="c8"><a href="query.php?i=c&amp;b=3&amp;s=63&amp;d=37&amp;p=sdn&amp;de=1">8</a></td>
+<td class="c9"><a href="query.php?i=c&amp;b=3&amp;s=64&amp;d=37&amp;p=sdn&amp;de=1">9</a></td>
+<td class="c10"><a href="query.php?i=c&amp;b=3&amp;s=65&amp;d=37&amp;p=sdn&amp;de=1">10</a></td>
+<td class="c11"><a href="query.php?i=c&amp;b=3&amp;s=66&amp;d=37&amp;p=sdn&amp;de=1">11</a></td>
+<td class="c0"><a href="query.php?i=c&amp;b=3&amp;s=67&amp;d=37&amp;p=sdn&amp;de=1">12</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=68&amp;d=37&amp;p=sdn&amp;de=1">13</a></td>
+<td class="c2"><a href="query.php?i=c&amp;b=3&amp;s=69&amp;d=37&amp;p=sdn&amp;de=1">14</a></td>
+<td class="c2"><a href="query.php?i=c&amp;b=3&amp;s=70&amp;d=37&amp;p=sdn&amp;de=1">14</a></td>
+<td class="c3"><a href="query.php?i=c&amp;b=3&amp;s=71&amp;d=37&amp;p=sdn&amp;de=1">15</a></td>
+<td class="c4"><a href="query.php?i=c&amp;b=3&amp;s=72&amp;d=37&amp;p=sdn&amp;de=1">16</a></td>
+<td class="c5"><a href="query.php?i=c&amp;b=3&amp;s=73&amp;d=37&amp;p=sdn&amp;de=1">17</a></td>
+<td class="c6"><a href="query.php?i=c&amp;b=3&amp;s=74&amp;d=37&amp;p=sdn&amp;de=1">18</a></td>
+<td class="c7"><a href="query.php?i=c&amp;b=3&amp;s=75&amp;d=37&amp;p=sdn&amp;de=1">19</a></td>
+<td class="c8"><a href="query.php?i=c&amp;b=3&amp;s=76&amp;d=37&amp;p=sdn&amp;de=1">20</a></td>
+<td class="c9"><a href="query.php?i=c&amp;b=3&amp;s=77&amp;d=37&amp;p=sdn&amp;de=1">21</a></td>
+<td class="c10"><a href="query.php?i=c&amp;b=3&amp;s=78&amp;d=37&amp;p=sdn&amp;de=1">22</a></td>
+<td class="c11"><a href="query.php?i=c&amp;b=3&amp;s=79&amp;d=37&amp;p=sdn&amp;de=1">23</a></td>
+<td class="c0"><a href="query.php?i=c&amp;b=3&amp;s=80&amp;d=37&amp;p=sdn&amp;de=1">24</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=81&amp;d=37&amp;p=sdn&amp;de=1">25</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=82&amp;d=37&amp;p=sdn&amp;de=1">25</a></td>
+<td class="c2"><a href="query.php?i=c&amp;b=3&amp;s=83&amp;d=37&amp;p=sdn&amp;de=1">26</a></td>
+<td class="c3"><a href="query.php?i=c&amp;b=3&amp;s=84&amp;d=37&amp;p=sdn&amp;de=1">27</a></td>
+<td class="c4"><a href="query.php?i=c&amp;b=3&amp;s=85&amp;d=37&amp;p=sdn&amp;de=1">28</a></td>
+<td class="c5"><a href="query.php?i=c&amp;b=3&amp;s=86&amp;d=37&amp;p=sdn&amp;de=1">29</a></td>
+<td class="c6"><a href="query.php?i=c&amp;b=3&amp;s=87&amp;d=37&amp;p=sdn&amp;de=1">30</a></td>
+<td class="c7"><a href="query.php?i=c&amp;b=3&amp;s=88&amp;d=37&amp;p=sdn&amp;de=1">31</a></td>
+<td class="c8"><a href="query.php?i=c&amp;b=3&amp;s=89&amp;d=37&amp;p=sdn&amp;de=1">32</a></td>
+<td class="c9"><a href="query.php?i=c&amp;b=3&amp;s=90&amp;d=37&amp;p=sdn&amp;de=1">33</a></td>
+<td class="c10"><a href="query.php?i=c&amp;b=3&amp;s=91&amp;d=37&amp;p=sdn&amp;de=1">34</a></td>
+<td class="c10"><a href="query.php?i=c&amp;b=3&amp;s=92&amp;d=37&amp;p=sdn&amp;de=1">34</a></td>
+<td class="c11"><a href="query.php?i=c&amp;b=3&amp;s=93&amp;d=37&amp;p=sdn&amp;de=1">35</a></td>
+<td class="c0"><a href="query.php?i=c&amp;b=3&amp;s=94&amp;d=37&amp;p=sdn&amp;de=1">36</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=95&amp;d=37&amp;p=sdn&amp;de=1">37</a></td>
+<td class="c2"><a href="query.php?i=c&amp;b=3&amp;s=96&amp;d=37&amp;p=sdn&amp;de=1">38</a></td>
+<td class="c3"><a href="query.php?i=c&amp;b=3&amp;s=97&amp;d=37&amp;p=sdn&amp;de=1">39</a></td>
+<td class="c4"><a href="query.php?i=c&amp;b=3&amp;s=98&amp;d=37&amp;p=sdn&amp;de=1">40</a></td>
+<td class="c5"><a href="query.php?i=c&amp;b=3&amp;s=99&amp;d=37&amp;p=sdn&amp;de=1">41</a></td>
+<td class="c6"><a href="query.php?i=c&amp;b=3&amp;s=100&amp;d=37&amp;p=sdn&amp;de=1">42</a></td>
+<td class="c7"><a href="query.php?i=c&amp;b=3&amp;s=101&amp;d=37&amp;p=sdn&amp;de=1">43</a></td>
+<td class="c8"><a href="query.php?i=c&amp;b=3&amp;s=102&amp;d=37&amp;p=sdn&amp;de=1">44</a></td>
+<td class="c8"><a href="query.php?i=c&amp;b=3&amp;s=103&amp;d=37&amp;p=sdn&amp;de=1">44</a></td>
+<td class="c9"><a href="query.php?i=c&amp;b=3&amp;s=104&amp;d=37&amp;p=sdn&amp;de=1">45</a></td>
+<td class="c10"><a href="query.php?i=c&amp;b=3&amp;s=105&amp;d=37&amp;p=sdn&amp;de=1">46</a></td>
+<td class="c11"><a href="query.php?i=c&amp;b=3&amp;s=106&amp;d=37&amp;p=sdn&amp;de=1">47</a></td>
+<td class="c0"><a href="query.php?i=c&amp;b=3&amp;s=107&amp;d=37&amp;p=sdn&amp;de=1">48</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=108&amp;d=37&amp;p=sdn&amp;de=1">49</a></td>
+<td class="c2"><a href="query.php?i=c&amp;b=3&amp;s=109&amp;d=37&amp;p=sdn&amp;de=1">50</a></td>
+<td class="c3"><a href="query.php?i=c&amp;b=3&amp;s=110&amp;d=37&amp;p=sdn&amp;de=1">51</a></td>
+<td class="c4"><a href="query.php?i=c&amp;b=3&amp;s=111&amp;d=37&amp;p=sdn&amp;de=1">52</a></td>
+<td class="c5"><a href="query.php?i=c&amp;b=3&amp;s=112&amp;d=37&amp;p=sdn&amp;de=1">53</a></td>
+<td class="c6"><a href="query.php?i=c&amp;b=3&amp;s=113&amp;d=37&amp;p=sdn&amp;de=1">54</a></td>
+<td class="c7"><a href="query.php?i=c&amp;b=3&amp;s=114&amp;d=37&amp;p=sdn&amp;de=1">55</a></td>
+<td class="c8"><a href="query.php?i=c&amp;b=3&amp;s=115&amp;d=37&amp;p=sdn&amp;de=1">56</a></td>
+<td class="c9"><a href="query.php?i=c&amp;b=3&amp;s=116&amp;d=37&amp;p=sdn&amp;de=1">57</a></td>
+<td class="c9"><a href="query.php?i=c&amp;b=3&amp;s=117&amp;d=37&amp;p=sdn&amp;de=1">57</a></td>
+<td class="c10"><a href="query.php?i=c&amp;b=3&amp;s=118&amp;d=37&amp;p=sdn&amp;de=1">58</a></td>
+<td class="c11"><a href="query.php?i=c&amp;b=3&amp;s=119&amp;d=37&amp;p=sdn&amp;de=1">59</a></td>
+<td class="c0"><a href="query.php?i=c&amp;b=3&amp;s=120&amp;d=37&amp;p=sdn&amp;de=1">60</a></td>
+<td class="s c5"><a href="query.php?i=c&amp;b=3&amp;s=inf&amp;d=37&amp;p=sdn&amp;de=1">∞</a></td>
+</tr>
+<tr><th align="left"><i>d</i>&#160;=&#160;38</th><td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="c0"><a href="query.php?i=c&amp;b=3&amp;s=37&amp;d=38&amp;p=sdn&amp;de=1">0</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=38&amp;d=38&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=39&amp;d=38&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=40&amp;d=38&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=41&amp;d=38&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=42&amp;d=38&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=43&amp;d=38&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=44&amp;d=38&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=45&amp;d=38&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=46&amp;d=38&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=47&amp;d=38&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=48&amp;d=38&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=49&amp;d=38&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=50&amp;d=38&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c2"><a href="query.php?i=c&amp;b=3&amp;s=51&amp;d=38&amp;p=sdn&amp;de=1">2</a></td>
+<td class="c2"><a href="query.php?i=c&amp;b=3&amp;s=52&amp;d=38&amp;p=sdn&amp;de=1">2</a></td>
+<td class="c2"><a href="query.php?i=c&amp;b=3&amp;s=53&amp;d=38&amp;p=sdn&amp;de=1">2</a></td>
+<td class="c2"><a href="query.php?i=c&amp;b=3&amp;s=54&amp;d=38&amp;p=sdn&amp;de=1">2</a></td>
+<td class="c2"><a href="query.php?i=c&amp;b=3&amp;s=55&amp;d=38&amp;p=sdn&amp;de=1">2</a></td>
+<td class="c3"><a href="query.php?i=c&amp;b=3&amp;s=56&amp;d=38&amp;p=sdn&amp;de=1">3</a></td>
+<td class="c3"><a href="query.php?i=c&amp;b=3&amp;s=57&amp;d=38&amp;p=sdn&amp;de=1">3</a></td>
+<td class="c4"><a href="query.php?i=c&amp;b=3&amp;s=58&amp;d=38&amp;p=sdn&amp;de=1">4</a></td>
+<td class="c4"><a href="query.php?i=c&amp;b=3&amp;s=59&amp;d=38&amp;p=sdn&amp;de=1">4</a></td>
+<td class="c5"><a href="query.php?i=c&amp;b=3&amp;s=60&amp;d=38&amp;p=sdn&amp;de=1">5</a></td>
+<td class="c6"><a href="query.php?i=c&amp;b=3&amp;s=61&amp;d=38&amp;p=sdn&amp;de=1">6</a></td>
+<td class="c7"><a href="query.php?i=c&amp;b=3&amp;s=62&amp;d=38&amp;p=sdn&amp;de=1">7</a></td>
+<td class="c7"><a href="query.php?i=c&amp;b=3&amp;s=63&amp;d=38&amp;p=sdn&amp;de=1">7</a></td>
+<td class="c8"><a href="query.php?i=c&amp;b=3&amp;s=64&amp;d=38&amp;p=sdn&amp;de=1">8</a></td>
+<td class="c9"><a href="query.php?i=c&amp;b=3&amp;s=65&amp;d=38&amp;p=sdn&amp;de=1">9</a></td>
+<td class="c10"><a href="query.php?i=c&amp;b=3&amp;s=66&amp;d=38&amp;p=sdn&amp;de=1">10</a></td>
+<td class="c11"><a href="query.php?i=c&amp;b=3&amp;s=67&amp;d=38&amp;p=sdn&amp;de=1">11</a></td>
+<td class="c0"><a href="query.php?i=c&amp;b=3&amp;s=68&amp;d=38&amp;p=sdn&amp;de=1">12</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=69&amp;d=38&amp;p=sdn&amp;de=1">13</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=70&amp;d=38&amp;p=sdn&amp;de=1">13</a></td>
+<td class="c2"><a href="query.php?i=c&amp;b=3&amp;s=71&amp;d=38&amp;p=sdn&amp;de=1">14</a></td>
+<td class="c3"><a href="query.php?i=c&amp;b=3&amp;s=72&amp;d=38&amp;p=sdn&amp;de=1">15</a></td>
+<td class="c4"><a href="query.php?i=c&amp;b=3&amp;s=73&amp;d=38&amp;p=sdn&amp;de=1">16</a></td>
+<td class="c5"><a href="query.php?i=c&amp;b=3&amp;s=74&amp;d=38&amp;p=sdn&amp;de=1">17</a></td>
+<td class="c6"><a href="query.php?i=c&amp;b=3&amp;s=75&amp;d=38&amp;p=sdn&amp;de=1">18</a></td>
+<td class="c7"><a href="query.php?i=c&amp;b=3&amp;s=76&amp;d=38&amp;p=sdn&amp;de=1">19</a></td>
+<td class="c8"><a href="query.php?i=c&amp;b=3&amp;s=77&amp;d=38&amp;p=sdn&amp;de=1">20</a></td>
+<td class="c8"><a href="query.php?i=c&amp;b=3&amp;s=78&amp;d=38&amp;p=sdn&amp;de=1">20</a></td>
+<td class="c9"><a href="query.php?i=c&amp;b=3&amp;s=79&amp;d=38&amp;p=sdn&amp;de=1">21</a></td>
+<td class="c10"><a href="query.php?i=c&amp;b=3&amp;s=80&amp;d=38&amp;p=sdn&amp;de=1">22</a></td>
+<td class="c11"><a href="query.php?i=c&amp;b=3&amp;s=81&amp;d=38&amp;p=sdn&amp;de=1">23</a></td>
+<td class="c0"><a href="query.php?i=c&amp;b=3&amp;s=82&amp;d=38&amp;p=sdn&amp;de=1">24</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=83&amp;d=38&amp;p=sdn&amp;de=1">25</a></td>
+<td class="c2"><a href="query.php?i=c&amp;b=3&amp;s=84&amp;d=38&amp;p=sdn&amp;de=1">26</a></td>
+<td class="c3"><a href="query.php?i=c&amp;b=3&amp;s=85&amp;d=38&amp;p=sdn&amp;de=1">27</a></td>
+<td class="c4"><a href="query.php?i=c&amp;b=3&amp;s=86&amp;d=38&amp;p=sdn&amp;de=1">28</a></td>
+<td class="c5"><a href="query.php?i=c&amp;b=3&amp;s=87&amp;d=38&amp;p=sdn&amp;de=1">29</a></td>
+<td class="c5"><a href="query.php?i=c&amp;b=3&amp;s=88&amp;d=38&amp;p=sdn&amp;de=1">29</a></td>
+<td class="c6"><a href="query.php?i=c&amp;b=3&amp;s=89&amp;d=38&amp;p=sdn&amp;de=1">30</a></td>
+<td class="c7"><a href="query.php?i=c&amp;b=3&amp;s=90&amp;d=38&amp;p=sdn&amp;de=1">31</a></td>
+<td class="c8"><a href="query.php?i=c&amp;b=3&amp;s=91&amp;d=38&amp;p=sdn&amp;de=1">32</a></td>
+<td class="c9"><a href="query.php?i=c&amp;b=3&amp;s=92&amp;d=38&amp;p=sdn&amp;de=1">33</a></td>
+<td class="c10"><a href="query.php?i=c&amp;b=3&amp;s=93&amp;d=38&amp;p=sdn&amp;de=1">34</a></td>
+<td class="c11"><a href="query.php?i=c&amp;b=3&amp;s=94&amp;d=38&amp;p=sdn&amp;de=1">35</a></td>
+<td class="c0"><a href="query.php?i=c&amp;b=3&amp;s=95&amp;d=38&amp;p=sdn&amp;de=1">36</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=96&amp;d=38&amp;p=sdn&amp;de=1">37</a></td>
+<td class="c2"><a href="query.php?i=c&amp;b=3&amp;s=97&amp;d=38&amp;p=sdn&amp;de=1">38</a></td>
+<td class="c2"><a href="query.php?i=c&amp;b=3&amp;s=98&amp;d=38&amp;p=sdn&amp;de=1">38</a></td>
+<td class="c3"><a href="query.php?i=c&amp;b=3&amp;s=99&amp;d=38&amp;p=sdn&amp;de=1">39</a></td>
+<td class="c4"><a href="query.php?i=c&amp;b=3&amp;s=100&amp;d=38&amp;p=sdn&amp;de=1">40</a></td>
+<td class="c5"><a href="query.php?i=c&amp;b=3&amp;s=101&amp;d=38&amp;p=sdn&amp;de=1">41</a></td>
+<td class="c6"><a href="query.php?i=c&amp;b=3&amp;s=102&amp;d=38&amp;p=sdn&amp;de=1">42</a></td>
+<td class="c7"><a href="query.php?i=c&amp;b=3&amp;s=103&amp;d=38&amp;p=sdn&amp;de=1">43</a></td>
+<td class="c8"><a href="query.php?i=c&amp;b=3&amp;s=104&amp;d=38&amp;p=sdn&amp;de=1">44</a></td>
+<td class="c9"><a href="query.php?i=c&amp;b=3&amp;s=105&amp;d=38&amp;p=sdn&amp;de=1">45</a></td>
+<td class="c10"><a href="query.php?i=c&amp;b=3&amp;s=106&amp;d=38&amp;p=sdn&amp;de=1">46</a></td>
+<td class="c11"><a href="query.php?i=c&amp;b=3&amp;s=107&amp;d=38&amp;p=sdn&amp;de=1">47</a></td>
+<td class="c0"><a href="query.php?i=c&amp;b=3&amp;s=108&amp;d=38&amp;p=sdn&amp;de=1">48</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=109&amp;d=38&amp;p=sdn&amp;de=1">49</a></td>
+<td class="c2"><a href="query.php?i=c&amp;b=3&amp;s=110&amp;d=38&amp;p=sdn&amp;de=1">50</a></td>
+<td class="c2"><a href="query.php?i=c&amp;b=3&amp;s=111&amp;d=38&amp;p=sdn&amp;de=1">50</a></td>
+<td class="c3"><a href="query.php?i=c&amp;b=3&amp;s=112&amp;d=38&amp;p=sdn&amp;de=1">51</a></td>
+<td class="c4"><a href="query.php?i=c&amp;b=3&amp;s=113&amp;d=38&amp;p=sdn&amp;de=1">52</a></td>
+<td class="c5"><a href="query.php?i=c&amp;b=3&amp;s=114&amp;d=38&amp;p=sdn&amp;de=1">53</a></td>
+<td class="c6"><a href="query.php?i=c&amp;b=3&amp;s=115&amp;d=38&amp;p=sdn&amp;de=1">54</a></td>
+<td class="c7"><a href="query.php?i=c&amp;b=3&amp;s=116&amp;d=38&amp;p=sdn&amp;de=1">55</a></td>
+<td class="c8"><a href="query.php?i=c&amp;b=3&amp;s=117&amp;d=38&amp;p=sdn&amp;de=1">56</a></td>
+<td class="c9"><a href="query.php?i=c&amp;b=3&amp;s=118&amp;d=38&amp;p=sdn&amp;de=1">57</a></td>
+<td class="c10"><a href="query.php?i=c&amp;b=3&amp;s=119&amp;d=38&amp;p=sdn&amp;de=1">58</a></td>
+<td class="c11"><a href="query.php?i=c&amp;b=3&amp;s=120&amp;d=38&amp;p=sdn&amp;de=1">59</a></td>
+<td class="s c5"><a href="query.php?i=c&amp;b=3&amp;s=inf&amp;d=38&amp;p=sdn&amp;de=1">∞</a></td>
+</tr>
+<tr><th align="left"><i>d</i>&#160;=&#160;39</th><td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="c0"><a href="query.php?i=c&amp;b=3&amp;s=38&amp;d=39&amp;p=sdn&amp;de=1">0</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=39&amp;d=39&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=40&amp;d=39&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=41&amp;d=39&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=42&amp;d=39&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=43&amp;d=39&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=44&amp;d=39&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=45&amp;d=39&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=46&amp;d=39&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=47&amp;d=39&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=48&amp;d=39&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=49&amp;d=39&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=50&amp;d=39&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=51&amp;d=39&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c2"><a href="query.php?i=c&amp;b=3&amp;s=52&amp;d=39&amp;p=sdn&amp;de=1">2</a></td>
+<td class="c2"><a href="query.php?i=c&amp;b=3&amp;s=53&amp;d=39&amp;p=sdn&amp;de=1">2</a></td>
+<td class="c2"><a href="query.php?i=c&amp;b=3&amp;s=54&amp;d=39&amp;p=sdn&amp;de=1">2</a></td>
+<td class="c2"><a href="query.php?i=c&amp;b=3&amp;s=55&amp;d=39&amp;p=sdn&amp;de=1">2</a></td>
+<td class="c2"><a href="query.php?i=c&amp;b=3&amp;s=56&amp;d=39&amp;p=sdn&amp;de=1">2</a></td>
+<td class="c3"><a href="query.php?i=c&amp;b=3&amp;s=57&amp;d=39&amp;p=sdn&amp;de=1">3</a></td>
+<td class="c3"><a href="query.php?i=c&amp;b=3&amp;s=58&amp;d=39&amp;p=sdn&amp;de=1">3</a></td>
+<td class="c4"><a href="query.php?i=c&amp;b=3&amp;s=59&amp;d=39&amp;p=sdn&amp;de=1">4</a></td>
+<td class="c4"><a href="query.php?i=c&amp;b=3&amp;s=60&amp;d=39&amp;p=sdn&amp;de=1">4</a></td>
+<td class="c5"><a href="query.php?i=c&amp;b=3&amp;s=61&amp;d=39&amp;p=sdn&amp;de=1">5</a></td>
+<td class="c6"><a href="query.php?i=c&amp;b=3&amp;s=62&amp;d=39&amp;p=sdn&amp;de=1">6</a></td>
+<td class="c7"><a href="query.php?i=c&amp;b=3&amp;s=63&amp;d=39&amp;p=sdn&amp;de=1">7</a></td>
+<td class="c7"><a href="query.php?i=c&amp;b=3&amp;s=64&amp;d=39&amp;p=sdn&amp;de=1">7</a></td>
+<td class="c8"><a href="query.php?i=c&amp;b=3&amp;s=65&amp;d=39&amp;p=sdn&amp;de=1">8</a></td>
+<td class="c9"><a href="query.php?i=c&amp;b=3&amp;s=66&amp;d=39&amp;p=sdn&amp;de=1">9</a></td>
+<td class="c10"><a href="query.php?i=c&amp;b=3&amp;s=67&amp;d=39&amp;p=sdn&amp;de=1">10</a></td>
+<td class="c10"><a href="query.php?i=c&amp;b=3&amp;s=68&amp;d=39&amp;p=sdn&amp;de=1">10</a></td>
+<td class="c11"><a href="query.php?i=c&amp;b=3&amp;s=69&amp;d=39&amp;p=sdn&amp;de=1">11</a></td>
+<td class="c0"><a href="query.php?i=c&amp;b=3&amp;s=70&amp;d=39&amp;p=sdn&amp;de=1">12</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=71&amp;d=39&amp;p=sdn&amp;de=1">13</a></td>
+<td class="c2"><a href="query.php?i=c&amp;b=3&amp;s=72&amp;d=39&amp;p=sdn&amp;de=1">14</a></td>
+<td class="c3"><a href="query.php?i=c&amp;b=3&amp;s=73&amp;d=39&amp;p=sdn&amp;de=1">15</a></td>
+<td class="c4"><a href="query.php?i=c&amp;b=3&amp;s=74&amp;d=39&amp;p=sdn&amp;de=1">16</a></td>
+<td class="c4"><a href="query.php?i=c&amp;b=3&amp;s=75&amp;d=39&amp;p=sdn&amp;de=1">16</a></td>
+<td class="c5"><a href="query.php?i=c&amp;b=3&amp;s=76&amp;d=39&amp;p=sdn&amp;de=1">17</a></td>
+<td class="c6"><a href="query.php?i=c&amp;b=3&amp;s=77&amp;d=39&amp;p=sdn&amp;de=1">18</a></td>
+<td class="c7"><a href="query.php?i=c&amp;b=3&amp;s=78&amp;d=39&amp;p=sdn&amp;de=1">19</a></td>
+<td class="c8"><a href="query.php?i=c&amp;b=3&amp;s=79&amp;d=39&amp;p=sdn&amp;de=1">20</a></td>
+<td class="c9"><a href="query.php?i=c&amp;b=3&amp;s=80&amp;d=39&amp;p=sdn&amp;de=1">21</a></td>
+<td class="c10"><a href="query.php?i=c&amp;b=3&amp;s=81&amp;d=39&amp;p=sdn&amp;de=1">22</a></td>
+<td class="c11"><a href="query.php?i=c&amp;b=3&amp;s=82&amp;d=39&amp;p=sdn&amp;de=1">23</a></td>
+<td class="c11"><a href="query.php?i=c&amp;b=3&amp;s=83&amp;d=39&amp;p=sdn&amp;de=1">23</a></td>
+<td class="c0"><a href="query.php?i=c&amp;b=3&amp;s=84&amp;d=39&amp;p=sdn&amp;de=1">24</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=85&amp;d=39&amp;p=sdn&amp;de=1">25</a></td>
+<td class="c2"><a href="query.php?i=c&amp;b=3&amp;s=86&amp;d=39&amp;p=sdn&amp;de=1">26</a></td>
+<td class="c3"><a href="query.php?i=c&amp;b=3&amp;s=87&amp;d=39&amp;p=sdn&amp;de=1">27</a></td>
+<td class="c4"><a href="query.php?i=c&amp;b=3&amp;s=88&amp;d=39&amp;p=sdn&amp;de=1">28</a></td>
+<td class="c5"><a href="query.php?i=c&amp;b=3&amp;s=89&amp;d=39&amp;p=sdn&amp;de=1">29</a></td>
+<td class="c6"><a href="query.php?i=c&amp;b=3&amp;s=90&amp;d=39&amp;p=sdn&amp;de=1">30</a></td>
+<td class="c7"><a href="query.php?i=c&amp;b=3&amp;s=91&amp;d=39&amp;p=sdn&amp;de=1">31</a></td>
+<td class="c8"><a href="query.php?i=c&amp;b=3&amp;s=92&amp;d=39&amp;p=sdn&amp;de=1">32</a></td>
+<td class="c9"><a href="query.php?i=c&amp;b=3&amp;s=93&amp;d=39&amp;p=sdn&amp;de=1">33</a></td>
+<td class="c9"><a href="query.php?i=c&amp;b=3&amp;s=94&amp;d=39&amp;p=sdn&amp;de=1">33</a></td>
+<td class="c10"><a href="query.php?i=c&amp;b=3&amp;s=95&amp;d=39&amp;p=sdn&amp;de=1">34</a></td>
+<td class="c11"><a href="query.php?i=c&amp;b=3&amp;s=96&amp;d=39&amp;p=sdn&amp;de=1">35</a></td>
+<td class="c0"><a href="query.php?i=c&amp;b=3&amp;s=97&amp;d=39&amp;p=sdn&amp;de=1">36</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=98&amp;d=39&amp;p=sdn&amp;de=1">37</a></td>
+<td class="c2"><a href="query.php?i=c&amp;b=3&amp;s=99&amp;d=39&amp;p=sdn&amp;de=1">38</a></td>
+<td class="c3"><a href="query.php?i=c&amp;b=3&amp;s=100&amp;d=39&amp;p=sdn&amp;de=1">39</a></td>
+<td class="c4"><a href="query.php?i=c&amp;b=3&amp;s=101&amp;d=39&amp;p=sdn&amp;de=1">40</a></td>
+<td class="c5"><a href="query.php?i=c&amp;b=3&amp;s=102&amp;d=39&amp;p=sdn&amp;de=1">41</a></td>
+<td class="c6"><a href="query.php?i=c&amp;b=3&amp;s=103&amp;d=39&amp;p=sdn&amp;de=1">42</a></td>
+<td class="c6"><a href="query.php?i=c&amp;b=3&amp;s=104&amp;d=39&amp;p=sdn&amp;de=1">42</a></td>
+<td class="c7"><a href="query.php?i=c&amp;b=3&amp;s=105&amp;d=39&amp;p=sdn&amp;de=1">43</a></td>
+<td class="c8"><a href="query.php?i=c&amp;b=3&amp;s=106&amp;d=39&amp;p=sdn&amp;de=1">44</a></td>
+<td class="c9"><a href="query.php?i=c&amp;b=3&amp;s=107&amp;d=39&amp;p=sdn&amp;de=1">45</a></td>
+<td class="c10"><a href="query.php?i=c&amp;b=3&amp;s=108&amp;d=39&amp;p=sdn&amp;de=1">46</a></td>
+<td class="c11"><a href="query.php?i=c&amp;b=3&amp;s=109&amp;d=39&amp;p=sdn&amp;de=1">47</a></td>
+<td class="c0"><a href="query.php?i=c&amp;b=3&amp;s=110&amp;d=39&amp;p=sdn&amp;de=1">48</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=111&amp;d=39&amp;p=sdn&amp;de=1">49</a></td>
+<td class="c2"><a href="query.php?i=c&amp;b=3&amp;s=112&amp;d=39&amp;p=sdn&amp;de=1">50</a></td>
+<td class="c3"><a href="query.php?i=c&amp;b=3&amp;s=113&amp;d=39&amp;p=sdn&amp;de=1">51</a></td>
+<td class="c4"><a href="query.php?i=c&amp;b=3&amp;s=114&amp;d=39&amp;p=sdn&amp;de=1">52</a></td>
+<td class="c5"><a href="query.php?i=c&amp;b=3&amp;s=115&amp;d=39&amp;p=sdn&amp;de=1">53</a></td>
+<td class="c5"><a href="query.php?i=c&amp;b=3&amp;s=116&amp;d=39&amp;p=sdn&amp;de=1">53</a></td>
+<td class="c6"><a href="query.php?i=c&amp;b=3&amp;s=117&amp;d=39&amp;p=sdn&amp;de=1">54</a></td>
+<td class="c7"><a href="query.php?i=c&amp;b=3&amp;s=118&amp;d=39&amp;p=sdn&amp;de=1">55</a></td>
+<td class="c8"><a href="query.php?i=c&amp;b=3&amp;s=119&amp;d=39&amp;p=sdn&amp;de=1">56</a></td>
+<td class="c9"><a href="query.php?i=c&amp;b=3&amp;s=120&amp;d=39&amp;p=sdn&amp;de=1">57</a></td>
+<td class="s c5"><a href="query.php?i=c&amp;b=3&amp;s=inf&amp;d=39&amp;p=sdn&amp;de=1">∞</a></td>
+</tr>
+<tr><th align="left"><i>d</i>&#160;=&#160;40</th><td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="c0"><a href="query.php?i=c&amp;b=3&amp;s=39&amp;d=40&amp;p=sdn&amp;de=1">0</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=40&amp;d=40&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=41&amp;d=40&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=42&amp;d=40&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=43&amp;d=40&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=44&amp;d=40&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=45&amp;d=40&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=46&amp;d=40&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=47&amp;d=40&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=48&amp;d=40&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=49&amp;d=40&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=50&amp;d=40&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=51&amp;d=40&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=52&amp;d=40&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=53&amp;d=40&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c2"><a href="query.php?i=c&amp;b=3&amp;s=54&amp;d=40&amp;p=sdn&amp;de=1">2</a></td>
+<td class="c2"><a href="query.php?i=c&amp;b=3&amp;s=55&amp;d=40&amp;p=sdn&amp;de=1">2</a></td>
+<td class="c2"><a href="query.php?i=c&amp;b=3&amp;s=56&amp;d=40&amp;p=sdn&amp;de=1">2</a></td>
+<td class="c2"><a href="query.php?i=c&amp;b=3&amp;s=57&amp;d=40&amp;p=sdn&amp;de=1">2</a></td>
+<td class="c2"><a href="query.php?i=c&amp;b=3&amp;s=58&amp;d=40&amp;p=sdn&amp;de=1">2</a></td>
+<td class="c3"><a href="query.php?i=c&amp;b=3&amp;s=59&amp;d=40&amp;p=sdn&amp;de=1">3</a></td>
+<td class="c3"><a href="query.php?i=c&amp;b=3&amp;s=60&amp;d=40&amp;p=sdn&amp;de=1">3</a></td>
+<td class="c4"><a href="query.php?i=c&amp;b=3&amp;s=61&amp;d=40&amp;p=sdn&amp;de=1">4</a></td>
+<td class="c4"><a href="query.php?i=c&amp;b=3&amp;s=62&amp;d=40&amp;p=sdn&amp;de=1">4</a></td>
+<td class="c5"><a href="query.php?i=c&amp;b=3&amp;s=63&amp;d=40&amp;p=sdn&amp;de=1">5</a></td>
+<td class="c6"><a href="query.php?i=c&amp;b=3&amp;s=64&amp;d=40&amp;p=sdn&amp;de=1">6</a></td>
+<td class="c7"><a href="query.php?i=c&amp;b=3&amp;s=65&amp;d=40&amp;p=sdn&amp;de=1">7</a></td>
+<td class="c7"><a href="query.php?i=c&amp;b=3&amp;s=66&amp;d=40&amp;p=sdn&amp;de=1">7</a></td>
+<td class="c8"><a href="query.php?i=c&amp;b=3&amp;s=67&amp;d=40&amp;p=sdn&amp;de=1">8</a></td>
+<td class="c9"><a href="query.php?i=c&amp;b=3&amp;s=68&amp;d=40&amp;p=sdn&amp;de=1">9</a></td>
+<td class="c10"><a href="query.php?i=c&amp;b=3&amp;s=69&amp;d=40&amp;p=sdn&amp;de=1">10</a></td>
+<td class="c11"><a href="query.php?i=c&amp;b=3&amp;s=70&amp;d=40&amp;p=sdn&amp;de=1">11</a></td>
+<td class="c0"><a href="query.php?i=c&amp;b=3&amp;s=71&amp;d=40&amp;p=sdn&amp;de=1">12</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=72&amp;d=40&amp;p=sdn&amp;de=1">13</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=73&amp;d=40&amp;p=sdn&amp;de=1">13</a></td>
+<td class="c2"><a href="query.php?i=c&amp;b=3&amp;s=74&amp;d=40&amp;p=sdn&amp;de=1">14</a></td>
+<td class="c3"><a href="query.php?i=c&amp;b=3&amp;s=75&amp;d=40&amp;p=sdn&amp;de=1">15</a></td>
+<td class="c4"><a href="query.php?i=c&amp;b=3&amp;s=76&amp;d=40&amp;p=sdn&amp;de=1">16</a></td>
+<td class="c5"><a href="query.php?i=c&amp;b=3&amp;s=77&amp;d=40&amp;p=sdn&amp;de=1">17</a></td>
+<td class="c6"><a href="query.php?i=c&amp;b=3&amp;s=78&amp;d=40&amp;p=sdn&amp;de=1">18</a></td>
+<td class="c7"><a href="query.php?i=c&amp;b=3&amp;s=79&amp;d=40&amp;p=sdn&amp;de=1">19</a></td>
+<td class="c7"><a href="query.php?i=c&amp;b=3&amp;s=80&amp;d=40&amp;p=sdn&amp;de=1">19</a></td>
+<td class="c8"><a href="query.php?i=c&amp;b=3&amp;s=81&amp;d=40&amp;p=sdn&amp;de=1">20</a></td>
+<td class="c9"><a href="query.php?i=c&amp;b=3&amp;s=82&amp;d=40&amp;p=sdn&amp;de=1">21</a></td>
+<td class="c10"><a href="query.php?i=c&amp;b=3&amp;s=83&amp;d=40&amp;p=sdn&amp;de=1">22</a></td>
+<td class="c11"><a href="query.php?i=c&amp;b=3&amp;s=84&amp;d=40&amp;p=sdn&amp;de=1">23</a></td>
+<td class="c0"><a href="query.php?i=c&amp;b=3&amp;s=85&amp;d=40&amp;p=sdn&amp;de=1">24</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=86&amp;d=40&amp;p=sdn&amp;de=1">25</a></td>
+<td class="c2"><a href="query.php?i=c&amp;b=3&amp;s=87&amp;d=40&amp;p=sdn&amp;de=1">26</a></td>
+<td class="c2"><a href="query.php?i=c&amp;b=3&amp;s=88&amp;d=40&amp;p=sdn&amp;de=1">26</a></td>
+<td class="c3"><a href="query.php?i=c&amp;b=3&amp;s=89&amp;d=40&amp;p=sdn&amp;de=1">27</a></td>
+<td class="c4"><a href="query.php?i=c&amp;b=3&amp;s=90&amp;d=40&amp;p=sdn&amp;de=1">28</a></td>
+<td class="c5"><a href="query.php?i=c&amp;b=3&amp;s=91&amp;d=40&amp;p=sdn&amp;de=1">29</a></td>
+<td class="c6"><a href="query.php?i=c&amp;b=3&amp;s=92&amp;d=40&amp;p=sdn&amp;de=1">30</a></td>
+<td class="c7"><a href="query.php?i=c&amp;b=3&amp;s=93&amp;d=40&amp;p=sdn&amp;de=1">31</a></td>
+<td class="c8"><a href="query.php?i=c&amp;b=3&amp;s=94&amp;d=40&amp;p=sdn&amp;de=1">32</a></td>
+<td class="c9"><a href="query.php?i=c&amp;b=3&amp;s=95&amp;d=40&amp;p=sdn&amp;de=1">33</a></td>
+<td class="c10"><a href="query.php?i=c&amp;b=3&amp;s=96&amp;d=40&amp;p=sdn&amp;de=1">34</a></td>
+<td class="c11"><a href="query.php?i=c&amp;b=3&amp;s=97&amp;d=40&amp;p=sdn&amp;de=1">35</a></td>
+<td class="c0"><a href="query.php?i=c&amp;b=3&amp;s=98&amp;d=40&amp;p=sdn&amp;de=1">36</a></td>
+<td class="c0"><a href="query.php?i=c&amp;b=3&amp;s=99&amp;d=40&amp;p=sdn&amp;de=1">36</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=100&amp;d=40&amp;p=sdn&amp;de=1">37</a></td>
+<td class="c2"><a href="query.php?i=c&amp;b=3&amp;s=101&amp;d=40&amp;p=sdn&amp;de=1">38</a></td>
+<td class="c3"><a href="query.php?i=c&amp;b=3&amp;s=102&amp;d=40&amp;p=sdn&amp;de=1">39</a></td>
+<td class="c4"><a href="query.php?i=c&amp;b=3&amp;s=103&amp;d=40&amp;p=sdn&amp;de=1">40</a></td>
+<td class="c5"><a href="query.php?i=c&amp;b=3&amp;s=104&amp;d=40&amp;p=sdn&amp;de=1">41</a></td>
+<td class="c6"><a href="query.php?i=c&amp;b=3&amp;s=105&amp;d=40&amp;p=sdn&amp;de=1">42</a></td>
+<td class="c7"><a href="query.php?i=c&amp;b=3&amp;s=106&amp;d=40&amp;p=sdn&amp;de=1">43</a></td>
+<td class="c8"><a href="query.php?i=c&amp;b=3&amp;s=107&amp;d=40&amp;p=sdn&amp;de=1">44</a></td>
+<td class="c9"><a href="query.php?i=c&amp;b=3&amp;s=108&amp;d=40&amp;p=sdn&amp;de=1">45</a></td>
+<td class="c10"><a href="query.php?i=c&amp;b=3&amp;s=109&amp;d=40&amp;p=sdn&amp;de=1">46</a></td>
+<td class="c10"><a href="query.php?i=c&amp;b=3&amp;s=110&amp;d=40&amp;p=sdn&amp;de=1">46</a></td>
+<td class="c11"><a href="query.php?i=c&amp;b=3&amp;s=111&amp;d=40&amp;p=sdn&amp;de=1">47</a></td>
+<td class="c0"><a href="query.php?i=c&amp;b=3&amp;s=112&amp;d=40&amp;p=sdn&amp;de=1">48</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=113&amp;d=40&amp;p=sdn&amp;de=1">49</a></td>
+<td class="c2"><a href="query.php?i=c&amp;b=3&amp;s=114&amp;d=40&amp;p=sdn&amp;de=1">50</a></td>
+<td class="c3"><a href="query.php?i=c&amp;b=3&amp;s=115&amp;d=40&amp;p=sdn&amp;de=1">51</a></td>
+<td class="c4"><a href="query.php?i=c&amp;b=3&amp;s=116&amp;d=40&amp;p=sdn&amp;de=1">52</a></td>
+<td class="c5"><a href="query.php?i=c&amp;b=3&amp;s=117&amp;d=40&amp;p=sdn&amp;de=1">53</a></td>
+<td class="c6"><a href="query.php?i=c&amp;b=3&amp;s=118&amp;d=40&amp;p=sdn&amp;de=1">54</a></td>
+<td class="c7"><a href="query.php?i=c&amp;b=3&amp;s=119&amp;d=40&amp;p=sdn&amp;de=1">55</a></td>
+<td class="c8"><a href="query.php?i=c&amp;b=3&amp;s=120&amp;d=40&amp;p=sdn&amp;de=1">56</a></td>
+<td class="s c5"><a href="query.php?i=c&amp;b=3&amp;s=inf&amp;d=40&amp;p=sdn&amp;de=1">∞</a></td>
+</tr>
+<tr><th align="left"><i>d</i>&#160;=&#160;41</th><td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="c0"><a href="query.php?i=c&amp;b=3&amp;s=40&amp;d=41&amp;p=sdn&amp;de=1">0</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=41&amp;d=41&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=42&amp;d=41&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=43&amp;d=41&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=44&amp;d=41&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=45&amp;d=41&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=46&amp;d=41&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=47&amp;d=41&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=48&amp;d=41&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=49&amp;d=41&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=50&amp;d=41&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=51&amp;d=41&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=52&amp;d=41&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=53&amp;d=41&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=54&amp;d=41&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c2"><a href="query.php?i=c&amp;b=3&amp;s=55&amp;d=41&amp;p=sdn&amp;de=1">2</a></td>
+<td class="c2"><a href="query.php?i=c&amp;b=3&amp;s=56&amp;d=41&amp;p=sdn&amp;de=1">2</a></td>
+<td class="c2"><a href="query.php?i=c&amp;b=3&amp;s=57&amp;d=41&amp;p=sdn&amp;de=1">2</a></td>
+<td class="c2"><a href="query.php?i=c&amp;b=3&amp;s=58&amp;d=41&amp;p=sdn&amp;de=1">2</a></td>
+<td class="c2"><a href="query.php?i=c&amp;b=3&amp;s=59&amp;d=41&amp;p=sdn&amp;de=1">2</a></td>
+<td class="c3"><a href="query.php?i=c&amp;b=3&amp;s=60&amp;d=41&amp;p=sdn&amp;de=1">3</a></td>
+<td class="c3"><a href="query.php?i=c&amp;b=3&amp;s=61&amp;d=41&amp;p=sdn&amp;de=1">3</a></td>
+<td class="c4"><a href="query.php?i=c&amp;b=3&amp;s=62&amp;d=41&amp;p=sdn&amp;de=1">4</a></td>
+<td class="c4"><a href="query.php?i=c&amp;b=3&amp;s=63&amp;d=41&amp;p=sdn&amp;de=1">4</a></td>
+<td class="c5"><a href="query.php?i=c&amp;b=3&amp;s=64&amp;d=41&amp;p=sdn&amp;de=1">5</a></td>
+<td class="c6"><a href="query.php?i=c&amp;b=3&amp;s=65&amp;d=41&amp;p=sdn&amp;de=1">6</a></td>
+<td class="c7"><a href="query.php?i=c&amp;b=3&amp;s=66&amp;d=41&amp;p=sdn&amp;de=1">7</a></td>
+<td class="c7"><a href="query.php?i=c&amp;b=3&amp;s=67&amp;d=41&amp;p=sdn&amp;de=1">7</a></td>
+<td class="c8"><a href="query.php?i=c&amp;b=3&amp;s=68&amp;d=41&amp;p=sdn&amp;de=1">8</a></td>
+<td class="c9"><a href="query.php?i=c&amp;b=3&amp;s=69&amp;d=41&amp;p=sdn&amp;de=1">9</a></td>
+<td class="c10"><a href="query.php?i=c&amp;b=3&amp;s=70&amp;d=41&amp;p=sdn&amp;de=1">10</a></td>
+<td class="c10"><a href="query.php?i=c&amp;b=3&amp;s=71&amp;d=41&amp;p=sdn&amp;de=1">10</a></td>
+<td class="c11"><a href="query.php?i=c&amp;b=3&amp;s=72&amp;d=41&amp;p=sdn&amp;de=1">11</a></td>
+<td class="c0"><a href="query.php?i=c&amp;b=3&amp;s=73&amp;d=41&amp;p=sdn&amp;de=1">12</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=74&amp;d=41&amp;p=sdn&amp;de=1">13</a></td>
+<td class="c2"><a href="query.php?i=c&amp;b=3&amp;s=75&amp;d=41&amp;p=sdn&amp;de=1">14</a></td>
+<td class="c3"><a href="query.php?i=c&amp;b=3&amp;s=76&amp;d=41&amp;p=sdn&amp;de=1">15</a></td>
+<td class="c4"><a href="query.php?i=c&amp;b=3&amp;s=77&amp;d=41&amp;p=sdn&amp;de=1">16</a></td>
+<td class="c4"><a href="query.php?i=c&amp;b=3&amp;s=78&amp;d=41&amp;p=sdn&amp;de=1">16</a></td>
+<td class="c5"><a href="query.php?i=c&amp;b=3&amp;s=79&amp;d=41&amp;p=sdn&amp;de=1">17</a></td>
+<td class="c6"><a href="query.php?i=c&amp;b=3&amp;s=80&amp;d=41&amp;p=sdn&amp;de=1">18</a></td>
+<td class="c7"><a href="query.php?i=c&amp;b=3&amp;s=81&amp;d=41&amp;p=sdn&amp;de=1">19</a></td>
+<td class="c8"><a href="query.php?i=c&amp;b=3&amp;s=82&amp;d=41&amp;p=sdn&amp;de=1">20</a></td>
+<td class="c8"><a href="query.php?i=c&amp;b=3&amp;s=83&amp;d=41&amp;p=sdn&amp;de=1">20</a></td>
+<td class="c9"><a href="query.php?i=c&amp;b=3&amp;s=84&amp;d=41&amp;p=sdn&amp;de=1">21</a></td>
+<td class="c10"><a href="query.php?i=c&amp;b=3&amp;s=85&amp;d=41&amp;p=sdn&amp;de=1">22</a></td>
+<td class="c11"><a href="query.php?i=c&amp;b=3&amp;s=86&amp;d=41&amp;p=sdn&amp;de=1">23</a></td>
+<td class="c0"><a href="query.php?i=c&amp;b=3&amp;s=87&amp;d=41&amp;p=sdn&amp;de=1">24</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=88&amp;d=41&amp;p=sdn&amp;de=1">25</a></td>
+<td class="c2"><a href="query.php?i=c&amp;b=3&amp;s=89&amp;d=41&amp;p=sdn&amp;de=1">26</a></td>
+<td class="c3"><a href="query.php?i=c&amp;b=3&amp;s=90&amp;d=41&amp;p=sdn&amp;de=1">27</a></td>
+<td class="c4"><a href="query.php?i=c&amp;b=3&amp;s=91&amp;d=41&amp;p=sdn&amp;de=1">28</a></td>
+<td class="c5"><a href="query.php?i=c&amp;b=3&amp;s=92&amp;d=41&amp;p=sdn&amp;de=1">29</a></td>
+<td class="c5"><a href="query.php?i=c&amp;b=3&amp;s=93&amp;d=41&amp;p=sdn&amp;de=1">29</a></td>
+<td class="c6"><a href="query.php?i=c&amp;b=3&amp;s=94&amp;d=41&amp;p=sdn&amp;de=1">30</a></td>
+<td class="c7"><a href="query.php?i=c&amp;b=3&amp;s=95&amp;d=41&amp;p=sdn&amp;de=1">31</a></td>
+<td class="c8"><a href="query.php?i=c&amp;b=3&amp;s=96&amp;d=41&amp;p=sdn&amp;de=1">32</a></td>
+<td class="c9"><a href="query.php?i=c&amp;b=3&amp;s=97&amp;d=41&amp;p=sdn&amp;de=1">33</a></td>
+<td class="c10"><a href="query.php?i=c&amp;b=3&amp;s=98&amp;d=41&amp;p=sdn&amp;de=1">34</a></td>
+<td class="c11"><a href="query.php?i=c&amp;b=3&amp;s=99&amp;d=41&amp;p=sdn&amp;de=1">35</a></td>
+<td class="c0"><a href="query.php?i=c&amp;b=3&amp;s=100&amp;d=41&amp;p=sdn&amp;de=1">36</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=101&amp;d=41&amp;p=sdn&amp;de=1">37</a></td>
+<td class="c2"><a href="query.php?i=c&amp;b=3&amp;s=102&amp;d=41&amp;p=sdn&amp;de=1">38</a></td>
+<td class="c3"><a href="query.php?i=c&amp;b=3&amp;s=103&amp;d=41&amp;p=sdn&amp;de=1">39</a></td>
+<td class="c3"><a href="query.php?i=c&amp;b=3&amp;s=104&amp;d=41&amp;p=sdn&amp;de=1">39</a></td>
+<td class="c4"><a href="query.php?i=c&amp;b=3&amp;s=105&amp;d=41&amp;p=sdn&amp;de=1">40</a></td>
+<td class="c5"><a href="query.php?i=c&amp;b=3&amp;s=106&amp;d=41&amp;p=sdn&amp;de=1">41</a></td>
+<td class="c6"><a href="query.php?i=c&amp;b=3&amp;s=107&amp;d=41&amp;p=sdn&amp;de=1">42</a></td>
+<td class="c7"><a href="query.php?i=c&amp;b=3&amp;s=108&amp;d=41&amp;p=sdn&amp;de=1">43</a></td>
+<td class="c8"><a href="query.php?i=c&amp;b=3&amp;s=109&amp;d=41&amp;p=sdn&amp;de=1">44</a></td>
+<td class="c9"><a href="query.php?i=c&amp;b=3&amp;s=110&amp;d=41&amp;p=sdn&amp;de=1">45</a></td>
+<td class="c10"><a href="query.php?i=c&amp;b=3&amp;s=111&amp;d=41&amp;p=sdn&amp;de=1">46</a></td>
+<td class="c11"><a href="query.php?i=c&amp;b=3&amp;s=112&amp;d=41&amp;p=sdn&amp;de=1">47</a></td>
+<td class="c0"><a href="query.php?i=c&amp;b=3&amp;s=113&amp;d=41&amp;p=sdn&amp;de=1">48</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=114&amp;d=41&amp;p=sdn&amp;de=1">49</a></td>
+<td class="c2"><a href="query.php?i=c&amp;b=3&amp;s=115&amp;d=41&amp;p=sdn&amp;de=1">50</a></td>
+<td class="c2"><a href="query.php?i=c&amp;b=3&amp;s=116&amp;d=41&amp;p=sdn&amp;de=1">50</a></td>
+<td class="c3"><a href="query.php?i=c&amp;b=3&amp;s=117&amp;d=41&amp;p=sdn&amp;de=1">51</a></td>
+<td class="c4"><a href="query.php?i=c&amp;b=3&amp;s=118&amp;d=41&amp;p=sdn&amp;de=1">52</a></td>
+<td class="c5"><a href="query.php?i=c&amp;b=3&amp;s=119&amp;d=41&amp;p=sdn&amp;de=1">53</a></td>
+<td class="c6"><a href="query.php?i=c&amp;b=3&amp;s=120&amp;d=41&amp;p=sdn&amp;de=1">54</a></td>
+<td class="s c5"><a href="query.php?i=c&amp;b=3&amp;s=inf&amp;d=41&amp;p=sdn&amp;de=1">∞</a></td>
+</tr>
+<tr><th align="left"><i>d</i>&#160;=&#160;42</th><td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="c0"><a href="query.php?i=c&amp;b=3&amp;s=41&amp;d=42&amp;p=sdn&amp;de=1">0</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=42&amp;d=42&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=43&amp;d=42&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=44&amp;d=42&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=45&amp;d=42&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=46&amp;d=42&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=47&amp;d=42&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=48&amp;d=42&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=49&amp;d=42&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=50&amp;d=42&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=51&amp;d=42&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=52&amp;d=42&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=53&amp;d=42&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=54&amp;d=42&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=55&amp;d=42&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c2"><a href="query.php?i=c&amp;b=3&amp;s=56&amp;d=42&amp;p=sdn&amp;de=1">2</a></td>
+<td class="c2"><a href="query.php?i=c&amp;b=3&amp;s=57&amp;d=42&amp;p=sdn&amp;de=1">2</a></td>
+<td class="c2"><a href="query.php?i=c&amp;b=3&amp;s=58&amp;d=42&amp;p=sdn&amp;de=1">2</a></td>
+<td class="c2"><a href="query.php?i=c&amp;b=3&amp;s=59&amp;d=42&amp;p=sdn&amp;de=1">2</a></td>
+<td class="c2"><a href="query.php?i=c&amp;b=3&amp;s=60&amp;d=42&amp;p=sdn&amp;de=1">2</a></td>
+<td class="c3"><a href="query.php?i=c&amp;b=3&amp;s=61&amp;d=42&amp;p=sdn&amp;de=1">3</a></td>
+<td class="c3"><a href="query.php?i=c&amp;b=3&amp;s=62&amp;d=42&amp;p=sdn&amp;de=1">3</a></td>
+<td class="c4"><a href="query.php?i=c&amp;b=3&amp;s=63&amp;d=42&amp;p=sdn&amp;de=1">4</a></td>
+<td class="c4"><a href="query.php?i=c&amp;b=3&amp;s=64&amp;d=42&amp;p=sdn&amp;de=1">4</a></td>
+<td class="c5"><a href="query.php?i=c&amp;b=3&amp;s=65&amp;d=42&amp;p=sdn&amp;de=1">5</a></td>
+<td class="c6"><a href="query.php?i=c&amp;b=3&amp;s=66&amp;d=42&amp;p=sdn&amp;de=1">6</a></td>
+<td class="c6"><a href="query.php?i=c&amp;b=3&amp;s=67&amp;d=42&amp;p=sdn&amp;de=1">6</a></td>
+<td class="c7"><a href="query.php?i=c&amp;b=3&amp;s=68&amp;d=42&amp;p=sdn&amp;de=1">7</a></td>
+<td class="c8"><a href="query.php?i=c&amp;b=3&amp;s=69&amp;d=42&amp;p=sdn&amp;de=1">8</a></td>
+<td class="c9"><a href="query.php?i=c&amp;b=3&amp;s=70&amp;d=42&amp;p=sdn&amp;de=1">9</a></td>
+<td class="c10"><a href="query.php?i=c&amp;b=3&amp;s=71&amp;d=42&amp;p=sdn&amp;de=1">10</a></td>
+<td class="c10"><a href="query.php?i=c&amp;b=3&amp;s=72&amp;d=42&amp;p=sdn&amp;de=1">10</a></td>
+<td class="c11"><a href="query.php?i=c&amp;b=3&amp;s=73&amp;d=42&amp;p=sdn&amp;de=1">11</a></td>
+<td class="c0"><a href="query.php?i=c&amp;b=3&amp;s=74&amp;d=42&amp;p=sdn&amp;de=1">12</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=75&amp;d=42&amp;p=sdn&amp;de=1">13</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=76&amp;d=42&amp;p=sdn&amp;de=1">13</a></td>
+<td class="c2"><a href="query.php?i=c&amp;b=3&amp;s=77&amp;d=42&amp;p=sdn&amp;de=1">14</a></td>
+<td class="c3"><a href="query.php?i=c&amp;b=3&amp;s=78&amp;d=42&amp;p=sdn&amp;de=1">15</a></td>
+<td class="c4"><a href="query.php?i=c&amp;b=3&amp;s=79&amp;d=42&amp;p=sdn&amp;de=1">16</a></td>
+<td class="c5"><a href="query.php?i=c&amp;b=3&amp;s=80&amp;d=42&amp;p=sdn&amp;de=1">17</a></td>
+<td class="c5"><a href="query.php?i=c&amp;b=3&amp;s=81&amp;d=42&amp;p=sdn&amp;de=1">17</a></td>
+<td class="c6"><a href="query.php?i=c&amp;b=3&amp;s=82&amp;d=42&amp;p=sdn&amp;de=1">18</a></td>
+<td class="c7"><a href="query.php?i=c&amp;b=3&amp;s=83&amp;d=42&amp;p=sdn&amp;de=1">19</a></td>
+<td class="c8"><a href="query.php?i=c&amp;b=3&amp;s=84&amp;d=42&amp;p=sdn&amp;de=1">20</a></td>
+<td class="c9"><a href="query.php?i=c&amp;b=3&amp;s=85&amp;d=42&amp;p=sdn&amp;de=1">21</a></td>
+<td class="c10"><a href="query.php?i=c&amp;b=3&amp;s=86&amp;d=42&amp;p=sdn&amp;de=1">22</a></td>
+<td class="c11"><a href="query.php?i=c&amp;b=3&amp;s=87&amp;d=42&amp;p=sdn&amp;de=1">23</a></td>
+<td class="c0"><a href="query.php?i=c&amp;b=3&amp;s=88&amp;d=42&amp;p=sdn&amp;de=1">24</a></td>
+<td class="c0"><a href="query.php?i=c&amp;b=3&amp;s=89&amp;d=42&amp;p=sdn&amp;de=1">24</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=90&amp;d=42&amp;p=sdn&amp;de=1">25</a></td>
+<td class="c2"><a href="query.php?i=c&amp;b=3&amp;s=91&amp;d=42&amp;p=sdn&amp;de=1">26</a></td>
+<td class="c3"><a href="query.php?i=c&amp;b=3&amp;s=92&amp;d=42&amp;p=sdn&amp;de=1">27</a></td>
+<td class="c4"><a href="query.php?i=c&amp;b=3&amp;s=93&amp;d=42&amp;p=sdn&amp;de=1">28</a></td>
+<td class="c5"><a href="query.php?i=c&amp;b=3&amp;s=94&amp;d=42&amp;p=sdn&amp;de=1">29</a></td>
+<td class="c6"><a href="query.php?i=c&amp;b=3&amp;s=95&amp;d=42&amp;p=sdn&amp;de=1">30</a></td>
+<td class="c7"><a href="query.php?i=c&amp;b=3&amp;s=96&amp;d=42&amp;p=sdn&amp;de=1">31</a></td>
+<td class="c8"><a href="query.php?i=c&amp;b=3&amp;s=97&amp;d=42&amp;p=sdn&amp;de=1">32</a></td>
+<td class="c9"><a href="query.php?i=c&amp;b=3&amp;s=98&amp;d=42&amp;p=sdn&amp;de=1">33</a></td>
+<td class="c9"><a href="query.php?i=c&amp;b=3&amp;s=99&amp;d=42&amp;p=sdn&amp;de=1">33</a></td>
+<td class="c10"><a href="query.php?i=c&amp;b=3&amp;s=100&amp;d=42&amp;p=sdn&amp;de=1">34</a></td>
+<td class="c11"><a href="query.php?i=c&amp;b=3&amp;s=101&amp;d=42&amp;p=sdn&amp;de=1">35</a></td>
+<td class="c0"><a href="query.php?i=c&amp;b=3&amp;s=102&amp;d=42&amp;p=sdn&amp;de=1">36</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=103&amp;d=42&amp;p=sdn&amp;de=1">37</a></td>
+<td class="c2"><a href="query.php?i=c&amp;b=3&amp;s=104&amp;d=42&amp;p=sdn&amp;de=1">38</a></td>
+<td class="c3"><a href="query.php?i=c&amp;b=3&amp;s=105&amp;d=42&amp;p=sdn&amp;de=1">39</a></td>
+<td class="c4"><a href="query.php?i=c&amp;b=3&amp;s=106&amp;d=42&amp;p=sdn&amp;de=1">40</a></td>
+<td class="c5"><a href="query.php?i=c&amp;b=3&amp;s=107&amp;d=42&amp;p=sdn&amp;de=1">41</a></td>
+<td class="c6"><a href="query.php?i=c&amp;b=3&amp;s=108&amp;d=42&amp;p=sdn&amp;de=1">42</a></td>
+<td class="c7"><a href="query.php?i=c&amp;b=3&amp;s=109&amp;d=42&amp;p=sdn&amp;de=1">43</a></td>
+<td class="c8"><a href="query.php?i=c&amp;b=3&amp;s=110&amp;d=42&amp;p=sdn&amp;de=1">44</a></td>
+<td class="c9"><a href="query.php?i=c&amp;b=3&amp;s=111&amp;d=42&amp;p=sdn&amp;de=1">45</a></td>
+<td class="c9"><a href="query.php?i=c&amp;b=3&amp;s=112&amp;d=42&amp;p=sdn&amp;de=1">45</a></td>
+<td class="c10"><a href="query.php?i=c&amp;b=3&amp;s=113&amp;d=42&amp;p=sdn&amp;de=1">46</a></td>
+<td class="c11"><a href="query.php?i=c&amp;b=3&amp;s=114&amp;d=42&amp;p=sdn&amp;de=1">47</a></td>
+<td class="c0"><a href="query.php?i=c&amp;b=3&amp;s=115&amp;d=42&amp;p=sdn&amp;de=1">48</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=116&amp;d=42&amp;p=sdn&amp;de=1">49</a></td>
+<td class="c2"><a href="query.php?i=c&amp;b=3&amp;s=117&amp;d=42&amp;p=sdn&amp;de=1">50</a></td>
+<td class="c3"><a href="query.php?i=c&amp;b=3&amp;s=118&amp;d=42&amp;p=sdn&amp;de=1">51</a></td>
+<td class="c4"><a href="query.php?i=c&amp;b=3&amp;s=119&amp;d=42&amp;p=sdn&amp;de=1">52</a></td>
+<td class="c5"><a href="query.php?i=c&amp;b=3&amp;s=120&amp;d=42&amp;p=sdn&amp;de=1">53</a></td>
+<td class="s c5"><a href="query.php?i=c&amp;b=3&amp;s=inf&amp;d=42&amp;p=sdn&amp;de=1">∞</a></td>
+</tr>
+<tr><th align="left"><i>d</i>&#160;=&#160;43</th><td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="c0"><a href="query.php?i=c&amp;b=3&amp;s=42&amp;d=43&amp;p=sdn&amp;de=1">0</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=43&amp;d=43&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=44&amp;d=43&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=45&amp;d=43&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=46&amp;d=43&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=47&amp;d=43&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=48&amp;d=43&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=49&amp;d=43&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=50&amp;d=43&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=51&amp;d=43&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=52&amp;d=43&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=53&amp;d=43&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=54&amp;d=43&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=55&amp;d=43&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=56&amp;d=43&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=57&amp;d=43&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c2"><a href="query.php?i=c&amp;b=3&amp;s=58&amp;d=43&amp;p=sdn&amp;de=1">2</a></td>
+<td class="c2"><a href="query.php?i=c&amp;b=3&amp;s=59&amp;d=43&amp;p=sdn&amp;de=1">2</a></td>
+<td class="c2"><a href="query.php?i=c&amp;b=3&amp;s=60&amp;d=43&amp;p=sdn&amp;de=1">2</a></td>
+<td class="c2"><a href="query.php?i=c&amp;b=3&amp;s=61&amp;d=43&amp;p=sdn&amp;de=1">2</a></td>
+<td class="c2"><a href="query.php?i=c&amp;b=3&amp;s=62&amp;d=43&amp;p=sdn&amp;de=1">2</a></td>
+<td class="c3"><a href="query.php?i=c&amp;b=3&amp;s=63&amp;d=43&amp;p=sdn&amp;de=1">3</a></td>
+<td class="c3"><a href="query.php?i=c&amp;b=3&amp;s=64&amp;d=43&amp;p=sdn&amp;de=1">3</a></td>
+<td class="c4"><a href="query.php?i=c&amp;b=3&amp;s=65&amp;d=43&amp;p=sdn&amp;de=1">4</a></td>
+<td class="c4"><a href="query.php?i=c&amp;b=3&amp;s=66&amp;d=43&amp;p=sdn&amp;de=1">4</a></td>
+<td class="c5"><a href="query.php?i=c&amp;b=3&amp;s=67&amp;d=43&amp;p=sdn&amp;de=1">5</a></td>
+<td class="c6"><a href="query.php?i=c&amp;b=3&amp;s=68&amp;d=43&amp;p=sdn&amp;de=1">6</a></td>
+<td class="c6"><a href="query.php?i=c&amp;b=3&amp;s=69&amp;d=43&amp;p=sdn&amp;de=1">6</a></td>
+<td class="c7"><a href="query.php?i=c&amp;b=3&amp;s=70&amp;d=43&amp;p=sdn&amp;de=1">7</a></td>
+<td class="c8"><a href="query.php?i=c&amp;b=3&amp;s=71&amp;d=43&amp;p=sdn&amp;de=1">8</a></td>
+<td class="c9"><a href="query.php?i=c&amp;b=3&amp;s=72&amp;d=43&amp;p=sdn&amp;de=1">9</a></td>
+<td class="c10"><a href="query.php?i=c&amp;b=3&amp;s=73&amp;d=43&amp;p=sdn&amp;de=1">10</a></td>
+<td class="c10"><a href="query.php?i=c&amp;b=3&amp;s=74&amp;d=43&amp;p=sdn&amp;de=1">10</a></td>
+<td class="c11"><a href="query.php?i=c&amp;b=3&amp;s=75&amp;d=43&amp;p=sdn&amp;de=1">11</a></td>
+<td class="c0"><a href="query.php?i=c&amp;b=3&amp;s=76&amp;d=43&amp;p=sdn&amp;de=1">12</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=77&amp;d=43&amp;p=sdn&amp;de=1">13</a></td>
+<td class="c2"><a href="query.php?i=c&amp;b=3&amp;s=78&amp;d=43&amp;p=sdn&amp;de=1">14</a></td>
+<td class="c2"><a href="query.php?i=c&amp;b=3&amp;s=79&amp;d=43&amp;p=sdn&amp;de=1">14</a></td>
+<td class="c3"><a href="query.php?i=c&amp;b=3&amp;s=80&amp;d=43&amp;p=sdn&amp;de=1">15</a></td>
+<td class="c4"><a href="query.php?i=c&amp;b=3&amp;s=81&amp;d=43&amp;p=sdn&amp;de=1">16</a></td>
+<td class="c5"><a href="query.php?i=c&amp;b=3&amp;s=82&amp;d=43&amp;p=sdn&amp;de=1">17</a></td>
+<td class="c6"><a href="query.php?i=c&amp;b=3&amp;s=83&amp;d=43&amp;p=sdn&amp;de=1">18</a></td>
+<td class="c7"><a href="query.php?i=c&amp;b=3&amp;s=84&amp;d=43&amp;p=sdn&amp;de=1">19</a></td>
+<td class="c8"><a href="query.php?i=c&amp;b=3&amp;s=85&amp;d=43&amp;p=sdn&amp;de=1">20</a></td>
+<td class="c8"><a href="query.php?i=c&amp;b=3&amp;s=86&amp;d=43&amp;p=sdn&amp;de=1">20</a></td>
+<td class="c9"><a href="query.php?i=c&amp;b=3&amp;s=87&amp;d=43&amp;p=sdn&amp;de=1">21</a></td>
+<td class="c10"><a href="query.php?i=c&amp;b=3&amp;s=88&amp;d=43&amp;p=sdn&amp;de=1">22</a></td>
+<td class="c11"><a href="query.php?i=c&amp;b=3&amp;s=89&amp;d=43&amp;p=sdn&amp;de=1">23</a></td>
+<td class="c0"><a href="query.php?i=c&amp;b=3&amp;s=90&amp;d=43&amp;p=sdn&amp;de=1">24</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=91&amp;d=43&amp;p=sdn&amp;de=1">25</a></td>
+<td class="c2"><a href="query.php?i=c&amp;b=3&amp;s=92&amp;d=43&amp;p=sdn&amp;de=1">26</a></td>
+<td class="c3"><a href="query.php?i=c&amp;b=3&amp;s=93&amp;d=43&amp;p=sdn&amp;de=1">27</a></td>
+<td class="c3"><a href="query.php?i=c&amp;b=3&amp;s=94&amp;d=43&amp;p=sdn&amp;de=1">27</a></td>
+<td class="c4"><a href="query.php?i=c&amp;b=3&amp;s=95&amp;d=43&amp;p=sdn&amp;de=1">28</a></td>
+<td class="c5"><a href="query.php?i=c&amp;b=3&amp;s=96&amp;d=43&amp;p=sdn&amp;de=1">29</a></td>
+<td class="c6"><a href="query.php?i=c&amp;b=3&amp;s=97&amp;d=43&amp;p=sdn&amp;de=1">30</a></td>
+<td class="c7"><a href="query.php?i=c&amp;b=3&amp;s=98&amp;d=43&amp;p=sdn&amp;de=1">31</a></td>
+<td class="c8"><a href="query.php?i=c&amp;b=3&amp;s=99&amp;d=43&amp;p=sdn&amp;de=1">32</a></td>
+<td class="c9"><a href="query.php?i=c&amp;b=3&amp;s=100&amp;d=43&amp;p=sdn&amp;de=1">33</a></td>
+<td class="c10"><a href="query.php?i=c&amp;b=3&amp;s=101&amp;d=43&amp;p=sdn&amp;de=1">34</a></td>
+<td class="c11"><a href="query.php?i=c&amp;b=3&amp;s=102&amp;d=43&amp;p=sdn&amp;de=1">35</a></td>
+<td class="c0"><a href="query.php?i=c&amp;b=3&amp;s=103&amp;d=43&amp;p=sdn&amp;de=1">36</a></td>
+<td class="c0"><a href="query.php?i=c&amp;b=3&amp;s=104&amp;d=43&amp;p=sdn&amp;de=1">36</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=105&amp;d=43&amp;p=sdn&amp;de=1">37</a></td>
+<td class="c2"><a href="query.php?i=c&amp;b=3&amp;s=106&amp;d=43&amp;p=sdn&amp;de=1">38</a></td>
+<td class="c3"><a href="query.php?i=c&amp;b=3&amp;s=107&amp;d=43&amp;p=sdn&amp;de=1">39</a></td>
+<td class="c4"><a href="query.php?i=c&amp;b=3&amp;s=108&amp;d=43&amp;p=sdn&amp;de=1">40</a></td>
+<td class="c5"><a href="query.php?i=c&amp;b=3&amp;s=109&amp;d=43&amp;p=sdn&amp;de=1">41</a></td>
+<td class="c6"><a href="query.php?i=c&amp;b=3&amp;s=110&amp;d=43&amp;p=sdn&amp;de=1">42</a></td>
+<td class="c7"><a href="query.php?i=c&amp;b=3&amp;s=111&amp;d=43&amp;p=sdn&amp;de=1">43</a></td>
+<td class="c8"><a href="query.php?i=c&amp;b=3&amp;s=112&amp;d=43&amp;p=sdn&amp;de=1">44</a></td>
+<td class="c9"><a href="query.php?i=c&amp;b=3&amp;s=113&amp;d=43&amp;p=sdn&amp;de=1">45</a></td>
+<td class="c10"><a href="query.php?i=c&amp;b=3&amp;s=114&amp;d=43&amp;p=sdn&amp;de=1">46</a></td>
+<td class="c11"><a href="query.php?i=c&amp;b=3&amp;s=115&amp;d=43&amp;p=sdn&amp;de=1">47</a></td>
+<td class="c0"><a href="query.php?i=c&amp;b=3&amp;s=116&amp;d=43&amp;p=sdn&amp;de=1">48</a></td>
+<td class="c0"><a href="query.php?i=c&amp;b=3&amp;s=117&amp;d=43&amp;p=sdn&amp;de=1">48</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=118&amp;d=43&amp;p=sdn&amp;de=1">49</a></td>
+<td class="c2"><a href="query.php?i=c&amp;b=3&amp;s=119&amp;d=43&amp;p=sdn&amp;de=1">50</a></td>
+<td class="c3"><a href="query.php?i=c&amp;b=3&amp;s=120&amp;d=43&amp;p=sdn&amp;de=1">51</a></td>
+<td class="s c5"><a href="query.php?i=c&amp;b=3&amp;s=inf&amp;d=43&amp;p=sdn&amp;de=1">∞</a></td>
+</tr>
+<tr><th align="left"><i>d</i>&#160;=&#160;44</th><td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="c0"><a href="query.php?i=c&amp;b=3&amp;s=43&amp;d=44&amp;p=sdn&amp;de=1">0</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=44&amp;d=44&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=45&amp;d=44&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=46&amp;d=44&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=47&amp;d=44&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=48&amp;d=44&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=49&amp;d=44&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=50&amp;d=44&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=51&amp;d=44&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=52&amp;d=44&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=53&amp;d=44&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=54&amp;d=44&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=55&amp;d=44&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=56&amp;d=44&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=57&amp;d=44&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=58&amp;d=44&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c2"><a href="query.php?i=c&amp;b=3&amp;s=59&amp;d=44&amp;p=sdn&amp;de=1">2</a></td>
+<td class="c2"><a href="query.php?i=c&amp;b=3&amp;s=60&amp;d=44&amp;p=sdn&amp;de=1">2</a></td>
+<td class="c2"><a href="query.php?i=c&amp;b=3&amp;s=61&amp;d=44&amp;p=sdn&amp;de=1">2</a></td>
+<td class="c2"><a href="query.php?i=c&amp;b=3&amp;s=62&amp;d=44&amp;p=sdn&amp;de=1">2</a></td>
+<td class="c2"><a href="query.php?i=c&amp;b=3&amp;s=63&amp;d=44&amp;p=sdn&amp;de=1">2</a></td>
+<td class="c3"><a href="query.php?i=c&amp;b=3&amp;s=64&amp;d=44&amp;p=sdn&amp;de=1">3</a></td>
+<td class="c3"><a href="query.php?i=c&amp;b=3&amp;s=65&amp;d=44&amp;p=sdn&amp;de=1">3</a></td>
+<td class="c4"><a href="query.php?i=c&amp;b=3&amp;s=66&amp;d=44&amp;p=sdn&amp;de=1">4</a></td>
+<td class="c4"><a href="query.php?i=c&amp;b=3&amp;s=67&amp;d=44&amp;p=sdn&amp;de=1">4</a></td>
+<td class="c5"><a href="query.php?i=c&amp;b=3&amp;s=68&amp;d=44&amp;p=sdn&amp;de=1">5</a></td>
+<td class="c5"><a href="query.php?i=c&amp;b=3&amp;s=69&amp;d=44&amp;p=sdn&amp;de=1">5</a></td>
+<td class="c6"><a href="query.php?i=c&amp;b=3&amp;s=70&amp;d=44&amp;p=sdn&amp;de=1">6</a></td>
+<td class="c7"><a href="query.php?i=c&amp;b=3&amp;s=71&amp;d=44&amp;p=sdn&amp;de=1">7</a></td>
+<td class="c8"><a href="query.php?i=c&amp;b=3&amp;s=72&amp;d=44&amp;p=sdn&amp;de=1">8</a></td>
+<td class="c9"><a href="query.php?i=c&amp;b=3&amp;s=73&amp;d=44&amp;p=sdn&amp;de=1">9</a></td>
+<td class="c10"><a href="query.php?i=c&amp;b=3&amp;s=74&amp;d=44&amp;p=sdn&amp;de=1">10</a></td>
+<td class="c10"><a href="query.php?i=c&amp;b=3&amp;s=75&amp;d=44&amp;p=sdn&amp;de=1">10</a></td>
+<td class="c11"><a href="query.php?i=c&amp;b=3&amp;s=76&amp;d=44&amp;p=sdn&amp;de=1">11</a></td>
+<td class="c0"><a href="query.php?i=c&amp;b=3&amp;s=77&amp;d=44&amp;p=sdn&amp;de=1">12</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=78&amp;d=44&amp;p=sdn&amp;de=1">13</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=79&amp;d=44&amp;p=sdn&amp;de=1">13</a></td>
+<td class="c2"><a href="query.php?i=c&amp;b=3&amp;s=80&amp;d=44&amp;p=sdn&amp;de=1">14</a></td>
+<td class="c3"><a href="query.php?i=c&amp;b=3&amp;s=81&amp;d=44&amp;p=sdn&amp;de=1">15</a></td>
+<td class="c4"><a href="query.php?i=c&amp;b=3&amp;s=82&amp;d=44&amp;p=sdn&amp;de=1">16</a></td>
+<td class="c5"><a href="query.php?i=c&amp;b=3&amp;s=83&amp;d=44&amp;p=sdn&amp;de=1">17</a></td>
+<td class="c5"><a href="query.php?i=c&amp;b=3&amp;s=84&amp;d=44&amp;p=sdn&amp;de=1">17</a></td>
+<td class="c6"><a href="query.php?i=c&amp;b=3&amp;s=85&amp;d=44&amp;p=sdn&amp;de=1">18</a></td>
+<td class="c7"><a href="query.php?i=c&amp;b=3&amp;s=86&amp;d=44&amp;p=sdn&amp;de=1">19</a></td>
+<td class="c8"><a href="query.php?i=c&amp;b=3&amp;s=87&amp;d=44&amp;p=sdn&amp;de=1">20</a></td>
+<td class="c9"><a href="query.php?i=c&amp;b=3&amp;s=88&amp;d=44&amp;p=sdn&amp;de=1">21</a></td>
+<td class="c10"><a href="query.php?i=c&amp;b=3&amp;s=89&amp;d=44&amp;p=sdn&amp;de=1">22</a></td>
+<td class="c11"><a href="query.php?i=c&amp;b=3&amp;s=90&amp;d=44&amp;p=sdn&amp;de=1">23</a></td>
+<td class="c11"><a href="query.php?i=c&amp;b=3&amp;s=91&amp;d=44&amp;p=sdn&amp;de=1">23</a></td>
+<td class="c0"><a href="query.php?i=c&amp;b=3&amp;s=92&amp;d=44&amp;p=sdn&amp;de=1">24</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=93&amp;d=44&amp;p=sdn&amp;de=1">25</a></td>
+<td class="c2"><a href="query.php?i=c&amp;b=3&amp;s=94&amp;d=44&amp;p=sdn&amp;de=1">26</a></td>
+<td class="c3"><a href="query.php?i=c&amp;b=3&amp;s=95&amp;d=44&amp;p=sdn&amp;de=1">27</a></td>
+<td class="c4"><a href="query.php?i=c&amp;b=3&amp;s=96&amp;d=44&amp;p=sdn&amp;de=1">28</a></td>
+<td class="c5"><a href="query.php?i=c&amp;b=3&amp;s=97&amp;d=44&amp;p=sdn&amp;de=1">29</a></td>
+<td class="c6"><a href="query.php?i=c&amp;b=3&amp;s=98&amp;d=44&amp;p=sdn&amp;de=1">30</a></td>
+<td class="c6"><a href="query.php?i=c&amp;b=3&amp;s=99&amp;d=44&amp;p=sdn&amp;de=1">30</a></td>
+<td class="c7"><a href="query.php?i=c&amp;b=3&amp;s=100&amp;d=44&amp;p=sdn&amp;de=1">31</a></td>
+<td class="c8"><a href="query.php?i=c&amp;b=3&amp;s=101&amp;d=44&amp;p=sdn&amp;de=1">32</a></td>
+<td class="c9"><a href="query.php?i=c&amp;b=3&amp;s=102&amp;d=44&amp;p=sdn&amp;de=1">33</a></td>
+<td class="c10"><a href="query.php?i=c&amp;b=3&amp;s=103&amp;d=44&amp;p=sdn&amp;de=1">34</a></td>
+<td class="c11"><a href="query.php?i=c&amp;b=3&amp;s=104&amp;d=44&amp;p=sdn&amp;de=1">35</a></td>
+<td class="c0"><a href="query.php?i=c&amp;b=3&amp;s=105&amp;d=44&amp;p=sdn&amp;de=1">36</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=106&amp;d=44&amp;p=sdn&amp;de=1">37</a></td>
+<td class="c2"><a href="query.php?i=c&amp;b=3&amp;s=107&amp;d=44&amp;p=sdn&amp;de=1">38</a></td>
+<td class="c3"><a href="query.php?i=c&amp;b=3&amp;s=108&amp;d=44&amp;p=sdn&amp;de=1">39</a></td>
+<td class="c4"><a href="query.php?i=c&amp;b=3&amp;s=109&amp;d=44&amp;p=sdn&amp;de=1">40</a></td>
+<td class="c4"><a href="query.php?i=c&amp;b=3&amp;s=110&amp;d=44&amp;p=sdn&amp;de=1">40</a></td>
+<td class="c5"><a href="query.php?i=c&amp;b=3&amp;s=111&amp;d=44&amp;p=sdn&amp;de=1">41</a></td>
+<td class="c6"><a href="query.php?i=c&amp;b=3&amp;s=112&amp;d=44&amp;p=sdn&amp;de=1">42</a></td>
+<td class="c7"><a href="query.php?i=c&amp;b=3&amp;s=113&amp;d=44&amp;p=sdn&amp;de=1">43</a></td>
+<td class="c8"><a href="query.php?i=c&amp;b=3&amp;s=114&amp;d=44&amp;p=sdn&amp;de=1">44</a></td>
+<td class="c9"><a href="query.php?i=c&amp;b=3&amp;s=115&amp;d=44&amp;p=sdn&amp;de=1">45</a></td>
+<td class="c10"><a href="query.php?i=c&amp;b=3&amp;s=116&amp;d=44&amp;p=sdn&amp;de=1">46</a></td>
+<td class="c11"><a href="query.php?i=c&amp;b=3&amp;s=117&amp;d=44&amp;p=sdn&amp;de=1">47</a></td>
+<td class="c0"><a href="query.php?i=c&amp;b=3&amp;s=118&amp;d=44&amp;p=sdn&amp;de=1">48</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=119&amp;d=44&amp;p=sdn&amp;de=1">49</a></td>
+<td class="c2"><a href="query.php?i=c&amp;b=3&amp;s=120&amp;d=44&amp;p=sdn&amp;de=1">50</a></td>
+<td class="s c5"><a href="query.php?i=c&amp;b=3&amp;s=inf&amp;d=44&amp;p=sdn&amp;de=1">∞</a></td>
+</tr>
+<tr><th align="left"><i>d</i>&#160;=&#160;45</th><td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="c0"><a href="query.php?i=c&amp;b=3&amp;s=44&amp;d=45&amp;p=sdn&amp;de=1">0</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=45&amp;d=45&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=46&amp;d=45&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=47&amp;d=45&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=48&amp;d=45&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=49&amp;d=45&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=50&amp;d=45&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=51&amp;d=45&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=52&amp;d=45&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=53&amp;d=45&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=54&amp;d=45&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=55&amp;d=45&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=56&amp;d=45&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=57&amp;d=45&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=58&amp;d=45&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=59&amp;d=45&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c2"><a href="query.php?i=c&amp;b=3&amp;s=60&amp;d=45&amp;p=sdn&amp;de=1">2</a></td>
+<td class="c2"><a href="query.php?i=c&amp;b=3&amp;s=61&amp;d=45&amp;p=sdn&amp;de=1">2</a></td>
+<td class="c2"><a href="query.php?i=c&amp;b=3&amp;s=62&amp;d=45&amp;p=sdn&amp;de=1">2</a></td>
+<td class="c2"><a href="query.php?i=c&amp;b=3&amp;s=63&amp;d=45&amp;p=sdn&amp;de=1">2</a></td>
+<td class="c2"><a href="query.php?i=c&amp;b=3&amp;s=64&amp;d=45&amp;p=sdn&amp;de=1">2</a></td>
+<td class="c3"><a href="query.php?i=c&amp;b=3&amp;s=65&amp;d=45&amp;p=sdn&amp;de=1">3</a></td>
+<td class="c3"><a href="query.php?i=c&amp;b=3&amp;s=66&amp;d=45&amp;p=sdn&amp;de=1">3</a></td>
+<td class="c4"><a href="query.php?i=c&amp;b=3&amp;s=67&amp;d=45&amp;p=sdn&amp;de=1">4</a></td>
+<td class="c4"><a href="query.php?i=c&amp;b=3&amp;s=68&amp;d=45&amp;p=sdn&amp;de=1">4</a></td>
+<td class="c5"><a href="query.php?i=c&amp;b=3&amp;s=69&amp;d=45&amp;p=sdn&amp;de=1">5</a></td>
+<td class="c5"><a href="query.php?i=c&amp;b=3&amp;s=70&amp;d=45&amp;p=sdn&amp;de=1">5</a></td>
+<td class="c6"><a href="query.php?i=c&amp;b=3&amp;s=71&amp;d=45&amp;p=sdn&amp;de=1">6</a></td>
+<td class="c7"><a href="query.php?i=c&amp;b=3&amp;s=72&amp;d=45&amp;p=sdn&amp;de=1">7</a></td>
+<td class="c7"><a href="query.php?i=c&amp;b=3&amp;s=73&amp;d=45&amp;p=sdn&amp;de=1">7</a></td>
+<td class="c8"><a href="query.php?i=c&amp;b=3&amp;s=74&amp;d=45&amp;p=sdn&amp;de=1">8</a></td>
+<td class="c9"><a href="query.php?i=c&amp;b=3&amp;s=75&amp;d=45&amp;p=sdn&amp;de=1">9</a></td>
+<td class="c10"><a href="query.php?i=c&amp;b=3&amp;s=76&amp;d=45&amp;p=sdn&amp;de=1">10</a></td>
+<td class="c10"><a href="query.php?i=c&amp;b=3&amp;s=77&amp;d=45&amp;p=sdn&amp;de=1">10</a></td>
+<td class="c11"><a href="query.php?i=c&amp;b=3&amp;s=78&amp;d=45&amp;p=sdn&amp;de=1">11</a></td>
+<td class="c0"><a href="query.php?i=c&amp;b=3&amp;s=79&amp;d=45&amp;p=sdn&amp;de=1">12</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=80&amp;d=45&amp;p=sdn&amp;de=1">13</a></td>
+<td class="c2"><a href="query.php?i=c&amp;b=3&amp;s=81&amp;d=45&amp;p=sdn&amp;de=1">14</a></td>
+<td class="c2"><a href="query.php?i=c&amp;b=3&amp;s=82&amp;d=45&amp;p=sdn&amp;de=1">14</a></td>
+<td class="c3"><a href="query.php?i=c&amp;b=3&amp;s=83&amp;d=45&amp;p=sdn&amp;de=1">15</a></td>
+<td class="c4"><a href="query.php?i=c&amp;b=3&amp;s=84&amp;d=45&amp;p=sdn&amp;de=1">16</a></td>
+<td class="c5"><a href="query.php?i=c&amp;b=3&amp;s=85&amp;d=45&amp;p=sdn&amp;de=1">17</a></td>
+<td class="c6"><a href="query.php?i=c&amp;b=3&amp;s=86&amp;d=45&amp;p=sdn&amp;de=1">18</a></td>
+<td class="c7"><a href="query.php?i=c&amp;b=3&amp;s=87&amp;d=45&amp;p=sdn&amp;de=1">19</a></td>
+<td class="c8"><a href="query.php?i=c&amp;b=3&amp;s=88&amp;d=45&amp;p=sdn&amp;de=1">20</a></td>
+<td class="c8"><a href="query.php?i=c&amp;b=3&amp;s=89&amp;d=45&amp;p=sdn&amp;de=1">20</a></td>
+<td class="c9"><a href="query.php?i=c&amp;b=3&amp;s=90&amp;d=45&amp;p=sdn&amp;de=1">21</a></td>
+<td class="c10"><a href="query.php?i=c&amp;b=3&amp;s=91&amp;d=45&amp;p=sdn&amp;de=1">22</a></td>
+<td class="c11"><a href="query.php?i=c&amp;b=3&amp;s=92&amp;d=45&amp;p=sdn&amp;de=1">23</a></td>
+<td class="c0"><a href="query.php?i=c&amp;b=3&amp;s=93&amp;d=45&amp;p=sdn&amp;de=1">24</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=94&amp;d=45&amp;p=sdn&amp;de=1">25</a></td>
+<td class="c2"><a href="query.php?i=c&amp;b=3&amp;s=95&amp;d=45&amp;p=sdn&amp;de=1">26</a></td>
+<td class="c2"><a href="query.php?i=c&amp;b=3&amp;s=96&amp;d=45&amp;p=sdn&amp;de=1">26</a></td>
+<td class="c3"><a href="query.php?i=c&amp;b=3&amp;s=97&amp;d=45&amp;p=sdn&amp;de=1">27</a></td>
+<td class="c4"><a href="query.php?i=c&amp;b=3&amp;s=98&amp;d=45&amp;p=sdn&amp;de=1">28</a></td>
+<td class="c5"><a href="query.php?i=c&amp;b=3&amp;s=99&amp;d=45&amp;p=sdn&amp;de=1">29</a></td>
+<td class="c6"><a href="query.php?i=c&amp;b=3&amp;s=100&amp;d=45&amp;p=sdn&amp;de=1">30</a></td>
+<td class="c7"><a href="query.php?i=c&amp;b=3&amp;s=101&amp;d=45&amp;p=sdn&amp;de=1">31</a></td>
+<td class="c8"><a href="query.php?i=c&amp;b=3&amp;s=102&amp;d=45&amp;p=sdn&amp;de=1">32</a></td>
+<td class="c9"><a href="query.php?i=c&amp;b=3&amp;s=103&amp;d=45&amp;p=sdn&amp;de=1">33</a></td>
+<td class="c10"><a href="query.php?i=c&amp;b=3&amp;s=104&amp;d=45&amp;p=sdn&amp;de=1">34</a></td>
+<td class="c10"><a href="query.php?i=c&amp;b=3&amp;s=105&amp;d=45&amp;p=sdn&amp;de=1">34</a></td>
+<td class="c11"><a href="query.php?i=c&amp;b=3&amp;s=106&amp;d=45&amp;p=sdn&amp;de=1">35</a></td>
+<td class="c0"><a href="query.php?i=c&amp;b=3&amp;s=107&amp;d=45&amp;p=sdn&amp;de=1">36</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=108&amp;d=45&amp;p=sdn&amp;de=1">37</a></td>
+<td class="c2"><a href="query.php?i=c&amp;b=3&amp;s=109&amp;d=45&amp;p=sdn&amp;de=1">38</a></td>
+<td class="c3"><a href="query.php?i=c&amp;b=3&amp;s=110&amp;d=45&amp;p=sdn&amp;de=1">39</a></td>
+<td class="c4"><a href="query.php?i=c&amp;b=3&amp;s=111&amp;d=45&amp;p=sdn&amp;de=1">40</a></td>
+<td class="c5"><a href="query.php?i=c&amp;b=3&amp;s=112&amp;d=45&amp;p=sdn&amp;de=1">41</a></td>
+<td class="c6"><a href="query.php?i=c&amp;b=3&amp;s=113&amp;d=45&amp;p=sdn&amp;de=1">42</a></td>
+<td class="c7"><a href="query.php?i=c&amp;b=3&amp;s=114&amp;d=45&amp;p=sdn&amp;de=1">43</a></td>
+<td class="c8"><a href="query.php?i=c&amp;b=3&amp;s=115&amp;d=45&amp;p=sdn&amp;de=1">44</a></td>
+<td class="c8"><a href="query.php?i=c&amp;b=3&amp;s=116&amp;d=45&amp;p=sdn&amp;de=1">44</a></td>
+<td class="c9"><a href="query.php?i=c&amp;b=3&amp;s=117&amp;d=45&amp;p=sdn&amp;de=1">45</a></td>
+<td class="c10"><a href="query.php?i=c&amp;b=3&amp;s=118&amp;d=45&amp;p=sdn&amp;de=1">46</a></td>
+<td class="c11"><a href="query.php?i=c&amp;b=3&amp;s=119&amp;d=45&amp;p=sdn&amp;de=1">47</a></td>
+<td class="c0"><a href="query.php?i=c&amp;b=3&amp;s=120&amp;d=45&amp;p=sdn&amp;de=1">48</a></td>
+<td class="s c5"><a href="query.php?i=c&amp;b=3&amp;s=inf&amp;d=45&amp;p=sdn&amp;de=1">∞</a></td>
+</tr>
+<tr><th align="left"><i>d</i>&#160;=&#160;46</th><td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="c0"><a href="query.php?i=c&amp;b=3&amp;s=45&amp;d=46&amp;p=sdn&amp;de=1">0</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=46&amp;d=46&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=47&amp;d=46&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=48&amp;d=46&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=49&amp;d=46&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=50&amp;d=46&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=51&amp;d=46&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=52&amp;d=46&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=53&amp;d=46&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=54&amp;d=46&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=55&amp;d=46&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=56&amp;d=46&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=57&amp;d=46&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=58&amp;d=46&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=59&amp;d=46&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=60&amp;d=46&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=61&amp;d=46&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c2"><a href="query.php?i=c&amp;b=3&amp;s=62&amp;d=46&amp;p=sdn&amp;de=1">2</a></td>
+<td class="c2"><a href="query.php?i=c&amp;b=3&amp;s=63&amp;d=46&amp;p=sdn&amp;de=1">2</a></td>
+<td class="c2"><a href="query.php?i=c&amp;b=3&amp;s=64&amp;d=46&amp;p=sdn&amp;de=1">2</a></td>
+<td class="c2"><a href="query.php?i=c&amp;b=3&amp;s=65&amp;d=46&amp;p=sdn&amp;de=1">2</a></td>
+<td class="c2"><a href="query.php?i=c&amp;b=3&amp;s=66&amp;d=46&amp;p=sdn&amp;de=1">2</a></td>
+<td class="c2"><a href="query.php?i=c&amp;b=3&amp;s=67&amp;d=46&amp;p=sdn&amp;de=1">2</a></td>
+<td class="c3"><a href="query.php?i=c&amp;b=3&amp;s=68&amp;d=46&amp;p=sdn&amp;de=1">3</a></td>
+<td class="c3"><a href="query.php?i=c&amp;b=3&amp;s=69&amp;d=46&amp;p=sdn&amp;de=1">3</a></td>
+<td class="c4"><a href="query.php?i=c&amp;b=3&amp;s=70&amp;d=46&amp;p=sdn&amp;de=1">4</a></td>
+<td class="c4"><a href="query.php?i=c&amp;b=3&amp;s=71&amp;d=46&amp;p=sdn&amp;de=1">4</a></td>
+<td class="c5"><a href="query.php?i=c&amp;b=3&amp;s=72&amp;d=46&amp;p=sdn&amp;de=1">5</a></td>
+<td class="c6"><a href="query.php?i=c&amp;b=3&amp;s=73&amp;d=46&amp;p=sdn&amp;de=1">6</a></td>
+<td class="c6"><a href="query.php?i=c&amp;b=3&amp;s=74&amp;d=46&amp;p=sdn&amp;de=1">6</a></td>
+<td class="c7"><a href="query.php?i=c&amp;b=3&amp;s=75&amp;d=46&amp;p=sdn&amp;de=1">7</a></td>
+<td class="c8"><a href="query.php?i=c&amp;b=3&amp;s=76&amp;d=46&amp;p=sdn&amp;de=1">8</a></td>
+<td class="c9"><a href="query.php?i=c&amp;b=3&amp;s=77&amp;d=46&amp;p=sdn&amp;de=1">9</a></td>
+<td class="c10"><a href="query.php?i=c&amp;b=3&amp;s=78&amp;d=46&amp;p=sdn&amp;de=1">10</a></td>
+<td class="c11"><a href="query.php?i=c&amp;b=3&amp;s=79&amp;d=46&amp;p=sdn&amp;de=1">11</a></td>
+<td class="c11"><a href="query.php?i=c&amp;b=3&amp;s=80&amp;d=46&amp;p=sdn&amp;de=1">11</a></td>
+<td class="c0"><a href="query.php?i=c&amp;b=3&amp;s=81&amp;d=46&amp;p=sdn&amp;de=1">12</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=82&amp;d=46&amp;p=sdn&amp;de=1">13</a></td>
+<td class="c2"><a href="query.php?i=c&amp;b=3&amp;s=83&amp;d=46&amp;p=sdn&amp;de=1">14</a></td>
+<td class="c3"><a href="query.php?i=c&amp;b=3&amp;s=84&amp;d=46&amp;p=sdn&amp;de=1">15</a></td>
+<td class="c4"><a href="query.php?i=c&amp;b=3&amp;s=85&amp;d=46&amp;p=sdn&amp;de=1">16</a></td>
+<td class="c5"><a href="query.php?i=c&amp;b=3&amp;s=86&amp;d=46&amp;p=sdn&amp;de=1">17</a></td>
+<td class="c5"><a href="query.php?i=c&amp;b=3&amp;s=87&amp;d=46&amp;p=sdn&amp;de=1">17</a></td>
+<td class="c6"><a href="query.php?i=c&amp;b=3&amp;s=88&amp;d=46&amp;p=sdn&amp;de=1">18</a></td>
+<td class="c7"><a href="query.php?i=c&amp;b=3&amp;s=89&amp;d=46&amp;p=sdn&amp;de=1">19</a></td>
+<td class="c8"><a href="query.php?i=c&amp;b=3&amp;s=90&amp;d=46&amp;p=sdn&amp;de=1">20</a></td>
+<td class="c9"><a href="query.php?i=c&amp;b=3&amp;s=91&amp;d=46&amp;p=sdn&amp;de=1">21</a></td>
+<td class="c9"><a href="query.php?i=c&amp;b=3&amp;s=92&amp;d=46&amp;p=sdn&amp;de=1">21</a></td>
+<td class="c10"><a href="query.php?i=c&amp;b=3&amp;s=93&amp;d=46&amp;p=sdn&amp;de=1">22</a></td>
+<td class="c11"><a href="query.php?i=c&amp;b=3&amp;s=94&amp;d=46&amp;p=sdn&amp;de=1">23</a></td>
+<td class="c0"><a href="query.php?i=c&amp;b=3&amp;s=95&amp;d=46&amp;p=sdn&amp;de=1">24</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=96&amp;d=46&amp;p=sdn&amp;de=1">25</a></td>
+<td class="c2"><a href="query.php?i=c&amp;b=3&amp;s=97&amp;d=46&amp;p=sdn&amp;de=1">26</a></td>
+<td class="c3"><a href="query.php?i=c&amp;b=3&amp;s=98&amp;d=46&amp;p=sdn&amp;de=1">27</a></td>
+<td class="c4"><a href="query.php?i=c&amp;b=3&amp;s=99&amp;d=46&amp;p=sdn&amp;de=1">28</a></td>
+<td class="c5"><a href="query.php?i=c&amp;b=3&amp;s=100&amp;d=46&amp;p=sdn&amp;de=1">29</a></td>
+<td class="c5"><a href="query.php?i=c&amp;b=3&amp;s=101&amp;d=46&amp;p=sdn&amp;de=1">29</a></td>
+<td class="c6"><a href="query.php?i=c&amp;b=3&amp;s=102&amp;d=46&amp;p=sdn&amp;de=1">30</a></td>
+<td class="c7"><a href="query.php?i=c&amp;b=3&amp;s=103&amp;d=46&amp;p=sdn&amp;de=1">31</a></td>
+<td class="c8"><a href="query.php?i=c&amp;b=3&amp;s=104&amp;d=46&amp;p=sdn&amp;de=1">32</a></td>
+<td class="c9"><a href="query.php?i=c&amp;b=3&amp;s=105&amp;d=46&amp;p=sdn&amp;de=1">33</a></td>
+<td class="c10"><a href="query.php?i=c&amp;b=3&amp;s=106&amp;d=46&amp;p=sdn&amp;de=1">34</a></td>
+<td class="c11"><a href="query.php?i=c&amp;b=3&amp;s=107&amp;d=46&amp;p=sdn&amp;de=1">35</a></td>
+<td class="c0"><a href="query.php?i=c&amp;b=3&amp;s=108&amp;d=46&amp;p=sdn&amp;de=1">36</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=109&amp;d=46&amp;p=sdn&amp;de=1">37</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=110&amp;d=46&amp;p=sdn&amp;de=1">37</a></td>
+<td class="c2"><a href="query.php?i=c&amp;b=3&amp;s=111&amp;d=46&amp;p=sdn&amp;de=1">38</a></td>
+<td class="c3"><a href="query.php?i=c&amp;b=3&amp;s=112&amp;d=46&amp;p=sdn&amp;de=1">39</a></td>
+<td class="c4"><a href="query.php?i=c&amp;b=3&amp;s=113&amp;d=46&amp;p=sdn&amp;de=1">40</a></td>
+<td class="c5"><a href="query.php?i=c&amp;b=3&amp;s=114&amp;d=46&amp;p=sdn&amp;de=1">41</a></td>
+<td class="c6"><a href="query.php?i=c&amp;b=3&amp;s=115&amp;d=46&amp;p=sdn&amp;de=1">42</a></td>
+<td class="c7"><a href="query.php?i=c&amp;b=3&amp;s=116&amp;d=46&amp;p=sdn&amp;de=1">43</a></td>
+<td class="c8"><a href="query.php?i=c&amp;b=3&amp;s=117&amp;d=46&amp;p=sdn&amp;de=1">44</a></td>
+<td class="c9"><a href="query.php?i=c&amp;b=3&amp;s=118&amp;d=46&amp;p=sdn&amp;de=1">45</a></td>
+<td class="c10"><a href="query.php?i=c&amp;b=3&amp;s=119&amp;d=46&amp;p=sdn&amp;de=1">46</a></td>
+<td class="c11"><a href="query.php?i=c&amp;b=3&amp;s=120&amp;d=46&amp;p=sdn&amp;de=1">47</a></td>
+<td class="s c5"><a href="query.php?i=c&amp;b=3&amp;s=inf&amp;d=46&amp;p=sdn&amp;de=1">∞</a></td>
+</tr>
+<tr><th align="left"><i>d</i>&#160;=&#160;47</th><td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="c0"><a href="query.php?i=c&amp;b=3&amp;s=46&amp;d=47&amp;p=sdn&amp;de=1">0</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=47&amp;d=47&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=48&amp;d=47&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=49&amp;d=47&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=50&amp;d=47&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=51&amp;d=47&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=52&amp;d=47&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=53&amp;d=47&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=54&amp;d=47&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=55&amp;d=47&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=56&amp;d=47&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=57&amp;d=47&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=58&amp;d=47&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=59&amp;d=47&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=60&amp;d=47&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=61&amp;d=47&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=62&amp;d=47&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c2"><a href="query.php?i=c&amp;b=3&amp;s=63&amp;d=47&amp;p=sdn&amp;de=1">2</a></td>
+<td class="c2"><a href="query.php?i=c&amp;b=3&amp;s=64&amp;d=47&amp;p=sdn&amp;de=1">2</a></td>
+<td class="c2"><a href="query.php?i=c&amp;b=3&amp;s=65&amp;d=47&amp;p=sdn&amp;de=1">2</a></td>
+<td class="c2"><a href="query.php?i=c&amp;b=3&amp;s=66&amp;d=47&amp;p=sdn&amp;de=1">2</a></td>
+<td class="c2"><a href="query.php?i=c&amp;b=3&amp;s=67&amp;d=47&amp;p=sdn&amp;de=1">2</a></td>
+<td class="c2"><a href="query.php?i=c&amp;b=3&amp;s=68&amp;d=47&amp;p=sdn&amp;de=1">2</a></td>
+<td class="c3"><a href="query.php?i=c&amp;b=3&amp;s=69&amp;d=47&amp;p=sdn&amp;de=1">3</a></td>
+<td class="c3"><a href="query.php?i=c&amp;b=3&amp;s=70&amp;d=47&amp;p=sdn&amp;de=1">3</a></td>
+<td class="c4"><a href="query.php?i=c&amp;b=3&amp;s=71&amp;d=47&amp;p=sdn&amp;de=1">4</a></td>
+<td class="c4"><a href="query.php?i=c&amp;b=3&amp;s=72&amp;d=47&amp;p=sdn&amp;de=1">4</a></td>
+<td class="c5"><a href="query.php?i=c&amp;b=3&amp;s=73&amp;d=47&amp;p=sdn&amp;de=1">5</a></td>
+<td class="c6"><a href="query.php?i=c&amp;b=3&amp;s=74&amp;d=47&amp;p=sdn&amp;de=1">6</a></td>
+<td class="c6"><a href="query.php?i=c&amp;b=3&amp;s=75&amp;d=47&amp;p=sdn&amp;de=1">6</a></td>
+<td class="c7"><a href="query.php?i=c&amp;b=3&amp;s=76&amp;d=47&amp;p=sdn&amp;de=1">7</a></td>
+<td class="c8"><a href="query.php?i=c&amp;b=3&amp;s=77&amp;d=47&amp;p=sdn&amp;de=1">8</a></td>
+<td class="c9"><a href="query.php?i=c&amp;b=3&amp;s=78&amp;d=47&amp;p=sdn&amp;de=1">9</a></td>
+<td class="c10"><a href="query.php?i=c&amp;b=3&amp;s=79&amp;d=47&amp;p=sdn&amp;de=1">10</a></td>
+<td class="c10"><a href="query.php?i=c&amp;b=3&amp;s=80&amp;d=47&amp;p=sdn&amp;de=1">10</a></td>
+<td class="c11"><a href="query.php?i=c&amp;b=3&amp;s=81&amp;d=47&amp;p=sdn&amp;de=1">11</a></td>
+<td class="c0"><a href="query.php?i=c&amp;b=3&amp;s=82&amp;d=47&amp;p=sdn&amp;de=1">12</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=83&amp;d=47&amp;p=sdn&amp;de=1">13</a></td>
+<td class="c2"><a href="query.php?i=c&amp;b=3&amp;s=84&amp;d=47&amp;p=sdn&amp;de=1">14</a></td>
+<td class="c2"><a href="query.php?i=c&amp;b=3&amp;s=85&amp;d=47&amp;p=sdn&amp;de=1">14</a></td>
+<td class="c2"><a href="query.php?i=c&amp;b=3&amp;s=86&amp;d=47&amp;p=sdn&amp;de=1">14</a></td>
+<td class="c3"><a href="query.php?i=c&amp;b=3&amp;s=87&amp;d=47&amp;p=sdn&amp;de=1">15</a></td>
+<td class="c4"><a href="query.php?i=c&amp;b=3&amp;s=88&amp;d=47&amp;p=sdn&amp;de=1">16</a></td>
+<td class="c5"><a href="query.php?i=c&amp;b=3&amp;s=89&amp;d=47&amp;p=sdn&amp;de=1">17</a></td>
+<td class="c6"><a href="query.php?i=c&amp;b=3&amp;s=90&amp;d=47&amp;p=sdn&amp;de=1">18</a></td>
+<td class="c7"><a href="query.php?i=c&amp;b=3&amp;s=91&amp;d=47&amp;p=sdn&amp;de=1">19</a></td>
+<td class="c8"><a href="query.php?i=c&amp;b=3&amp;s=92&amp;d=47&amp;p=sdn&amp;de=1">20</a></td>
+<td class="c9"><a href="query.php?i=c&amp;b=3&amp;s=93&amp;d=47&amp;p=sdn&amp;de=1">21</a></td>
+<td class="c10"><a href="query.php?i=c&amp;b=3&amp;s=94&amp;d=47&amp;p=sdn&amp;de=1">22</a></td>
+<td class="c11"><a href="query.php?i=c&amp;b=3&amp;s=95&amp;d=47&amp;p=sdn&amp;de=1">23</a></td>
+<td class="c0"><a href="query.php?i=c&amp;b=3&amp;s=96&amp;d=47&amp;p=sdn&amp;de=1">24</a></td>
+<td class="c0"><a href="query.php?i=c&amp;b=3&amp;s=97&amp;d=47&amp;p=sdn&amp;de=1">24</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=98&amp;d=47&amp;p=sdn&amp;de=1">25</a></td>
+<td class="c2"><a href="query.php?i=c&amp;b=3&amp;s=99&amp;d=47&amp;p=sdn&amp;de=1">26</a></td>
+<td class="c3"><a href="query.php?i=c&amp;b=3&amp;s=100&amp;d=47&amp;p=sdn&amp;de=1">27</a></td>
+<td class="c4"><a href="query.php?i=c&amp;b=3&amp;s=101&amp;d=47&amp;p=sdn&amp;de=1">28</a></td>
+<td class="c5"><a href="query.php?i=c&amp;b=3&amp;s=102&amp;d=47&amp;p=sdn&amp;de=1">29</a></td>
+<td class="c6"><a href="query.php?i=c&amp;b=3&amp;s=103&amp;d=47&amp;p=sdn&amp;de=1">30</a></td>
+<td class="c7"><a href="query.php?i=c&amp;b=3&amp;s=104&amp;d=47&amp;p=sdn&amp;de=1">31</a></td>
+<td class="c8"><a href="query.php?i=c&amp;b=3&amp;s=105&amp;d=47&amp;p=sdn&amp;de=1">32</a></td>
+<td class="c9"><a href="query.php?i=c&amp;b=3&amp;s=106&amp;d=47&amp;p=sdn&amp;de=1">33</a></td>
+<td class="c9"><a href="query.php?i=c&amp;b=3&amp;s=107&amp;d=47&amp;p=sdn&amp;de=1">33</a></td>
+<td class="c10"><a href="query.php?i=c&amp;b=3&amp;s=108&amp;d=47&amp;p=sdn&amp;de=1">34</a></td>
+<td class="c11"><a href="query.php?i=c&amp;b=3&amp;s=109&amp;d=47&amp;p=sdn&amp;de=1">35</a></td>
+<td class="c0"><a href="query.php?i=c&amp;b=3&amp;s=110&amp;d=47&amp;p=sdn&amp;de=1">36</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=111&amp;d=47&amp;p=sdn&amp;de=1">37</a></td>
+<td class="c2"><a href="query.php?i=c&amp;b=3&amp;s=112&amp;d=47&amp;p=sdn&amp;de=1">38</a></td>
+<td class="c3"><a href="query.php?i=c&amp;b=3&amp;s=113&amp;d=47&amp;p=sdn&amp;de=1">39</a></td>
+<td class="c4"><a href="query.php?i=c&amp;b=3&amp;s=114&amp;d=47&amp;p=sdn&amp;de=1">40</a></td>
+<td class="c4"><a href="query.php?i=c&amp;b=3&amp;s=115&amp;d=47&amp;p=sdn&amp;de=1">40</a></td>
+<td class="c5"><a href="query.php?i=c&amp;b=3&amp;s=116&amp;d=47&amp;p=sdn&amp;de=1">41</a></td>
+<td class="c6"><a href="query.php?i=c&amp;b=3&amp;s=117&amp;d=47&amp;p=sdn&amp;de=1">42</a></td>
+<td class="c7"><a href="query.php?i=c&amp;b=3&amp;s=118&amp;d=47&amp;p=sdn&amp;de=1">43</a></td>
+<td class="c8"><a href="query.php?i=c&amp;b=3&amp;s=119&amp;d=47&amp;p=sdn&amp;de=1">44</a></td>
+<td class="c9"><a href="query.php?i=c&amp;b=3&amp;s=120&amp;d=47&amp;p=sdn&amp;de=1">45</a></td>
+<td class="s c5"><a href="query.php?i=c&amp;b=3&amp;s=inf&amp;d=47&amp;p=sdn&amp;de=1">∞</a></td>
+</tr>
+<tr><th align="left"><i>d</i>&#160;=&#160;48</th><td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="c0"><a href="query.php?i=c&amp;b=3&amp;s=47&amp;d=48&amp;p=sdn&amp;de=1">0</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=48&amp;d=48&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=49&amp;d=48&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=50&amp;d=48&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=51&amp;d=48&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=52&amp;d=48&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=53&amp;d=48&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=54&amp;d=48&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=55&amp;d=48&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=56&amp;d=48&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=57&amp;d=48&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=58&amp;d=48&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=59&amp;d=48&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=60&amp;d=48&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=61&amp;d=48&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=62&amp;d=48&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=63&amp;d=48&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c2"><a href="query.php?i=c&amp;b=3&amp;s=64&amp;d=48&amp;p=sdn&amp;de=1">2</a></td>
+<td class="c2"><a href="query.php?i=c&amp;b=3&amp;s=65&amp;d=48&amp;p=sdn&amp;de=1">2</a></td>
+<td class="c2"><a href="query.php?i=c&amp;b=3&amp;s=66&amp;d=48&amp;p=sdn&amp;de=1">2</a></td>
+<td class="c2"><a href="query.php?i=c&amp;b=3&amp;s=67&amp;d=48&amp;p=sdn&amp;de=1">2</a></td>
+<td class="c2"><a href="query.php?i=c&amp;b=3&amp;s=68&amp;d=48&amp;p=sdn&amp;de=1">2</a></td>
+<td class="c2"><a href="query.php?i=c&amp;b=3&amp;s=69&amp;d=48&amp;p=sdn&amp;de=1">2</a></td>
+<td class="c3"><a href="query.php?i=c&amp;b=3&amp;s=70&amp;d=48&amp;p=sdn&amp;de=1">3</a></td>
+<td class="c3"><a href="query.php?i=c&amp;b=3&amp;s=71&amp;d=48&amp;p=sdn&amp;de=1">3</a></td>
+<td class="c4"><a href="query.php?i=c&amp;b=3&amp;s=72&amp;d=48&amp;p=sdn&amp;de=1">4</a></td>
+<td class="c4"><a href="query.php?i=c&amp;b=3&amp;s=73&amp;d=48&amp;p=sdn&amp;de=1">4</a></td>
+<td class="c5"><a href="query.php?i=c&amp;b=3&amp;s=74&amp;d=48&amp;p=sdn&amp;de=1">5</a></td>
+<td class="c6"><a href="query.php?i=c&amp;b=3&amp;s=75&amp;d=48&amp;p=sdn&amp;de=1">6</a></td>
+<td class="c6"><a href="query.php?i=c&amp;b=3&amp;s=76&amp;d=48&amp;p=sdn&amp;de=1">6</a></td>
+<td class="c7"><a href="query.php?i=c&amp;b=3&amp;s=77&amp;d=48&amp;p=sdn&amp;de=1">7</a></td>
+<td class="c8"><a href="query.php?i=c&amp;b=3&amp;s=78&amp;d=48&amp;p=sdn&amp;de=1">8</a></td>
+<td class="c9"><a href="query.php?i=c&amp;b=3&amp;s=79&amp;d=48&amp;p=sdn&amp;de=1">9</a></td>
+<td class="c10"><a href="query.php?i=c&amp;b=3&amp;s=80&amp;d=48&amp;p=sdn&amp;de=1">10</a></td>
+<td class="c10"><a href="query.php?i=c&amp;b=3&amp;s=81&amp;d=48&amp;p=sdn&amp;de=1">10</a></td>
+<td class="c11"><a href="query.php?i=c&amp;b=3&amp;s=82&amp;d=48&amp;p=sdn&amp;de=1">11</a></td>
+<td class="c0"><a href="query.php?i=c&amp;b=3&amp;s=83&amp;d=48&amp;p=sdn&amp;de=1">12</a></td>
+<td class="c0"><a href="query.php?i=c&amp;b=3&amp;s=84&amp;d=48&amp;p=sdn&amp;de=1">12</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=85&amp;d=48&amp;p=sdn&amp;de=1">13</a></td>
+<td class="c2"><a href="query.php?i=c&amp;b=3&amp;s=86&amp;d=48&amp;p=sdn&amp;de=1">14</a></td>
+<td class="c2"><a href="query.php?i=c&amp;b=3&amp;s=87&amp;d=48&amp;p=sdn&amp;de=1">14</a></td>
+<td class="c3"><a href="query.php?i=c&amp;b=3&amp;s=88&amp;d=48&amp;p=sdn&amp;de=1">15</a></td>
+<td class="c4"><a href="query.php?i=c&amp;b=3&amp;s=89&amp;d=48&amp;p=sdn&amp;de=1">16</a></td>
+<td class="c5"><a href="query.php?i=c&amp;b=3&amp;s=90&amp;d=48&amp;p=sdn&amp;de=1">17</a></td>
+<td class="c6"><a href="query.php?i=c&amp;b=3&amp;s=91&amp;d=48&amp;p=sdn&amp;de=1">18</a></td>
+<td class="c7"><a href="query.php?i=c&amp;b=3&amp;s=92&amp;d=48&amp;p=sdn&amp;de=1">19</a></td>
+<td class="c8"><a href="query.php?i=c&amp;b=3&amp;s=93&amp;d=48&amp;p=sdn&amp;de=1">20</a></td>
+<td class="c9"><a href="query.php?i=c&amp;b=3&amp;s=94&amp;d=48&amp;p=sdn&amp;de=1">21</a></td>
+<td class="c9"><a href="query.php?i=c&amp;b=3&amp;s=95&amp;d=48&amp;p=sdn&amp;de=1">21</a></td>
+<td class="c10"><a href="query.php?i=c&amp;b=3&amp;s=96&amp;d=48&amp;p=sdn&amp;de=1">22</a></td>
+<td class="c11"><a href="query.php?i=c&amp;b=3&amp;s=97&amp;d=48&amp;p=sdn&amp;de=1">23</a></td>
+<td class="c0"><a href="query.php?i=c&amp;b=3&amp;s=98&amp;d=48&amp;p=sdn&amp;de=1">24</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=99&amp;d=48&amp;p=sdn&amp;de=1">25</a></td>
+<td class="c2"><a href="query.php?i=c&amp;b=3&amp;s=100&amp;d=48&amp;p=sdn&amp;de=1">26</a></td>
+<td class="c3"><a href="query.php?i=c&amp;b=3&amp;s=101&amp;d=48&amp;p=sdn&amp;de=1">27</a></td>
+<td class="c3"><a href="query.php?i=c&amp;b=3&amp;s=102&amp;d=48&amp;p=sdn&amp;de=1">27</a></td>
+<td class="c4"><a href="query.php?i=c&amp;b=3&amp;s=103&amp;d=48&amp;p=sdn&amp;de=1">28</a></td>
+<td class="c5"><a href="query.php?i=c&amp;b=3&amp;s=104&amp;d=48&amp;p=sdn&amp;de=1">29</a></td>
+<td class="c6"><a href="query.php?i=c&amp;b=3&amp;s=105&amp;d=48&amp;p=sdn&amp;de=1">30</a></td>
+<td class="c7"><a href="query.php?i=c&amp;b=3&amp;s=106&amp;d=48&amp;p=sdn&amp;de=1">31</a></td>
+<td class="c8"><a href="query.php?i=c&amp;b=3&amp;s=107&amp;d=48&amp;p=sdn&amp;de=1">32</a></td>
+<td class="c9"><a href="query.php?i=c&amp;b=3&amp;s=108&amp;d=48&amp;p=sdn&amp;de=1">33</a></td>
+<td class="c10"><a href="query.php?i=c&amp;b=3&amp;s=109&amp;d=48&amp;p=sdn&amp;de=1">34</a></td>
+<td class="c11"><a href="query.php?i=c&amp;b=3&amp;s=110&amp;d=48&amp;p=sdn&amp;de=1">35</a></td>
+<td class="c0"><a href="query.php?i=c&amp;b=3&amp;s=111&amp;d=48&amp;p=sdn&amp;de=1">36</a></td>
+<td class="c0"><a href="query.php?i=c&amp;b=3&amp;s=112&amp;d=48&amp;p=sdn&amp;de=1">36</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=113&amp;d=48&amp;p=sdn&amp;de=1">37</a></td>
+<td class="c2"><a href="query.php?i=c&amp;b=3&amp;s=114&amp;d=48&amp;p=sdn&amp;de=1">38</a></td>
+<td class="c3"><a href="query.php?i=c&amp;b=3&amp;s=115&amp;d=48&amp;p=sdn&amp;de=1">39</a></td>
+<td class="c4"><a href="query.php?i=c&amp;b=3&amp;s=116&amp;d=48&amp;p=sdn&amp;de=1">40</a></td>
+<td class="c5"><a href="query.php?i=c&amp;b=3&amp;s=117&amp;d=48&amp;p=sdn&amp;de=1">41</a></td>
+<td class="c6"><a href="query.php?i=c&amp;b=3&amp;s=118&amp;d=48&amp;p=sdn&amp;de=1">42</a></td>
+<td class="c7"><a href="query.php?i=c&amp;b=3&amp;s=119&amp;d=48&amp;p=sdn&amp;de=1">43</a></td>
+<td class="c8"><a href="query.php?i=c&amp;b=3&amp;s=120&amp;d=48&amp;p=sdn&amp;de=1">44</a></td>
+<td class="s c5"><a href="query.php?i=c&amp;b=3&amp;s=inf&amp;d=48&amp;p=sdn&amp;de=1">∞</a></td>
+</tr>
+<tr><th align="left"><i>d</i>&#160;=&#160;49</th><td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="e"></td>
+<td class="c0"><a href="query.php?i=c&amp;b=3&amp;s=48&amp;d=49&amp;p=sdn&amp;de=1">0</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=49&amp;d=49&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=50&amp;d=49&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=51&amp;d=49&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=52&amp;d=49&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=53&amp;d=49&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=54&amp;d=49&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=55&amp;d=49&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=56&amp;d=49&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=57&amp;d=49&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=58&amp;d=49&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=59&amp;d=49&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=60&amp;d=49&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=61&amp;d=49&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=62&amp;d=49&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=63&amp;d=49&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=64&amp;d=49&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=65&amp;d=49&amp;p=sdn&amp;de=1">1</a></td>
+<td class="c2"><a href="query.php?i=c&amp;b=3&amp;s=66&amp;d=49&amp;p=sdn&amp;de=1">2</a></td>
+<td class="c2"><a href="query.php?i=c&amp;b=3&amp;s=67&amp;d=49&amp;p=sdn&amp;de=1">2</a></td>
+<td class="c2"><a href="query.php?i=c&amp;b=3&amp;s=68&amp;d=49&amp;p=sdn&amp;de=1">2</a></td>
+<td class="c2"><a href="query.php?i=c&amp;b=3&amp;s=69&amp;d=49&amp;p=sdn&amp;de=1">2</a></td>
+<td class="c2"><a href="query.php?i=c&amp;b=3&amp;s=70&amp;d=49&amp;p=sdn&amp;de=1">2</a></td>
+<td class="c2"><a href="query.php?i=c&amp;b=3&amp;s=71&amp;d=49&amp;p=sdn&amp;de=1">2</a></td>
+<td class="c3"><a href="query.php?i=c&amp;b=3&amp;s=72&amp;d=49&amp;p=sdn&amp;de=1">3</a></td>
+<td class="c3"><a href="query.php?i=c&amp;b=3&amp;s=73&amp;d=49&amp;p=sdn&amp;de=1">3</a></td>
+<td class="c4"><a href="query.php?i=c&amp;b=3&amp;s=74&amp;d=49&amp;p=sdn&amp;de=1">4</a></td>
+<td class="c4"><a href="query.php?i=c&amp;b=3&amp;s=75&amp;d=49&amp;p=sdn&amp;de=1">4</a></td>
+<td class="c5"><a href="query.php?i=c&amp;b=3&amp;s=76&amp;d=49&amp;p=sdn&amp;de=1">5</a></td>
+<td class="c6"><a href="query.php?i=c&amp;b=3&amp;s=77&amp;d=49&amp;p=sdn&amp;de=1">6</a></td>
+<td class="c6"><a href="query.php?i=c&amp;b=3&amp;s=78&amp;d=49&amp;p=sdn&amp;de=1">6</a></td>
+<td class="c7"><a href="query.php?i=c&amp;b=3&amp;s=79&amp;d=49&amp;p=sdn&amp;de=1">7</a></td>
+<td class="c8"><a href="query.php?i=c&amp;b=3&amp;s=80&amp;d=49&amp;p=sdn&amp;de=1">8</a></td>
+<td class="c9"><a href="query.php?i=c&amp;b=3&amp;s=81&amp;d=49&amp;p=sdn&amp;de=1">9</a></td>
+<td class="c10"><a href="query.php?i=c&amp;b=3&amp;s=82&amp;d=49&amp;p=sdn&amp;de=1">10</a></td>
+<td class="c10"><a href="query.php?i=c&amp;b=3&amp;s=83&amp;d=49&amp;p=sdn&amp;de=1">10</a></td>
+<td class="c11"><a href="query.php?i=c&amp;b=3&amp;s=84&amp;d=49&amp;p=sdn&amp;de=1">11</a></td>
+<td class="c0"><a href="query.php?i=c&amp;b=3&amp;s=85&amp;d=49&amp;p=sdn&amp;de=1">12</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=86&amp;d=49&amp;p=sdn&amp;de=1">13</a></td>
+<td class="c2"><a href="query.php?i=c&amp;b=3&amp;s=87&amp;d=49&amp;p=sdn&amp;de=1">14</a></td>
+<td class="c2"><a href="query.php?i=c&amp;b=3&amp;s=88&amp;d=49&amp;p=sdn&amp;de=1">14</a></td>
+<td class="c3"><a href="query.php?i=c&amp;b=3&amp;s=89&amp;d=49&amp;p=sdn&amp;de=1">15</a></td>
+<td class="c4"><a href="query.php?i=c&amp;b=3&amp;s=90&amp;d=49&amp;p=sdn&amp;de=1">16</a></td>
+<td class="c5"><a href="query.php?i=c&amp;b=3&amp;s=91&amp;d=49&amp;p=sdn&amp;de=1">17</a></td>
+<td class="c5"><a href="query.php?i=c&amp;b=3&amp;s=92&amp;d=49&amp;p=sdn&amp;de=1">17</a></td>
+<td class="c6"><a href="query.php?i=c&amp;b=3&amp;s=93&amp;d=49&amp;p=sdn&amp;de=1">18</a></td>
+<td class="c7"><a href="query.php?i=c&amp;b=3&amp;s=94&amp;d=49&amp;p=sdn&amp;de=1">19</a></td>
+<td class="c8"><a href="query.php?i=c&amp;b=3&amp;s=95&amp;d=49&amp;p=sdn&amp;de=1">20</a></td>
+<td class="c9"><a href="query.php?i=c&amp;b=3&amp;s=96&amp;d=49&amp;p=sdn&amp;de=1">21</a></td>
+<td class="c10"><a href="query.php?i=c&amp;b=3&amp;s=97&amp;d=49&amp;p=sdn&amp;de=1">22</a></td>
+<td class="c11"><a href="query.php?i=c&amp;b=3&amp;s=98&amp;d=49&amp;p=sdn&amp;de=1">23</a></td>
+<td class="c0"><a href="query.php?i=c&amp;b=3&amp;s=99&amp;d=49&amp;p=sdn&amp;de=1">24</a></td>
+<td class="c0"><a href="query.php?i=c&amp;b=3&amp;s=100&amp;d=49&amp;p=sdn&amp;de=1">24</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=101&amp;d=49&amp;p=sdn&amp;de=1">25</a></td>
+<td class="c2"><a href="query.php?i=c&amp;b=3&amp;s=102&amp;d=49&amp;p=sdn&amp;de=1">26</a></td>
+<td class="c3"><a href="query.php?i=c&amp;b=3&amp;s=103&amp;d=49&amp;p=sdn&amp;de=1">27</a></td>
+<td class="c4"><a href="query.php?i=c&amp;b=3&amp;s=104&amp;d=49&amp;p=sdn&amp;de=1">28</a></td>
+<td class="c5"><a href="query.php?i=c&amp;b=3&amp;s=105&amp;d=49&amp;p=sdn&amp;de=1">29</a></td>
+<td class="c6"><a href="query.php?i=c&amp;b=3&amp;s=106&amp;d=49&amp;p=sdn&amp;de=1">30</a></td>
+<td class="c6"><a href="query.php?i=c&amp;b=3&amp;s=107&amp;d=49&amp;p=sdn&amp;de=1">30</a></td>
+<td class="c7"><a href="query.php?i=c&amp;b=3&amp;s=108&amp;d=49&amp;p=sdn&amp;de=1">31</a></td>
+<td class="c8"><a href="query.php?i=c&amp;b=3&amp;s=109&amp;d=49&amp;p=sdn&amp;de=1">32</a></td>
+<td class="c9"><a href="query.php?i=c&amp;b=3&amp;s=110&amp;d=49&amp;p=sdn&amp;de=1">33</a></td>
+<td class="c10"><a href="query.php?i=c&amp;b=3&amp;s=111&amp;d=49&amp;p=sdn&amp;de=1">34</a></td>
+<td class="c11"><a href="query.php?i=c&amp;b=3&amp;s=112&amp;d=49&amp;p=sdn&amp;de=1">35</a></td>
+<td class="c0"><a href="query.php?i=c&amp;b=3&amp;s=113&amp;d=49&amp;p=sdn&amp;de=1">36</a></td>
+<td class="c1"><a href="query.php?i=c&amp;b=3&amp;s=114&amp;d=49&amp;p=sdn&amp;de=1">37</a></td>
+<td class="c2"><a href="query.php?i=c&amp;b=3&amp;s=115&amp;d=49&amp;p=sdn&amp;de=1">38</a></td>
+<td class="c3"><a href="query.php?i=c&amp;b=3&amp;s=116&amp;d=49&amp;p=sdn&amp;de=1">39</a></td>
+<td class="c3"><a href="query.php?i=c&amp;b=3&amp;s=117&amp;d=49&amp;p=sdn&amp;de=1">39</a></td>
+<td class="c4"><a href="query.php?i=c&amp;b=3&amp;s=118&amp;d=49&amp;p=sdn&amp;de=1">40</a></td>
+<td class="c5"><a href="query.php?i=c&amp;b=3&amp;s=119&amp;d=49&amp;p=sdn&amp;de=1">41</a></td>
+<td class="c6"><a href="query.php?i=c&amp;b=3&amp;s=120&amp;d=49&amp;p=sdn&amp;de=1">42</a></td>
+<td class="s c5"><a href="query.php?i=c&amp;b=3&amp;s=inf&amp;d=49&amp;p=sdn&amp;de=1">∞</a></td>
+</tr>
+	</tbody></table>
+
+	</td>
+	<td><a class="button" href="table.php?i=c&amp;b=3&amp;col=1&amp;mode=bd&amp;opt=&amp;de=1&amp;p=sdn&amp;minx=70&amp;maxx=170&amp;miny=29&amp;maxy=49" title="Move window 50 cells to the right"><img src="images/right_s.png" alt="[right]" width="27" height="27" /></a><br /><a class="button" href="table.php?i=c&amp;b=3&amp;col=1&amp;mode=bd&amp;opt=&amp;de=1&amp;p=sdn&amp;minx=171&amp;maxx=271&amp;miny=29&amp;maxy=49" title="Move window 151 cells to the right"><img src="images/right_d.png" alt="[fast right]" width="27" height="27" /></a></td></tr>
+	<tr><td></td>
+	    <td align="center"><a class="button" href="table.php?i=c&amp;b=3&amp;col=1&amp;mode=bd&amp;opt=&amp;de=1&amp;p=sdn&amp;minx=20&amp;maxx=120&amp;miny=39&amp;maxy=59" title="Move window 10 cells down"><img src="images/down_s.png" alt="[down]" width="27" height="27" /></a> <a class="button" href="table.php?i=c&amp;b=3&amp;col=1&amp;mode=bd&amp;opt=&amp;de=1&amp;p=sdn&amp;minx=20&amp;maxx=120&amp;miny=60&amp;maxy=80" title="Move window 31 cells down"><img src="images/down_d.png" alt="[fast down]" width="27" height="27" /></a></td>
+	    <td></td></tr>
+	</table>
+	<form class="interactive" method="get" action="table.php">
+	<p>
+<input type="hidden" name="i" value="c" />	Move table to
+	<i>d</i> = <input type="text" name="miny" size="6" maxlength="5" value="29" title="Enter new upper left corner" />,
+	<i>s</i> = <input type="text" name="minx" size="6" maxlength="5" value="20" title="Enter new upper left corner" />,
+	with width <input type="text" name="dx" size="3" maxlength="3" value="101" title="Enter new window width" />,
+	height     <input type="text" name="dy" size="3" maxlength="3" value="21" title="Enter new window height" />.
+
+	<br /><label accesskey="t"><span class="access">T</span>ype&#160;<select title="Select the type of linear codes that should be listed in the table" id="mode" name="mode"><option value="cd" title="Only constructive linear codes">Constructive</option>
+<option value="ed" title="Arbitrary linear codes (constructive and non-constructive)">Arbitrary</option>
+<option value="bd" selected="selected" title="Bound for the existence of linear codes">Upper bound on n</option>
+</select>
+</label>
+	&#160;&#160; <label accesskey="p">Optional second ty<span class="access">p</span>e&#160;<select title="Select the type of linear codes that should be listed in the table" id="opt" name="opt"><option value="" title="Do not display data for an additional second type" selected="selected">—</option>
+<option value="cd" title="Only constructive linear codes">Constructive</option>
+<option value="ed" title="Arbitrary linear codes (constructive and non-constructive)">Arbitrary</option>
+<option value="bd" title="Bound for the existence of linear codes">Upper bound on n</option>
+</select>
+</label>
+
+	<br /><label accesskey="b" title="Enter new base">Base <span class="access"><i>b</i></span>&#160;=&#160;<select name="b" id="b"><option value="2">2</option><option value="3" selected="selected">3</option><option value="4">4</option><option value="5">5</option><option value="7">7</option><option value="8">8</option><option value="9">9</option><option value="16">16</option><option value="25">25</option><option value="27">27</option><option value="32">32</option><option value="49">49</option><option value="64">64</option><option value="81">81</option><option value="128">128</option><option value="256">256</option></select></label>.
+<input type="hidden" name="de" value="1" /><label accesskey="h" title="Select the depending variable">S<span class="access">h</span>ow&#160;<select name="p"><option value="sdt" title="Show Singleton defect t">minimal Singleton defect t</option>
+<option value="sdm" title="Show co-dimension m">minimal co-dimension m</option>
+<option value="sdn" selected="selected" title="Show dimension n">maximal dimension n</option>
+</select></label>.
+	&#160;&#160;&#160;&#160; <label title="Check to paint each cell background with a color corresponding to the cell value"><input
+		type="checkbox" name="col" value="1" accesskey="c" checked="checked"		/>&#160;<span class="access">c</span>olorize</label>
+	&#160;&#160;&#160;&#160; <input type="submit" value="Submit" title="Redisplay table with new parameters" /></p></form>
+<p style="font-size: smaller">The entry “∞” denotes unbounded <i>n</i>. </p></div>
+<table id="footer"><tr>
+<td>
+Created by <a href="index.php" title="Go to the MinT start page">MinT</a>,
+<a href="http://www.sbg.ac.at/mat/" title="Homepage of the Department of Mathematics at the University of Salzburg">Dept. of Mathematics</a>,
+<a href="http://www.sbg.ac.at/" title="Homepage of the University of Salzburg">University of Salzburg</a>
+<br />
+Supported by the Austrian Science Fund (<a href="http://www.fwf.ac.at/" title="Homepage of the FWF">FWF</a>), Grant P18455-N18.
+<br />
+Please send comments to mint|at|sbg|dot|ac|dot|at
+</td>
+<td align="right">
+Last update to this application module: 2024-09-05<br />
+Last update to the database: 2024-09-05</td>
+</tr></table>
+
+</body>
+</html>
