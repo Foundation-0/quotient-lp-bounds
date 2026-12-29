@@ -1,0 +1,300 @@
+{
+ "url": "https://api.openalex.org/works?filter=title_and_abstract.search%3A%28%22linear+codes%22+OR+%22Griesmer%22%29+AND+%28%22weights+modulo%22+OR+%22weight+restrictions%22+OR+%22weight+distribution+modulo%22+OR+%22MacWilliams%22%29+AND+%28%22nonexistence%22+OR+%22non-existence%22+OR+%22extendability%22%29&select=id%2Ctitle%2Cdoi%2Cpublication_year&per_page=100",
+ "utc": "2026-12-29T18:17:01.865541+00:00",
+ "bytes": 13919,
+ "raw_sha256": "db0b2f5af8c8edfe1ebc21858b305ee866beb834e0667d10c1daf4672660fd8d",
+ "total": 58,
+ "echo": "get works with ((stemmed \"Griesmer\" OR stemmed \"linear codes\") AND (stemmed \"MacWilliams\" OR stemmed \"weight distribution modulo\" OR stemmed \"weight restrictions\" OR stemmed \"weights modulo\") AND (stemmed \"extendability\" OR stemmed \"non-existence\" OR stemmed \"nonexistence\")) in the title or abstract",
+ "rows": [
+  [
+   2022,
+   "On the extendability of quaternary linear codes with four weights modulo 16",
+   "https://doi.org/10.1016/j.disc.2022.113102"
+  ],
+  [
+   2017,
+   "On The Extended Lee Weights Modulo 2e Of Linear Codes Over Z 2s .",
+   "https://openalex.org/W2592036444"
+  ],
+  [
+   1980,
+   "A generalized weight for linear codes and a Witt-MacWilliams theorem",
+   "https://doi.org/10.1016/0097-3165(80)90032-1"
+  ],
+  [
+   1988,
+   "MacWilliams Identites for Linear Codes with Group Action(Algebraic Combinatorial Theory)",
+   "https://openalex.org/W200956422"
+  ],
+  [
+   1984,
+   "A method for extending binary linear codes (Corresp.)",
+   "https://doi.org/10.1109/tit.1984.1056973"
+  ],
+  [
+   2009,
+   "A new extension theorem for 3-weight modulo q linear codes over $${\\mathbb{F}_q}$$",
+   "https://doi.org/10.1007/s10623-009-9275-1"
+  ],
+  [
+   2023,
+   "MacWilliams type identities on Sharma-Kaushik weights for linear codes over ring Zq",
+   "https://doi.org/10.1007/s41870-023-01368-7"
+  ],
+  [
+   2020,
+   "MacWilliams type identities for linear codes on certain pomsets: Chain, direct and ordinal sum of pomsets",
+   "https://doi.org/10.1016/j.disc.2019.111782"
+  ],
+  [
+   2000,
+   "Finite-Ring Combinatorics and MacWilliams' Equivalence Theorem",
+   "https://doi.org/10.1006/jcta.1999.3033"
+  ],
+  [
+   2004,
+   "FINITE QUASI-FROBENIUS MODULES AND LINEAR CODES",
+   "https://doi.org/10.1142/s0219498804000873"
+  ],
+  [
+   2011,
+   "Analytic Proofs of Certain MacWilliams Identities",
+   "https://openalex.org/W2303812510"
+  ],
+  [
+   2022,
+   "On infinite MacWilliams rings and minimal injectivity conditions",
+   "https://doi.org/10.1090/proc/15929"
+  ],
+  [
+   2007,
+   "Sparse Random Linear Codes are Locally Decodable and Testable",
+   "https://doi.org/10.1109/focs.2007.8"
+  ],
+  [
+   2002,
+   "Orthogonality Matrices for Modules over Finite Frobenius Rings and MacWilliams' Equivalence Theorem",
+   "https://doi.org/10.1006/ffta.2001.0343"
+  ],
+  [
+   1994,
+   "Weight distributions of linear codes and the Gleason-Pierce theorem",
+   "https://doi.org/10.1016/0097-3165(94)90004-3"
+  ],
+  [
+   2026,
+   "Bounds and MacWilliams Identities for Codes over Artinian Rings",
+   "https://doi.org/10.1137/25m1798290"
+  ],
+  [
+   2014,
+   "MacWilliams' Extension Theorem for bi-invariant weights over finite principal ideal rings",
+   "https://doi.org/10.1016/j.jcta.2014.03.005"
+  ],
+  [
+   2025,
+   "Algebraic Structures and Metrics in Ring-Linear Coding Theory",
+   "https://doi.org/10.15168/11572_449931"
+  ],
+  [
+   2016,
+   "MacWilliams Extension Theorem for MDS codes over a vector space alphabet",
+   "https://doi.org/10.1007/s10623-016-0247-y"
+  ],
+  [
+   2019,
+   "Some remarks on non projective Frobenius algebras and linear codes",
+   "https://doi.org/10.1007/s10623-019-00666-1"
+  ],
+  [
+   2012,
+   "$\\mathbb F_p$-codes, theta functions and the Hamming weight MacWilliams identity",
+   "https://doi.org/10.3934/amc.2012.6.401"
+  ],
+  [
+   2026,
+   "Characterizations and MacWilliams-Like Identities of Weakly Regular Bent Partitions",
+   "https://doi.org/10.48550/arxiv.2610.41779"
+  ],
+  [
+   2014,
+   "Intertwined results on linear codes and Galois geometries",
+   "https://openalex.org/W2332522922"
+  ],
+  [
+   2023,
+   "Classification of Binary Combinatorial Metrics Which Admit MacWilliam’s Extension Theorem",
+   "https://doi.org/10.1109/tit.2023.3314448"
+  ],
+  [
+   2025,
+   "Nonexistence of Several Infinite Families of Binary Self-Orthogonal Codes",
+   "https://doi.org/10.1109/tit.2025.3608038"
+  ],
+  [
+   2025,
+   "An Elementary Approach to MacWilliams Extension Property and Constant Weight Code with Respect to Weighted Hamming Metric",
+   "https://doi.org/10.48550/arxiv.2511.00809"
+  ],
+  [
+   2025,
+   "Codes over Finite Ring $\\mathbb{Z}_k$, MacWilliams Identity and Theta Function",
+   "https://doi.org/10.48550/arxiv.2504.12604"
+  ],
+  [
+   2016,
+   "On extendability of additive code isometries",
+   "https://doi.org/10.3934/amc.2016.10.45"
+  ],
+  [
+   2009,
+   "Linear codes over $${\\mathbb{F}_2+u\\mathbb{F}_2+v\\mathbb{F}_2+uv\\mathbb{F}_2}$$",
+   "https://doi.org/10.1007/s10623-009-9309-8"
+  ],
+  [
+   2026,
+   "Formalized Algebraic Coding Theory: Fundamental Bounds, the MacWilliams Identity, and the Perfect Hamming-Simplex Family in Lean 4",
+   "https://openalex.org/W7254826566"
+  ],
+  [
+   2015,
+   "On Extendibility of Additive Code Isometries",
+   "https://doi.org/10.1007/978-3-319-17296-5_17"
+  ],
+  [
+   2025,
+   "Harmonic higher and extended weight enumerators",
+   "https://doi.org/10.1016/j.jcta.2025.106090"
+  ],
+  [
+   2025,
+   "Higher and extended Jacobi polynomials for codes",
+   "https://doi.org/10.48550/arxiv.2508.11909"
+  ],
+  [
+   2004,
+   "The complete weight enumerator for codes over ×(R)",
+   "https://doi.org/10.1016/s0893-9659(04)90013-4"
+  ],
+  [
+   2021,
+   "MDS Codes, Secret Sharing, and Invariant Theory",
+   "https://doi.org/10.1002/9781119582397.ch23"
+  ],
+  [
+   2005,
+   "Extensions of the Critical Theorem",
+   "https://doi.org/10.1016/j.disc.2005.10.002"
+  ],
+  [
+   2011,
+   "New code equivalence based on relative generalized Hamming weights",
+   "https://doi.org/10.1016/j.ins.2011.04.021"
+  ],
+  [
+   2018,
+   "Designs from Binary Codes with Regularities",
+   "https://doi.org/10.1142/9789813274334_0015"
+  ],
+  [
+   2007,
+   "On -Dual Binary Codes",
+   "https://openalex.org/W2185500758"
+  ],
+  [
+   2006,
+   "On Divisible Codes over Finite Fields",
+   "https://doi.org/10.7907/96k8-q767"
+  ],
+  [
+   2012,
+   "Characteristics of invariant weights related to code equivalence over rings",
+   "https://doi.org/10.1007/s10623-012-9671-9"
+  ],
+  [
+   1996,
+   "Exponential sums over Galois rings and their applications",
+   "https://doi.org/10.1017/cbo9780511525988.012"
+  ],
+  [
+   2026,
+   "There is no binary linear $[65,9,29]$ code",
+   "https://doi.org/10.48550/arxiv.2611.24997"
+  ],
+  [
+   2015,
+   "The Extension Theorem with Respect to Symmetrized Weight Compositions",
+   "https://doi.org/10.1007/978-3-319-17296-5_18"
+  ],
+  [
+   2013,
+   "EXPLICIT EXPRESSION OF THE KRAWTCHOUK POLYNOMIAL VIA A DISCRETE GREEN'S FUNCTION",
+   "https://doi.org/10.4134/jkms.2013.50.3.509"
+  ],
+  [
+   1997,
+   "Codes of Small Defect",
+   "https://doi.org/10.1023/a:1008247720662"
+  ],
+  [
+   2022,
+   "Hamming polynomial of a demimatroid",
+   "https://doi.org/10.1007/s40863-022-00339-3"
+  ],
+  [
+   2026,
+   "FROM HAMMING TO HYPERARCS : A COMPUTATIONAL TOUR OF ALGEBRAIC CODING THEORY",
+   "https://doi.org/10.5281/zenodo.19423480"
+  ],
+  [
+   2013,
+   "Transforms and Minors for Binary Functions",
+   "https://doi.org/10.1007/s00026-013-0178-5"
+  ],
+  [
+   1993,
+   "On the apparent duality of the Kerdock and Preparata codes",
+   "https://doi.org/10.1007/3-540-56686-4_30"
+  ],
+  [
+   2012,
+   "Applications of ordered weights in information transmission",
+   "https://openalex.org/W426732610"
+  ],
+  [
+   2026,
+   "Automorphisms of Hermitian Codes and Applications",
+   "https://openalex.org/W7165260066"
+  ],
+  [
+   2012,
+   "Codes, arrangements, matroids, and their polynomial links",
+   "https://doi.org/10.6100/ir734704"
+  ],
+  [
+   2012,
+   "Epitaxial metal nanocrystal-semiconductor quantum dot hybrid structures for plasmonics",
+   "https://doi.org/10.6100/ir734702"
+  ],
+  [
+   1980,
+   "Algebraic Coding Theory",
+   "https://doi.org/10.7907/tydq-8k36"
+  ],
+  [
+   2010,
+   "応用数学に現れるゼータ関数の数論的および符号理論的研究",
+   "https://openalex.org/W7144507251"
+  ],
+  [
+   2005,
+   "Cryptography, information theory, and error-correction: a handbook for the 21st century",
+   "https://doi.org/10.5860/choice.43-2247"
+  ],
+  [
+   2026,
+   "Krawtchouk Obstructions for Linear Boolean Network Fixed Points",
+   "https://doi.org/10.5281/zenodo.25640374"
+  ]
+ ]
+}

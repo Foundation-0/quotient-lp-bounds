@@ -1,0 +1,2275 @@
+{
+ "url": "https://api.datacite.org/dois?query=%28titles.title%3A%28%22Sidon%22+OR+%22two-error-correcting%22+OR+%22two+error+correcting%22%29+OR+descriptions.description%3A%28%22Sidon+sets%22+AND+%22binary%22%29%29+AND+publicationYear%3A%5B2025+TO+2026%5D&page%5Bsize%5D=500&fields%5Bdois%5D=doi%2Ctitles%2CpublicationYear",
+ "utc": "2026-12-29T18:20:56.616117+00:00",
+ "bytes": 114051,
+ "raw_sha256": "921c18d86a49b9a1514189b6df92b4dded10a69ac7e230951378ba0431d46433",
+ "total": 453,
+ "echo": "",
+ "rows": [
+  [
+   2026,
+   "The linear term for averaged Sidon sets",
+   "10.5281/zenodo.25764623"
+  ],
+  [
+   2026,
+   "The linear term for averaged Sidon sets",
+   "10.5281/zenodo.25764624"
+  ],
+  [
+   2026,
+   "Sidon covers of random subsets of an interval via three residue systems",
+   "10.5281/zenodo.25752470"
+  ],
+  [
+   2026,
+   "Sidon covers of random subsets of an interval via three residue systems",
+   "10.5281/zenodo.25752471"
+  ],
+  [
+   2026,
+   "The sharp Sidon proportion in Erdős problem 757 — The centre of a five-edge obstruction and a proof in Lean",
+   "10.5281/zenodo.25742199"
+  ],
+  [
+   2026,
+   "The sharp Sidon proportion in Erdős problem 757 — The centre of a five-edge obstruction and a proof in Lean",
+   "10.5281/zenodo.25742200"
+  ],
+  [
+   2026,
+   "A threshold for fractional and ordinary Sidon covers of random intervals",
+   "10.5281/zenodo.25742232"
+  ],
+  [
+   2026,
+   "A threshold for fractional and ordinary Sidon covers of random intervals",
+   "10.5281/zenodo.25742233"
+  ],
+  [
+   2026,
+   "Almost Perfect Nonlinear Cubic Construction of Sidon Sets in Even-Dimensional Binary Vector Spaces",
+   "10.5281/zenodo.25737228"
+  ],
+  [
+   2026,
+   "Sidon sets with one exceptional sum",
+   "10.5281/zenodo.25127672"
+  ],
+  [
+   2026,
+   "Sidon sets with one exceptional sum",
+   "10.5281/zenodo.25734724"
+  ],
+  [
+   2026,
+   "Barriers for averaging arguments and the two-scale problem for Sidon sets (around Erdős Problems #1191 and #329)",
+   "10.5281/zenodo.25728928"
+  ],
+  [
+   2026,
+   "Erdős Problem 43: the exact maximum for two Sidon sets with disjoint differences, for N ≤ 80",
+   "10.5281/zenodo.25725974"
+  ],
+  [
+   2026,
+   "Erdős Problem 43: the exact maximum for two Sidon sets with disjoint differences, for N ≤ 80",
+   "10.5281/zenodo.25725975"
+  ],
+  [
+   2026,
+   "Erdős #40, finite model: no 31-term weakly Sidon set satisfies a_k ≤ k², and the 30-term set is unique",
+   "10.5281/zenodo.25720102"
+  ],
+  [
+   2026,
+   "Erdős #40, finite model: no 31-term weakly Sidon set satisfies a_k ≤ k², and the 30-term set is unique",
+   "10.5281/zenodo.25720103"
+  ],
+  [
+   2026,
+   "Sidon subsets of prime blocks and arbitrary finite sets",
+   "10.5281/zenodo.25718713"
+  ],
+  [
+   2026,
+   "Sidon subsets of prime blocks and arbitrary finite sets",
+   "10.5281/zenodo.25718714"
+  ],
+  [
+   2026,
+   "Sidon-Ramsey bounds and sharp second-order asymptotics for partitions into Golomb rulers",
+   "10.5281/zenodo.25709588"
+  ],
+  [
+   2026,
+   "Sidon-Ramsey bounds and sharp second-order asymptotics for partitions into Golomb rulers",
+   "10.5281/zenodo.25709589"
+  ],
+  [
+   2026,
+   "Correction: A Sidon-Set Counterexample to the Even-Redundancy Distance-Six Bound and the Surviving Linear-Weight Sieve Algebra",
+   "10.5281/zenodo.25397586"
+  ],
+  [
+   2026,
+   "Correction: A Sidon-Set Counterexample to the Even-Redundancy Distance-Six Bound and the Surviving Linear-Weight Sieve Algebra",
+   "10.5281/zenodo.25709357"
+  ],
+  [
+   2026,
+   "Copositive Correlation Inequalities, Poisson Pair Correlations, and Guaranteed Vacancies in Cyclic Sidon Sets",
+   "10.5281/zenodo.25708432"
+  ],
+  [
+   2026,
+   "The Sidon–analyticity dichotomy on the integers",
+   "10.5281/zenodo.25705882"
+  ],
+  [
+   2026,
+   "The Sidon–analyticity dichotomy on the integers",
+   "10.5281/zenodo.25705883"
+  ],
+  [
+   2026,
+   "Gaussian limits for character sums on Sidon spectra",
+   "10.5281/zenodo.25705938"
+  ],
+  [
+   2026,
+   "Gaussian limits for character sums on Sidon spectra",
+   "10.5281/zenodo.25705937"
+  ],
+  [
+   2026,
+   "A vanishing additive error in the triangular-window bound for Sidon sets",
+   "10.5281/zenodo.25703283"
+  ],
+  [
+   2026,
+   "A vanishing additive error in the triangular-window bound for Sidon sets",
+   "10.5281/zenodo.25703282"
+  ],
+  [
+   2026,
+   "An Explicit Almost Perfect Nonlinear Cube-Map Lower Bound for Binary Sidon Sets in Even Dimensions",
+   "10.5281/zenodo.25702471"
+  ],
+  [
+   2026,
+   "An Explicit Almost Perfect Nonlinear Cube-Map Lower Bound for Binary Sidon Sets in Even Dimensions",
+   "10.5281/zenodo.25702472"
+  ],
+  [
+   2026,
+   "Erdős Problem 40, finite model: ψ(29) = ψ(30) = 3, from a 30-term weakly Sidon set with a_k ≤ k²",
+   "10.5281/zenodo.25701981"
+  ],
+  [
+   2026,
+   "Erdős Problem 40, finite model: ψ(29) = ψ(30) = 3, from a 30-term weakly Sidon set with a_k ≤ k²",
+   "10.5281/zenodo.25701980"
+  ],
+  [
+   2026,
+   "Contacts and cell refinements for the Sidon autoconvolution constant",
+   "10.5281/zenodo.25701607"
+  ],
+  [
+   2026,
+   "Contacts and cell refinements for the Sidon autoconvolution constant",
+   "10.5281/zenodo.25701606"
+  ],
+  [
+   2026,
+   "Certificates and run logs for \"The Sidon–Ramsey numbers SR(9), SR(10) and SR(11)\"",
+   "10.5281/zenodo.25693809"
+  ],
+  [
+   2026,
+   "Certificates and run logs for \"The Sidon–Ramsey numbers SR(9), SR(10) and SR(11)\"",
+   "10.5281/zenodo.25674825"
+  ],
+  [
+   2026,
+   "Independent Exact Verification and Improved Upper Bounds for the Sidon Autoconvolution Constant: Full Audit from F to R4",
+   "10.5281/zenodo.25468935"
+  ],
+  [
+   2026,
+   "Independent Exact Verification and Improved Upper Bounds for the Sidon Autoconvolution Constant: Full Audit from F to R4",
+   "10.5281/zenodo.25689599"
+  ],
+  [
+   2026,
+   "Sidon cubes in every doubling interval",
+   "10.5281/zenodo.25129854"
+  ],
+  [
+   2026,
+   "Sidon cubes in every doubling interval",
+   "10.5281/zenodo.25694385"
+  ],
+  [
+   2026,
+   "A dense Sidon set with controlled completion",
+   "10.5281/zenodo.25129867"
+  ],
+  [
+   2026,
+   "A dense Sidon set with controlled completion",
+   "10.5281/zenodo.25692409"
+  ],
+  [
+   2026,
+   "Sidon sets with one exceptional sum",
+   "10.5281/zenodo.25691408"
+  ],
+  [
+   2026,
+   "Certificates and run logs for \"The Sidon–Ramsey numbers SR(9), SR(10) and SR(11)\"",
+   "10.5281/zenodo.25674826"
+  ],
+  [
+   2026,
+   "Averaged Sidon bounds with uniformly bounded difference multiplicities",
+   "10.5281/zenodo.25668505"
+  ],
+  [
+   2026,
+   "Averaged Sidon bounds with uniformly bounded difference multiplicities",
+   "10.5281/zenodo.25668506"
+  ],
+  [
+   2026,
+   "A Forward Extension Criterion for Finite Real Sidon Sets and the Absence of Difference 33 in the First Eight Mian–Chowla Terms",
+   "10.5281/zenodo.25667768"
+  ],
+  [
+   2026,
+   "A Forward Extension Criterion for Finite Real Sidon Sets and the Absence of Difference 33 in the First Eight Mian–Chowla Terms",
+   "10.5281/zenodo.25667769"
+  ],
+  [
+   2026,
+   "A finite correction for Sidon sets",
+   "10.5281/zenodo.25664024"
+  ],
+  [
+   2026,
+   "A finite correction for Sidon sets",
+   "10.5281/zenodo.25664023"
+  ],
+  [
+   2026,
+   "An additive term of 0.308 for finite Sidon sets",
+   "10.5281/zenodo.25663982"
+  ],
+  [
+   2026,
+   "An additive term of 0.308 for finite Sidon sets",
+   "10.5281/zenodo.25663983"
+  ],
+  [
+   2026,
+   "From 132 to 125: Does Mirror Symmetry Determine the Ten-Colour Sidon–Ramsey Number?",
+   "10.5281/zenodo.25651205"
+  ],
+  [
+   2026,
+   "From 132 to 125: Does Mirror Symmetry Determine the Ten-Colour Sidon–Ramsey Number?",
+   "10.5281/zenodo.25651206"
+  ],
+  [
+   2026,
+   "The Unconditional 1/3 Height-2 Ceiling, All-d Exact Integer Optimality via Midpoint-Augmented Sidon-Interval Hybrids, and Positive Non-Multiplicity Excess for All d >= 7",
+   "10.5281/zenodo.25472791"
+  ],
+  [
+   2026,
+   "The Unconditional 1/3 Height-2 Ceiling, All-d Exact Integer Optimality via Midpoint-Augmented Sidon-Interval Hybrids, and Positive Non-Multiplicity Excess for All d >= 7",
+   "10.5281/zenodo.25650162"
+  ],
+  [
+   2026,
+   "Exact All-Height Quadratic Asymptotic Constant limd→∞ Tmax(d)/d^2 = 1/2 via Height-4 Sidon-Reflection Apéry Sets, Strict Dominance over Height-2 for All d ≥ 9, and All-K Fixed-Drop Lifting",
+   "10.5281/zenodo.25472165"
+  ],
+  [
+   2026,
+   "Exact All-Height Quadratic Asymptotic Constant limd→∞ Tmax(d)/d^2 = 1/2 via Height-4 Sidon-Reflection Apéry Sets, Strict Dominance over Height-2 for All d ≥ 9, and All-K Fixed-Drop Lifting",
+   "10.5281/zenodo.25649198"
+  ],
+  [
+   2026,
+   "Sidon and B_h subsets of the binary cube: hidden symmetry, finite-field models and the linear programming bound",
+   "10.5281/zenodo.25639116"
+  ],
+  [
+   2026,
+   "Sidon and B_h subsets of the binary cube: hidden symmetry, finite-field models and the linear programming bound",
+   "10.5281/zenodo.25639117"
+  ],
+  [
+   2026,
+   "Separated Sidon sets and separated triple sums in cyclic groups",
+   "10.5281/zenodo.25639075"
+  ],
+  [
+   2026,
+   "Separated Sidon sets and separated triple sums in cyclic groups",
+   "10.5281/zenodo.24575630"
+  ],
+  [
+   2026,
+   "Breaking the Quarter-Quadratic Barrier: Sidon-Interval Hybrid Apery Sets, One-Third Quadratic Type Explosion, Positive Non-Multiplicity Excess for All d >= 8, and the Exact Shifted-Center Height-2 Ceiling",
+   "10.5281/zenodo.25469446"
+  ],
+  [
+   2026,
+   "Breaking the Quarter-Quadratic Barrier: Sidon-Interval Hybrid Apery Sets, One-Third Quadratic Type Explosion, Positive Non-Multiplicity Excess for All d >= 8, and the Exact Shifted-Center Height-2 Ceiling",
+   "10.5281/zenodo.25469445"
+  ],
+  [
+   2026,
+   "Exact All-Height Quadratic Asymptotic Constant limd→∞ Tmax(d)/d^2 = 1/2 via Height-4 Sidon-Reflection Apéry Sets, Strict Dominance over Height-2 for All d ≥ 9, and All-K Fixed-Drop Lifting",
+   "10.5281/zenodo.25570923"
+  ],
+  [
+   2026,
+   "The Unconditional 1/3 Height-2 Ceiling, All-d Exact Integer Optimality via Midpoint-Augmented Sidon-Interval Hybrids, and Positive Non-Multiplicity Excess for All d >= 7",
+   "10.5281/zenodo.25615304"
+  ],
+  [
+   2026,
+   "An Unconditional All-$N$ Closed-Form Upper Bound for Finite Sidon Sets, Quantitative Modular Equidistribution, and Symmetric Window-and-Table Barriers",
+   "10.48550/arxiv.2612.41028"
+  ],
+  [
+   2026,
+   "A sharp one-deletion criterion for generalized Sidon sets",
+   "10.5281/zenodo.25138455"
+  ],
+  [
+   2026,
+   "Counting one-deletion obstructions for generalized Sidon sets",
+   "10.5281/zenodo.25133061"
+  ],
+  [
+   2026,
+   "Counting one-deletion obstructions for generalized Sidon sets",
+   "10.5281/zenodo.25135602"
+  ],
+  [
+   2026,
+   "Subsets avoiding 2x+2y+z=w in three classical cyclic Sidon constructions",
+   "10.5281/zenodo.24766865"
+  ],
+  [
+   2026,
+   "Subsets avoiding 2x+2y+z=w in three classical cyclic Sidon constructions",
+   "10.5281/zenodo.24773976"
+  ],
+  [
+   2026,
+   "Three occurrences of a difference in a quasi-Sidon set",
+   "10.5281/zenodo.24760158"
+  ],
+  [
+   2026,
+   "Three occurrences of a difference in a quasi-Sidon set",
+   "10.5281/zenodo.24760322"
+  ],
+  [
+   2026,
+   "Empty windows and a convex comparison law for gaps in dense Sidon sumsets",
+   "10.5281/zenodo.24751524"
+  ],
+  [
+   2026,
+   "Empty windows and a convex comparison law for gaps in dense Sidon sumsets",
+   "10.5281/zenodo.24751523"
+  ],
+  [
+   2026,
+   "Isolated sums and local patterns in Ruzsa's modular Sidon sets",
+   "10.5281/zenodo.24765562"
+  ],
+  [
+   2026,
+   "Prescribed periodic supports for the positive differences of a Sidon sequence",
+   "10.5281/zenodo.24765453"
+  ],
+  [
+   2026,
+   "Prescribed periodic supports for the positive differences of a Sidon sequence",
+   "10.5281/zenodo.24765454"
+  ],
+  [
+   2026,
+   "Frobenius multipliers and positive differences in two cyclic Sidon constructions",
+   "10.5281/zenodo.24765360"
+  ],
+  [
+   2026,
+   "Trimming and recutting near-maximum Sidon rulers",
+   "10.5281/zenodo.24752113"
+  ],
+  [
+   2026,
+   "Trimming and recutting near-maximum Sidon rulers",
+   "10.5281/zenodo.24752114"
+  ],
+  [
+   2026,
+   "How many blocks can the sums of a nearly Sidon set form?",
+   "10.5281/zenodo.24734216"
+  ],
+  [
+   2026,
+   "How many blocks can the sums of a nearly Sidon set form?",
+   "10.5281/zenodo.24808802"
+  ],
+  [
+   2026,
+   "Stability of three-sum-free subsets in three classical cyclic Sidon constructions",
+   "10.5281/zenodo.24767012"
+  ],
+  [
+   2026,
+   "Sidon sets, nearly complete subset sums, and progression-free reciprocal sums",
+   "10.5281/zenodo.24733041"
+  ],
+  [
+   2026,
+   "Sidon sets, nearly complete subset sums, and progression-free reciprocal sums",
+   "10.5281/zenodo.24733042"
+  ],
+  [
+   2026,
+   "When one deletion fails for generalized Sidon sets",
+   "10.5281/zenodo.25132458"
+  ],
+  [
+   2026,
+   "When one deletion fails for generalized Sidon sets",
+   "10.5281/zenodo.25132459"
+  ],
+  [
+   2026,
+   "Optimal generalized Sidon subsets of nearly symmetric integer sets",
+   "10.5281/zenodo.25131729"
+  ],
+  [
+   2026,
+   "Optimal generalized Sidon subsets of nearly symmetric integer sets",
+   "10.5281/zenodo.25131730"
+  ],
+  [
+   2026,
+   "Sidon transversals of reflection pairs with a square-root gain outside the fiber",
+   "10.5281/zenodo.25128824"
+  ],
+  [
+   2026,
+   "Sidon transversals of reflection pairs with a square-root gain outside the fiber",
+   "10.5281/zenodo.25128825"
+  ],
+  [
+   2026,
+   "A sharp difference threshold for generalized Sidon subsets of symmetric sets",
+   "10.5281/zenodo.25128416"
+  ],
+  [
+   2026,
+   "A sharp difference threshold for generalized Sidon subsets of symmetric sets",
+   "10.5281/zenodo.25128415"
+  ],
+  [
+   2026,
+   "Weighted four-variable counts in three classical cyclic Sidon constructions",
+   "10.5281/zenodo.24766074"
+  ],
+  [
+   2026,
+   "Weighted four-variable counts in three classical cyclic Sidon constructions",
+   "10.5281/zenodo.24766075"
+  ],
+  [
+   2026,
+   "A logarithmic gap between consecutive positive differences of a finite Sidon set",
+   "10.5281/zenodo.24733173"
+  ],
+  [
+   2026,
+   "A logarithmic gap between consecutive positive differences of a finite Sidon set",
+   "10.5281/zenodo.24733174"
+  ],
+  [
+   2026,
+   "Largest subsets avoiding Lx+y+z=w in three classical cyclic Sidon constructions",
+   "10.5281/zenodo.24766451"
+  ],
+  [
+   2026,
+   "Largest subsets avoiding Lx+y+z=w in three classical cyclic Sidon constructions",
+   "10.5281/zenodo.24766452"
+  ],
+  [
+   2026,
+   "Sidon subsets of sets with at most two representations of each difference",
+   "10.5281/zenodo.24765948"
+  ],
+  [
+   2026,
+   "Sidon subsets of sets with at most two representations of each difference",
+   "10.5281/zenodo.24765947"
+  ],
+  [
+   2026,
+   "Local difference patterns and square gaps in cyclic Sidon sets",
+   "10.5281/zenodo.24765309"
+  ],
+  [
+   2026,
+   "Local difference patterns and square gaps in cyclic Sidon sets",
+   "10.5281/zenodo.24765308"
+  ],
+  [
+   2026,
+   "Hereditary gap bounds for Sidon subsets and reflection symmetry in nearly Sidon sumsets",
+   "10.5281/zenodo.24751138"
+  ],
+  [
+   2026,
+   "Hereditary gap bounds for Sidon subsets and reflection symmetry in nearly Sidon sumsets",
+   "10.5281/zenodo.24751139"
+  ],
+  [
+   2026,
+   "Data, code and Lean 4 proofs for \"Sidon subsets of the binary cube: a hidden S_{n+1}-symmetry, new bounds for n ≤ 20, and the value a(7) = 24\"",
+   "10.5281/zenodo.25617445"
+  ],
+  [
+   2026,
+   "Data, code and Lean 4 proofs for \"Sidon subsets of the binary cube: a hidden S_{n+1}-symmetry, new bounds for n ≤ 20, and the value a(7) = 24\"",
+   "10.5281/zenodo.25617447"
+  ],
+  [
+   2026,
+   "Sidon subsets of the binary cube: a hidden S_{n+1}-symmetry, new bounds for n ≤ 20, and the value a(7) = 24",
+   "10.5281/zenodo.25618131"
+  ],
+  [
+   2026,
+   "Sidon subsets of the binary cube: a hidden S_{n+1}-symmetry, new bounds for n ≤ 20, and the value a(7) = 24",
+   "10.5281/zenodo.25618132"
+  ],
+  [
+   2026,
+   "Separated Sidon sets and separated triple sums in cyclic groups",
+   "10.5281/zenodo.25612343"
+  ],
+  [
+   2026,
+   "A Kernel-Checked Lean 4 Lower Bound C1a ≥ 1.2976 for Tao's Sidon Autocorrelation Constant via a Sum-of-Squares Dual",
+   "10.5281/zenodo.24609062"
+  ],
+  [
+   2026,
+   "A Kernel-Checked Lean 4 Lower Bound C1a ≥ 1.2976 for Tao's Sidon Autocorrelation Constant via a Sum-of-Squares Dual",
+   "10.5281/zenodo.24609061"
+  ],
+  [
+   2026,
+   "Bohr separation and interpolation for Fourier Sidon sets",
+   "10.5281/zenodo.25598614"
+  ],
+  [
+   2026,
+   "Bohr separation and interpolation for Fourier Sidon sets",
+   "10.5281/zenodo.25598615"
+  ],
+  [
+   2026,
+   "Affine extensions in Nagy and Weiner's projective 2-Sidon problem over F₁₇. A parity proof revisiting Al-Seraji's classification",
+   "10.5281/zenodo.25590096"
+  ],
+  [
+   2026,
+   "Affine extensions in Nagy and Weiner's projective 2-Sidon problem over F₁₇. A parity proof revisiting Al-Seraji's classification",
+   "10.5281/zenodo.25590097"
+  ],
+  [
+   2026,
+   "An upper bound for the density of quasi-Sidon sets from autoconvolution",
+   "10.5281/zenodo.24760299"
+  ],
+  [
+   2026,
+   "Endpoint harmonic mass and gaps in Sidon differences and sums",
+   "10.5281/zenodo.24759765"
+  ],
+  [
+   2026,
+   "Endpoint harmonic mass and gaps in Sidon differences and sums",
+   "10.5281/zenodo.24759766"
+  ],
+  [
+   2026,
+   "Erdős Problem 1206: Sidon sets of cubes in {1³, …, N³} have at most 0.9 N elements for N ≥ 34",
+   "10.5281/zenodo.25582645"
+  ],
+  [
+   2026,
+   "Erdős Problem 1206: Sidon sets of cubes in {1³, …, N³} have at most 0.9 N elements for N ≥ 34",
+   "10.5281/zenodo.25582644"
+  ],
+  [
+   2026,
+   "An Unconditional All-N Closed-Form Upper Bound for Finite Sidon Sets, Quantitative Modular Equidistribution, and Symmetric Window-and-Table Barriers",
+   "10.5281/zenodo.25464861"
+  ],
+  [
+   2026,
+   "An Unconditional All-N Closed-Form Upper Bound for Finite Sidon Sets, Quantitative Modular Equidistribution, and Symmetric Window-and-Table Barriers",
+   "10.5281/zenodo.25545630"
+  ],
+  [
+   2026,
+   "Breaking the 1/3 Height-2 Barrier: Exact All-Height Quadratic Asymptotic Constant limd→∞ Tmax(d)/d^2 = 1/2 via Height-4 Sidon-Reflection Apéry Sets, Strict Dominance over Height-2 for All d ≥ 9, and All-K Fixed-Drop Lifting",
+   "10.5281/zenodo.25557636"
+  ],
+  [
+   2026,
+   "Working notes on four-element Sidon sets in cyclic groups",
+   "10.5281/zenodo.25556190"
+  ],
+  [
+   2026,
+   "Working notes on four-element Sidon sets in cyclic groups",
+   "10.5281/zenodo.25539491"
+  ],
+  [
+   2026,
+   "Notes on Sidon sets and perfect difference sets",
+   "10.5281/zenodo.25527604"
+  ],
+  [
+   2026,
+   "Notes on Sidon sets and perfect difference sets",
+   "10.5281/zenodo.25551535"
+  ],
+  [
+   2026,
+   "Notes on Sidon sets and perfect difference sets",
+   "10.5281/zenodo.25551330"
+  ],
+  [
+   2026,
+   "Notes on Sidon sets and perfect difference sets",
+   "10.5281/zenodo.25550909"
+  ],
+  [
+   2026,
+   "Notes on Sidon sets and perfect difference sets",
+   "10.5281/zenodo.25550775"
+  ],
+  [
+   2026,
+   "An Explicit Subfield Affine-Fiber Infinite Family of Binary Distance-Five Codes and a Quasi-Perfect [287, 270, 5]_2 Code",
+   "10.5281/zenodo.25550450"
+  ],
+  [
+   2026,
+   "An Explicit Subfield Affine-Fiber Infinite Family of Binary Distance-Five Codes and a Quasi-Perfect [287, 270, 5]_2 Code",
+   "10.5281/zenodo.25550451"
+  ],
+  [
+   2026,
+   "Notes on Sidon sets and perfect difference sets",
+   "10.5281/zenodo.25550057"
+  ],
+  [
+   2026,
+   "The Unconditional 1/3 Height-2 Ceiling, All-d Exact Integer Optimality via Midpoint-Augmented Sidon-Interval Hybrids, and Positive Non-Multiplicity Excess for All d >= 7",
+   "10.5281/zenodo.25547492"
+  ],
+  [
+   2026,
+   "Breaking the 1/3 Height-2 Barrier: Exact All-Height Quadratic Asymptotic Constant limd→∞ Tmax(d)/d^2 = 1/2 via Height-4 Sidon-Reflection Apéry Sets, Strict Dominance over Height-2 for All d ≥ 9, and All-K Fixed-Drop Lifting",
+   "10.5281/zenodo.25546496"
+  ],
+  [
+   2026,
+   "Exponential lower bounds for circuits of unions and XOR-sums",
+   "10.5281/zenodo.25446062"
+  ],
+  [
+   2026,
+   "Exponential lower bounds for circuits of unions and XOR-sums",
+   "10.5281/zenodo.25544392"
+  ],
+  [
+   2026,
+   "Exponential lower bounds for circuits of unions and XOR-sums",
+   "10.5281/zenodo.25543600"
+  ],
+  [
+   2026,
+   "Working notes on four-element Sidon sets in cyclic groups",
+   "10.5281/zenodo.25543301"
+  ],
+  [
+   2026,
+   "Working notes on four-element Sidon sets in cyclic groups",
+   "10.5281/zenodo.25542842"
+  ],
+  [
+   2026,
+   "Working notes on four-element Sidon sets in cyclic groups",
+   "10.5281/zenodo.25539492"
+  ],
+  [
+   2026,
+   "The Unconditional 1/3 Height-2 Ceiling, All-d Exact Integer Optimality via Midpoint-Augmented Sidon-Interval Hybrids, and Positive Non-Multiplicity Excess for All d >= 7",
+   "10.5281/zenodo.25513291"
+  ],
+  [
+   2026,
+   "Breaking the 1/3 Height-2 Barrier: Exact All-Height Quadratic Asymptotic Constant limd→∞ Tmax(d)/d^2 = 1/2 via Height-4 Sidon-Reflection Apéry Sets, Strict Dominance over Height-2 for All d ≥ 9, and All-K Fixed-Drop Lifting",
+   "10.5281/zenodo.25509139"
+  ],
+  [
+   2026,
+   "The maximum size of a Sidon set in F_2^{11}",
+   "10.5281/zenodo.25024282"
+  ],
+  [
+   2026,
+   "Notes on Sidon sets and perfect difference sets",
+   "10.5281/zenodo.25531496"
+  ],
+  [
+   2026,
+   "Notes on Sidon sets and perfect difference sets",
+   "10.5281/zenodo.25527605"
+  ],
+  [
+   2026,
+   "The maximum size of a Sidon set in $\\mathbb F_2^{11}$",
+   "10.48550/arxiv.2612.35052"
+  ],
+  [
+   2026,
+   "Exponential lower bounds for circuits of unions and XOR-sums, and a bound for Sidon sets that survives resets",
+   "10.5281/zenodo.25521096"
+  ],
+  [
+   2026,
+   "Separated Sidon sets and separated triple sums in cyclic groups",
+   "10.5281/zenodo.25510966"
+  ],
+  [
+   2026,
+   "Exponential lower bounds for circuits of unions and XOR-sums, and a bound for Sidon sets that survives resets",
+   "10.5281/zenodo.25506886"
+  ],
+  [
+   2026,
+   "An Unconditional All-N Closed-Form Upper Bound for Finite Sidon Sets, Quantitative Modular Equidistribution, and Symmetric Wishart–Tao Barriers",
+   "10.5281/zenodo.25464862"
+  ],
+  [
+   2026,
+   "Degree-Nine Polynomial Sidon Sets, Diagonal Rational Pair Injections, and Higher-Order Sum Uniqueness",
+   "10.5281/zenodo.25484507"
+  ],
+  [
+   2026,
+   "Degree-Nine Polynomial Sidon Sets, Diagonal Rational Pair Injections, and Higher-Order Sum Uniqueness",
+   "10.5281/zenodo.25484423"
+  ],
+  [
+   2026,
+   "Degree-Nine Polynomial Sidon Sets, Diagonal Rational Pair Injections, and Higher-Order Sum Uniqueness",
+   "10.5281/zenodo.25480158"
+  ],
+  [
+   2026,
+   "Sidon sets with $Δ$-separated sumsets in additive number theory",
+   "10.48550/arxiv.2608.07416"
+  ],
+  [
+   2026,
+   "The Unconditional 1/3 Height-2 Ceiling, All-d Exact Integer Optimality via Midpoint-Augmented Sidon-Interval Hybrids, and Positive Non-Multiplicity Excess for All d ≥ 7",
+   "10.5281/zenodo.25472792"
+  ],
+  [
+   2026,
+   "Breaking the 1/3 Height-2 Barrier: Exact All-Height Quadratic Asymptotic Constant 1/2 via Height-4 Sidon-Reflection Apery Sets",
+   "10.5281/zenodo.25472166"
+  ],
+  [
+   2026,
+   "An exact step-function bound for the Sidon autoconvolution constant",
+   "10.5281/zenodo.25468938"
+  ],
+  [
+   2026,
+   "Upper Bounds, Coupling Laws, and First-Moment Barriers for Lower Densities of Infinite B_{2k+1} Sets and Sidon Sequences (Erdos Problems #41 and #1191)",
+   "10.5281/zenodo.25465346"
+  ],
+  [
+   2026,
+   "Upper Bounds, Coupling Laws, and First-Moment Barriers for Lower Densities of Infinite B_{2k+1} Sets and Sidon Sequences (Erdos Problems #41 and #1191)",
+   "10.5281/zenodo.25465347"
+  ],
+  [
+   2026,
+   "Exact Continuous Renewal Bounds for Sidon Sets and gamma-Golomb Rulers: Sharp All-N Constants, Uniform Distribution, and Resolution of Two Conjectures of Carter-O'Bryant-Tao",
+   "10.5281/zenodo.25461842"
+  ],
+  [
+   2026,
+   "Exact Continuous Renewal Bounds for Sidon Sets and gamma-Golomb Rulers: Sharp All-N Constants, Uniform Distribution, and Resolution of Two Conjectures of Carter-O'Bryant-Tao",
+   "10.5281/zenodo.25461841"
+  ],
+  [
+   2026,
+   "A Fifty-Three-Year Record on Erdos Problem #539 (h(n) >= ceil(2 sqrt(n)) - 1) and a New World Record on Multiplicative Sidon Sets (Erdos Problem #425)",
+   "10.5281/zenodo.25461840"
+  ],
+  [
+   2026,
+   "A Fifty-Three-Year Record on Erdos Problem #539 (h(n) >= ceil(2 sqrt(n)) - 1) and a New World Record on Multiplicative Sidon Sets (Erdos Problem #425)",
+   "10.5281/zenodo.25461839"
+  ],
+  [
+   2026,
+   "Exponential lower bounds for circuits of unions and XOR-sums, and a bound for Sidon sets that survives resets",
+   "10.5281/zenodo.25446063"
+  ],
+  [
+   2026,
+   "ConvEi Hybrid Upper Bounds for the Sidon Autoconvolution Constant from Refined External Witnesses",
+   "10.5281/zenodo.25429021"
+  ],
+  [
+   2026,
+   "ConvEi Hybrid Upper Bounds for the Sidon Autoconvolution Constant from Refined External Witnesses",
+   "10.5281/zenodo.25430207"
+  ],
+  [
+   2026,
+   "ConvEi: An Independent Computational Upper-Bound Construction for the Sidon Autoconvolution Constant",
+   "10.5281/zenodo.25429992"
+  ],
+  [
+   2026,
+   "ConvEi: An Independent Computational Upper-Bound Construction for the Sidon Autoconvolution Constant",
+   "10.5281/zenodo.25429014"
+  ],
+  [
+   2026,
+   "ConvEi Hybrid Upper Bounds for the Sidon Autoconvolution Constant from Refined External Witnesses",
+   "10.5281/zenodo.25429022"
+  ],
+  [
+   2026,
+   "Moment-Conditioned Paired Kernels and Improved Upper Bounds for Generalized Sidon Sets",
+   "10.5281/zenodo.25420364"
+  ],
+  [
+   2026,
+   "Moment-Conditioned Paired Kernels and Improved Upper Bounds for Generalized Sidon Sets",
+   "10.5281/zenodo.25420365"
+  ],
+  [
+   2026,
+   "Sidon sets in primes",
+   "10.48550/arxiv.2612.29225"
+  ],
+  [
+   2026,
+   "Critical-Slope Genus-0 Pell Collapses and Unconditional Non-Sidon Quartic Families for Erdős Problem #324",
+   "10.5281/zenodo.24985373"
+  ],
+  [
+   2026,
+   "Critical-Slope Genus-0 Pell Collapses and Unconditional Non-Sidon Quartic Families for Erdős Problem #324",
+   "10.5281/zenodo.24985372"
+  ],
+  [
+   2026,
+   "A step-function bound for the Sidon autoconvolution constant and a two-window obstruction to refinement",
+   "10.5281/zenodo.25338511"
+  ],
+  [
+   2026,
+   "Retrospective research plan and verification protocol: a step-function bound for the Sidon autoconvolution constant and a two-window obstruction to refinement",
+   "10.17605/osf.io/vw9jx"
+  ],
+  [
+   2026,
+   "A step-function bound for the Sidon autoconvolution constant and a two-window obstruction to refinement",
+   "10.5281/zenodo.25338510"
+  ],
+  [
+   2026,
+   "A Uniform Cubic Bound a_n ≤ (331/2000) n³ for the Greedy Sidon (Mian–Chowla) Sequence",
+   "10.5281/zenodo.25312752"
+  ],
+  [
+   2026,
+   "A Uniform Cubic Bound a_n ≤ (331/2000) n³ for the Greedy Sidon (Mian–Chowla) Sequence",
+   "10.5281/zenodo.25312753"
+  ],
+  [
+   2026,
+   "Discrete Wigner Negativity of Subset States, Exact Sidon Characterization, and a Sharp L^1-Gap for Symmetric Idempotents in F_p",
+   "10.5281/zenodo.25305200"
+  ],
+  [
+   2026,
+   "Discrete Wigner Negativity of Subset States, Exact Sidon Characterization, and a Sharp L^1-Gap for Symmetric Idempotents in F_p",
+   "10.5281/zenodo.25305199"
+  ],
+  [
+   2026,
+   "Perfect Sidon Sets of Odd Order and the Classification at Order Five",
+   "10.5281/zenodo.25275259"
+  ],
+  [
+   2026,
+   "Perfect Sidon Sets of Odd Order and the Classification at Order Five",
+   "10.5281/zenodo.25275260"
+  ],
+  [
+   2026,
+   "On the diameter and distribution of Sidon sets",
+   "10.48550/arxiv.2610.36207"
+  ],
+  [
+   2026,
+   "Erdős Problem #757: independent verification that no (4,5)-set with at most 27 points has Sidon ratio below 4/7 (f(25) = 15, f(27) = 16; first by Turcotte), and a partial check at n = 29",
+   "10.5281/zenodo.23494596"
+  ],
+  [
+   2026,
+   "Erdős Problem #757: independent verification that no (4,5)-set with at most 27 points has Sidon ratio below 4/7 (f(25) = 15, f(27) = 16; first by Turcotte), and a partial check at n = 29",
+   "10.5281/zenodo.25260762"
+  ],
+  [
+   2026,
+   "Explicit lower-order terms in the diameter and size bounds for Sidon sets",
+   "10.5281/zenodo.25231692"
+  ],
+  [
+   2026,
+   "Explicit lower-order terms in the diameter and size bounds for Sidon sets",
+   "10.5281/zenodo.25231691"
+  ],
+  [
+   2026,
+   "A parity bound for Sidon sets in F_3^n and maximum Sidon sets in even dimension",
+   "10.5281/zenodo.24936644"
+  ],
+  [
+   2026,
+   "Sidon sets in F_3^7: a 34-point example and the upper bound 46",
+   "10.5281/zenodo.25230088"
+  ],
+  [
+   2026,
+   "Sidon sets in F_3^7: a 34-point example and the upper bound 46",
+   "10.5281/zenodo.23773589"
+  ],
+  [
+   2026,
+   "Degree-Nine Polynomial Sidon Sets, Diagonal Rational Pair Injections, and Higher-Order Sum Uniqueness",
+   "10.5281/zenodo.25206448"
+  ],
+  [
+   2026,
+   "The Distance-One Conjecture for APN Functions and Maximal Sidon Sets",
+   "10.6084/m9.figshare.35320342"
+  ],
+  [
+   2026,
+   "The Distance-One Conjecture for APN Functions and Maximal Sidon Sets",
+   "10.6084/m9.figshare.35320342.v1"
+  ],
+  [
+   2026,
+   "RETRACTED: Erdős Problem #30: Single-Atom (K=1) WT-Triple Certificate & Rigorous Certification of the 2√2/3 Sidon Set Barrier",
+   "10.5281/zenodo.25215376"
+  ],
+  [
+   2026,
+   "RETRACTED: Erdős Problem #30: Single-Atom (K=1) WT-Triple Certificate & Rigorous Certification of the 2√2/3 Sidon Set Barrier",
+   "10.5281/zenodo.25143568"
+  ],
+  [
+   2026,
+   "1,024-Block Sparse-Delta Refinement for the Sidon Autocorrelation Constant (C_1a ≤ 1.502664613334424785)",
+   "10.5281/zenodo.25191640"
+  ],
+  [
+   2026,
+   "1,024-Block Sparse-Delta Refinement for the Sidon Autocorrelation Constant (C_1a ≤ 1.502664613334424785)",
+   "10.5281/zenodo.25191641"
+  ],
+  [
+   2026,
+   "Weighted Window Bounds for Sidon–Ramsey Numbers",
+   "10.5281/zenodo.25168536"
+  ],
+  [
+   2026,
+   "Weighted Window Bounds for Sidon–Ramsey Numbers",
+   "10.5281/zenodo.25168537"
+  ],
+  [
+   2026,
+   "Nine Sidon sets do not partition {1,...,108}",
+   "10.5281/zenodo.25182689"
+  ],
+  [
+   2026,
+   "Nine Sidon sets do not partition {1,...,108}",
+   "10.5281/zenodo.25183403"
+  ],
+  [
+   2026,
+   "Nine Sidon sets do not partition {1,...,108}",
+   "10.5281/zenodo.25182690"
+  ],
+  [
+   2026,
+   "Absolute Binary Rigidity of Bose–Chowla Sidon Sets via Möbius Mixing",
+   "10.5281/zenodo.25181856"
+  ],
+  [
+   2026,
+   "Absolute Binary Rigidity of Bose–Chowla Sidon Sets via Möbius Mixing",
+   "10.5281/zenodo.25181857"
+  ],
+  [
+   2026,
+   "Polynomial Sidon sequences in every degree at least eight",
+   "10.5281/zenodo.25177877"
+  ],
+  [
+   2026,
+   "Polynomial Sidon sequences in every degree at least eight",
+   "10.5281/zenodo.25177878"
+  ],
+  [
+   2026,
+   "Proof of Cilleruelo, Serra and Wötzel's conjecture on the maximum size of Sidon set systems",
+   "10.5281/zenodo.25175356"
+  ],
+  [
+   2026,
+   "Proof of Cilleruelo, Serra and Wötzel's conjecture on the maximum size of Sidon set systems",
+   "10.5281/zenodo.25175357"
+  ],
+  [
+   2026,
+   "Sidon powers and the density cost of algebraic families of collisions",
+   "10.5281/zenodo.25161615"
+  ],
+  [
+   2026,
+   "Erdős Problem #757: independent verification that no (4,5)-set with at most 27 points has Sidon ratio below 4/7 (f(25) = 15, f(27) = 16; first by Turcotte), and a partial check at n = 29",
+   "10.5281/zenodo.25157056"
+  ],
+  [
+   2026,
+   "Distance Bounds for Almost Perfect Nonlinear Functions: Exclude Multiplicities, Fast Walsh Reconstruction, and Sidon Rigidity",
+   "10.6084/m9.figshare.35307475"
+  ],
+  [
+   2026,
+   "Distance Bounds for Almost Perfect Nonlinear Functions: Exclude Multiplicities, Fast Walsh Reconstruction, and Sidon Rigidity",
+   "10.6084/m9.figshare.35307475.v1"
+  ],
+  [
+   2026,
+   "Erdős Problem #30: Single-Atom (K=1) WT-Triple Certificate & Rigorous Certification of the 2√2/3 Sidon Set Barrier",
+   "10.5281/zenodo.25143569"
+  ],
+  [
+   2026,
+   "Erdős Problem #757: independent verification that no (4,5)-set with at most 27 points has Sidon ratio below 4/7 (f(25) = 15, f(27) = 16; first by Turcotte), and a partial check at n = 29",
+   "10.5281/zenodo.25141289"
+  ],
+  [
+   2026,
+   "Small (4,5)-sets with few Sidon elements: an independent computer-assisted verification for n ≤ 27 and a partial check at n = 29 (Erdős Problem #757)",
+   "10.5281/zenodo.24822088"
+  ],
+  [
+   2026,
+   "Small (4,5)-sets with few Sidon elements: an independent computer-assisted verification for n ≤ 27 and a partial check at n = 29 (Erdős Problem #757)",
+   "10.5281/zenodo.25139833"
+  ],
+  [
+   2026,
+   "Small (4,5)-sets with few Sidon elements: an independent computer-assisted verification for n ≤ 27 and a partial check at n = 29 (Erdős Problem #757)",
+   "10.5281/zenodo.25139800"
+  ],
+  [
+   2026,
+   "Erdős Problem #757: independent verification that no (4,5)-set with at most 27 points has Sidon ratio below 4/7 (f(25) = 15, f(27) = 16; first by Turcotte), and a partial check at n = 29",
+   "10.5281/zenodo.25139366"
+  ],
+  [
+   2026,
+   "Two-sided lifts and interval compression for Sidon sets with one exceptional sum",
+   "10.5281/zenodo.25127673"
+  ],
+  [
+   2026,
+   "Counting one-deletion obstructions for generalized Sidon sets",
+   "10.5281/zenodo.25135083"
+  ],
+  [
+   2026,
+   "Counting one-deletion obstructions for generalized Sidon sets",
+   "10.5281/zenodo.25133544"
+  ],
+  [
+   2026,
+   "Counting one-deletion obstructions for generalized Sidon sets",
+   "10.5281/zenodo.25133062"
+  ],
+  [
+   2026,
+   "Exact Rational Upper Bounds for Quasi-Sidon Sets in Erdős Problem 840 via Autoconvolution Duals",
+   "10.5281/zenodo.24832344"
+  ],
+  [
+   2026,
+   "Exact Rational Upper Bounds for Quasi-Sidon Sets in Erdős Problem 840 via Autoconvolution Duals",
+   "10.5281/zenodo.24995096"
+  ],
+  [
+   2026,
+   "Difference constraints, rigidity, and windows for finite Sidon sets",
+   "10.5281/zenodo.25058847"
+  ],
+  [
+   2026,
+   "Difference constraints, rigidity, and windows for finite Sidon sets",
+   "10.5281/zenodo.25118057"
+  ],
+  [
+   2026,
+   "Bounds for Sidon-Ramsey and van der Waerden numbers",
+   "10.48550/arxiv.2611.41715"
+  ],
+  [
+   2026,
+   "MT-Sidon: Speaker-Activity-Guided Joint Target Speech Extraction and Restoration",
+   "10.48550/arxiv.2612.16446"
+  ],
+  [
+   2026,
+   "Sharp thresholds for extending five-point Sidon sets in groups of odd order",
+   "10.5281/zenodo.25073855"
+  ],
+  [
+   2026,
+   "Sharp thresholds for extending five-point Sidon sets in groups of odd order",
+   "10.5281/zenodo.25073854"
+  ],
+  [
+   2026,
+   "Sharp thresholds for extending four-point Sidon sets in groups of odd order",
+   "10.5281/zenodo.25073077"
+  ],
+  [
+   2026,
+   "Sharp thresholds for extending four-point Sidon sets in groups of odd order",
+   "10.5281/zenodo.25073078"
+  ],
+  [
+   2026,
+   "Universal-Field Galois Self-Reciprocal Parity, Closed-Form Eisenstein and Gaussian Norm Obstructions, and the Fixed-Degree Lasserre-2 Meta-Barrier for Sidon Sets",
+   "10.5281/zenodo.25069725"
+  ],
+  [
+   2026,
+   "Peak bounds for convolution powers and generalized Sidon sets",
+   "10.5281/zenodo.25061521"
+  ],
+  [
+   2026,
+   "Peak bounds for convolution powers and generalized Sidon sets",
+   "10.5281/zenodo.25061522"
+  ],
+  [
+   2026,
+   "Difference constraints, rigidity, and windows for finite Sidon sets",
+   "10.5281/zenodo.25058848"
+  ],
+  [
+   2026,
+   "Sidon sets in F_2^{11} and the nonexistence of a binary [48,37,5] code",
+   "10.5281/zenodo.25024283"
+  ],
+  [
+   2026,
+   "An explicit integer construction and an adjacent-lag gap refinement for the Sidon-set autoconvolution constant",
+   "10.5281/zenodo.24950894"
+  ],
+  [
+   2026,
+   "An explicit integer construction and an adjacent-lag gap refinement for the Sidon-set autoconvolution constant",
+   "10.5281/zenodo.24974169"
+  ],
+  [
+   2026,
+   "axiom-archivist/sidon-a394031: v1.0.1",
+   "10.5281/zenodo.25021166"
+  ],
+  [
+   2026,
+   "axiom-archivist/sidon-a394031: v1.0.1",
+   "10.5281/zenodo.25021165"
+  ],
+  [
+   2026,
+   "Exponential Growth and Entropy Bounds for Dense Sidon Set Systems",
+   "10.5281/zenodo.24995389"
+  ],
+  [
+   2026,
+   "Exponential Growth and Entropy Bounds for Dense Sidon Set Systems",
+   "10.5281/zenodo.24995390"
+  ],
+  [
+   2026,
+   "Structural Stabilization and Exact Extremal Bounds for Dense Sidon Set Systems",
+   "10.5281/zenodo.24982049"
+  ],
+  [
+   2026,
+   "Structural Stabilization and Exact Extremal Bounds for Dense Sidon Set Systems",
+   "10.5281/zenodo.24982050"
+  ],
+  [
+   2026,
+   "Erdős Problem #757: independent verification that no (4,5)-set with at most 27 points has Sidon ratio below 4/7 (f(25) = 15, f(27) = 16; first by Turcotte), and a partial check at n = 29",
+   "10.5281/zenodo.24957762"
+  ],
+  [
+   2026,
+   "Exact Rational Upper Bounds for Quasi-Sidon Sets in Erdős Problem 840 via Autoconvolution Duals",
+   "10.5281/zenodo.24953991"
+  ],
+  [
+   2026,
+   "On the Uniform Distribution, Diameter, and Shifted-Rank Polymatroid Bounds for Sidon Sets and Golomb Rulers",
+   "10.5281/zenodo.24938744"
+  ],
+  [
+   2026,
+   "On the Uniform Distribution, Diameter, and Shifted-Rank Polymatroid Bounds for Sidon Sets and Golomb Rulers",
+   "10.5281/zenodo.24938743"
+  ],
+  [
+   2026,
+   "Formal Verification of Sidon Set WT-Triples and Shifted-Rank Polymatroid Bounds for Golomb Rulers in Lean 4",
+   "10.5281/zenodo.24938590"
+  ],
+  [
+   2026,
+   "Formal Verification of Sidon Set WT-Triples and Shifted-Rank Polymatroid Bounds for Golomb Rulers in Lean 4",
+   "10.5281/zenodo.24938591"
+  ],
+  [
+   2026,
+   "A parity bound for Sidon sets in F_3^n and maximum Sidon sets in even dimension",
+   "10.5281/zenodo.24936645"
+  ],
+  [
+   2026,
+   "Spectral non-flatness of integer lifts of Sidon sets concentrated in generalized arithmetic progressions.",
+   "10.5281/zenodo.24905621"
+  ],
+  [
+   2026,
+   "Spectral non-flatness of integer lifts of Sidon sets concentrated in generalized arithmetic progressions.",
+   "10.5281/zenodo.24906836"
+  ],
+  [
+   2026,
+   "Spectral non-flatness of integer lifts of Sidon sets concentrated in generalized arithmetic progressions.",
+   "10.5281/zenodo.24905622"
+  ],
+  [
+   2026,
+   "Small (4,5)-sets with few Sidon elements: an independent computer-assisted verification for n ≤ 27 and a partial check at n = 29 (Erdős Problem #757)",
+   "10.5281/zenodo.24901878"
+  ],
+  [
+   2026,
+   "Erdős Problem #757: independent verification that no (4,5)-set with at most 27 points has Sidon ratio below 4/7 (f(25) = 15, f(27) = 16; first by Turcotte), and a partial check at n = 29",
+   "10.5281/zenodo.24901413"
+  ],
+  [
+   2026,
+   "distinct-sums-certifier: a generic auditable finite verifier for Sidon-type extremal problems",
+   "10.5281/zenodo.24889078"
+  ],
+  [
+   2026,
+   "Erdős Problem #757: f(25) = 15, f(29) = 17, and independent verifications of f(27) = 16 and that no (4,5)-set with Sidon ratio below 4/7 has fewer than 25 points",
+   "10.5281/zenodo.24888792"
+  ],
+  [
+   2026,
+   "A conditional exact computation of a(72)=33 for square-Sidon subsets (Erdos Problem #773)",
+   "10.5281/zenodo.24885624"
+  ],
+  [
+   2026,
+   "a(72)=33: a rigorous computation for the square Sidon subset problem (Erdos Problem #773)",
+   "10.5281/zenodo.24885513"
+  ],
+  [
+   2026,
+   "Small (4,5)-sets with few Sidon elements: f(25) = 15, f(29) = 17 and an independent verification for n ≤ 24 (Erdős Problem #757)",
+   "10.5281/zenodo.24867307"
+  ],
+  [
+   2026,
+   "Erdős Problem #757: f(25) = 15, f(29) = 17, and an independent verification that no (4,5)-set with Sidon ratio below 4/7 has fewer than 25 points",
+   "10.5281/zenodo.24867218"
+  ],
+  [
+   2026,
+   "hhmm-umr/finite-sidon-upper-bound: v1.0.0: Exact Closed-Form Upper Bound F(N) <= N^(1/2) + (2*sqrt(2)/3) N^(1/4) + 4/9 for Finite Sidon Sets",
+   "10.5281/zenodo.24852846"
+  ],
+  [
+   2026,
+   "Exact Rational Upper Bounds for Quasi-Sidon Sets in Erdős Problem 840 via Autoconvolution Duals",
+   "10.5281/zenodo.24832345"
+  ],
+  [
+   2026,
+   "Erdős Problem #757: f(25) = 15, and an independent verification that no (4,5)-set with Sidon ratio below 4/7 has fewer than 25 points",
+   "10.5281/zenodo.24819086"
+  ],
+  [
+   2026,
+   "Small (4,5)-sets with few Sidon elements: f(25) = 15 and an independent verification for n ≤ 24 (Erdős Problem #757)",
+   "10.5281/zenodo.24822723"
+  ],
+  [
+   2026,
+   "Small (4,5)-sets with few Sidon elements: f(25) = 15 and an independent verification for n ≤ 24 (Erdős Problem #757)",
+   "10.5281/zenodo.24822089"
+  ],
+  [
+   2026,
+   "On the Sidon tails of $\\left\\{\\lfloor x^n\\rfloor\\right\\}$",
+   "10.48550/arxiv.2601.19807"
+  ],
+  [
+   2026,
+   "Erdős Problem #757: no (4,5)-set with Sidon ratio below 4/7 on fewer than 25 points, and the 14-point classification",
+   "10.5281/zenodo.24795485"
+  ],
+  [
+   2026,
+   "Erdős Problem #757: no (4,5)-set with Sidon ratio below 4/7 on fewer than 25 points, and the 14-point classification",
+   "10.5281/zenodo.24795340"
+  ],
+  [
+   2026,
+   "The even ramp factor in the Sidon window–table problem",
+   "10.5281/zenodo.24780684"
+  ],
+  [
+   2026,
+   "The even ramp factor in the Sidon window–table problem",
+   "10.5281/zenodo.24780685"
+  ],
+  [
+   2026,
+   "Sidon sets with distinct square classes of pairwise sums",
+   "10.5281/zenodo.24768909"
+  ],
+  [
+   2026,
+   "Sidon sets with distinct square classes of pairwise sums",
+   "10.5281/zenodo.24768908"
+  ],
+  [
+   2026,
+   "Subsets avoiding 2x+2y+z=w in three classical cyclic Sidon constructions",
+   "10.5281/zenodo.24766866"
+  ],
+  [
+   2026,
+   "Homometry and the Reconstruction of Relations: Admissibility, information, and stable reconstruction",
+   "10.5281/zenodo.24182218"
+  ],
+  [
+   2026,
+   "Homometry and the Reconstruction of Relations: Admissibility, information, and stable reconstruction",
+   "10.5281/zenodo.24764831"
+  ],
+  [
+   2026,
+   "Erdős Problem 44 Holds for Subsets of {1}∪{1+pʲ:j≥0} for Every Odd Prime p: Erdős Problem 44: Exact Prefixes and Sidon Extensions for Odd-Prime Power Patterns",
+   "10.5281/zenodo.24763330"
+  ],
+  [
+   2026,
+   "Erdős Problem 44 Holds for Subsets of {1}∪{1+pʲ:j≥0} for Every Odd Prime p: Erdős Problem 44: Exact Prefixes and Sidon Extensions for Odd-Prime Power Patterns",
+   "10.5281/zenodo.24763331"
+  ],
+  [
+   2026,
+   "Three occurrences of a difference in a quasi-Sidon set",
+   "10.5281/zenodo.24760159"
+  ],
+  [
+   2026,
+   "Sidon sets with distinct square classes of pairwise sums",
+   "10.5281/zenodo.24758944"
+  ],
+  [
+   2026,
+   "Sidon sets with distinct square classes of pairwise sums",
+   "10.5281/zenodo.24758943"
+  ],
+  [
+   2026,
+   "Boundary Capacity, Cubic Shadows, and Finite Realization Obstructions for Noncyclic Sidon Relaxations",
+   "10.5281/zenodo.24757115"
+  ],
+  [
+   2026,
+   "Boundary Capacity, Cubic Shadows, and Finite Realization Obstructions for Noncyclic Sidon Relaxations",
+   "10.5281/zenodo.24757116"
+  ],
+  [
+   2026,
+   "Parity-Loss Bounds, Central-Band Zero-Leakage Placement, and Constructive Upper Bounds for Minimal Maximal Sidon Sets up to N = 10,000",
+   "10.5281/zenodo.24746399"
+  ],
+  [
+   2026,
+   "Parity-Loss Bounds, Central-Band Zero-Leakage Placement, and Constructive Upper Bounds for Minimal Maximal Sidon Sets up to N = 10,000",
+   "10.5281/zenodo.24749357"
+  ],
+  [
+   2026,
+   "Sharp Entropic Stability for Sidon Sets and Their Generalizations",
+   "10.48550/arxiv.2609.23922"
+  ],
+  [
+   2026,
+   "Rational-Sector Hermitian Toeplitz SDP for the First Autocorrelation Inequality (C_{6.2} / Sidon Sets): Standalone Lean 4.36.0 Soundness and Zero-Trigonometry Pure-Omega Verification",
+   "10.5281/zenodo.24737015"
+  ],
+  [
+   2026,
+   "Rational-Sector Hermitian Toeplitz SDP for the First Autocorrelation Inequality (C_{6.2} / Sidon Sets): Standalone Lean 4.36.0 Soundness and Zero-Trigonometry Pure-Omega Verification",
+   "10.5281/zenodo.24737016"
+  ],
+  [
+   2026,
+   "How many blocks can the sums of a nearly Sidon set form?",
+   "10.5281/zenodo.24734217"
+  ],
+  [
+   2026,
+   "The Optimal Golomb Ruler & Modular Singer Sidon Collider: Exact Exhaustive Classification of G(2)..G(11) and Cyclic q=6 (N=43) Projective-Plane Non-Existence via Pure-OM-2 Bit-Parallel Search",
+   "10.5281/zenodo.24708912"
+  ],
+  [
+   2026,
+   "The Optimal Golomb Ruler & Modular Singer Sidon Collider: Exact Exhaustive Classification of G(2)..G(11) and Cyclic q=6 (N=43) Projective-Plane Non-Existence via Pure-OM-2 Bit-Parallel Search",
+   "10.5281/zenodo.24729757"
+  ],
+  [
+   2026,
+   "The Optimal Golomb Ruler & Modular Singer Sidon Collider: Exact Exhaustive Classification of G(2)..G(11) and Cyclic q=6 (N=43) Projective-Plane Non-Existence via Pure-OM-2 Bit-Parallel Search",
+   "10.5281/zenodo.24709452"
+  ],
+  [
+   2026,
+   "The Optimal Golomb Ruler & Modular Singer Sidon Collider: Exact Exhaustive Classification of G(2)..G(11) and Cyclic q=6 (N=43) Projective-Plane Non-Existence via Pure-OM-2 Bit-Parallel Search",
+   "10.5281/zenodo.24729708"
+  ],
+  [
+   2026,
+   "The Optimal Golomb Ruler & Modular Singer Sidon Collider: Exact Exhaustive Classification of G(2)..G(11) and Cyclic q=6 (N=43) Projective-Plane Non-Existence via Pure-OM-2 Bit-Parallel Search",
+   "10.5281/zenodo.24709453"
+  ],
+  [
+   2026,
+   "The Optimal Golomb Ruler & Modular Singer Sidon Collider: Exact Exhaustive Classification of G(2)..G(11) and Cyclic q=6 (N=43) Projective-Plane Non-Existence via Pure-OM-2 Bit-Parallel Search",
+   "10.5281/zenodo.24708913"
+  ],
+  [
+   2026,
+   "Erdos Problem \\#153: Lower Bounds for Sidon Sumset Gaps and an Exponential Tail for Modular Cuts",
+   "10.5281/zenodo.24701351"
+  ],
+  [
+   2026,
+   "Erdos Problem \\#153: Lower Bounds for Sidon Sumset Gaps and an Exponential Tail for Modular Cuts",
+   "10.5281/zenodo.24701350"
+  ],
+  [
+   2026,
+   "Erdos Problem 827: A Binary Sidon Realization and a Lower Bound for the Distinct-Circumradius Threshold",
+   "10.5281/zenodo.24699878"
+  ],
+  [
+   2026,
+   "Erdos Problem 827: A Binary Sidon Realization and a Lower Bound for the Distinct-Circumradius Threshold",
+   "10.5281/zenodo.24699879"
+  ],
+  [
+   2026,
+   "Erdos Problem \\#153: Logarithmic Sidon Sumset Gap Bounds Near Maximal Density and for Modular Cuts",
+   "10.5281/zenodo.24699815"
+  ],
+  [
+   2026,
+   "Erdos Problem \\#153 for Cyclic Cuts of Modular Sidon Sets:  An Expected 8 n - O(1) Bound on Mean Squared Sumset Gaps",
+   "10.5281/zenodo.24698482"
+  ],
+  [
+   2026,
+   "Erdos Problem \\#153 for Cyclic Cuts of Modular Sidon Sets:  An Expected 8 n - O(1) Bound on Mean Squared Sumset Gaps",
+   "10.5281/zenodo.24698483"
+  ],
+  [
+   2026,
+   "An Improved Unconditional Lower Bound C_{1a} >= 13113/10000 for Tao's Sidon Autocorrelation Constant",
+   "10.5281/zenodo.24648478"
+  ],
+  [
+   2026,
+   "A second-order Sidon interval for fourth powers",
+   "10.5281/zenodo.24645981"
+  ],
+  [
+   2026,
+   "Deterministic symmetric approximation of Sidon window–table witnesses",
+   "10.5281/zenodo.24644408"
+  ],
+  [
+   2026,
+   "Deterministic symmetric approximation of Sidon window–table witnesses",
+   "10.5281/zenodo.24644407"
+  ],
+  [
+   2026,
+   "Spectral Sidon Sets in Matrix Algebras: Non-Commutative Packing Advantages, Hierarchical Hessenberg Decoding, and Arithmetic Obstructions",
+   "10.5281/zenodo.24641973"
+  ],
+  [
+   2026,
+   "Spectral Sidon Sets in Matrix Algebras: Non-Commutative Packing Advantages, Hierarchical Hessenberg Decoding, and Arithmetic Obstructions",
+   "10.5281/zenodo.24641974"
+  ],
+  [
+   2026,
+   "nütz / math: Formally Verified Mathematical Bounds, Certificates, and Lean 4 Proofs",
+   "10.5281/zenodo.24609497"
+  ],
+  [
+   2026,
+   "Nonexistence of perfect two-error-correcting codes when the alphabet size has exactly two prime divisors",
+   "10.5281/zenodo.24596384"
+  ],
+  [
+   2026,
+   "Nonexistence of perfect two-error-correcting codes when the alphabet size has exactly two prime divisors",
+   "10.5281/zenodo.24596383"
+  ],
+  [
+   2026,
+   "Separated Sidon sets and separated triple sums in cyclic groups",
+   "10.5281/zenodo.24575631"
+  ],
+  [
+   2026,
+   "Homometry and the Reconstruction of Relations: Admissibility, information, and stable reconstruction",
+   "10.5281/zenodo.24575375"
+  ],
+  [
+   2026,
+   "A Kernel-Verified Rational Step-Function Upper Bound for the Sidon Autoconvolution Constant C1a in Lean 4",
+   "10.5281/zenodo.24548337"
+  ],
+  [
+   2026,
+   "eddiepark92-spec/erdos-530-sidon-lean: v1.0 — Erdős #530 Sidon subsets (Lean 4)",
+   "10.5281/zenodo.24528337"
+  ],
+  [
+   2026,
+   "eddiepark92-spec/erdos-530-sidon-lean: v1.0 — Erdős #530 Sidon subsets (Lean 4)",
+   "10.5281/zenodo.24528338"
+  ],
+  [
+   2026,
+   "A dedicação de Mitra tauroctônico em Sidon — MD-EPI-C05-NE-A07-04",
+   "10.5281/zenodo.24489958"
+  ],
+  [
+   2026,
+   "A dedicação de Mitra tauroctônico em Sidon — MD-EPI-C05-NE-A07-04",
+   "10.5281/zenodo.24489956"
+  ],
+  [
+   2026,
+   "A dedicação da figura leontocéfala de Sidon — MD-EPI-C05-NE-A07-03",
+   "10.5281/zenodo.24489957"
+  ],
+  [
+   2026,
+   "A dedicação da figura leontocéfala de Sidon — MD-EPI-C05-NE-A07-03",
+   "10.5281/zenodo.24489959"
+  ],
+  [
+   2026,
+   "A dedicação do Hecateion de Sidon — MD-EPI-C05-NE-A07-02",
+   "10.5281/zenodo.24489595"
+  ],
+  [
+   2026,
+   "A dedicação do Hecateion de Sidon — MD-EPI-C05-NE-A07-02",
+   "10.5281/zenodo.24489596"
+  ],
+  [
+   2026,
+   "Homometry and the Reconstruction of Relations: Admissibility, information, and stable reconstruction",
+   "10.5281/zenodo.24451452"
+  ],
+  [
+   2026,
+   "Multiplicative Sidon basis",
+   "10.48550/arxiv.2611.26555"
+  ],
+  [
+   2026,
+   "The Walsh spectrum of the Dobbertin APN function",
+   "10.48550/arxiv.2611.18907"
+  ],
+  [
+   2026,
+   "Infinite Generalized Sidon Sets with a Negative Answer to a Problem of Szemerédi",
+   "10.48550/arxiv.2611.01871"
+  ],
+  [
+   2026,
+   "Two-kernel smoothing certificates for Sidon sets, re: Carter–O'Bryant–Tao WT.",
+   "10.5281/zenodo.24163953"
+  ],
+  [
+   2026,
+   "Two-kernel smoothing certificates for Sidon sets, re: Carter–O'Bryant–Tao WT.",
+   "10.5281/zenodo.24163952"
+  ],
+  [
+   2026,
+   "Symmetric certificates for the Sidon set bound h(N) ≤ N^(1/2) + 0.9428095·N^(1/4) + O(1) (Erdős problem 30)",
+   "10.5281/zenodo.24138213"
+  ],
+  [
+   2026,
+   "Symmetric certificates for the Sidon set bound h(N) ≤ N^(1/2) + 0.9428095·N^(1/4) + O(1) (Erdős problem 30)",
+   "10.5281/zenodo.24138215"
+  ],
+  [
+   2026,
+   "On the Thickness of Infinite Generalized Sidon Sets, II",
+   "10.48550/arxiv.2607.23795"
+  ],
+  [
+   2026,
+   "Code for \"Sidon sets and the exact limit of pair-correlation bounds\" and \"Sidon sets beyond pair correlations\"",
+   "10.5281/zenodo.24048247"
+  ],
+  [
+   2026,
+   "Code for \"Sidon sets and the exact limit of pair-correlation bounds\" and \"Sidon sets beyond pair correlations\"",
+   "10.5281/zenodo.24048248"
+  ],
+  [
+   2026,
+   "An effective four-unit bracket for noncyclic Sidon pair relaxations",
+   "10.5281/zenodo.24015162"
+  ],
+  [
+   2026,
+   "Zero-Collision Frequency-Multiplexed Qubit Readout by Sidon Allocation",
+   "10.5281/zenodo.22865286"
+  ],
+  [
+   2026,
+   "Zero-Collision Frequency-Multiplexed Qubit Readout by Sidon Allocation",
+   "10.5281/zenodo.22865285"
+  ],
+  [
+   2026,
+   "Dilated Singer sets and the excess in Erdős's Sidon problem: a curve-counting theorem, forbidden-structure laws, a resonance theorem, exact Galois autocorrelations, and a reduction",
+   "10.5281/zenodo.23407356"
+  ],
+  [
+   2026,
+   "An effective four-unit bracket for noncyclic Sidon pair relaxations",
+   "10.5281/zenodo.23966213"
+  ],
+  [
+   2025,
+   "Une nécropole royale à Sidon : fouilles de Hamdy Bey / Osman Hamdi Bey, Theodore Reinach",
+   "10.34847/nkl.f9f0m36i"
+  ],
+  [
+   2026,
+   "Dilated Singer sets and the excess in Erdős's Sidon problem: a curve-counting theorem, forbidden-structure laws, a resonance theorem, exact Galois autocorrelations, and a reduction",
+   "10.5281/zenodo.23873729"
+  ],
+  [
+   2026,
+   "A Sunflower Classification of Gaps in Maximal Sidon Spectra of Four-Prime Divisor Sets - Reproducibility Archive",
+   "10.5281/zenodo.22720961"
+  ],
+  [
+   2026,
+   "A Sunflower Classification of Gaps in Maximal Sidon Spectra of Four-Prime Divisor Sets - Reproducibility Archive",
+   "10.5281/zenodo.23836213"
+  ],
+  [
+   2026,
+   "Dilated Singer sets and the excess in Erdős's Sidon problem: a curve-counting theorem, forbidden-structure laws, a resonance theorem, exact Galois autocorrelations, and a reduction",
+   "10.5281/zenodo.23809651"
+  ],
+  [
+   2026,
+   "Sidon sets in F_3^7: a 34-point example and the upper bound 46",
+   "10.5281/zenodo.23773590"
+  ],
+  [
+   2026,
+   "MathIS Sidon Frontier: Pair-Moment Proof Preprint and Exact Certificates",
+   "10.5281/zenodo.23439039"
+  ],
+  [
+   2026,
+   "MathIS Sidon Frontier: Pair-Moment Proof Preprint and Exact Certificates",
+   "10.5281/zenodo.23607543"
+  ],
+  [
+   2026,
+   "MathIS Sidon Frontier: Exact Symmetric and Two-Sided Certificates",
+   "10.5281/zenodo.23592514"
+  ],
+  [
+   2026,
+   "MathIS Sidon Frontier: R9, R16 and Exact Two-Sided Certificates",
+   "10.5281/zenodo.23555594"
+  ],
+  [
+   2026,
+   "MathIS Sidon Frontier: R9, R16 and Exact Two-Sided Certificates",
+   "10.5281/zenodo.23548458"
+  ],
+  [
+   2026,
+   "Erdős Problem #757: no (4,5)-set with Sidon ratio below 4/7 on fewer than 25 points, and the 14-point classification",
+   "10.5281/zenodo.23544792"
+  ],
+  [
+   2026,
+   "Erdős Problem #757: no (4,5)-set with Sidon ratio below 4/7 on fewer than 25 points, and the 14-point classification",
+   "10.5281/zenodo.23544780"
+  ],
+  [
+   2026,
+   "Erdős Problem #757: no 16-point (4,5)-set with Sidon number 9, and the 14-point classification",
+   "10.5281/zenodo.23494597"
+  ],
+  [
+   2026,
+   "A rounding morphism for additive structure: Sidon subsets and codes with separated pair-sums",
+   "10.5281/zenodo.23484825"
+  ],
+  [
+   2026,
+   "Dilated Singer sets and the excess in Erdős's Sidon problem: a curve-counting theorem, forbidden-structure laws, and a reduction",
+   "10.5281/zenodo.23470952"
+  ],
+  [
+   2026,
+   "Sidon Sets, Additive Energy, and the Optimal Cloning of Finite Phase-State Codebooks",
+   "10.5281/zenodo.23444464"
+  ],
+  [
+   2026,
+   "Sidon Sets, Additive Energy, and the Optimal Cloning of Finite Phase-State Codebooks",
+   "10.5281/zenodo.23428376"
+  ],
+  [
+   2026,
+   "MathIS Sidon Frontier: Exact R9 and R16 Certificates",
+   "10.5281/zenodo.23439041"
+  ],
+  [
+   2026,
+   "Sidon Sets, Additive Energy, and the Optimal Cloning of Finite Phase-State Codebooks",
+   "10.5281/zenodo.23428377"
+  ],
+  [
+   2026,
+   "模 p² 单位群中的加法三角形:Sidon 集、Wieferich 条件与精确计数",
+   "10.5281/zenodo.23421964"
+  ],
+  [
+   2026,
+   "Gaps in dilates of Bose sets, moments of dilated Singer sets, and the excess in Erdős's Sidon problem: numerical evidence",
+   "10.5281/zenodo.23407357"
+  ],
+  [
+   2026,
+   "An explicit second-order bound for Sidon sets",
+   "10.5281/zenodo.23273526"
+  ],
+  [
+   2026,
+   "An explicit second-order bound for Sidon sets",
+   "10.5281/zenodo.23103979"
+  ],
+  [
+   2026,
+   "Partition regular linear equations over Sidon sets",
+   "10.48550/arxiv.2610.11840"
+  ],
+  [
+   2026,
+   "An explicit second-order bound for Sidon sets",
+   "10.5281/zenodo.23103980"
+  ],
+  [
+   2026,
+   "An explicit second-order bound for Sidon sets",
+   "10.5281/zenodo.23105891"
+  ],
+  [
+   2026,
+   "A Note on EFX Inapproximability for Chores",
+   "10.48550/arxiv.2605.21448"
+  ],
+  [
+   2026,
+   "Orthogonal and unitary signings of cube-like graphs",
+   "10.48550/arxiv.2609.33819"
+  ],
+  [
+   2026,
+   "The Wiener norm of lifts of dense Sidon sets",
+   "10.48550/arxiv.2609.31335"
+  ],
+  [
+   2026,
+   "Saturated Sidon Sets in Consecutive Intervals: The Eight-Mark Threshold Is 144",
+   "10.5281/zenodo.22957286"
+  ],
+  [
+   2026,
+   "Multiplicity Thresholds for Sidon Divisor Sets and Cyclic Triple Collisions",
+   "10.5281/zenodo.22957035"
+  ],
+  [
+   2026,
+   "Multiplicity Thresholds for Sidon Divisor Sets and Cyclic Triple Collisions",
+   "10.5281/zenodo.22957036"
+  ],
+  [
+   2026,
+   "NikolSavova/erdos-1208-distance-sidon: Initial release",
+   "10.5281/zenodo.22943885"
+  ],
+  [
+   2026,
+   "Odd-Exponent Bounds for Nonabelian Sidon Sets and Quantitative Gaps for Convolution Roots",
+   "10.5281/zenodo.22918719"
+  ],
+  [
+   2026,
+   "Odd-Exponent Bounds for Nonabelian Sidon Sets and Quantitative Gaps for Convolution Roots",
+   "10.5281/zenodo.22918720"
+  ],
+  [
+   2026,
+   "Infinite Sidon-type sets for zero-sum linear forms",
+   "10.48550/arxiv.2607.20753"
+  ],
+  [
+   2026,
+   "The Erdős–Turán Upper Bound for Sidon Sets",
+   "10.5281/zenodo.22849552"
+  ],
+  [
+   2026,
+   "The Erdős–Turán Upper Bound for Sidon Sets",
+   "10.5281/zenodo.22849553"
+  ],
+  [
+   2026,
+   "Koszul–Sidon Rigidity for (n+3) Cubic Decompositions over Dyadic Rings",
+   "10.5281/zenodo.22850841"
+  ],
+  [
+   2026,
+   "Koszul–Sidon Rigidity for (n+3) Cubic Decompositions over Dyadic Rings",
+   "10.5281/zenodo.22850842"
+  ],
+  [
+   2025,
+   "Sidon集合完整证明:Erdős问题#30的解决 Complete Proof of Sidon Sets: Solution to Erdős Problem #30",
+   "10.5281/zenodo.17995601"
+  ],
+  [
+   2025,
+   "Sidon集合完整证明:Erdős问题#30的解决 Complete Proof of Sidon Sets: Solution to Erdős Problem #30",
+   "10.5281/zenodo.17995602"
+  ],
+  [
+   2026,
+   "Erdős Problem #041: Sidon集合推广问题的完整证明 Complete Proof of Erdős Problem #041: Generalized Sidon Sets",
+   "10.5281/zenodo.18210503"
+  ],
+  [
+   2026,
+   "Small maximal Sidon sets in vector spaces of odd characteristic",
+   "10.5281/zenodo.22779464"
+  ],
+  [
+   2026,
+   "Small maximal Sidon sets in vector spaces of odd characteristic",
+   "10.5281/zenodo.22779465"
+  ],
+  [
+   2026,
+   "PRIMES AT THE LEGENDRE SCALE: UNIVERSAL SIDON RIGIDITY, THE 2D MAIER MATRIX, AND THE CONDENSED MATHEMATICS PIVOT",
+   "10.5281/zenodo.21863331"
+  ],
+  [
+   2026,
+   "PRIMES AT THE LEGENDRE SCALE: UNIVERSAL SIDON RIGIDITY, THE 2D MAIER MATRIX, AND ALGEBRAIC PIVOTS",
+   "10.5281/zenodo.21863332"
+  ],
+  [
+   2026,
+   "A Sunflower Classification of Gaps in Maximal Sidon Spectra of Four-Prime Divisor Sets - Reproducibility Archive",
+   "10.5281/zenodo.22720962"
+  ],
+  [
+   2026,
+   "Statue from Sidon I",
+   "10.5281/zenodo.21164668"
+  ],
+  [
+   2026,
+   "The Necropolis of Sidon",
+   "10.5281/zenodo.20212323"
+  ],
+  [
+   2026,
+   "Improved Bounds for Generalized Sidon Sets",
+   "10.6084/m9.figshare.33549037.v1"
+  ],
+  [
+   2026,
+   "Improved Bounds for Generalized Sidon Sets",
+   "10.6084/m9.figshare.33549037"
+  ],
+  [
+   2026,
+   "HIGH REPRESENTATION TAILS IN UNIONS OF PERFECT CO-SIDON PAIRS",
+   "10.6084/m9.figshare.33471175.v1"
+  ],
+  [
+   2026,
+   "HIGH REPRESENTATION TAILS IN UNIONS OF PERFECT CO-SIDON PAIRS",
+   "10.6084/m9.figshare.33471175"
+  ],
+  [
+   2026,
+   "sandip2262-blip/codebooks: An improved two-error-correcting binary code of length 16",
+   "10.5281/zenodo.21313359"
+  ],
+  [
+   2026,
+   "The Necropolis of Sidon",
+   "10.5281/zenodo.20212322"
+  ],
+  [
+   2026,
+   "The Necropolis of Sidon",
+   "10.5281/zenodo.21677590"
+  ],
+  [
+   2026,
+   "An Improved Upper Bound for Finite Sidon Sets via Vector-Valued Smoothing",
+   "10.48550/arxiv.2607.01169"
+  ],
+  [
+   2026,
+   "Lean 4 formalization of classical Sidon set bounds (Erdős Problem #30)",
+   "10.5281/zenodo.19444427"
+  ],
+  [
+   2026,
+   "Lean 4 formalization of classical Sidon set bounds (Erdős Problem #30)",
+   "10.5281/zenodo.19444428"
+  ],
+  [
+   2026,
+   "Local limits along squares and prime values of digital functions",
+   "10.5281/zenodo.22164902"
+  ],
+  [
+   2026,
+   "Local limits along squares and prime values of digital functions",
+   "10.5281/zenodo.22164901"
+  ],
+  [
+   2026,
+   "Statue from Sidon II",
+   "10.5281/zenodo.20165660"
+  ],
+  [
+   2026,
+   "Statue from Sidon II",
+   "10.5281/zenodo.20165659"
+  ],
+  [
+   2026,
+   "Statue from Sidon II",
+   "10.5281/zenodo.21164089"
+  ],
+  [
+   2026,
+   "Formal Verification of Sidon Set Upper Bounds in Lean 4 with Mathlib: Erdos Problem 30",
+   "10.5281/zenodo.19324239"
+  ],
+  [
+   2026,
+   "Statue from Sidon I",
+   "10.5281/zenodo.20188686"
+  ],
+  [
+   2026,
+   "Statue from Sidon I",
+   "10.5281/zenodo.20188687"
+  ],
+  [
+   2026,
+   "Sidon sequences and nonpositive curvature",
+   "10.5169/seals-1106009"
+  ],
+  [
+   2026,
+   "Vela verified frontier: sidon-sets",
+   "10.5281/zenodo.20709454"
+  ],
+  [
+   2026,
+   "Vela verified frontier: sidon-sets",
+   "10.5281/zenodo.20709455"
+  ],
+  [
+   2026,
+   "Large Sidon Subsets and Pair-Sum Multiplicities of Distinct Multinomial Coefficients",
+   "10.48550/arxiv.2608.02667"
+  ],
+  [
+   2026,
+   "On Lacunarity and Sidon-Type Properties for Subsystems of Characters of Compact Abelian Groups",
+   "10.48550/arxiv.2605.01572"
+  ],
+  [
+   2025,
+   "Rehabilitation of Historical Cities of the Mediterranean Using the Notions of Modular Patterns – Case Study of Sidon",
+   "10.18744/6abc8523-a4fb-46b5-8149-7ecf608d8a29"
+  ],
+  [
+   2026,
+   "An asymptotic Sidon basis of order $3-η$",
+   "10.48550/arxiv.2607.11351"
+  ],
+  [
+   2026,
+   "The Kővari-Sós-Turán theorem for $\\operatorname{GF}(q)$-representable matroids",
+   "10.48550/arxiv.2607.15226"
+  ],
+  [
+   2026,
+   "A combinatorial large sieve for Sidon sets, distances, and norm forms",
+   "10.48550/arxiv.2606.17487"
+  ],
+  [
+   2026,
+   "Dense finite Sidon sets on arithmetic progressions",
+   "10.48550/arxiv.2606.15041"
+  ],
+  [
+   2026,
+   "The Sidon Decomposition Problem in Abelian Groups of Bounded Torsion",
+   "10.48550/arxiv.2606.06669"
+  ],
+  [
+   2026,
+   "Geometric Sidon Problems",
+   "10.48550/arxiv.2606.05841"
+  ],
+  [
+   2026,
+   "Formalizing Singer Sidon Constructions and Sidon Set Infrastructure in Lean 4",
+   "10.48550/arxiv.2605.03274"
+  ],
+  [
+   2026,
+   "On Sidon sets with squares, cubes and quartics in short intervals",
+   "10.48550/arxiv.2602.08807"
+  ],
+  [
+   2026,
+   "On the largest Sidon subset in a finite subset of $\\mathbb{R}^N$",
+   "10.48550/arxiv.2605.03181"
+  ],
+  [
+   2026,
+   "Gaps in Multiplicative Sidon Sets",
+   "10.48550/arxiv.2605.02064"
+  ],
+  [
+   2026,
+   "Sidon-type inequalities for $p$-adic analogues of Rademacher chaos",
+   "10.48550/arxiv.2604.27181"
+  ],
+  [
+   2026,
+   "On the rainbow Cameron-Erdős problem with respect to generalized Sidon sets of multidimensional grids",
+   "10.48550/arxiv.2604.12623"
+  ],
+  [
+   2025,
+   "On the diameter of finite Sidon sets",
+   "10.3929/ethz-b-000728813"
+  ],
+  [
+   2026,
+   "On the (Fourier analytic) Sidon constant of {0,1,2,3}",
+   "10.48550/arxiv.2603.28229"
+  ],
+  [
+   2026,
+   "Strong Computational Heuristic Evidence for Erdős Problem #43: Disjoint Sidon Sets and Asymptotic Bounds",
+   "10.5281/zenodo.18227961"
+  ],
+  [
+   2026,
+   "Strong Computational Heuristic Evidence for Erdős Problem #42: Asymptotic Behavior of Maximal Sidon Sets and Disjoint Differences",
+   "10.5281/zenodo.18218435"
+  ],
+  [
+   2026,
+   "Strong Computational Heuristic Evidence for Erdős Problem #42: Asymptotic Behavior of Maximal Sidon Sets and Disjoint Differences",
+   "10.5281/zenodo.18704059"
+  ],
+  [
+   2025,
+   "Sidon: Fast and Robust Open-Source Multilingual Speech Restoration for Large-scale Dataset Cleansing",
+   "10.48550/arxiv.2509.17052"
+  ],
+  [
+   2025,
+   "Forbidden Sidon subsets of perfect difference sets, featuring a human-assisted proof",
+   "10.48550/arxiv.2510.19804"
+  ],
+  [
+   2026,
+   "Computational Exploration of Erdős Problem #43: Disjoint Sidon Sets and Asymptotic Bounds",
+   "10.5281/zenodo.18227962"
+  ],
+  [
+   2026,
+   "Computational Verification of Erdős Problem #42: Asymptotic Behavior of Maximal Sidon Sets and Disjoint Differences - Version 2: Comprehensive Gap Geography Analysis",
+   "10.5281/zenodo.18225902"
+  ],
+  [
+   2026,
+   "Computational Verification of Erdős Problem #42: Asymptotic Behavior of Maximal Sidon Sets and Disjoint Differences",
+   "10.5281/zenodo.18218436"
+  ],
+  [
+   2025,
+   "ENTROPY AND ARITHMETIC PROGRESSION METHODS FOR INFINITE SIDON SETS *",
+   "10.13140/rg.2.2.21649.29283"
+  ],
+  [
+   2025,
+   "On the Sidon Ideal",
+   "10.5281/zenodo.17535171"
+  ],
+  [
+   2025,
+   "New constructions of cyclic constant-dimension subspace codes based on Sidon spaces and subspace polynomials",
+   "10.48550/arxiv.2509.18704"
+  ],
+  [
+   2025,
+   "New constructions and bounds for nonabelian Sidon sets with applications to Turán-type problems",
+   "10.48550/arxiv.2509.07750"
+  ],
+  [
+   2025,
+   "Affine Equivalence of Subsets of $\\mathbb{F}_2^n$ via Venn Diagrams and Applications to Sidon Sets",
+   "10.48550/arxiv.2509.00556"
+  ],
+  [
+   2025,
+   "Is it true that most sets are Sidon?",
+   "10.48550/arxiv.2507.03413"
+  ],
+  [
+   2025,
+   "The Erdos–Selfridge Bound for Product-Free Sets and Multiplicative Sidon Sets: A Sharp Elementary Proof",
+   "10.5281/zenodo.15565844"
+  ],
+  [
+   2025,
+   "Paul d'Antioche, évêque melkite de Sidon",
+   "10.71517/zmr.v51i3.20465"
+  ],
+  [
+   2025,
+   "Proxeny for Apollonides son of Demetrios of Sidon",
+   "10.13135/ela-424"
+  ],
+  [
+   2025,
+   "On generalizing cryptographic results to Sidon sets in $\\mathbb{F}_2^n$",
+   "10.48550/arxiv.2501.11184"
+  ]
+ ]
+}

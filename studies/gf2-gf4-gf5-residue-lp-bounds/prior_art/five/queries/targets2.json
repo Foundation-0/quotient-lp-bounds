@@ -1,0 +1,9 @@
+{
+ "url": "https://api.openalex.org/works?filter=title_and_abstract.search%3A%28%22quinary%22+OR+%22GF%285%29%22+OR+%22F5%22+OR+%225-ary%22%29+AND+%28%22code%22+OR+%22codes%22%29+AND+%28%2269%2C57%2C9%22+OR+%2270%2C57%2C10%22%29&select=id%2Ctitle%2Cdoi%2Cpublication_year&per_page=100",
+ "utc": "2026-12-29T18:17:14.222050+00:00",
+ "bytes": 2194,
+ "raw_sha256": "6427c66d49e285906f76afbe911852db41f3729020d83a469a40228e9850aee5",
+ "total": 0,
+ "echo": "get works with ((stemmed \"5-ary\" OR stemmed \"F5\" OR stemmed \"GF(5)\" OR stemmed \"quinary\") AND (stemmed \"69,57,9\" OR stemmed \"70,57,10\") AND (stemmed \"code\" OR stemmed \"codes\")) in the title or abstract",
+ "rows": []
+}

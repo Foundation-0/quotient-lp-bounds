@@ -1,0 +1,545 @@
+{
+ "url": "https://api.datacite.org/dois?query=%28titles.title%3A%28%22quinary%22+OR+%22GF%285%29%22+OR+%22linear+code%22+OR+codetables.de+OR+%22Delsarte+LP%22%29+OR+descriptions.description%3A%28%22quinary+linear+code%22+OR+%22GF%285%29%22+OR+codetables.de%29%29+AND+%28titles.title%3A%28nonexistence+OR+%22non-existence%22+OR+%22upper+bound%22+OR+%22minimum+length%22%29+OR+descriptions.description%3A%28nonexistence+OR+%22non-existence%22+OR+%22upper+bound%22%29%29+AND+publicationYear%3A%5B2024+TO+2026%5D&page%5Bsize%5D=500&fields%5Bdois%5D=doi%2Ctitles%2CpublicationYear",
+ "utc": "2026-12-29T18:17:12.807663+00:00",
+ "bytes": 28198,
+ "raw_sha256": "414981aa8777ba86e0f713b124ee1c7b9e674685c86952c1a590e3e72701ad33",
+ "total": 107,
+ "echo": "",
+ "rows": [
+  [
+   2026,
+   "Explicit Pure Binary Quantum Stabilizer Code [[100, 68, 7]]_2 with Exhaustive Meet-in-the-Middle Certificate",
+   "10.5281/zenodo.25755270"
+  ],
+  [
+   2026,
+   "Explicit Pure Binary Quantum Stabilizer Code [[100, 68, 7]]_2 with Exhaustive Meet-in-the-Middle Certificate",
+   "10.5281/zenodo.25755575"
+  ],
+  [
+   2026,
+   "Explicit Pure Binary Quantum Stabilizer Code [[100, 68, 7]]_2 with Exhaustive Meet-in-the-Middle Certificate",
+   "10.5281/zenodo.25755271"
+  ],
+  [
+   2026,
+   "No qubit stabilizer code [[n, n-9, 4]] for 34 <= n <= 38: an axiom-free Lean 4 proof",
+   "10.5281/zenodo.25678338"
+  ],
+  [
+   2026,
+   "No qubit stabilizer code [[n, n-9, 4]] for 34 <= n <= 38: an axiom-free Lean 4 proof",
+   "10.5281/zenodo.25678337"
+  ],
+  [
+   2026,
+   "Correction: Refutation of the +9 Even-Redundancy Coding Bound and Exact CRT-48 Diophantine Repulsion in the Linear-Weight Cauchy–Schwarz Sieve",
+   "10.5281/zenodo.25397159"
+  ],
+  [
+   2026,
+   "Correction: Refutation of the +9 Even-Redundancy Coding Bound and Exact CRT-48 Diophantine Repulsion in the Linear-Weight Cauchy–Schwarz Sieve",
+   "10.5281/zenodo.25677637"
+  ],
+  [
+   2026,
+   "195 qubit stabilizer codes improving the lower bounds of codetables.de",
+   "10.5281/zenodo.25108365"
+  ],
+  [
+   2026,
+   "195 qubit stabilizer codes improving the lower bounds of codetables.de",
+   "10.5281/zenodo.25647439"
+  ],
+  [
+   2026,
+   "Correction: Refutation of the +9 Even-Redundancy Coding Bound and Exact CRT-48 Diophantine Repulsion in the Linear-Weight Cauchy–Schwarz Sieve",
+   "10.5281/zenodo.25646583"
+  ],
+  [
+   2026,
+   "Trace polynomials and switched point sets: a binary [192,36,64] code family and four exact minimum distances",
+   "10.5281/zenodo.25623120"
+  ],
+  [
+   2026,
+   "Trace polynomials and switched point sets: a binary [192,36,64] code family and four exact minimum distances",
+   "10.5281/zenodo.25623121"
+  ],
+  [
+   2026,
+   "Best Known, Vol. 1: Linear Codes",
+   "10.5281/zenodo.25636038"
+  ],
+  [
+   2026,
+   "Best Known, Vol. 1: Linear Codes",
+   "10.5281/zenodo.25636039"
+  ],
+  [
+   2026,
+   "Explicit 2750-Word Quinary Covering Code Showing K_5(11, 4) <= 2750",
+   "10.5281/zenodo.25626593"
+  ],
+  [
+   2026,
+   "Explicit 2750-Word Quinary Covering Code Showing K_5(11, 4) <= 2750",
+   "10.5281/zenodo.25626594"
+  ],
+  [
+   2026,
+   "Zero-Float Certified Quantum Coding and Nonlocality Certificates",
+   "10.5281/zenodo.25461843"
+  ],
+  [
+   2026,
+   "Zero-Float Certified Quantum Coding and Nonlocality Certificates",
+   "10.5281/zenodo.25535416"
+  ],
+  [
+   2026,
+   "Zero-Float Certified Quantum Coding, Many-Body Coherence, and Nonlocality Certificates",
+   "10.5281/zenodo.25517880"
+  ],
+  [
+   2026,
+   "Zero-Float Certified Quantum Coding, Many-Body Coherence, and Nonlocality Certificates",
+   "10.5281/zenodo.25512280"
+  ],
+  [
+   2026,
+   "Zero-Float Certified Quantum Coding, Many-Body Coherence, and Nonlocality Certificates",
+   "10.5281/zenodo.25509172"
+  ],
+  [
+   2026,
+   "Zero-Float Certified Quantum Coding, Many-Body Coherence, and Nonlocality Certificates",
+   "10.5281/zenodo.25506436"
+  ],
+  [
+   2026,
+   "Formal Lean 4 Upper Bounds for Binary Quantum Stabilizer Codes (1,355 Tightened Entries on Grassl's Table, n <= 256)",
+   "10.5281/zenodo.25249415"
+  ],
+  [
+   2026,
+   "Formal Lean 4 Upper Bounds for Binary Quantum Stabilizer Codes (1,355 Tightened Entries on Grassl's Table, n <= 256)",
+   "10.5281/zenodo.25249416"
+  ],
+  [
+   2026,
+   "Zero-Float Certified Quantum Coding, Many-Body Coherence, and Nonlocality Certificates",
+   "10.5281/zenodo.25474445"
+  ],
+  [
+   2026,
+   "Zero-Float Certified Quantum Coding, Many-Body Coherence, and Nonlocality Certificates",
+   "10.5281/zenodo.25470076"
+  ],
+  [
+   2026,
+   "Zero-Float Certified Quantum Coding, Many-Body Coherence, and Nonlocality Certificates",
+   "10.5281/zenodo.25461844"
+  ],
+  [
+   2026,
+   "Exact Rational Delsarte LP Upper-Bound Certificates for GF(2), GF(3), GF(4), GF(8) Linear Codes on MinT (215 Root Duals, 1,787 Upper-Bound Reductions up to -7, 3 Permanent Closures)",
+   "10.5281/zenodo.25442377"
+  ],
+  [
+   2026,
+   "Exact Rational Delsarte LP Upper-Bound Certificates for GF(2), GF(3), GF(4), GF(8) Linear Codes on MinT (215 Root Duals, 1,787 Upper-Bound Reductions up to -7, 3 Permanent Closures)",
+   "10.5281/zenodo.25442376"
+  ],
+  [
+   2026,
+   "Exact Rational Delsarte LP Upper-Bound Certificates for GF(5), GF(8), GF(9), GF(16) Linear Codes on MinT (53 Root Duals, 609 Upper-Bound Reductions up to -3)",
+   "10.5281/zenodo.25442329"
+  ],
+  [
+   2026,
+   "Exact Rational Delsarte LP Upper-Bound Certificates for GF(5), GF(8), GF(9), GF(16) Linear Codes on MinT (53 Root Duals, 609 Upper-Bound Reductions up to -3)",
+   "10.5281/zenodo.25442330"
+  ],
+  [
+   2026,
+   "Exact Rational Delsarte LP Upper-Bound Certificates for GF(2), GF(3) Linear Codes (50 Root Duals, 1,319 codetables.de/MinT Reductions up to -6)",
+   "10.5281/zenodo.25442280"
+  ],
+  [
+   2026,
+   "Exact Rational Delsarte LP Upper-Bound Certificates for GF(2), GF(3) Linear Codes (50 Root Duals, 1,319 codetables.de/MinT Reductions up to -6)",
+   "10.5281/zenodo.25442279"
+  ],
+  [
+   2026,
+   "Exact Rational Delsarte LP Upper-Bound Certificates for GF(2), GF(3), GF(4) Linear Codes (367 Root Duals, 7,334 codetables.de/MinT Reductions up to -6, 2 Permanent Closures)",
+   "10.5281/zenodo.25441637"
+  ],
+  [
+   2026,
+   "Exact Rational Delsarte LP Upper-Bound Certificates for GF(2), GF(3), GF(4) Linear Codes (367 Root Duals, 7,334 codetables.de/MinT Reductions up to -6, 2 Permanent Closures)",
+   "10.5281/zenodo.25441638"
+  ],
+  [
+   2026,
+   "Exact Rational Delsarte LP Upper-Bound Certificates for Linear Codes on codetables.de/BKLC (130 Root Duals, 3,085 Upper-Bound Reductions, 4 Permanent Closures)",
+   "10.5281/zenodo.25441085"
+  ],
+  [
+   2026,
+   "Exact Rational Delsarte LP Upper-Bound Certificates for Linear Codes on codetables.de/BKLC (130 Root Duals, 3,085 Upper-Bound Reductions, 4 Permanent Closures)",
+   "10.5281/zenodo.25441084"
+  ],
+  [
+   2026,
+   "The Complex Border Rank of Octonion Multiplication Is at Most 17",
+   "10.5281/zenodo.25439715"
+  ],
+  [
+   2026,
+   "The Complex Border Rank of Octonion Multiplication Is at Most 17",
+   "10.5281/zenodo.25439716"
+  ],
+  [
+   2026,
+   "Qubit stabilizer codes improving lower bounds in M. Grassl's code table (v2)",
+   "10.5281/zenodo.23303034"
+  ],
+  [
+   2026,
+   "Qubit stabilizer codes improving lower bounds in M. Grassl's code table (v1)",
+   "10.5281/zenodo.23303035"
+  ],
+  [
+   2026,
+   "Qubit stabilizer codes improving lower bounds in M. Grassl's code table (v2)",
+   "10.5281/zenodo.23481970"
+  ],
+  [
+   2026,
+   "The minimum length of a distance-four triorthogonal ququint code",
+   "10.5281/zenodo.25143691"
+  ],
+  [
+   2026,
+   "qc-code-lp: Lean 4 Pure-Kernel Delsarte-Krawtchouk LP and Orbit-Divisibility Certificates for Binary 2-Quasi-Cyclic Codes",
+   "10.5281/zenodo.24876309"
+  ],
+  [
+   2026,
+   "qc-code-lp: Lean 4 Pure-Kernel Delsarte-Krawtchouk LP and Orbit-Divisibility Certificates for Binary 2-Quasi-Cyclic Codes",
+   "10.5281/zenodo.24876310"
+  ],
+  [
+   2026,
+   "Record Ternary (GF(9)) and Post-Hermitian Quaternary (GF(16)) Quantum Stabilizer Codes via Hermitian-Scaled N = Q^2 - Q + 1 Cyclic Codes",
+   "10.5281/zenodo.25213517"
+  ],
+  [
+   2026,
+   "Record Ternary (GF(9)) and Post-Hermitian Quaternary (GF(16)) Quantum Stabilizer Codes via Hermitian-Scaled N = Q^2 - Q + 1 Cyclic Codes",
+   "10.5281/zenodo.25213518"
+  ],
+  [
+   2026,
+   "Eight new best-known linear codes over GF(7) and GF(9), and nine independent constructions",
+   "10.5281/zenodo.25176032"
+  ],
+  [
+   2026,
+   "Eight new best-known linear codes over GF(7) and GF(9), and nine independent constructions",
+   "10.5281/zenodo.25176033"
+  ],
+  [
+   2026,
+   "New Record Septenary Quantum Stabilizer Codes over GF(49) from the Maximal Elliptic Curve y^2 = x^3 - x (Wave 4)",
+   "10.5281/zenodo.25189402"
+  ],
+  [
+   2026,
+   "Eight Beyond-Elliptic Almost-QMDS Permanent Optimality Closures (LB == UB) over GF(16), GF(25), and GF(49)",
+   "10.5281/zenodo.25182226"
+  ],
+  [
+   2026,
+   "Eight Beyond-Elliptic Almost-QMDS Permanent Optimality Closures (LB == UB) over GF(16), GF(25), and GF(49)",
+   "10.5281/zenodo.25182227"
+  ],
+  [
+   2026,
+   "New Record Octonary Quantum Stabilizer Codes over GF(64) from the Maximal Elliptic Curve y^2 + y = x^3 — Wave 4",
+   "10.5281/zenodo.25182159"
+  ],
+  [
+   2026,
+   "New Record Octonary Quantum Stabilizer Codes over GF(64) from the Maximal Elliptic Curve y^2 + y = x^3 — Wave 4",
+   "10.5281/zenodo.25182160"
+  ],
+  [
+   2026,
+   "New Record Quinary Quantum Stabilizer Codes over GF(25) — Wave 3",
+   "10.5281/zenodo.25180331"
+  ],
+  [
+   2026,
+   "New Record Quinary Quantum Stabilizer Codes over GF(25) — Wave 3",
+   "10.5281/zenodo.25180332"
+  ],
+  [
+   2026,
+   "New Record Ternary (GF(9)) and Quaternary (GF(16)) Quantum Stabilizer Codes — Wave 3",
+   "10.5281/zenodo.25175167"
+  ],
+  [
+   2026,
+   "New Record Ternary (GF(9)) and Quaternary (GF(16)) Quantum Stabilizer Codes — Wave 3",
+   "10.5281/zenodo.25175166"
+  ],
+  [
+   2026,
+   "Explicit 5-General Sets in PG(7, 7), PG(7, 8), and PG(7, 9): New Distance-6 Linear Codes and Strength-5 Orthogonal Arrays",
+   "10.5281/zenodo.25168101"
+  ],
+  [
+   2026,
+   "Explicit 5-General Sets in PG(7, 7), PG(7, 8), and PG(7, 9): New Distance-6 Linear Codes and Strength-5 Orthogonal Arrays",
+   "10.5281/zenodo.25168102"
+  ],
+  [
+   2026,
+   "New Record Septenary Quantum Stabilizer Codes [[15, 5, 6]]_7 (Quantum MDS) and [[20, 2, 9]]_7 from Explicit GF(49)-Linear Hermitian Self-Orthogonal Quasi-Cyclic Codes",
+   "10.5281/zenodo.25168035"
+  ],
+  [
+   2026,
+   "New Record Septenary Quantum Stabilizer Codes [[15, 5, 6]]_7 (Quantum MDS) and [[20, 2, 9]]_7 from Explicit GF(49)-Linear Hermitian Self-Orthogonal Quasi-Cyclic Codes",
+   "10.5281/zenodo.25168034"
+  ],
+  [
+   2026,
+   "New Record Octonary Quantum Stabilizer Codes [[n, k, d]]_8 from Explicit GF(64)-Linear Hermitian Self-Orthogonal Codes",
+   "10.5281/zenodo.25167343"
+  ],
+  [
+   2026,
+   "New Record Octonary Quantum Stabilizer Codes [[n, k, d]]_8 from Explicit GF(64)-Linear Hermitian Self-Orthogonal Codes",
+   "10.5281/zenodo.25167344"
+  ],
+  [
+   2026,
+   "New Record Septenary Quantum Stabilizer Codes [[n, k, d]]_7 from Explicit GF(49)-Linear Hermitian Self-Orthogonal Codes",
+   "10.5281/zenodo.25162018"
+  ],
+  [
+   2026,
+   "Thirteen New GF(16)-Linear Hermitian Self-Orthogonal Codes Improving Open Quaternary Quantum Stabilizer Bounds",
+   "10.5281/zenodo.25159331"
+  ],
+  [
+   2026,
+   "Exact Infinite-Degree Delsarte LP Collapse Classification for Frame Energy on Compact Rank-One Projective Spaces",
+   "10.6084/m9.figshare.35306881"
+  ],
+  [
+   2026,
+   "Exact Infinite-Degree Delsarte LP Collapse Classification for Frame Energy on Compact Rank-One Projective Spaces",
+   "10.6084/m9.figshare.35306881.v1"
+  ],
+  [
+   2026,
+   "A linear [98, 8, 72] code over GF(7)",
+   "10.5281/zenodo.25094528"
+  ],
+  [
+   2026,
+   "A linear [98, 8, 72] code over GF(7)",
+   "10.5281/zenodo.25094527"
+  ],
+  [
+   2026,
+   "Explicit Constructions and Purity Audit for Quantum AME States (n <= 20) and MDS Codes (v1.0.0)",
+   "10.5281/zenodo.24651265"
+  ],
+  [
+   2026,
+   "Explicit Constructions and Purity Audit for Quantum AME States (n <= 20) and MDS Codes (v1.0.0)",
+   "10.5281/zenodo.24651264"
+  ],
+  [
+   2026,
+   "A Simple 3-Query Locally Correctable Linear Code Over Arbitrary Fields",
+   "10.48550/arxiv.2612.07561"
+  ],
+  [
+   2026,
+   "Pure [[44, 4, 11]]_2 Binary Quantum Error-Correcting Code World Record via 4-Circulant Unitary Transvections and Zero-Choice Lean 4.36.0",
+   "10.5281/zenodo.24807448"
+  ],
+  [
+   2026,
+   "Pure [[44, 4, 11]]_2 Binary Quantum Error-Correcting Code World Record via 4-Circulant Unitary Transvections and Zero-Choice Lean 4.36.0",
+   "10.5281/zenodo.24807447"
+  ],
+  [
+   2026,
+   "Pure [[66, 4, 15]]_2 Binary Quantum Error-Correcting Code World Record via 6-Circulant DFT_3 x I_11 Unitary Mixing and Zero-Choice Lean 4.36.0",
+   "10.5281/zenodo.24807351"
+  ],
+  [
+   2026,
+   "Pure [[66, 4, 15]]_2 Binary Quantum Error-Correcting Code World Record via 6-Circulant DFT_3 x I_11 Unitary Mixing and Zero-Choice Lean 4.36.0",
+   "10.5281/zenodo.24807352"
+  ],
+  [
+   2026,
+   "First Distance-13 Binary Quantum Error-Correcting Code World Records: Pure [[62, 10, 13]]_2 and Subcodes [[62, 9, 13]]_2, [[62, 8, 13]]_2 via Hilbert Theorem 90 and Zero-Choice Lean 4.36.0",
+   "10.5281/zenodo.24804524"
+  ],
+  [
+   2026,
+   "First Distance-13 Binary Quantum Error-Correcting Code World Records: Pure [[62, 10, 13]]_2 and Subcodes [[62, 9, 13]]_2, [[62, 8, 13]]_2 via Hilbert Theorem 90 and Zero-Choice Lean 4.36.0",
+   "10.5281/zenodo.24804525"
+  ],
+  [
+   2026,
+   "Certification of a [[93,5,20]] qubit stabilizer code: exact minimum distance for a candidate from arXiv:2610.36700",
+   "10.5281/zenodo.24485590"
+  ],
+  [
+   2026,
+   "Certification of a [[93,5,20]] qubit stabilizer code: exact minimum distance for a candidate from arXiv:2610.36700",
+   "10.5281/zenodo.24485591"
+  ],
+  [
+   2026,
+   "One extra position can cut the number of messages in a three-symbol linear code by a factor of 81",
+   "10.5281/zenodo.24415733"
+  ],
+  [
+   2026,
+   "One extra position can cut the number of messages in a three-symbol linear code by a factor of 81",
+   "10.5281/zenodo.24415732"
+  ],
+  [
+   2026,
+   "There is no binary linear $[65,9,29]$ code",
+   "10.48550/arxiv.2611.24997"
+  ],
+  [
+   2026,
+   "A linear [78, 8, 56] code over GF(7)",
+   "10.5281/zenodo.24136305"
+  ],
+  [
+   2026,
+   "A linear [78, 8, 56] code over GF(7)",
+   "10.5281/zenodo.24136306"
+  ],
+  [
+   2026,
+   "A linear [85, 6, 67] code over GF(8)",
+   "10.5281/zenodo.24132261"
+  ],
+  [
+   2026,
+   "A linear [85, 6, 67] code over GF(8)",
+   "10.5281/zenodo.24132262"
+  ],
+  [
+   2026,
+   "A linear [97, 8, 71] code over GF(7)",
+   "10.5281/zenodo.24132259"
+  ],
+  [
+   2026,
+   "A linear [97, 8, 71] code over GF(7)",
+   "10.5281/zenodo.24132260"
+  ],
+  [
+   2026,
+   "A linear [97, 8, 72] code over GF(8)",
+   "10.5281/zenodo.24112842"
+  ],
+  [
+   2026,
+   "A linear [97, 8, 72] code over GF(8)",
+   "10.5281/zenodo.24112841"
+  ],
+  [
+   2026,
+   "A linear [98, 7, 75] code over GF(8)",
+   "10.5281/zenodo.24098673"
+  ],
+  [
+   2026,
+   "A linear [98, 7, 75] code over GF(8)",
+   "10.5281/zenodo.24098672"
+  ],
+  [
+   2026,
+   "A linear [90, 8, 65] code over GF(7)",
+   "10.5281/zenodo.24098670"
+  ],
+  [
+   2026,
+   "A linear [90, 8, 65] code over GF(7)",
+   "10.5281/zenodo.24098671"
+  ],
+  [
+   2026,
+   "A linear [88, 8, 64] code over GF(7)",
+   "10.5281/zenodo.24098667"
+  ],
+  [
+   2026,
+   "A linear [88, 8, 64] code over GF(7)",
+   "10.5281/zenodo.24098666"
+  ],
+  [
+   2026,
+   "A linear [44, 7, 31] code over GF(9)",
+   "10.5281/zenodo.24112843"
+  ],
+  [
+   2026,
+   "A linear [44, 7, 31] code over GF(9)",
+   "10.5281/zenodo.24112844"
+  ],
+  [
+   2026,
+   "New lower bounds for binary constant-weight codes from prescribed-automorphism search, and two quantum codes meeting their upper bounds",
+   "10.48550/arxiv.2610.24025"
+  ],
+  [
+   2026,
+   "New optimal pure stabilizer codes of minimum distance 4 (15 qubit codes, 1 qutrit code)",
+   "10.5281/zenodo.23295496"
+  ],
+  [
+   2026,
+   "New optimal pure stabilizer codes of minimum distance 4 (15 qubit codes, 1 qutrit code)",
+   "10.5281/zenodo.23295497"
+  ],
+  [
+   2026,
+   "Computational Evidence Against the Existence of a [22, 6, 13]₄ Linear Code: A Report on the Proyecto Estrella Campaign (February – May 2026)",
+   "10.5281/zenodo.23011710"
+  ],
+  [
+   2026,
+   "Computational Evidence Against the Existence of a [22, 6, 13]₄ Linear Code: A Report on the Proyecto Estrella Campaign (February – May 2026)",
+   "10.5281/zenodo.23011709"
+  ],
+  [
+   2025,
+   "Near-Optimal List-Recovery of Linear Code Families",
+   "10.4230/lipics.approx/random.2025.53"
+  ],
+  [
+   2025,
+   "Near-Optimal List-Recovery of Linear Code Families",
+   "10.48550/arxiv.2502.13877"
+  ]
+ ]
+}

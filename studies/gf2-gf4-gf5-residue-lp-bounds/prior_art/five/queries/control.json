@@ -1,0 +1,15 @@
+{
+ "url": "https://api.openalex.org/works?filter=title_and_abstract.search%3A%28%22quinary%22+OR+%22GF%285%29%22+OR+%22F5%22+OR+%225-ary%22%29+AND+%28%22code%22+OR+%22codes%22%29+AND+%28%22207%2C4%2C165%22+OR+%22104%2C4%2C82%22+OR+%22204%2C4%2C162%22%29&select=id%2Ctitle%2Cdoi%2Cpublication_year&per_page=100",
+ "utc": "2026-12-29T18:19:26.195730+00:00",
+ "bytes": 2537,
+ "raw_sha256": "f364b4e85800d596475edfb2b0322ed5c0f80cb8539e5a0aaae79377bc4a34e7",
+ "total": 1,
+ "echo": "get works with ((stemmed \"104,4,82\" OR stemmed \"204,4,162\" OR stemmed \"207,4,165\") AND (stemmed \"5-ary\" OR stemmed \"F5\" OR stemmed \"GF(5)\" OR stemmed \"quinary\") AND (stemmed \"code\" OR stemmed \"codes\")) in the title or abstract",
+ "rows": [
+  [
+   2001,
+   "The Nonexistence of a [207,4,165] Code over GF(5)",
+   "https://doi.org/10.1023/a:1008356719912"
+  ]
+ ]
+}

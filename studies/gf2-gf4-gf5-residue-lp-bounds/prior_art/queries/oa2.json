@@ -1,0 +1,470 @@
+{
+ "url": "https://api.openalex.org/works?filter=title_and_abstract.search%3A%22binary+linear+codes%22+AND+%28%22nonexistence%22+OR+%22non-existence%22+OR+%22linear+programming%22+OR+%22weight+restrictions%22+OR+%22nonexistence+results%22%29&select=id%2Ctitle%2Cdoi%2Cpublication_year&per_page=100",
+ "utc": "2026-12-29T18:11:10.818445+00:00",
+ "bytes": 20399,
+ "raw_sha256": "6a8f94e095dbbd941bceeacf199a4b7b99675909f4fde0920239ec9a038d5ca7",
+ "total": 92,
+ "echo": "get works with (stemmed \"binary linear codes\" AND (stemmed \"linear programming\" OR stemmed \"non-existence\" OR stemmed \"nonexistence results\" OR stemmed \"nonexistence\" OR stemmed \"weight restrictions\")) in the title or abstract",
+ "rows": [
+  [
+   2005,
+   "Using Linear Programming to Decode Binary Linear Codes",
+   "https://doi.org/10.1109/tit.2004.842696"
+  ],
+  [
+   1993,
+   "The linear programming bound for binary linear codes",
+   "https://doi.org/10.1109/18.212302"
+  ],
+  [
+   1990,
+   "The nonexistence of certain binary linear codes",
+   "https://doi.org/10.1109/18.53758"
+  ],
+  [
+   2012,
+   "Adaptive Cut Generation Algorithm for Improved Linear Programming Decoding of Binary Linear Codes",
+   "https://doi.org/10.1109/tit.2012.2204955"
+  ],
+  [
+   1993,
+   "A sharpening of the Johnson bound for binary linear codes and the nonexistence of linear codes with preparata parameters",
+   "https://doi.org/10.1007/bf01388407"
+  ],
+  [
+   2008,
+   "Polytope representations for linear-programming decoding of non-binary linear codes",
+   "https://doi.org/10.1109/isit.2008.4595239"
+  ],
+  [
+   2016,
+   "Linear programming decoding of binary linear codes for symbol-pair read channels",
+   "https://doi.org/10.1109/isit.2016.7541638"
+  ],
+  [
+   2010,
+   "Linear Programming Decoding of Binary Linear Codes for Multiple-Access Channel",
+   "https://openalex.org/W2602597811"
+  ],
+  [
+   2016,
+   "Linear Programming Decoding of Binary Linear Codes for Symbol-Pair Read Channel",
+   "https://doi.org/10.1587/transfun.e99.a.2170"
+  ],
+  [
+   2011,
+   "Adaptive cut generation for improved linear programming decoding of binary linear codes",
+   "https://doi.org/10.1109/isit.2011.6033822"
+  ],
+  [
+   null,
+   "1 Polytope Representations for Linear-Programming Decoding of Non-Binary Linear Codes",
+   "https://openalex.org/W3103990458"
+  ],
+  [
+   2011,
+   "A Note on the Linear Programming Decoding of Binary Linear Codes for Multiple-Access Channel",
+   "https://doi.org/10.1587/transfun.e94.a.1230"
+  ],
+  [
+   2005,
+   "On the nonexistence of triple-error-correcting perfect binary linear codes with a crown poset structure",
+   "https://doi.org/10.1016/j.disc.2005.03.018"
+  ],
+  [
+   2008,
+   "A Decomposition Theory for Binary Linear Codes",
+   "https://doi.org/10.1109/tit.2008.924700"
+  ],
+  [
+   2010,
+   "An Improvement of Adaptive Cutting Plane Method for Linear Programming Decoding of Binary Linear Codes",
+   "https://openalex.org/W2591810314"
+  ],
+  [
+   2015,
+   "Linear Programming Decoding of Binary Linear Codes over Symbol-Pair Read Channels",
+   "https://openalex.org/W2735589221"
+  ],
+  [
+   1995,
+   "New results on binary linear codes",
+   "https://doi.org/10.48550/arxiv.math/9508219"
+  ],
+  [
+   2026,
+   "Optimal Self-Orthogonal Binary Linear Codes",
+   "https://doi.org/10.55630/sjc.2025.19.91-140"
+  ],
+  [
+   2015,
+   "On Binary Linear Codes Whose Automorphism Group is Trivial",
+   "https://doi.org/10.1080/09720529.2014.927650"
+  ],
+  [
+   2011,
+   "Results on Binary Linear Codes With Minimum Distance 8 and 10",
+   "https://doi.org/10.1109/tit.2011.2162264"
+  ],
+  [
+   1996,
+   "A New Lower Bound on the Minimal Length of a Binary Linear Code",
+   "https://doi.org/10.1006/eujc.1996.0028"
+  ],
+  [
+   1992,
+   "New minimum distance bounds for certain binary linear codes",
+   "https://doi.org/10.1109/18.165453"
+  ],
+  [
+   2020,
+   "Decoding Binary Linear Codes Over Channels With Synchronization Errors",
+   "https://doi.org/10.1109/jsac.2020.3005491"
+  ],
+  [
+   2000,
+   "Some bounds for the minimum length of binary linear codes of dimension nine",
+   "https://doi.org/10.1109/18.841184"
+  ],
+  [
+   2020,
+   "A PDD Decoder for Binary Linear Codes With Neural Check Polytope Projection",
+   "https://doi.org/10.1109/lwc.2020.3002171"
+  ],
+  [
+   2023,
+   "An Investigation on LP Decoding of Short Binary Linear Codes With the Subgradient Method",
+   "https://doi.org/10.1587/transfun.2023eal2045"
+  ],
+  [
+   1997,
+   "A brief tour of split linear programming",
+   "https://doi.org/10.1007/3-540-63163-1_13"
+  ],
+  [
+   2023,
+   "New LP-Based Upper Bounds in the Rate-Vs.-Distance Problem for Binary Linear Codes",
+   "https://doi.org/10.1109/tit.2023.3236660"
+  ],
+  [
+   1988,
+   "The minimal covering radius t(15,6) of a six-dimensional binary linear code of length 15 is equal to 4",
+   "https://doi.org/10.1109/18.21266"
+  ],
+  [
+   2020,
+   "Exact Separation of Forbidden-Set Cuts Associated With Redundant Parity Checks of Binary Linear Codes",
+   "https://doi.org/10.1109/lcomm.2020.3000046"
+  ],
+  [
+   2016,
+   "New Upper Bounds on Binary Linear Codes and a $ {\\mathbb Z}_{4}$ -Code With a Better-Than-Linear Gray Image",
+   "https://doi.org/10.1109/tit.2016.2612654"
+  ],
+  [
+   2017,
+   "The combinatorics of LCD codes: linear programming bound and orthogonal matrices",
+   "https://doi.org/10.1504/ijicot.2017.083827"
+  ],
+  [
+   1980,
+   "On the uniqueness resp. Nonexistence of certain codes meeting the Griesmer bound",
+   "https://doi.org/10.1016/s0019-9958(80)90115-1"
+  ],
+  [
+   2003,
+   "Using Linear Programming to Decode Linear Codes",
+   "https://openalex.org/W1859182722"
+  ],
+  [
+   2006,
+   "NONEXISTENCE OF SOME EXTREMAL SELF-DUAL CODES",
+   "https://doi.org/10.4134/jkms.2006.43.6.1357"
+  ],
+  [
+   2014,
+   "Linear Programming Decoding of Spatially Coupled Codes",
+   "https://doi.org/10.1109/tit.2014.2325903"
+  ],
+  [
+   2000,
+   "A linear programming estimate of the weight distribution of BCH (255,k)",
+   "https://doi.org/10.1109/18.868496"
+  ],
+  [
+   2025,
+   "Nonexistence of Several Infinite Families of Binary Self-Orthogonal Codes",
+   "https://doi.org/10.1109/tit.2025.3608038"
+  ],
+  [
+   2019,
+   "Hardware-Based Linear Program Decoding With the Alternating Direction Method of Multipliers",
+   "https://doi.org/10.1109/tsp.2019.2929944"
+  ],
+  [
+   2010,
+   "Low complexity Linear Programming decoding of nonbinary linear codes",
+   "https://doi.org/10.1109/allerton.2010.5706881"
+  ],
+  [
+   2009,
+   "On Linear Programming Decoding on a Quantized Additive White Gaussian Noise Channel",
+   "https://doi.org/10.1007/978-3-642-10868-6_2"
+  ],
+  [
+   2010,
+   "Low Complexity Linear Programming Decoding of Nonbinary Linear Codes",
+   "https://doi.org/10.48550/arxiv.1007.1368"
+  ],
+  [
+   2011,
+   "Joint Decoding of LDPC Codes and Finite-State Channels Via Linear-Programming",
+   "https://doi.org/10.1109/jstsp.2011.2165525"
+  ],
+  [
+   2013,
+   "On Pseudocodewords and Improved Union Bound of Linear Programming Decoding of HDPC Codes",
+   "https://doi.org/10.1109/tcomm.2013.031213.120169"
+  ],
+  [
+   2010,
+   "On the joint decoding of LDPC codes and finite-state channels via linear programming",
+   "https://doi.org/10.1109/isit.2010.5513614"
+  ],
+  [
+   2009,
+   "On the Pairwise Error Probability of Linear Programming Decoding on Independent Rayleigh Flat-Fading Channels",
+   "https://doi.org/10.1109/tit.2009.2021338"
+  ],
+  [
+   2017,
+   "Self‐Dual Codes and the Nonexistence of a Quasi‐Symmetric 2‐(37,9,8) Design with Intersection Numbers 1 and 3",
+   "https://doi.org/10.1002/jcd.21556"
+  ],
+  [
+   2001,
+   "Upper and Lower Bounds on Maximum Nonlinearity of n-input m-output Boolean Function",
+   "https://doi.org/10.1023/a:1011207501748"
+  ],
+  [
+   2026,
+   "New Bounds on the Minimum Distance of Binary LCD Codes of Dimensions 7 to 10",
+   "https://doi.org/10.5281/zenodo.24092468"
+  ],
+  [
+   1981,
+   "A note on the construction of optimal linear codes",
+   "https://doi.org/10.1016/0378-3758(81)90042-2"
+  ],
+  [
+   2004,
+   "Lower bounds on the minimum pseudo-weight of linear codes",
+   "https://doi.org/10.1109/isit.2004.1365104"
+  ],
+  [
+   2009,
+   "LP decoding meets LP decoding: A connection between channel coding and compressed sensing",
+   "https://doi.org/10.1109/allerton.2009.5394826"
+  ],
+  [
+   1978,
+   "On quasi-cyclic codes with rate l m (Corresp.)",
+   "https://doi.org/10.1109/tit.1978.1055929"
+  ],
+  [
+   2001,
+   "Numerical results on the asymptotic rate of binary codes",
+   "https://doi.org/10.1090/dimacs/056/02"
+  ],
+  [
+   2012,
+   "LDPC Codes for Compressed Sensing",
+   "https://doi.org/10.1109/tit.2011.2181819"
+  ],
+  [
+   2009,
+   "Absdet-pseudo-codewords and perm-pseudo-codewords: Definitions and properties",
+   "https://doi.org/10.1109/isit.2009.5205910"
+  ],
+  [
+   2012,
+   "LP Pseudocodewords of Cycle Codes are Half-Integral",
+   "https://doi.org/10.48550/arxiv.1212.2953"
+  ],
+  [
+   2012,
+   "Reweighted LP Decoding for LDPC Codes",
+   "https://doi.org/10.1109/tit.2012.2202211"
+  ],
+  [
+   2007,
+   "Code Decomposition: Theory and Applications",
+   "https://doi.org/10.1109/isit.2007.4557271"
+  ],
+  [
+   2010,
+   "Reweighted LP decoding for LDPC codes",
+   "https://doi.org/10.1109/allerton.2010.5706905"
+  ],
+  [
+   2010,
+   "On minimal pseudo-codewords",
+   "https://doi.org/10.1109/isit.2010.5513623"
+  ],
+  [
+   2010,
+   "Iterative weighted ℓ1 Optimization for compressed sensing and coding",
+   "https://doi.org/10.1109/acssc.2010.5757668"
+  ],
+  [
+   2010,
+   "Numerical Comparison of IP Formulations as ML Decoders",
+   "https://doi.org/10.1109/icc.2010.5502303"
+  ],
+  [
+   2021,
+   "ADMM-Based ML Decoding: from Theory to Practice",
+   "https://doi.org/10.1109/icassp39728.2021.9414728"
+  ],
+  [
+   2018,
+   "The joint weight enumerator of an LCD code and its dual",
+   "https://doi.org/10.1016/j.dam.2018.10.032"
+  ],
+  [
+   2019,
+   "Programs and Dataset for the LCD paper",
+   "https://openalex.org/W2963056680"
+  ],
+  [
+   2019,
+   "The [46,9,20]₂ code is unique",
+   "https://openalex.org/W7206870255"
+  ],
+  [
+   2014,
+   "2-modular codes admitting the simple group L3(4) as an automorphism group",
+   "https://openalex.org/W7217604027"
+  ],
+  [
+   2020,
+   "The $[46, 9, 20]_2$ code is unique",
+   "https://doi.org/10.3934/amc.2020074"
+  ],
+  [
+   2016,
+   "On construction of 2-designs and related self- orthogonal codes",
+   "https://openalex.org/W7245201833"
+  ],
+  [
+   2003,
+   "On Iterative Joint Decoding and Demodulation",
+   "https://openalex.org/W7220810712"
+  ],
+  [
+   2009,
+   "Improving the Performance of LP Decoders for Cyclic Codes",
+   "https://doi.org/10.1109/icc.2009.5305944"
+  ],
+  [
+   2006,
+   "Guessing Facets: Polytope Structure and Improved LP Decoder",
+   "https://doi.org/10.1109/isit.2006.262070"
+  ],
+  [
+   2007,
+   "On the Effects of Pseudo-Codewords on Independent Rayleigh Flat-Fading Channels",
+   "https://doi.org/10.1109/itwitwn.2007.4318057"
+  ],
+  [
+   2015,
+   "LP Decoding Excess Over Symmetric Channels",
+   "https://doi.org/10.1109/lcomm.2015.2456922"
+  ],
+  [
+   2016,
+   "A Generator-Matrix-Based Approach for Adaptively Generating Cut-Inducing Redundant Parity Checks",
+   "https://doi.org/10.1109/lcomm.2016.2530706"
+  ],
+  [
+   2025,
+   "Binary Codes From Subset Inclusion Matrices",
+   "https://doi.org/10.1002/jcd.22012"
+  ],
+  [
+   2007,
+   "Pseudo-Codeword Analysis of Tanner Graphs From Projective and Euclidean Planes",
+   "https://doi.org/10.1109/tit.2007.899563"
+  ],
+  [
+   2018,
+   "Using Pseudocodewords to Transmit Information",
+   "https://doi.org/10.48550/arxiv.1810.08086"
+  ],
+  [
+   2015,
+   "Weight Distribution of Cosets of Small Codes With Good Dual Properties",
+   "https://doi.org/10.1109/tit.2015.2487348"
+  ],
+  [
+   2026,
+   "There is no binary linear $[65,9,29]$ code",
+   "https://doi.org/10.48550/arxiv.2611.24997"
+  ],
+  [
+   2026,
+   "A counterexample to the Etzion-Silberstein conjecture",
+   "https://doi.org/10.48550/arxiv.2608.08478"
+  ],
+  [
+   2026,
+   "Six Families of Binary Codes Arising from Ding's Conjectures",
+   "https://doi.org/10.48550/arxiv.2609.37093"
+  ],
+  [
+   2026,
+   "On Constructing and Decoding Quantum Triorthogonal Codes",
+   "https://doi.org/10.48550/arxiv.2605.24519"
+  ],
+  [
+   2003,
+   "The structure of tail-biting trellises: Minimality and basic principles",
+   "https://doi.org/10.1109/tit.2003.815769"
+  ],
+  [
+   1986,
+   "An approximation to the weight distribution of binary primitive BCH codes with designed distances 9 and 11 (Corresp.)",
+   "https://doi.org/10.1109/tit.1986.1057215"
+  ],
+  [
+   2025,
+   "Lower Bounds for Error Coefficients of Griesmer Optimal Linear Codes via Iteration",
+   "https://doi.org/10.1109/tit.2025.3587759"
+  ],
+  [
+   2015,
+   "Advances in mathematical programming-based error-correction decoding",
+   "https://openalex.org/W2131339191"
+  ],
+  [
+   2013,
+   "Low-Complexity LP Decoding of Nonbinary Linear Codes",
+   "https://doi.org/10.1109/tcomm.2013.070213.120801"
+  ],
+  [
+   2026,
+   "No projective 9-divisible ternary code of length 77, and dimension at least 10 for projective 16-divisible binary codes of length 130",
+   "https://doi.org/10.5281/zenodo.25004975"
+  ],
+  [
+   2026,
+   "Correction: Refutation of the +9 Even-Redundancy Coding Bound and Exact CRT-48 Diophantine Repulsion in the Linear-Weight Cauchy–Schwarz Sieve",
+   "https://doi.org/10.5281/zenodo.25397159"
+  ],
+  [
+   2026,
+   "Krawtchouk Obstructions for Linear Boolean Network Fixed Points",
+   "https://doi.org/10.5281/zenodo.25640374"
+  ]
+ ]
+}

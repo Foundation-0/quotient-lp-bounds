@@ -1,0 +1,9 @@
+{
+ "url": "https://api.datacite.org/dois?query=%28titles.title%3A%28%22Sidon%22+OR+%22two-error-correcting%22+OR+%22two+error+correcting%22%29+OR+descriptions.description%3A%28%22Sidon+sets%22+AND+%22binary%22%29%29+AND+publicationYear%3A%5B2025+TO+2026%5D&page%5Bsize%5D=500&fields%5Bdois%5D=doi%2Ctitles%2CpublicationYear&page%5Bnumber%5D=2",
+ "utc": "2026-12-29T18:21:19.788095+00:00",
+ "bytes": 422,
+ "raw_sha256": "11381d41b6921406ed97b4507f2f44066a1572a8417983a67408cdd7b7abd3b2",
+ "total": 493,
+ "echo": "",
+ "rows": []
+}

@@ -1,0 +1,9 @@
+{
+ "url": "https://api.openalex.org/works?filter=title_and_abstract.search%3A%28%22binary%22+OR+%22GF%282%29%22%29+AND+%28%22code%22+OR+%22codes%22%29+AND+%28%22118%2C21%2C48%22+OR+%22118%2C94%2C10%22+OR+%22119%2C79%2C17%22+OR+%22119%2C83%2C15%22+OR+%22120%2C79%2C18%22+OR+%22120%2C80%2C17%22+OR+%22120%2C83%2C16%22+OR+%22121%2C77%2C19%22+OR+%22121%2C80%2C18%22+OR+%22121%2C81%2C17%22+OR+%22122%2C77%2C20%22+OR+%22122%2C78%2C19%22+OR+%22122%2C81%2C18%22+OR+%22123%2C78%2C20%22+OR+%22124%2C111%2C5%22+OR+%22125%2C111%2C6%22+OR+%22126%2C28%2C47%22+OR+%22127%2C28%2C48%22+OR+%22127%2C29%2C47%22+OR+%22128%2C29%2C48%22%29&select=id%2Ctitle%2Cdoi%2Cpublication_year&per_page=100",
+ "utc": "2026-12-29T18:19:19.343956+00:00",
+ "bytes": 4726,
+ "raw_sha256": "05090ca770aa1b1a5c8f52ff591b12da26c84a52cfc4013c9e3bdaebafc2c9c2",
+ "total": 0,
+ "echo": "get works with ((stemmed \"118,21,48\" OR stemmed \"118,94,10\" OR stemmed \"119,79,17\" OR stemmed \"119,83,15\" OR stemmed \"120,79,18\" OR stemmed \"120,80,17\" OR stemmed \"120,83,16\" OR stemmed \"121,77,19\" OR stemmed \"121,80,18\" OR stemmed \"121,81,17\" OR stemmed \"122,77,20\" OR stemmed \"122,78,19\" OR stemmed \"122,81,18\" OR stemmed \"123,78,20\" OR stemmed \"124,111,5\" OR stemmed \"125,111,6\" OR stemmed \"126,28,47\" OR stemmed \"127,28,48\" OR stemmed \"127,29,47\" OR stemmed \"128,29,48\") AND (stemmed \"GF(2)\" OR stemmed \"binary\") AND (stemmed \"code\" OR stemmed \"codes\")) in the title or abstract",
+ "rows": []
+}

@@ -1,0 +1,70 @@
+{
+ "url": "https://api.openalex.org/works?filter=title_and_abstract.search%3A%28%22quinary%22+OR+%22GF%285%29%22+OR+%22over+F5%22+OR+%22over+the+field+of+five+elements%22%29+AND+%28%22linear+code%22+OR+%22linear+codes%22+OR+%22Griesmer%22%29+AND+%28%22nonexistence%22+OR+%22non-existence%22+OR+%22upper+bound%22+OR+%22minimum+length%22%29&select=id%2Ctitle%2Cdoi%2Cpublication_year&per_page=100",
+ "utc": "2026-12-29T18:17:00.548010+00:00",
+ "bytes": 5331,
+ "raw_sha256": "4ffa957026e855e9a6c48c71fbaf7973fc27bc9b3a34d2abaebaf324a9892cd9",
+ "total": 12,
+ "echo": "get works with ((stemmed \"GF(5)\" OR stemmed \"over F5\" OR stemmed \"over the field of five elements\" OR stemmed \"quinary\") AND (stemmed \"Griesmer\" OR stemmed \"linear code\" OR stemmed \"linear codes\") AND (stemmed \"minimum length\" OR stemmed \"non-existence\" OR stemmed \"nonexistence\" OR stemmed \"upper bound\")) in the title or abstract",
+ "rows": [
+  [
+   2015,
+   "On the minimum length of linear codes over F5",
+   "https://doi.org/10.1016/j.disc.2015.01.010"
+  ],
+  [
+   2003,
+   "New minimum distance bounds for linear codes over GF(5)",
+   "https://doi.org/10.1016/s0012-365x(03)00126-2"
+  ],
+  [
+   1997,
+   "Optimal linear codes of dimension 4 over GF(5)",
+   "https://doi.org/10.1007/3-540-63163-1_17"
+  ],
+  [
+   2003,
+   "Improved Minimum Distance Bounds for Linear Codes over GF(5)",
+   "https://openalex.org/W7132437125"
+  ],
+  [
+   2026,
+   "Exact Rational Delsarte LP Upper-Bound Certificates for GF(5), GF(8), GF(9), GF(16) Linear Codes on MinT (53 Root Duals, 609 Upper-Bound Reductions up to -3)",
+   "https://doi.org/10.5281/zenodo.25442329"
+  ],
+  [
+   2001,
+   "The Nonexistence of a [207,4,165] Code over GF(5)",
+   "https://doi.org/10.1023/a:1008356719912"
+  ],
+  [
+   2008,
+   "The Nonexistence of some Griesmer Arcs in PG(4, 5)",
+   "https://doi.org/10.55630/sjc.2008.2.197-206"
+  ],
+  [
+   2026,
+   "Exact Rational Delsarte LP Upper-Bound Certificates for Linear Codes on codetables.de/BKLC (130 Root Duals, 3,085 Upper-Bound Reductions, 4 Permanent Closures)",
+   "https://doi.org/10.5281/zenodo.25441084"
+  ],
+  [
+   2026,
+   "Best Known, Vol. 1: Linear Codes",
+   "https://doi.org/10.5281/zenodo.25636038"
+  ],
+  [
+   2001,
+   "New Minimum Distance Bounds for Linear Codes over Small Fields",
+   "https://doi.org/10.1023/a:1013873906597"
+  ],
+  [
+   2026,
+   "Eight new best-known linear codes over GF(7) and GF(9), and nine independent constructions",
+   "https://doi.org/10.5281/zenodo.25176032"
+  ],
+  [
+   2003,
+   "On Optimal Codes Over the Field with Five Elements",
+   "https://doi.org/10.1023/a:1024108609872"
+  ]
+ ]
+}

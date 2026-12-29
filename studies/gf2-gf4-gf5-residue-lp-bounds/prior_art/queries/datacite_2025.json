@@ -1,0 +1,25 @@
+{
+ "url": "https://api.datacite.org/dois?query=%28titles.title%3A%28%22quaternary+linear%22+OR+%22binary+linear%22+OR+%22Delsarte+LP%22+OR+%22nonexistence+of+a+binary%22+OR+codetables.de%29+OR+descriptions.description%3A%28%22quaternary+linear+codes%22+OR+%22binary+linear+codes%22+OR+codetables.de%29%29+AND+%28titles.title%3A%28upper+OR+nonexistence+OR+%22non-existence%22+OR+bound%29+OR+descriptions.description%3A%28%22upper+bound%22+OR+nonexistence+OR+%22non-existence%22%29%29+AND+publicationYear%3A2025&page%5Bsize%5D=300&fields%5Bdois%5D=doi%2Ctitles%2CpublicationYear",
+ "utc": "2026-12-29T18:17:06.122798+00:00",
+ "bytes": 1365,
+ "raw_sha256": "990d0db6e698a2395169d52e923af0ef6b8b91c5b3044ac9d37f01aca9f46a13",
+ "total": 3,
+ "echo": "",
+ "rows": [
+  [
+   2025,
+   "New upper bounds for binary linear covering codes",
+   "10.48550/arxiv.2511.02542"
+  ],
+  [
+   2025,
+   "Infinitely many families of distance-optimal binary linear codes with respect to the sphere packing bound",
+   "10.48550/arxiv.2510.22259"
+  ],
+  [
+   2025,
+   "Extension of the Poltyrev Bound to Binary Memoryless Symmetric Channels",
+   "10.48550/arxiv.2501.13021"
+  ]
+ ]
+}
