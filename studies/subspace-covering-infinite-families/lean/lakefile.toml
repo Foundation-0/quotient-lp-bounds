@@ -1,0 +1,6 @@
+name = "SubspaceCoveringBounds"
+version = "0.1.0"
+defaultTargets = ["SubspaceCoveringBounds"]
+
+[[lean_lib]]
+name = "SubspaceCoveringBounds"

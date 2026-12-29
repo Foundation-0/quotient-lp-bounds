@@ -1,0 +1,873 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Covering codes - Leaps in Bounds</title>
+
+<!-- Favicon -->
+<link rel="icon" type="image/png" href="/assets/favicon/favicon-96x96.png" sizes="96x96" />
+<link rel="icon" type="image/svg+xml" href="/assets/favicon/favicon.svg" />
+<link rel="shortcut icon" href="/favicon.ico" />
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/favicon/apple-touch-icon.png" />
+<meta name="apple-mobile-web-app-title" content="Leaps in Bounds" />
+<link rel="manifest" href="/assets/favicon/site.webmanifest" />
+
+<link rel="alternate" type="application/atom+xml" title="Leaps in Bounds: new bounds each week" href="/feed.xml">
+
+<!-- Bootstrap CSS -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+
+<link rel="stylesheet" href="/assets/css/style.css">
+<link href="https://fonts.googleapis.com/css2?family=STIX+Two+Text:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600;1,700&display=swap" rel="stylesheet">
+
+<!-- Font Awesome -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+
+<meta name="description" content="Current lower and upper bounds on 211 constants, and how they have improved over time. K_q(n,R) is the fewest words of length n over an alphabet of q symbols such that every word of length n differs from one of them in at most R coordinates: a q-ary code of covering radius R.">
+
+<!-- Link previews on social media and in chat apps, which don't show SVG images -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Leaps in Bounds">
+<meta property="og:title" content="Covering codes">
+<meta property="og:description" content="Current lower and upper bounds on 211 constants, and how they have improved over time. K_q(n,R) is the fewest words of length n over an alphabet of q symbols such that every word of length n differs from one of them in at most R coordinates: a q-ary code of covering radius R.">
+<meta property="og:url" content="https://leapsinbounds.org/families/covering-code/">
+<meta property="og:image" content="https://leapsinbounds.org/assets/images/social-preview.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Leaps in Bounds logo: nested brackets closing in on a box">
+<meta name="twitter:card" content="summary_large_image">
+
+<!-- KaTeX -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css" integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV" crossorigin="anonymous">
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js" integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8" crossorigin="anonymous"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js" integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05" crossorigin="anonymous"></script>
+<script>
+    document.addEventListener("DOMContentLoaded", function() {
+        renderMathInElement(document.body, {
+            delimiters: [
+                {left: "$$", right: "$$", display: true},
+                {left: "$", right: "$", display: false}
+            ]
+        });
+    });
+</script>
+
+<!-- Bootstrap JS Bundle with Popper -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous" defer></script>
+
+<!-- Initialize Bootstrap tooltips -->
+<script defer>
+  document.addEventListener('DOMContentLoaded', function() {
+    var tooltipTriggerList = [].slice.call(document.querySelectorAll('[data-bs-toggle="tooltip"]'))
+    var tooltipList = tooltipTriggerList.map(function (tooltipTriggerEl) {
+      return new bootstrap.Tooltip(tooltipTriggerEl)
+    })
+  });
+</script>
+
+</head>
+<body>
+  <header>
+    <nav class="navbar navbar-expand-lg bg-body-tertiary">
+      <div class="container">
+        <a class="navbar-brand fs-4" href="/">
+          <img src="/assets/images/logo.png" alt="Leaps in Bounds Logo" height="30" class="d-inline-block align-middle me-2">
+          Leaps in Bounds
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav">
+            <li class="nav-item">
+              <a class="nav-link" href="/constants/">[Constants]</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="/contributions/">[Contributions]</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="/visualizations/">[Visualizations]</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="/download/">[Download]</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="/about/">[About]</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    
+    <div class="container mt-4">
+      
+
+
+
+
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb small mb-2">
+    <li class="breadcrumb-item"><a href="/constants/#covering-code">Constants</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Covering codes</li>
+  </ol>
+</nav>
+
+<h1>Covering codes</h1>
+
+
+
+
+
+
+<div class="family-image">
+  <img src="/assets/images/generated/covering-code-3-4-1.svg" alt="Ternary code of 9 words of length 4, every word of length 4 within 1 position of one of them, drawn as a grid with one row per word and each square colored by its symbol, gray for 0" data-bs-toggle="tooltip" data-bs-placement="top" title="Ternary code of 9 words of length 4, every word of length 4 within 1 position of one of them, drawn as a grid with one row per word and each square colored by its symbol, gray for 0">
+  
+</div>
+
+
+
+<p>$K_q(n,R)$ is the fewest words of length $n$ over an alphabet of $q$ symbols such that every word of length $n$ differs from one of them in at most $R$ coordinates: a $q$-ary code of covering radius $R$. The table covers $q = 2$ to $5$ for $q^n \le 3^{14}$, so lengths $n \le 22$, $14$, $11$ and $9$, following Kéri's tables, and leaves out the trivial cells: $K_q(n,R) = 1$ when $R \ge n$, and $K_q(n,R) = q$, from the $q$ constant words, when $n - \lceil n/q \rceil \le R < n$.</p>
+<p>The binary case $K_2(n,1)$ is the domination number of the hypercube, and the ternary case $K_3(n,1)$ is the football pool problem: the fewest bets on $n$ matches, each a win, draw or loss, that guarantee one bet with at most one wrong prediction. Upper bounds come from constructions, many found by computer, and lower bounds from counting arguments, semidefinite programming and exhaustive search.</p>
+
+
+
+
+  <p class="d-flex flex-wrap gap-2">
+    <a class="btn btn-outline-secondary btn-sm" href="https://en.wikipedia.org/wiki/Covering_code">Wikipedia</a>
+    
+    
+    
+    <a class="btn btn-outline-secondary btn-sm" href="https://mathscinet.ams.org/msc/msc2020.html?t=94B75">MSC2020</a>
+    
+    
+  </p>
+
+
+
+<div class="family-summary">
+  <span><b>211</b> constants</span>
+  <span><b>50</b> known exactly</span>
+  <span>Last improved <b>2026-12-28</b></span>
+  <span class="family-summary-evidence">Bounds verified 
+
+
+
+<div class="evidence-cell" data-bs-toggle="tooltip" data-bs-placement="top" title="255 verified, 1 attested, 165 from the original source, 1 from a survey or database only, of 422 bounds.">
+  <div class="evidence-bar">
+    
+      
+      
+        
+        
+        <span class="evidence-verified" style="width: 60.426540284360186%"></span>
+      
+        
+        
+        <span class="evidence-attested" style="width: 0.23696682464454977%"></span>
+      
+        
+        
+        <span class="evidence-source" style="width: 39.09952606635071%"></span>
+      
+        
+        
+        <span class="evidence-via" style="width: 0.23696682464454977%"></span>
+      
+        
+        
+        
+      
+    
+  </div>
+  <span class="evidence-count">255 / 422</span>
+</div>
+</span>
+</div>
+
+<p class="small mt-2 mb-0">
+  On this page:
+  <a href="#current-bounds">Current bounds</a> &middot;
+  <a href="#updates">Updates over time</a> &middot;
+  <a href="#recent-progress">Recent progress</a> &middot;
+  <a href="#contributing">Contributing</a>
+</p>
+
+<h2 id="current-bounds" class="h4 mt-4">Current bounds</h2>
+<p class="text-muted small">
+  Brackets in a cell's corner mark bounds whose best evidence is a certificate:
+  <b>[</b> lower, <b>]</b> upper.
+  <b class="verified-equal">Green</b> is a verified bound discovered in the literature,
+  and <b class="verified-new">purple</b> one discovered by a certificate.
+  <b class="attested">Yellow</b> is an attested bound, which someone else checked with a published checker but hasn't been checked here.
+  <b class="verified-weaker">Gray</b> means only a weaker bound is verified.
+  See the <a href="/unverified/">bounds that aren't verified yet</a>.
+</p>
+
+<div class="table-responsive">
+  <table class="table table-bordered border-secondary-subtle align-middle constant-grid w-auto">
+    <thead>
+      <tr><th scope="col">(q, n)\R</th>
+        <th scope="col">1</th>
+        <th scope="col">2</th>
+        <th scope="col">3</th>
+        <th scope="col">4</th>
+        <th scope="col">5</th>
+        <th scope="col">6</th>
+        <th scope="col">7</th>
+        <th scope="col">8</th>
+        <th scope="col">9</th>
+        <th scope="col">10</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><th scope="row">(2, 4)</th>
+        <td class="constant-cell value-exact"><a href="/constants/covering-code-2-4-1" class="cell-link"><div><span>$4$</span><span class="verified-brackets"><span class="verified-equal" aria-label="Lower bound 4 verified by certificate covering-code-2-4-1-lower-4; discovered in the literature">[</span><span class="verified-new" aria-label="Upper bound 4 verified by certificate covering-code-2-4-1-upper-4; discovered by that certificate">]</span></span></div></a></td>
+        <td class="table-secondary"></td>
+        <td class="table-secondary"></td>
+        <td class="table-secondary"></td>
+        <td class="table-secondary"></td>
+        <td class="table-secondary"></td>
+        <td class="table-secondary"></td>
+        <td class="table-secondary"></td>
+        <td class="table-secondary"></td>
+        <td class="table-secondary"></td>
+      </tr>
+      <tr><th scope="row">(2, 5)</th>
+        <td class="constant-cell value-exact"><a href="/constants/covering-code-2-5-1" class="cell-link"><div><span>$7$</span><span class="verified-brackets"><span class="verified-equal" aria-label="Lower bound 7 verified by certificate covering-code-2-5-1-lower-7; discovered in the literature">[</span><span class="verified-equal" aria-label="Upper bound 7 verified by certificate covering-code-2-5-1-upper-7; discovered in the literature">]</span></span></div></a></td>
+        <td class="table-secondary"></td>
+        <td class="table-secondary"></td>
+        <td class="table-secondary"></td>
+        <td class="table-secondary"></td>
+        <td class="table-secondary"></td>
+        <td class="table-secondary"></td>
+        <td class="table-secondary"></td>
+        <td class="table-secondary"></td>
+        <td class="table-secondary"></td>
+      </tr>
+      <tr><th scope="row">(2, 6)</th>
+        <td class="constant-cell value-exact"><a href="/constants/covering-code-2-6-1" class="cell-link"><div><span>$12$</span><span class="verified-brackets"><span class="verified-equal" aria-label="Lower bound 12 verified by certificate covering-code-2-6-1-lower-12; discovered in the literature">[</span><span class="verified-equal" aria-label="Upper bound 12 verified by certificate covering-code-2-6-1-upper-12; discovered in the literature">]</span></span></div></a></td>
+        <td class="constant-cell value-exact"><a href="/constants/covering-code-2-6-2" class="cell-link"><div><span>$4$</span><span class="verified-brackets"><span class="verified-equal" aria-label="Lower bound 4 verified by certificate covering-code-2-6-2-lower-4; discovered in the literature">[</span><span class="verified-new" aria-label="Upper bound 4 verified by certificate covering-code-2-6-2-upper-4; discovered by that certificate">]</span></span></div></a></td>
+        <td class="table-secondary"></td>
+        <td class="table-secondary"></td>
+        <td class="table-secondary"></td>
+        <td class="table-secondary"></td>
+        <td class="table-secondary"></td>
+        <td class="table-secondary"></td>
+        <td class="table-secondary"></td>
+        <td class="table-secondary"></td>
+      </tr>
+      <tr><th scope="row">(2, 7)</th>
+        <td class="constant-cell value-exact"><a href="/constants/covering-code-2-7-1" class="cell-link"><div><span>$16$</span><span class="verified-brackets"><span class="verified-equal" aria-label="Lower bound 16 verified by certificate covering-code-2-7-1-lower-16; discovered in the literature">[</span><span class="verified-equal" aria-label="Upper bound 16 verified by certificate covering-code-2-7-1-upper-16; discovered in the literature">]</span></span></div></a></td>
+        <td class="constant-cell value-exact"><a href="/constants/covering-code-2-7-2" class="cell-link"><div><span>$7$</span><span class="verified-brackets"><span class="verified-equal" aria-label="Lower bound 7 verified by certificate covering-code-2-7-2-lower-7; discovered in the literature">[</span><span class="verified-equal" aria-label="Upper bound 7 verified by certificate covering-code-2-7-2-upper-7; discovered in the literature">]</span></span></div></a></td>
+        <td class="table-secondary"></td>
+        <td class="table-secondary"></td>
+        <td class="table-secondary"></td>
+        <td class="table-secondary"></td>
+        <td class="table-secondary"></td>
+        <td class="table-secondary"></td>
+        <td class="table-secondary"></td>
+        <td class="table-secondary"></td>
+      </tr>
+      <tr><th scope="row">(2, 8)</th>
+        <td class="constant-cell value-exact"><a href="/constants/covering-code-2-8-1" class="cell-link"><div><span>$32$</span><span class="verified-brackets"><span class="verified-equal" aria-label="Lower bound 32 verified by certificate covering-code-2-8-1-lower-32; discovered in the literature">[</span><span class="verified-new" aria-label="Upper bound 32 verified by certificate covering-code-2-8-1-upper-32; discovered by that certificate">]</span></span></div></a></td>
+        <td class="constant-cell value-exact"><a href="/constants/covering-code-2-8-2" class="cell-link"><div><span>$12$</span><span class="verified-brackets"><span></span><span class="verified-equal" aria-label="Upper bound 12 verified by certificate covering-code-2-8-2-upper-12; discovered in the literature">]</span></span></div></a></td>
+        <td class="constant-cell value-exact"><a href="/constants/covering-code-2-8-3" class="cell-link"><div><span>$4$</span><span class="verified-brackets"><span class="verified-equal" aria-label="Lower bound 4 verified by certificate covering-code-2-8-3-lower-4; discovered in the literature">[</span><span class="verified-new" aria-label="Upper bound 4 verified by certificate covering-code-2-8-3-upper-4; discovered by that certificate">]</span></span></div></a></td>
+        <td class="table-secondary"></td>
+        <td class="table-secondary"></td>
+        <td class="table-secondary"></td>
+        <td class="table-secondary"></td>
+        <td class="table-secondary"></td>
+        <td class="table-secondary"></td>
+        <td class="table-secondary"></td>
+      </tr>
+      <tr><th scope="row">(2, 9)</th>
+        <td class="constant-cell value-exact"><a href="/constants/covering-code-2-9-1" class="cell-link"><div><span>$62$</span><span class="verified-brackets"><span></span><span class="verified-equal" aria-label="Upper bound 62 verified by certificate covering-code-2-9-1-upper-62; discovered in the literature">]</span></span></div></a></td>
+        <td class="constant-cell value-exact"><a href="/constants/covering-code-2-9-2" class="cell-link"><div><span>$16$</span><span class="verified-brackets"><span></span><span class="verified-equal" aria-label="Upper bound 16 verified by certificate covering-code-2-9-2-upper-16; discovered in the literature">]</span></span></div></a></td>
+        <td class="constant-cell value-exact"><a href="/constants/covering-code-2-9-3" class="cell-link"><div><span>$7$</span><span class="verified-brackets"><span class="verified-equal" aria-label="Lower bound 7 verified by certificate covering-code-2-9-3-lower-7; discovered in the literature">[</span><span class="verified-equal" aria-label="Upper bound 7 verified by certificate covering-code-2-9-3-upper-7; discovered in the literature">]</span></span></div></a></td>
+        <td class="table-secondary"></td>
+        <td class="table-secondary"></td>
+        <td class="table-secondary"></td>
+        <td class="table-secondary"></td>
+        <td class="table-secondary"></td>
+        <td class="table-secondary"></td>
+        <td class="table-secondary"></td>
+      </tr>
+      <tr><th scope="row">(2, 10)</th>
+        <td class="constant-cell value-bounded"><a href="/constants/covering-code-2-10-1" class="cell-link"><div><span>$107$</span><br><span>$120$</span><span class="verified-brackets"><span class="verified-weaker" aria-label="Weaker lower bound 104 verified by certificate covering-code-2-10-1-lower-104; the current bound isn't verified">[</span><span class="verified-equal" aria-label="Upper bound 120 verified by certificate covering-code-2-10-1-upper-120; discovered in the literature">]</span></span></div></a></td>
+        <td class="constant-cell value-bounded"><a href="/constants/covering-code-2-10-2" class="cell-link"><div><span>$24$</span><br><span>$30$</span><span class="verified-brackets"><span class="verified-weaker" aria-label="Weaker lower bound 22 verified by certificate covering-code-2-10-2-lower-22; the current bound isn't verified">[</span><span class="verified-equal" aria-label="Upper bound 30 verified by certificate covering-code-2-10-2-upper-30; discovered in the literature">]</span></span></div></a></td>
+        <td class="constant-cell value-exact"><a href="/constants/covering-code-2-10-3" class="cell-link"><div><span>$12$</span><span class="verified-brackets"><span></span><span class="verified-equal" aria-label="Upper bound 12 verified by certificate covering-code-2-10-3-upper-12; discovered in the literature">]</span></span></div></a></td>
+        <td class="constant-cell value-exact"><a href="/constants/covering-code-2-10-4" class="cell-link"><div><span>$4$</span><span class="verified-brackets"><span class="verified-equal" aria-label="Lower bound 4 verified by certificate covering-code-2-10-4-lower-4; discovered in the literature">[</span><span class="verified-new" aria-label="Upper bound 4 verified by certificate covering-code-2-10-4-upper-4; discovered by that certificate">]</span></span></div></a></td>
+        <td class="table-secondary"></td>
+        <td class="table-secondary"></td>
+        <td class="table-secondary"></td>
+        <td class="table-secondary"></td>
+        <td class="table-secondary"></td>
+        <td class="table-secondary"></td>
+      </tr>
+      <tr><th scope="row">(2, 11)</th>
+        <td class="constant-cell value-bounded"><a href="/constants/covering-code-2-11-1" class="cell-link"><div><span>$180$</span><br><span>$192$</span><span class="verified-brackets"><span class="verified-weaker" aria-label="Weaker lower bound 178 verified by certificate covering-code-2-11-1-lower-178; the current bound isn't verified">[</span><span class="verified-equal" aria-label="Upper bound 192 verified by certificate covering-code-2-11-1-upper-192; discovered in the literature">]</span></span></div></a></td>
+        <td class="constant-cell value-bounded"><a href="/constants/covering-code-2-11-2" class="cell-link"><div><span>$37$</span><br><span>$44$</span><span class="verified-brackets"><span class="verified-weaker" aria-label="Weaker lower bound 33 verified by certificate covering-code-2-11-2-lower-33; the current bound isn't verified">[</span><span class="verified-equal" aria-label="Upper bound 44 verified by certificate covering-code-2-11-2-upper-44; discovered in the literature">]</span></span></div></a></td>
+        <td class="constant-cell value-bounded"><a href="/constants/covering-code-2-11-3" class="cell-link"><div><span>$15$</span><br><span>$16$</span><span class="verified-brackets"><span class="verified-weaker" aria-label="Weaker lower bound 11 verified by certificate covering-code-2-11-3-lower-11; the current bound isn't verified">[</span><span class="verified-equal" aria-label="Upper bound 16 verified by certificate covering-code-2-11-3-upper-16; discovered in the literature">]</span></span></div></a></td>
+        <td class="constant-cell value-exact"><a href="/constants/covering-code-2-11-4" class="cell-link"><div><span>$7$</span><span class="verified-brackets"><span class="verified-equal" aria-label="Lower bound 7 verified by certificate covering-code-2-11-4-lower-7; discovered in the literature">[</span><span class="verified-equal" aria-label="Upper bound 7 verified by certificate covering-code-2-11-4-upper-7; discovered in the literature">]</span></span></div></a></td>
+        <td class="table-secondary"></td>
+        <td class="table-secondary"></td>
+        <td class="table-secondary"></td>
+        <td class="table-secondary"></td>
+        <td class="table-secondary"></td>
+        <td class="table-secondary"></td>
+      </tr>
+      <tr><th scope="row">(2, 12)</th>
+        <td class="constant-cell value-bounded"><a href="/constants/covering-code-2-12-1" class="cell-link"><div><span>$348$</span><br><span>$380$</span><span class="verified-brackets"><span class="verified-weaker" aria-label="Weaker lower bound 342 verified by certificate covering-code-2-12-1-lower-342; the current bound isn't verified">[</span><span class="verified-equal" aria-label="Upper bound 380 verified by certificate covering-code-2-12-1-upper-380; discovered in the literature">]</span></span></div></a></td>
+        <td class="constant-cell value-bounded"><a href="/constants/covering-code-2-12-2" class="cell-link"><div><span>$62$</span><br><span>$78$</span><span class="verified-brackets"><span class="verified-weaker" aria-label="Weaker lower bound 61 verified by certificate covering-code-2-12-2-lower-61; the current bound isn't verified">[</span><span class="verified-equal" aria-label="Upper bound 78 verified by certificate covering-code-2-12-2-upper-78; discovered in the literature">]</span></span></div></a></td>
+        <td class="constant-cell value-bounded"><a href="/constants/covering-code-2-12-3" class="cell-link"><div><span>$19$</span><br><span>$28$</span><span class="verified-brackets"><span class="verified-weaker" aria-label="Weaker lower bound 17 verified by certificate covering-code-2-12-3-lower-17; the current bound isn't verified">[</span><span class="verified-equal" aria-label="Upper bound 28 verified by certificate covering-code-2-12-3-upper-28; discovered in the literature">]</span></span></div></a></td>
+        <td class="constant-cell value-bounded"><a href="/constants/covering-code-2-12-4" class="cell-link"><div><span>$11$</span><br><span>$12$</span><span class="verified-brackets"><span class="verified-weaker" aria-label="Weaker lower bound 7 verified by certificate covering-code-2-12-4-lower-7; the current bound isn't verified">[</span><span class="verified-equal" aria-label="Upper bound 12 verified by certificate covering-code-2-12-4-upper-12; discovered in the literature">]</span></span></div></a></td>
+        <td class="constant-cell value-exact"><a href="/constants/covering-code-2-12-5" class="cell-link"><div><span>$4$</span><span class="verified-brackets"><span class="verified-equal" aria-label="Lower bound 4 verified by certificate covering-code-2-12-5-lower-4; discovered in the literature">[</span><span class="verified-new" aria-label="Upper bound 4 verified by certificate covering-code-2-12-5-upper-4; discovered by that certificate">]</span></span></div></a></td>
+        <td class="table-secondary"></td>
+        <td class="table-secondary"></td>
+        <td class="table-secondary"></td>
+        <td class="table-secondary"></td>
+        <td class="table-secondary"></td>
+      </tr>
+      <tr><th scope="row">(2, 13)</th>
+        <td class="constant-cell value-bounded"><a href="/constants/covering-code-2-13-1" class="cell-link"><div><span>$607$</span><br><span>$704$</span><span class="verified-brackets"><span class="verified-weaker" aria-label="Weaker lower bound 586 verified by certificate covering-code-2-13-1-lower-586; the current bound isn't verified">[</span><span class="verified-equal" aria-label="Upper bound 704 verified by certificate covering-code-2-13-1-upper-704; discovered in the literature">]</span></span></div></a></td>
+        <td class="constant-cell value-bounded"><a href="/constants/covering-code-2-13-2" class="cell-link"><div><span>$101$</span><br><span>$128$</span><span class="verified-brackets"><span class="verified-weaker" aria-label="Weaker lower bound 97 verified by certificate covering-code-2-13-2-lower-97; the current bound isn't verified">[</span><span class="verified-equal" aria-label="Upper bound 128 verified by certificate covering-code-2-13-2-upper-128; discovered in the literature">]</span></span></div></a></td>
+        <td class="constant-cell value-bounded"><a href="/constants/covering-code-2-13-3" class="cell-link"><div><span>$28$</span><br><span>$42$</span><span class="verified-brackets"><span class="verified-weaker" aria-label="Weaker lower bound 26 verified by certificate covering-code-2-13-3-lower-26; the current bound isn't verified">[</span><span class="verified-equal" aria-label="Upper bound 42 verified by certificate covering-code-2-13-3-upper-42; discovered in the literature">]</span></span></div></a></td>
+        <td class="constant-cell value-bounded"><a href="/constants/covering-code-2-13-4" class="cell-link"><div><span>$12$</span><br><span>$16$</span><span class="verified-brackets"><span class="verified-weaker" aria-label="Weaker lower bound 10 verified by certificate covering-code-2-13-4-lower-10; the current bound isn't verified">[</span><span class="verified-equal" aria-label="Upper bound 16 verified by certificate covering-code-2-13-4-upper-16; discovered in the literature">]</span></span></div></a></td>
+        <td class="constant-cell value-exact"><a href="/constants/covering-code-2-13-5" class="cell-link"><div><span>$7$</span><span class="verified-brackets"><span class="verified-equal" aria-label="Lower bound 7 verified by certificate covering-code-2-13-5-lower-7; discovered in the literature">[</span><span class="verified-equal" aria-label="Upper bound 7 verified by certificate covering-code-2-13-5-upper-7; discovered in the literature">]</span></span></div></a></td>
+        <td class="table-secondary"></td>
+        <td class="table-secondary"></td>
+        <td class="table-secondary"></td>
+        <td class="table-secondary"></td>
+        <td class="table-secondary"></td>
+      </tr>
+      <tr><th scope="row">(2, 14)</th>
+        <td class="constant-cell value-bounded"><a href="/constants/covering-code-2-14-1" class="cell-link"><div><span>$1185$</span><br><span>$1408$</span><span class="verified-brackets"><span class="verified-weaker" aria-label="Weaker lower bound 1172 verified by certificate covering-code-2-14-1-lower-1172; the current bound isn't verified">[</span><span class="verified-equal" aria-label="Upper bound 1408 verified by certificate covering-code-2-14-1-upper-1408; discovered in the literature">]</span></span></div></a></td>
+        <td class="constant-cell value-bounded"><a href="/constants/covering-code-2-14-2" class="cell-link"><div><span>$170$</span><br><span>$248$</span><span class="verified-brackets"><span class="verified-weaker" aria-label="Weaker lower bound 156 verified by certificate covering-code-2-14-2-lower-156; the current bound isn't verified">[</span><span></span></span></div></a></td>
+        <td class="constant-cell value-bounded"><a href="/constants/covering-code-2-14-3" class="cell-link"><div><span>$44$</span><br><span>$64$</span><span class="verified-brackets"><span class="verified-weaker" aria-label="Weaker lower bound 40 verified by certificate covering-code-2-14-3-lower-40; the current bound isn't verified">[</span><span class="verified-equal" aria-label="Upper bound 64 verified by certificate covering-code-2-14-3-upper-64; discovered in the literature">]</span></span></div></a></td>
+        <td class="constant-cell value-bounded"><a href="/constants/covering-code-2-14-4" class="cell-link"><div><span>$16$</span><br><span>$28$</span><span class="verified-brackets"><span class="verified-weaker" aria-label="Weaker lower bound 13 verified by certificate covering-code-2-14-4-lower-13; the current bound isn't verified">[</span><span class="verified-equal" aria-label="Upper bound 28 verified by certificate covering-code-2-14-4-upper-28; discovered in the literature">]</span></span></div></a></td>
+        <td class="constant-cell value-bounded"><a href="/constants/covering-code-2-14-5" class="cell-link"><div><span>$10$</span><br><span>$12$</span><span class="verified-brackets"><span class="verified-weaker" aria-label="Weaker lower bound 7 verified by certificate covering-code-2-14-5-lower-7; the current bound isn't verified">[</span><span class="verified-equal" aria-label="Upper bound 12 verified by certificate covering-code-2-14-5-upper-12; discovered in the literature">]</span></span></div></a></td>
+        <td class="constant-cell value-exact"><a href="/constants/covering-code-2-14-6" class="cell-link"><div><span>$4$</span><span class="verified-brackets"><span class="verified-equal" aria-label="Lower bound 4 verified by certificate covering-code-2-14-6-lower-4; discovered in the literature">[</span><span class="verified-new" aria-label="Upper bound 4 verified by certificate covering-code-2-14-6-upper-4; discovered by that certificate">]</span></span></div></a></td>
+        <td class="table-secondary"></td>
+        <td class="table-secondary"></td>
+        <td class="table-secondary"></td>
+        <td class="table-secondary"></td>
+      </tr>
+      <tr><th scope="row">(2, 15)</th>
+        <td class="constant-cell value-exact"><a href="/constants/covering-code-2-15-1" class="cell-link"><div><span>$2048$</span><span class="verified-brackets"><span class="verified-equal" aria-label="Lower bound 2048 verified by certificate covering-code-2-15-1-lower-2048; discovered in the literature">[</span><span class="verified-equal" aria-label="Upper bound 2048 verified by certificate covering-code-2-15-1-upper-2048; discovered in the literature">]</span></span></div></a></td>
+        <td class="constant-cell value-bounded"><a href="/constants/covering-code-2-15-2" class="cell-link"><div><span>$310$</span><br><span>$384$</span><span class="verified-brackets"><span class="verified-weaker" aria-label="Weaker lower bound 309 verified by certificate covering-code-2-15-2-lower-309; the current bound isn't verified">[</span><span></span></span></div></a></td>
+        <td class="constant-cell value-bounded"><a href="/constants/covering-code-2-15-3" class="cell-link"><div><span>$70$</span><br><span>$104$</span><span class="verified-brackets"><span class="verified-weaker" aria-label="Weaker lower bound 60 verified by certificate covering-code-2-15-3-lower-60; the current bound isn't verified">[</span><span class="verified-equal" aria-label="Upper bound 104 verified by certificate covering-code-2-15-3-upper-104; discovered in the literature">]</span></span></div></a></td>
+        <td class="constant-cell value-bounded"><a href="/constants/covering-code-2-15-4" class="cell-link"><div><span>$23$</span><br><span>$32$</span><span class="verified-brackets"><span class="verified-weaker" aria-label="Weaker lower bound 22 verified by certificate covering-code-2-15-4-lower-22; the current bound isn't verified">[</span><span class="verified-equal" aria-label="Upper bound 32 verified by certificate covering-code-2-15-4-upper-32; discovered in the literature">]</span></span></div></a></td>
+        <td class="constant-cell value-bounded"><a href="/constants/covering-code-2-15-5" class="cell-link"><div><span>$12$</span><br><span>$16$</span><span class="verified-brackets"><span class="verified-weaker" aria-label="Weaker lower bound 9 verified by certificate covering-code-2-15-5-lower-9; the current bound isn't verified">[</span><span class="verified-equal" aria-label="Upper bound 16 verified by certificate covering-code-2-15-5-upper-16; discovered in the literature">]</span></span></div></a></td>
+        <td class="constant-cell value-exact"><a href="/constants/covering-code-2-15-6" class="cell-link"><div><span>$7$</span><span class="verified-brackets"><span class="verified-equal" aria-label="Lower bound 7 verified by certificate covering-code-2-15-6-lower-7; discovered in the literature">[</span><span class="verified-equal" aria-label="Upper bound 7 verified by certificate covering-code-2-15-6-upper-7; discovered in the literature">]</span></span></div></a></td>
+        <td class="table-secondary"></td>
+        <td class="table-secondary"></td>
+        <td class="table-secondary"></td>
+        <td class="table-secondary"></td>
+      </tr>
+      <tr><th scope="row">(2, 16)</th>
+        <td class="constant-cell value-exact"><a href="/constants/covering-code-2-16-1" class="cell-link"><div><span>$4096$</span><span class="verified-brackets"><span class="verified-equal" aria-label="Lower bound 4096 verified by certificate covering-code-2-16-1-lower-4096; discovered in the literature">[</span><span class="verified-new" aria-label="Upper bound 4096 verified by certificate covering-code-2-16-1-upper-4096; discovered by that certificate">]</span></span></div></a></td>
+        <td class="constant-cell value-bounded"><a href="/constants/covering-code-2-16-2" class="cell-link"><div><span>$512$</span><br><span>$768$</span><span class="verified-brackets"><span class="verified-equal" aria-label="Lower bound 512 verified by certificate covering-code-2-16-2-lower-512; discovered in the literature">[</span><span></span></span></div></a></td>
+        <td class="constant-cell value-bounded"><a href="/constants/covering-code-2-16-3" class="cell-link"><div><span>$115$</span><br><span>$180$</span><span class="verified-brackets"><span class="verified-weaker" aria-label="Weaker lower bound 114 verified by certificate covering-code-2-16-3-lower-114; the current bound isn't verified">[</span><span class="verified-equal" aria-label="Upper bound 180 verified by certificate covering-code-2-16-3-upper-180; discovered in the literature">]</span></span></div></a></td>
+        <td class="constant-cell value-bounded"><a href="/constants/covering-code-2-16-4" class="cell-link"><div><span>$34$</span><br><span>$64$</span><span class="verified-brackets"><span class="verified-weaker" aria-label="Weaker lower bound 32 verified by certificate covering-code-2-16-4-lower-32; the current bound isn't verified">[</span><span class="verified-equal" aria-label="Upper bound 64 verified by certificate covering-code-2-16-4-upper-64; discovered in the literature">]</span></span></div></a></td>
+        <td class="constant-cell value-bounded"><a href="/constants/covering-code-2-16-5" class="cell-link"><div><span>$14$</span><br><span>$28$</span><span class="verified-brackets"><span class="verified-weaker" aria-label="Weaker lower bound 12 verified by certificate covering-code-2-16-5-lower-12; the current bound isn't verified">[</span><span class="verified-equal" aria-label="Upper bound 28 verified by certificate covering-code-2-16-5-upper-28; discovered in the literature">]</span></span></div></a></td>
+        <td class="constant-cell value-bounded"><a href="/constants/covering-code-2-16-6" class="cell-link"><div><span>$9$</span><br><span>$12$</span><span class="verified-brackets"><span class="verified-weaker" aria-label="Weaker lower bound 7 verified by certificate covering-code-2-16-6-lower-7; the current bound isn't verified">[</span><span class="verified-equal" aria-label="Upper bound 12 verified by certificate covering-code-2-16-6-upper-12; discovered in the literature">]</span></span></div></a></td>
+        <td class="constant-cell value-exact"><a href="/constants/covering-code-2-16-7" class="cell-link"><div><span>$4$</span><span class="verified-brackets"><span class="verified-equal" aria-label="Lower bound 4 verified by certificate covering-code-2-16-7-lower-4; discovered in the literature">[</span><span class="verified-new" aria-label="Upper bound 4 verified by certificate covering-code-2-16-7-upper-4; discovered by that certificate">]</span></span></div></a></td>
+        <td class="table-secondary"></td>
+        <td class="table-secondary"></td>
+        <td class="table-secondary"></td>
+      </tr>
+      <tr><th scope="row">(2, 17)</th>
+        <td class="constant-cell value-bounded"><a href="/constants/covering-code-2-17-1" class="cell-link"><div><span>$7426$</span><br><span>$8192$</span><span class="verified-brackets"><span class="verified-weaker" aria-label="Weaker lower bound 7379 verified by certificate covering-code-2-17-1-lower-7379; the current bound isn't verified">[</span><span class="verified-equal" aria-label="Upper bound 8192 verified by certificate covering-code-2-17-1-upper-8192; discovered in the literature">]</span></span></div></a></td>
+        <td class="constant-cell value-bounded"><a href="/constants/covering-code-2-17-2" class="cell-link"><div><span>$889$</span><br><span>$1536$</span><span class="verified-brackets"><span class="verified-weaker" aria-label="Weaker lower bound 854 verified by certificate covering-code-2-17-2-lower-854; the current bound isn't verified">[</span><span class="verified-equal" aria-label="Upper bound 1536 verified by certificate covering-code-2-17-2-upper-1536; discovered in the literature">]</span></span></div></a></td>
+        <td class="constant-cell value-bounded"><a href="/constants/covering-code-2-17-3" class="cell-link"><div><span>$187$</span><br><span>$316$</span><span class="verified-brackets"><span class="verified-weaker" aria-label="Weaker lower bound 175 verified by certificate covering-code-2-17-3-lower-175; the current bound isn't verified">[</span><span class="verified-equal" aria-label="Upper bound 316 verified by certificate covering-code-2-17-3-upper-316; discovered in the literature">]</span></span></div></a></td>
+        <td class="constant-cell value-bounded"><a href="/constants/covering-code-2-17-4" class="cell-link"><div><span>$52$</span><br><span>$104$</span><span class="verified-brackets"><span class="verified-weaker" aria-label="Weaker lower bound 46 verified by certificate covering-code-2-17-4-lower-46; the current bound isn't verified">[</span><span class="verified-equal" aria-label="Upper bound 104 verified by certificate covering-code-2-17-4-upper-104; discovered in the literature">]</span></span></div></a></td>
+        <td class="constant-cell value-bounded"><a href="/constants/covering-code-2-17-5" class="cell-link"><div><span>$20$</span><br><span>$32$</span><span class="verified-brackets"><span class="verified-weaker" aria-label="Weaker lower bound 16 verified by certificate covering-code-2-17-5-lower-16; the current bound isn't verified">[</span><span class="verified-equal" aria-label="Upper bound 32 verified by certificate covering-code-2-17-5-upper-32; discovered in the literature">]</span></span></div></a></td>
+        <td class="constant-cell value-bounded"><a href="/constants/covering-code-2-17-6" class="cell-link"><div><span>$11$</span><br><span>$16$</span><span class="verified-brackets"><span class="verified-weaker" aria-label="Weaker lower bound 8 verified by certificate covering-code-2-17-6-lower-8; the current bound isn't verified">[</span><span class="verified-equal" aria-label="Upper bound 16 verified by certificate covering-code-2-17-6-upper-16; discovered in the literature">]</span></span></div></a></td>
+        <td class="constant-cell value-exact"><a href="/constants/covering-code-2-17-7" class="cell-link"><div><span>$7$</span><span class="verified-brackets"><span class="verified-equal" aria-label="Lower bound 7 verified by certificate covering-code-2-17-7-lower-7; discovered in the literature">[</span><span class="verified-equal" aria-label="Upper bound 7 verified by certificate covering-code-2-17-7-upper-7; discovered in the literature">]</span></span></div></a></td>
+        <td class="table-secondary"></td>
+        <td class="table-secondary"></td>
+        <td class="table-secondary"></td>
+      </tr>
+      <tr><th scope="row">(2, 18)</th>
+        <td class="constant-cell value-bounded"><a href="/constants/covering-code-2-18-1" class="cell-link"><div><span>$14666$</span><br><span>$16384$</span><span class="verified-brackets"><span class="verified-weaker" aria-label="Weaker lower bound 14564 verified by certificate covering-code-2-18-1-lower-14564; the current bound isn't verified">[</span><span class="verified-equal" aria-label="Upper bound 16384 verified by certificate covering-code-2-18-1-upper-16384; discovered in the literature">]</span></span></div></a></td>
+        <td class="constant-cell value-bounded"><a href="/constants/covering-code-2-18-2" class="cell-link"><div><span>$1703$</span><br><span>$2912$</span><span class="verified-brackets"><span class="verified-new" aria-label="Lower bound 1703 verified by certificate covering-code-2-18-2-lower-1703-shell; discovered by that certificate">[</span><span class="verified-new" aria-label="Upper bound 2912 verified by certificate covering-code-2-18-2-upper-2912; discovered by that certificate">]</span></span></div></a></td>
+        <td class="constant-cell value-bounded"><a href="/constants/covering-code-2-18-3" class="cell-link"><div><span>$316$</span><br><span>$512$</span><span class="verified-brackets"><span class="verified-weaker" aria-label="Weaker lower bound 283 verified by certificate covering-code-2-18-3-lower-283; the current bound isn't verified">[</span><span class="verified-equal" aria-label="Upper bound 512 verified by certificate covering-code-2-18-3-upper-512; discovered in the literature">]</span></span></div></a></td>
+        <td class="constant-cell value-bounded"><a href="/constants/covering-code-2-18-4" class="cell-link"><div><span>$83$</span><br><span>$160$</span><span class="verified-brackets"><span class="verified-weaker" aria-label="Weaker lower bound 71 verified by certificate covering-code-2-18-4-lower-71; the current bound isn't verified">[</span><span class="verified-equal" aria-label="Upper bound 160 verified by certificate covering-code-2-18-4-upper-160; discovered in the literature">]</span></span></div></a></td>
+        <td class="constant-cell value-bounded"><a href="/constants/covering-code-2-18-5" class="cell-link"><div><span>$28$</span><br><span>$50$</span><span class="verified-brackets"><span class="verified-weaker" aria-label="Weaker lower bound 26 verified by certificate covering-code-2-18-5-lower-26; the current bound isn't verified">[</span><span class="verified-new" aria-label="Upper bound 50 verified by certificate covering-code-2-18-5-upper-50; discovered by that certificate">]</span></span></div></a></td>
+        <td class="constant-cell value-bounded"><a href="/constants/covering-code-2-18-6" class="cell-link"><div><span>$13$</span><br><span>$28$</span><span class="verified-brackets"><span class="verified-weaker" aria-label="Weaker lower bound 11 verified by certificate covering-code-2-18-6-lower-11; the current bound isn't verified">[</span><span class="verified-equal" aria-label="Upper bound 28 verified by certificate covering-code-2-18-6-upper-28; discovered in the literature">]</span></span></div></a></td>
+        <td class="constant-cell value-bounded"><a href="/constants/covering-code-2-18-7" class="cell-link"><div><span>$9$</span><br><span>$12$</span><span class="verified-brackets"><span class="verified-weaker" aria-label="Weaker lower bound 7 verified by certificate covering-code-2-18-7-lower-7; the current bound isn't verified">[</span><span class="verified-equal" aria-label="Upper bound 12 verified by certificate covering-code-2-18-7-upper-12; discovered in the literature">]</span></span></div></a></td>
+        <td class="constant-cell value-exact"><a href="/constants/covering-code-2-18-8" class="cell-link"><div><span>$4$</span><span class="verified-brackets"><span class="verified-equal" aria-label="Lower bound 4 verified by certificate covering-code-2-18-8-lower-4; discovered in the literature">[</span><span class="verified-new" aria-label="Upper bound 4 verified by certificate covering-code-2-18-8-upper-4; discovered by that certificate">]</span></span></div></a></td>
+        <td class="table-secondary"></td>
+        <td class="table-secondary"></td>
+      </tr>
+      <tr><th scope="row">(2, 19)</th>
+        <td class="constant-cell value-bounded"><a href="/constants/covering-code-2-19-1" class="cell-link"><div><span>$26309$</span><br><span>$31744$</span><span class="verified-brackets"><span class="verified-weaker" aria-label="Weaker lower bound 26228 verified by certificate covering-code-2-19-1-lower-26228; the current bound isn't verified">[</span><span class="verified-equal" aria-label="Upper bound 31744 verified by certificate covering-code-2-19-1-upper-31744; discovered in the literature">]</span></span></div></a></td>
+        <td class="constant-cell value-bounded"><a href="/constants/covering-code-2-19-2" class="cell-link"><div><span>$2898$</span><br><span>$4096$</span><span class="verified-brackets"><span class="verified-weaker" aria-label="Weaker lower bound 2889 verified by certificate covering-code-2-19-2-lower-2889; the current bound isn't verified">[</span><span class="verified-equal" aria-label="Upper bound 4096 verified by certificate covering-code-2-19-2-upper-4096; discovered in the literature">]</span></span></div></a></td>
+        <td class="constant-cell value-bounded"><a href="/constants/covering-code-2-19-3" class="cell-link"><div><span>$513$</span><br><span>$1024$</span><span class="verified-brackets"><span class="verified-weaker" aria-label="Weaker lower bound 467 verified by certificate covering-code-2-19-3-lower-467; the current bound isn't verified">[</span><span class="verified-equal" aria-label="Upper bound 1024 verified by certificate covering-code-2-19-3-upper-1024; discovered in the literature">]</span></span></div></a></td>
+        <td class="constant-cell value-bounded"><a href="/constants/covering-code-2-19-4" class="cell-link"><div><span>$128$</span><br><span>$256$</span><span class="verified-brackets"><span class="verified-weaker" aria-label="Weaker lower bound 107 verified by certificate covering-code-2-19-4-lower-107; the current bound isn't verified">[</span><span class="verified-equal" aria-label="Upper bound 256 verified by certificate covering-code-2-19-4-upper-256; discovered in the literature">]</span></span></div></a></td>
+        <td class="constant-cell value-bounded"><a href="/constants/covering-code-2-19-5" class="cell-link"><div><span>$40$</span><br><span>$64$</span><span class="verified-brackets"><span class="verified-weaker" aria-label="Weaker lower bound 38 verified by certificate covering-code-2-19-5-lower-38; the current bound isn't verified">[</span><span class="verified-equal" aria-label="Upper bound 64 verified by certificate covering-code-2-19-5-upper-64; discovered in the literature">]</span></span></div></a></td>
+        <td class="constant-cell value-bounded"><a href="/constants/covering-code-2-19-6" class="cell-link"><div><span>$17$</span><br><span>$32$</span><span class="verified-brackets"><span class="verified-weaker" aria-label="Weaker lower bound 15 verified by certificate covering-code-2-19-6-lower-15; the current bound isn't verified">[</span><span class="verified-equal" aria-label="Upper bound 32 verified by certificate covering-code-2-19-6-upper-32; discovered in the literature">]</span></span></div></a></td>
+        <td class="constant-cell value-bounded"><a href="/constants/covering-code-2-19-7" class="cell-link"><div><span>$10$</span><br><span>$16$</span><span class="verified-brackets"><span class="verified-weaker" aria-label="Weaker lower bound 8 verified by certificate covering-code-2-19-7-lower-8; the current bound isn't verified">[</span><span class="verified-equal" aria-label="Upper bound 16 verified by certificate covering-code-2-19-7-upper-16; discovered in the literature">]</span></span></div></a></td>
+        <td class="constant-cell value-exact"><a href="/constants/covering-code-2-19-8" class="cell-link"><div><span>$7$</span><span class="verified-brackets"><span class="verified-equal" aria-label="Lower bound 7 verified by certificate covering-code-2-19-8-lower-7; discovered in the literature">[</span><span class="verified-equal" aria-label="Upper bound 7 verified by certificate covering-code-2-19-8-upper-7; discovered in the literature">]</span></span></div></a></td>
+        <td class="table-secondary"></td>
+        <td class="table-secondary"></td>
+      </tr>
+      <tr><th scope="row">(2, 20)</th>
+        <td class="constant-cell value-bounded"><a href="/constants/covering-code-2-20-1" class="cell-link"><div><span>$52618$</span><br><span>$63488$</span><span class="verified-brackets"><span class="verified-weaker" aria-label="Weaker lower bound 52456 verified by certificate covering-code-2-20-1-lower-52456; the current bound isn't verified">[</span><span class="verified-equal" aria-label="Upper bound 63488 verified by certificate covering-code-2-20-1-upper-63488; discovered in the literature">]</span></span></div></a></td>
+        <td class="constant-cell value-bounded"><a href="/constants/covering-code-2-20-2" class="cell-link"><div><span>$5330$</span><br><span>$8192$</span><span class="verified-brackets"><span class="verified-weaker" aria-label="Weaker lower bound 5052 verified by certificate covering-code-2-20-2-lower-5052; the current bound isn't verified">[</span><span class="verified-equal" aria-label="Upper bound 8192 verified by certificate covering-code-2-20-2-upper-8192; discovered in the literature">]</span></span></div></a></td>
+        <td class="constant-cell value-bounded"><a href="/constants/covering-code-2-20-3" class="cell-link"><div><span>$892$</span><br><span>$2048$</span><span class="verified-brackets"><span class="verified-weaker" aria-label="Weaker lower bound 889 verified by certificate covering-code-2-20-3-lower-889; the current bound isn't verified">[</span><span class="verified-equal" aria-label="Upper bound 2048 verified by certificate covering-code-2-20-3-upper-2048; discovered in the literature">]</span></span></div></a></td>
+        <td class="constant-cell value-bounded"><a href="/constants/covering-code-2-20-4" class="cell-link"><div><span>$208$</span><br><span>$512$</span><span class="verified-brackets"><span class="verified-weaker" aria-label="Weaker lower bound 205 verified by certificate covering-code-2-20-4-lower-205; the current bound isn't verified">[</span><span class="verified-equal" aria-label="Upper bound 512 verified by certificate covering-code-2-20-4-upper-512; discovered in the literature">]</span></span></div></a></td>
+        <td class="constant-cell value-bounded"><a href="/constants/covering-code-2-20-5" class="cell-link"><div><span>$62$</span><br><span>$128$</span><span class="verified-brackets"><span class="verified-weaker" aria-label="Weaker lower bound 55 verified by certificate covering-code-2-20-5-lower-55; the current bound isn't verified">[</span><span class="verified-equal" aria-label="Upper bound 128 verified by certificate covering-code-2-20-5-upper-128; discovered in the literature">]</span></span></div></a></td>
+        <td class="constant-cell value-bounded"><a href="/constants/covering-code-2-20-6" class="cell-link"><div><span>$24$</span><br><span>$48$</span><span class="verified-brackets"><span class="verified-weaker" aria-label="Weaker lower bound 20 verified by certificate covering-code-2-20-6-lower-20; the current bound isn't verified">[</span><span class="verified-new" aria-label="Upper bound 48 verified by certificate covering-code-2-20-6-upper-48; discovered by that certificate">]</span></span></div></a></td>
+        <td class="constant-cell value-bounded"><a href="/constants/covering-code-2-20-7" class="cell-link"><div><span>$12$</span><br><span>$28$</span><span class="verified-brackets"><span class="verified-weaker" aria-label="Weaker lower bound 10 verified by certificate covering-code-2-20-7-lower-10; the current bound isn't verified">[</span><span class="verified-equal" aria-label="Upper bound 28 verified by certificate covering-code-2-20-7-upper-28; discovered in the literature">]</span></span></div></a></td>
+        <td class="constant-cell value-bounded"><a href="/constants/covering-code-2-20-8" class="cell-link"><div><span>$9$</span><br><span>$12$</span><span class="verified-brackets"><span class="verified-weaker" aria-label="Weaker lower bound 7 verified by certificate covering-code-2-20-8-lower-7; the current bound isn't verified">[</span><span class="verified-equal" aria-label="Upper bound 12 verified by certificate covering-code-2-20-8-upper-12; discovered in the literature">]</span></span></div></a></td>
+        <td class="constant-cell value-exact"><a href="/constants/covering-code-2-20-9" class="cell-link"><div><span>$4$</span><span class="verified-brackets"><span class="verified-equal" aria-label="Lower bound 4 verified by certificate covering-code-2-20-9-lower-4; discovered in the literature">[</span><span class="verified-new" aria-label="Upper bound 4 verified by certificate covering-code-2-20-9-upper-4; discovered by that certificate">]</span></span></div></a></td>
+        <td class="table-secondary"></td>
+      </tr>
+      <tr><th scope="row">(2, 21)</th>
+        <td class="constant-cell value-bounded"><a href="/constants/covering-code-2-21-1" class="cell-link"><div><span>$96477$</span><br><span>$122880$</span><span class="verified-brackets"><span class="verified-weaker" aria-label="Weaker lower bound 95326 verified by certificate covering-code-2-21-1-lower-95326; the current bound isn't verified">[</span><span class="verified-equal" aria-label="Upper bound 122880 verified by certificate covering-code-2-21-1-upper-122880; discovered in the literature">]</span></span></div></a></td>
+        <td class="constant-cell value-bounded"><a href="/constants/covering-code-2-21-2" class="cell-link"><div><span>$9900$</span><br><span>$14336$</span><span class="verified-brackets"><span class="verified-weaker" aria-label="Weaker lower bound 9893 verified by certificate covering-code-2-21-2-lower-9893; the current bound isn't verified">[</span><span class="verified-equal" aria-label="Upper bound 14336 verified by certificate covering-code-2-21-2-upper-14336; discovered in the literature">]</span></span></div></a></td>
+        <td class="constant-cell value-bounded"><a href="/constants/covering-code-2-21-3" class="cell-link"><div><span>$1475$</span><br><span>$3072$</span><span class="verified-brackets"><span class="verified-weaker" aria-label="Weaker lower bound 1468 verified by certificate covering-code-2-21-3-lower-1468; the current bound isn't verified">[</span><span></span></span></div></a></td>
+        <td class="constant-cell value-bounded"><a href="/constants/covering-code-2-21-4" class="cell-link"><div><span>$336$</span><br><span>$768$</span><span class="verified-brackets"><span class="verified-weaker" aria-label="Weaker lower bound 316 verified by certificate covering-code-2-21-4-lower-316; the current bound isn't verified">[</span><span class="verified-equal" aria-label="Upper bound 768 verified by certificate covering-code-2-21-4-upper-768; discovered in the literature">]</span></span></div></a></td>
+        <td class="constant-cell value-bounded"><a href="/constants/covering-code-2-21-5" class="cell-link"><div><span>$95$</span><br><span>$256$</span><span class="verified-brackets"><span class="verified-weaker" aria-label="Weaker lower bound 86 verified by certificate covering-code-2-21-5-lower-86; the current bound isn't verified">[</span><span class="verified-equal" aria-label="Upper bound 256 verified by certificate covering-code-2-21-5-upper-256; discovered in the literature">]</span></span></div></a></td>
+        <td class="constant-cell value-bounded"><a href="/constants/covering-code-2-21-6" class="cell-link"><div><span>$34$</span><br><span>$64$</span><span class="verified-brackets"><span class="verified-weaker" aria-label="Weaker lower bound 32 verified by certificate covering-code-2-21-6-lower-32; the current bound isn't verified">[</span><span class="verified-equal" aria-label="Upper bound 64 verified by certificate covering-code-2-21-6-upper-64; discovered in the literature">]</span></span></div></a></td>
+        <td class="constant-cell value-bounded"><a href="/constants/covering-code-2-21-7" class="cell-link"><div><span>$15$</span><br><span>$32$</span><span class="verified-brackets"><span class="verified-weaker" aria-label="Weaker lower bound 13 verified by certificate covering-code-2-21-7-lower-13; the current bound isn't verified">[</span><span class="verified-equal" aria-label="Upper bound 32 verified by certificate covering-code-2-21-7-upper-32; discovered in the literature">]</span></span></div></a></td>
+        <td class="constant-cell value-bounded"><a href="/constants/covering-code-2-21-8" class="cell-link"><div><span>$10$</span><br><span>$16$</span><span class="verified-brackets"><span class="verified-weaker" aria-label="Weaker lower bound 7 verified by certificate covering-code-2-21-8-lower-7; the current bound isn't verified">[</span><span class="verified-equal" aria-label="Upper bound 16 verified by certificate covering-code-2-21-8-upper-16; discovered in the literature">]</span></span></div></a></td>
+        <td class="constant-cell value-exact"><a href="/constants/covering-code-2-21-9" class="cell-link"><div><span>$7$</span><span class="verified-brackets"><span class="verified-equal" aria-label="Lower bound 7 verified by certificate covering-code-2-21-9-lower-7; discovered in the literature">[</span><span class="verified-equal" aria-label="Upper bound 7 verified by certificate covering-code-2-21-9-upper-7; discovered in the literature">]</span></span></div></a></td>
+        <td class="table-secondary"></td>
+      </tr>
+      <tr><th scope="row">(2, 22)</th>
+        <td class="constant-cell value-bounded"><a href="/constants/covering-code-2-22-1" class="cell-link"><div><span>$191501$</span><br><span>$245760$</span><span class="verified-brackets"><span class="verified-weaker" aria-label="Weaker lower bound 190651 verified by certificate covering-code-2-22-1-lower-190651; the current bound isn't verified">[</span><span class="verified-equal" aria-label="Upper bound 245760 verified by certificate covering-code-2-22-1-upper-245760; discovered in the literature">]</span></span></div></a></td>
+        <td class="constant-cell value-bounded"><a href="/constants/covering-code-2-22-2" class="cell-link"><div><span>$17336$</span><br><span>$24576$</span><span class="verified-brackets"><span class="verified-weaker" aria-label="Weaker lower bound 17311 verified by certificate covering-code-2-22-2-lower-17311; the current bound isn't verified">[</span><span></span></span></div></a></td>
+        <td class="constant-cell value-bounded"><a href="/constants/covering-code-2-22-3" class="cell-link"><div><span>$2544$</span><br><span>$4096$</span><span class="verified-brackets"><span class="verified-weaker" aria-label="Weaker lower bound 2443 verified by certificate covering-code-2-22-3-lower-2443; the current bound isn't verified">[</span><span class="verified-equal" aria-label="Upper bound 4096 verified by certificate covering-code-2-22-3-upper-4096; discovered in the literature">]</span></span></div></a></td>
+        <td class="constant-cell value-bounded"><a href="/constants/covering-code-2-22-4" class="cell-link"><div><span>$553$</span><br><span>$1408$</span><span class="verified-brackets"><span class="verified-weaker" aria-label="Weaker lower bound 511 verified by certificate covering-code-2-22-4-lower-511; the current bound isn't verified">[</span><span class="verified-equal" aria-label="Upper bound 1408 verified by certificate covering-code-2-22-4-upper-1408; discovered in the literature">]</span></span></div></a></td>
+        <td class="constant-cell value-bounded"><a href="/constants/covering-code-2-22-5" class="cell-link"><div><span>$150$</span><br><span>$416$</span><span class="verified-brackets"><span class="verified-weaker" aria-label="Weaker lower bound 126 verified by certificate covering-code-2-22-5-lower-126; the current bound isn't verified">[</span><span class="verified-new" aria-label="Upper bound 416 verified by certificate covering-code-2-22-5-upper-416; discovered by that certificate">]</span></span></div></a></td>
+        <td class="constant-cell value-bounded"><a href="/constants/covering-code-2-22-6" class="cell-link"><div><span>$49$</span><br><span>$128$</span><span class="verified-brackets"><span class="verified-weaker" aria-label="Weaker lower bound 47 verified by certificate covering-code-2-22-6-lower-47; the current bound isn't verified">[</span><span class="verified-equal" aria-label="Upper bound 128 verified by certificate covering-code-2-22-6-upper-128; discovered in the literature">]</span></span></div></a></td>
+        <td class="constant-cell value-bounded"><a href="/constants/covering-code-2-22-7" class="cell-link"><div><span>$21$</span><br><span>$48$</span><span class="verified-brackets"><span class="verified-weaker" aria-label="Weaker lower bound 18 verified by certificate covering-code-2-22-7-lower-18; the current bound isn't verified">[</span><span class="verified-equal" aria-label="Upper bound 48 verified by certificate covering-code-2-22-7-upper-48; discovered in the literature">]</span></span></div></a></td>
+        <td class="constant-cell value-bounded"><a href="/constants/covering-code-2-22-8" class="cell-link"><div><span>$11$</span><br><span>$28$</span><span class="verified-brackets"><span class="verified-weaker" aria-label="Weaker lower bound 9 verified by certificate covering-code-2-22-8-lower-9; the current bound isn't verified">[</span><span class="verified-equal" aria-label="Upper bound 28 verified by certificate covering-code-2-22-8-upper-28; discovered in the literature">]</span></span></div></a></td>
+        <td class="constant-cell value-bounded"><a href="/constants/covering-code-2-22-9" class="cell-link"><div><span>$9$</span><br><span>$12$</span><span class="verified-brackets"><span class="verified-weaker" aria-label="Weaker lower bound 7 verified by certificate covering-code-2-22-9-lower-7; the current bound isn't verified">[</span><span class="verified-equal" aria-label="Upper bound 12 verified by certificate covering-code-2-22-9-upper-12; discovered in the literature">]</span></span></div></a></td>
+        <td class="constant-cell value-exact"><a href="/constants/covering-code-2-22-10" class="cell-link"><div><span>$4$</span><span class="verified-brackets"><span class="verified-equal" aria-label="Lower bound 4 verified by certificate covering-code-2-22-10-lower-4; discovered in the literature">[</span><span class="verified-new" aria-label="Upper bound 4 verified by certificate covering-code-2-22-10-upper-4; discovered by that certificate">]</span></span></div></a></td>
+      </tr>
+      <tr><th scope="row">(3, 3)</th>
+        <td class="constant-cell value-exact"><a href="/constants/covering-code-3-3-1" class="cell-link"><div><span>$5$</span><span class="verified-brackets"><span class="verified-equal" aria-label="Lower bound 5 verified by certificate covering-code-3-3-1-lower-5; discovered in the literature">[</span><span class="verified-equal" aria-label="Upper bound 5 verified by certificate covering-code-3-3-1-upper-5; discovered in the literature">]</span></span></div></a></td>
+        <td class="table-secondary"></td>
+        <td class="table-secondary"></td>
+        <td class="table-secondary"></td>
+        <td class="table-secondary"></td>
+        <td class="table-secondary"></td>
+        <td class="table-secondary"></td>
+        <td class="table-secondary"></td>
+        <td class="table-secondary"></td>
+        <td class="table-secondary"></td>
+      </tr>
+      <tr><th scope="row">(3, 4)</th>
+        <td class="constant-cell value-exact"><a href="/constants/covering-code-3-4-1" class="cell-link"><div><span>$9$</span><span class="verified-brackets"><span class="verified-equal" aria-label="Lower bound 9 verified by certificate covering-code-3-4-1-lower-9; discovered in the literature">[</span><span class="verified-equal" aria-label="Upper bound 9 verified by certificate covering-code-3-4-1-upper-9; discovered in the literature">]</span></span></div></a></td>
+        <td class="table-secondary"></td>
+        <td class="table-secondary"></td>
+        <td class="table-secondary"></td>
+        <td class="table-secondary"></td>
+        <td class="table-secondary"></td>
+        <td class="table-secondary"></td>
+        <td class="table-secondary"></td>
+        <td class="table-secondary"></td>
+        <td class="table-secondary"></td>
+      </tr>
+      <tr><th scope="row">(3, 5)</th>
+        <td class="constant-cell value-exact"><a href="/constants/covering-code-3-5-1" class="cell-link"><div><span>$27$</span><span class="verified-brackets"><span class="verified-equal" aria-label="Lower bound 27 verified by certificate covering-code-3-5-1-lower-27; discovered in the literature">[</span><span class="verified-equal" aria-label="Upper bound 27 verified by certificate covering-code-3-5-1-upper-27; discovered in the literature">]</span></span></div></a></td>
+        <td class="constant-cell value-exact"><a href="/constants/covering-code-3-5-2" class="cell-link"><div><span>$8$</span><span class="verified-brackets"><span class="verified-equal" aria-label="Lower bound 8 verified by certificate covering-code-3-5-2-lower-8; discovered in the literature">[</span><span class="verified-equal" aria-label="Upper bound 8 verified by certificate covering-code-3-5-2-upper-8; discovered in the literature">]</span></span></div></a></td>
+        <td class="table-secondary"></td>
+        <td class="table-secondary"></td>
+        <td class="table-secondary"></td>
+        <td class="table-secondary"></td>
+        <td class="table-secondary"></td>
+        <td class="table-secondary"></td>
+        <td class="table-secondary"></td>
+        <td class="table-secondary"></td>
+      </tr>
+      <tr><th scope="row">(3, 6)</th>
+        <td class="constant-cell value-bounded"><a href="/constants/covering-code-3-6-1" class="cell-link"><div><span>$71$</span><br><span>$73$</span><span class="verified-brackets"><span class="verified-weaker" aria-label="Weaker lower bound 60 verified by certificate covering-code-3-6-1-lower-60; the current bound isn't verified">[</span><span class="verified-equal" aria-label="Upper bound 73 verified by certificate covering-code-3-6-1-upper-73; discovered in the literature">]</span></span></div></a></td>
+        <td class="constant-cell value-bounded"><a href="/constants/covering-code-3-6-2" class="cell-link"><div><span>$16$</span><br><span>$17$</span><span class="verified-brackets"><span class="verified-new" aria-label="Lower bound 16 verified by certificate covering-code-3-6-2-lower-16; discovered by that certificate">[</span><span class="verified-equal" aria-label="Upper bound 17 verified by certificate covering-code-3-6-2-upper-17; discovered in the literature">]</span></span></div></a></td>
+        <td class="constant-cell value-exact"><a href="/constants/covering-code-3-6-3" class="cell-link"><div><span>$6$</span><span class="verified-brackets"><span class="verified-equal" aria-label="Lower bound 6 verified by certificate covering-code-3-6-3-lower-6; discovered in the literature">[</span><span class="verified-equal" aria-label="Upper bound 6 verified by certificate covering-code-3-6-3-upper-6; discovered in the literature">]</span></span></div></a></td>
+        <td class="table-secondary"></td>
+        <td class="table-secondary"></td>
+        <td class="table-secondary"></td>
+        <td class="table-secondary"></td>
+        <td class="table-secondary"></td>
+        <td class="table-secondary"></td>
+        <td class="table-secondary"></td>
+      </tr>
+      <tr><th scope="row">(3, 7)</th>
+        <td class="constant-cell value-bounded"><a href="/constants/covering-code-3-7-1" class="cell-link"><div><span>$162$</span><br><span>$186$</span><span class="verified-brackets"><span class="verified-new" aria-label="Lower bound 162 verified by certificate covering-code-3-7-1-lower-162; discovered by that certificate">[</span><span class="verified-equal" aria-label="Upper bound 186 verified by certificate covering-code-3-7-1-upper-186; discovered in the literature">]</span></span></div></a></td>
+        <td class="constant-cell value-bounded"><a href="/constants/covering-code-3-7-2" class="cell-link"><div><span>$27$</span><br><span>$34$</span><span class="verified-brackets"><span class="verified-weaker" aria-label="Weaker lower bound 26 verified by certificate covering-code-3-7-2-lower-26; the current bound isn't verified">[</span><span class="verified-equal" aria-label="Upper bound 34 verified by certificate covering-code-3-7-2-upper-34; discovered in the literature">]</span></span></div></a></td>
+        <td class="constant-cell value-bounded"><a href="/constants/covering-code-3-7-3" class="cell-link"><div><span>$11$</span><br><span>$12$</span><span class="verified-brackets"><span class="verified-weaker" aria-label="Weaker lower bound 9 verified by certificate covering-code-3-7-3-lower-9; the current bound isn't verified">[</span><span class="verified-equal" aria-label="Upper bound 12 verified by certificate covering-code-3-7-3-upper-12; discovered in the literature">]</span></span></div></a></td>
+        <td class="table-secondary"></td>
+        <td class="table-secondary"></td>
+        <td class="table-secondary"></td>
+        <td class="table-secondary"></td>
+        <td class="table-secondary"></td>
+        <td class="table-secondary"></td>
+        <td class="table-secondary"></td>
+      </tr>
+      <tr><th scope="row">(3, 8)</th>
+        <td class="constant-cell value-bounded"><a href="/constants/covering-code-3-8-1" class="cell-link"><div><span>$406$</span><br><span>$486$</span><span class="verified-brackets"><span class="verified-new" aria-label="Lower bound 406 verified by certificate covering-code-3-8-1-lower-406; discovered by that certificate">[</span><span class="verified-equal" aria-label="Upper bound 486 verified by certificate covering-code-3-8-1-upper-486; discovered in the literature">]</span></span></div></a></td>
+        <td class="constant-cell value-bounded"><a href="/constants/covering-code-3-8-2" class="cell-link"><div><span>$58$</span><br><span>$81$</span><span class="verified-brackets"><span class="verified-weaker" aria-label="Weaker lower bound 54 verified by certificate covering-code-3-8-2-lower-54; the current bound isn't verified">[</span><span class="verified-equal" aria-label="Upper bound 81 verified by certificate covering-code-3-8-2-upper-81; discovered in the literature">]</span></span></div></a></td>
+        <td class="constant-cell value-bounded"><a href="/constants/covering-code-3-8-3" class="cell-link"><div><span>$16$</span><br><span>$27$</span><span class="verified-brackets"><span class="verified-weaker" aria-label="Weaker lower bound 14 verified by certificate covering-code-3-8-3-lower-14; the current bound isn't verified">[</span><span class="verified-equal" aria-label="Upper bound 27 verified by certificate covering-code-3-8-3-upper-27; discovered in the literature">]</span></span></div></a></td>
+        <td class="constant-cell value-exact"><a href="/constants/covering-code-3-8-4" class="cell-link"><div><span>$9$</span><span class="verified-brackets"><span class="verified-weaker" aria-label="Weaker lower bound 5 verified by certificate covering-code-3-8-4-lower-5; the current bound isn't verified">[</span><span class="verified-equal" aria-label="Upper bound 9 verified by certificate covering-code-3-8-4-upper-9; discovered in the literature">]</span></span></div></a></td>
+        <td class="table-secondary"></td>
+        <td class="table-secondary"></td>
+        <td class="table-secondary"></td>
+        <td class="table-secondary"></td>
+        <td class="table-secondary"></td>
+        <td class="table-secondary"></td>
+      </tr>
+      <tr><th scope="row">(3, 9)</th>
+        <td class="constant-cell value-bounded"><a href="/constants/covering-code-3-9-1" class="cell-link"><div><span>$1070$</span><br><span>$1269$</span><span class="verified-brackets"><span class="verified-new" aria-label="Lower bound 1070 verified by certificate covering-code-3-9-1-lower-1070; discovered by that certificate">[</span><span class="verified-equal" aria-label="Upper bound 1269 verified by certificate covering-code-3-9-1-upper-1269; discovered in the literature">]</span></span></div></a></td>
+        <td class="constant-cell value-bounded"><a href="/constants/covering-code-3-9-2" class="cell-link"><div><span>$133$</span><br><span>$219$</span><span class="verified-brackets"><span class="verified-weaker" aria-label="Weaker lower bound 130 verified by certificate covering-code-3-9-2-lower-130; the current bound isn't verified">[</span><span class="verified-equal" aria-label="Upper bound 219 verified by certificate covering-code-3-9-2-upper-219; discovered in the literature">]</span></span></div></a></td>
+        <td class="constant-cell value-bounded"><a href="/constants/covering-code-3-9-3" class="cell-link"><div><span>$31$</span><br><span>$54$</span><span class="verified-brackets"><span class="verified-weaker" aria-label="Weaker lower bound 26 verified by certificate covering-code-3-9-3-lower-26; the current bound isn't verified">[</span><span class="verified-equal" aria-label="Upper bound 54 verified by certificate covering-code-3-9-3-upper-54; discovered in the literature">]</span></span></div></a></td>
+        <td class="constant-cell value-bounded"><a href="/constants/covering-code-3-9-4" class="cell-link"><div><span>$15$</span><br><span>$18$</span><span class="verified-brackets"><span class="attested" aria-label="Lower bound 15 attested by certificate covering-code-3-9-4-lower-15, checked elsewhere but not here">[</span><span class="verified-equal" aria-label="Upper bound 18 verified by certificate covering-code-3-9-4-upper-18; discovered in the literature">]</span></span></div></a></td>
+        <td class="constant-cell value-exact"><a href="/constants/covering-code-3-9-5" class="cell-link"><div><span>$6$</span><span class="verified-brackets"><span class="verified-equal" aria-label="Lower bound 6 verified by certificate covering-code-3-9-5-lower-6; discovered in the literature">[</span><span class="verified-equal" aria-label="Upper bound 6 verified by certificate covering-code-3-9-5-upper-6; discovered in the literature">]</span></span></div></a></td>
+        <td class="table-secondary"></td>
+        <td class="table-secondary"></td>
+        <td class="table-secondary"></td>
+        <td class="table-secondary"></td>
+        <td class="table-secondary"></td>
+      </tr>
+      <tr><th scope="row">(3, 10)</th>
+        <td class="constant-cell value-bounded"><a href="/constants/covering-code-3-10-1" class="cell-link"><div><span>$2859$</span><br><span>$3645$</span><span class="verified-brackets"><span class="verified-new" aria-label="Lower bound 2859 verified by certificate covering-code-3-10-1-lower-2859; discovered by that certificate">[</span><span class="verified-equal" aria-label="Upper bound 3645 verified by certificate covering-code-3-10-1-upper-3645; discovered in the literature">]</span></span></div></a></td>
+        <td class="constant-cell value-bounded"><a href="/constants/covering-code-3-10-2" class="cell-link"><div><span>$323$</span><br><span>$555$</span><span class="verified-brackets"><span class="verified-equal" aria-label="Lower bound 323 verified by certificate covering-code-3-10-2-lower-323; discovered in the literature">[</span><span class="verified-equal" aria-label="Upper bound 555 verified by certificate covering-code-3-10-2-upper-555; discovered in the literature">]</span></span></div></a></td>
+        <td class="constant-cell value-bounded"><a href="/constants/covering-code-3-10-3" class="cell-link"><div><span>$61$</span><br><span>$105$</span><span class="verified-brackets"><span class="verified-weaker" aria-label="Weaker lower bound 57 verified by certificate covering-code-3-10-3-lower-57; the current bound isn't verified">[</span><span class="verified-weaker" aria-label="Weaker upper bound 108 verified by certificate covering-code-3-10-3-upper-108; the current bound isn't verified">]</span></span></div></a></td>
+        <td class="constant-cell value-bounded"><a href="/constants/covering-code-3-10-4" class="cell-link"><div><span>$19$</span><br><span>$36$</span><span class="verified-brackets"><span class="verified-weaker" aria-label="Weaker lower bound 17 verified by certificate covering-code-3-10-4-lower-17; the current bound isn't verified">[</span><span class="verified-equal" aria-label="Upper bound 36 verified by certificate covering-code-3-10-4-upper-36; discovered in the literature">]</span></span></div></a></td>
+        <td class="constant-cell value-bounded"><a href="/constants/covering-code-3-10-5" class="cell-link"><div><span>$9$</span><br><span>$12$</span><span class="verified-brackets"><span class="verified-weaker" aria-label="Weaker lower bound 6 verified by certificate covering-code-3-10-5-lower-6; the current bound isn't verified">[</span><span class="verified-equal" aria-label="Upper bound 12 verified by certificate covering-code-3-10-5-upper-12; discovered in the literature">]</span></span></div></a></td>
+        <td class="table-secondary"></td>
+        <td class="table-secondary"></td>
+        <td class="table-secondary"></td>
+        <td class="table-secondary"></td>
+        <td class="table-secondary"></td>
+      </tr>
+      <tr><th scope="row">(3, 11)</th>
+        <td class="constant-cell value-bounded"><a href="/constants/covering-code-3-11-1" class="cell-link"><div><span>$7844$</span><br><span>$9477$</span><span class="verified-brackets"><span class="verified-new" aria-label="Lower bound 7844 verified by certificate covering-code-3-11-1-lower-7844; discovered by that certificate">[</span><span class="verified-equal" aria-label="Upper bound 9477 verified by certificate covering-code-3-11-1-upper-9477; discovered in the literature">]</span></span></div></a></td>
+        <td class="constant-cell value-exact"><a href="/constants/covering-code-3-11-2" class="cell-link"><div><span>$729$</span><span class="verified-brackets"><span class="verified-equal" aria-label="Lower bound 729 verified by certificate covering-code-3-11-2-lower-729; discovered in the literature">[</span><span class="verified-equal" aria-label="Upper bound 729 verified by certificate covering-code-3-11-2-upper-729; discovered in the literature">]</span></span></div></a></td>
+        <td class="constant-cell value-bounded"><a href="/constants/covering-code-3-11-3" class="cell-link"><div><span>$129$</span><br><span>$243$</span><span class="verified-brackets"><span class="verified-weaker" aria-label="Weaker lower bound 116 verified by certificate covering-code-3-11-3-lower-116; the current bound isn't verified">[</span><span class="verified-equal" aria-label="Upper bound 243 verified by certificate covering-code-3-11-3-upper-243; discovered in the literature">]</span></span></div></a></td>
+        <td class="constant-cell value-bounded"><a href="/constants/covering-code-3-11-4" class="cell-link"><div><span>$34$</span><br><span>$81$</span><span class="verified-brackets"><span class="verified-weaker" aria-label="Weaker lower bound 28 verified by certificate covering-code-3-11-4-lower-28; the current bound isn't verified">[</span><span class="verified-equal" aria-label="Upper bound 81 verified by certificate covering-code-3-11-4-upper-81; discovered in the literature">]</span></span></div></a></td>
+        <td class="constant-cell value-bounded"><a href="/constants/covering-code-3-11-5" class="cell-link"><div><span>$12$</span><br><span>$27$</span><span class="verified-brackets"><span class="verified-weaker" aria-label="Weaker lower bound 11 verified by certificate covering-code-3-11-5-lower-11; the current bound isn't verified">[</span><span class="verified-equal" aria-label="Upper bound 27 verified by certificate covering-code-3-11-5-upper-27; discovered in the literature">]</span></span></div></a></td>
+        <td class="constant-cell value-exact"><a href="/constants/covering-code-3-11-6" class="cell-link"><div><span>$9$</span><span class="verified-brackets"><span class="verified-weaker" aria-label="Weaker lower bound 4 verified by certificate covering-code-3-11-6-lower-4; the current bound isn't verified">[</span><span class="verified-equal" aria-label="Upper bound 9 verified by certificate covering-code-3-11-6-upper-9; discovered in the literature">]</span></span></div></a></td>
+        <td class="table-secondary"></td>
+        <td class="table-secondary"></td>
+        <td class="table-secondary"></td>
+        <td class="table-secondary"></td>
+      </tr>
+      <tr><th scope="row">(3, 12)</th>
+        <td class="constant-cell value-bounded"><a href="/constants/covering-code-3-12-1" class="cell-link"><div><span>$21554$</span><br><span>$27702$</span><span class="verified-brackets"><span class="verified-new" aria-label="Lower bound 21554 verified by certificate covering-code-3-12-1-lower-21554; discovered by that certificate">[</span><span class="verified-equal" aria-label="Upper bound 27702 verified by certificate covering-code-3-12-1-upper-27702; discovered in the literature">]</span></span></div></a></td>
+        <td class="constant-cell value-bounded"><a href="/constants/covering-code-3-12-2" class="cell-link"><div><span>$1924$</span><br><span>$2187$</span><span class="verified-brackets"><span class="verified-new" aria-label="Lower bound 1924 verified by certificate covering-code-3-12-2-lower-1924; discovered by that certificate">[</span><span class="verified-equal" aria-label="Upper bound 2187 verified by certificate covering-code-3-12-2-upper-2187; discovered in the literature">]</span></span></div></a></td>
+        <td class="constant-cell value-bounded"><a href="/constants/covering-code-3-12-3" class="cell-link"><div><span>$283$</span><br><span>$657$</span><span class="verified-brackets"><span class="verified-weaker" aria-label="Weaker lower bound 282 verified by certificate covering-code-3-12-3-lower-282; the current bound isn't verified">[</span><span class="verified-weaker" aria-label="Weaker upper bound 729 verified by certificate covering-code-3-12-3-upper-729; the current bound isn't verified">]</span></span></div></a></td>
+        <td class="constant-cell value-bounded"><a href="/constants/covering-code-3-12-4" class="cell-link"><div><span>$65$</span><br><span>$175$</span><span class="verified-brackets"><span class="verified-weaker" aria-label="Weaker lower bound 62 verified by certificate covering-code-3-12-4-lower-62; the current bound isn't verified">[</span><span></span></span></div></a></td>
+        <td class="constant-cell value-bounded"><a href="/constants/covering-code-3-12-5" class="cell-link"><div><span>$21$</span><br><span>$54$</span><span class="verified-brackets"><span class="verified-weaker" aria-label="Weaker lower bound 18 verified by certificate covering-code-3-12-5-lower-18; the current bound isn't verified">[</span><span class="verified-equal" aria-label="Upper bound 54 verified by certificate covering-code-3-12-5-upper-54; discovered in the literature">]</span></span></div></a></td>
+        <td class="constant-cell value-bounded"><a href="/constants/covering-code-3-12-6" class="cell-link"><div><span>$10$</span><br><span>$18$</span><span class="verified-brackets"><span class="verified-weaker" aria-label="Weaker lower bound 7 verified by certificate covering-code-3-12-6-lower-7; the current bound isn't verified">[</span><span class="verified-equal" aria-label="Upper bound 18 verified by certificate covering-code-3-12-6-upper-18; discovered in the literature">]</span></span></div></a></td>
+        <td class="constant-cell value-exact"><a href="/constants/covering-code-3-12-7" class="cell-link"><div><span>$6$</span><span class="verified-brackets"><span class="verified-equal" aria-label="Lower bound 6 verified by certificate covering-code-3-12-7-lower-6; discovered in the literature">[</span><span class="verified-equal" aria-label="Upper bound 6 verified by certificate covering-code-3-12-7-upper-6; discovered in the literature">]</span></span></div></a></td>
+        <td class="table-secondary"></td>
+        <td class="table-secondary"></td>
+        <td class="table-secondary"></td>
+      </tr>
+      <tr><th scope="row">(3, 13)</th>
+        <td class="constant-cell value-exact"><a href="/constants/covering-code-3-13-1" class="cell-link"><div><span>$59049$</span><span class="verified-brackets"><span class="verified-equal" aria-label="Lower bound 59049 verified by certificate covering-code-3-13-1-lower-59049; discovered in the literature">[</span><span class="verified-equal" aria-label="Upper bound 59049 verified by certificate covering-code-3-13-1-upper-59049; discovered in the literature">]</span></span></div></a></td>
+        <td class="constant-cell value-bounded"><a href="/constants/covering-code-3-13-2" class="cell-link"><div><span>$5063$</span><br><span>$6561$</span><span class="verified-brackets"><span class="verified-new" aria-label="Lower bound 5063 verified by certificate covering-code-3-13-2-lower-5063; discovered by that certificate">[</span><span class="verified-equal" aria-label="Upper bound 6561 verified by certificate covering-code-3-13-2-upper-6561; discovered in the literature">]</span></span></div></a></td>
+        <td class="constant-cell value-bounded"><a href="/constants/covering-code-3-13-3" class="cell-link"><div><span>$640$</span><br><span>$1215$</span><span class="verified-brackets"><span class="verified-weaker" aria-label="Weaker lower bound 611 verified by certificate covering-code-3-13-3-lower-611; the current bound isn't verified">[</span><span class="verified-equal" aria-label="Upper bound 1215 verified by certificate covering-code-3-13-3-upper-1215; discovered in the literature">]</span></span></div></a></td>
+        <td class="constant-cell value-bounded"><a href="/constants/covering-code-3-13-4" class="cell-link"><div><span>$130$</span><br><span>$335$</span><span class="verified-brackets"><span class="verified-weaker" aria-label="Weaker lower bound 123 verified by certificate covering-code-3-13-4-lower-123; the current bound isn't verified">[</span><span></span></span></div></a></td>
+        <td class="constant-cell value-bounded"><a href="/constants/covering-code-3-13-5" class="cell-link"><div><span>$37$</span><br><span>$108$</span><span class="verified-brackets"><span class="verified-weaker" aria-label="Weaker lower bound 32 verified by certificate covering-code-3-13-5-lower-32; the current bound isn't verified">[</span><span class="verified-equal" aria-label="Upper bound 108 verified by certificate covering-code-3-13-5-upper-108; discovered in the literature">]</span></span></div></a></td>
+        <td class="constant-cell value-bounded"><a href="/constants/covering-code-3-13-6" class="cell-link"><div><span>$14$</span><br><span>$36$</span><span class="verified-brackets"><span class="verified-weaker" aria-label="Weaker lower bound 13 verified by certificate covering-code-3-13-6-lower-13; the current bound isn't verified">[</span><span class="verified-equal" aria-label="Upper bound 36 verified by certificate covering-code-3-13-6-upper-36; discovered in the literature">]</span></span></div></a></td>
+        <td class="constant-cell value-bounded"><a href="/constants/covering-code-3-13-7" class="cell-link"><div><span>$9$</span><br><span>$12$</span><span class="verified-brackets"><span class="verified-weaker" aria-label="Weaker lower bound 6 verified by certificate covering-code-3-13-7-lower-6; the current bound isn't verified">[</span><span class="verified-equal" aria-label="Upper bound 12 verified by certificate covering-code-3-13-7-upper-12; discovered in the literature">]</span></span></div></a></td>
+        <td class="table-secondary"></td>
+        <td class="table-secondary"></td>
+        <td class="table-secondary"></td>
+      </tr>
+      <tr><th scope="row">(3, 14)</th>
+        <td class="constant-cell value-bounded"><a href="/constants/covering-code-3-14-1" class="cell-link"><div><span>$166611$</span><br><span>$177147$</span><span class="verified-brackets"><span class="verified-new" aria-label="Lower bound 166611 verified by certificate covering-code-3-14-1-lower-166611; discovered by that certificate">[</span><span class="verified-equal" aria-label="Upper bound 177147 verified by certificate covering-code-3-14-1-upper-177147; discovered in the literature">]</span></span></div></a></td>
+        <td class="constant-cell value-bounded"><a href="/constants/covering-code-3-14-2" class="cell-link"><div><span>$12323$</span><br><span>$19683$</span><span class="verified-brackets"><span class="verified-weaker" aria-label="Weaker lower bound 12186 verified by certificate covering-code-3-14-2-lower-12186; the current bound isn't verified">[</span><span class="verified-equal" aria-label="Upper bound 19683 verified by certificate covering-code-3-14-2-upper-19683; discovered in the literature">]</span></span></div></a></td>
+        <td class="constant-cell value-bounded"><a href="/constants/covering-code-3-14-3" class="cell-link"><div><span>$1553$</span><br><span>$2187$</span><span class="verified-brackets"><span class="verified-equal" aria-label="Lower bound 1553 verified by certificate covering-code-3-14-3-lower-1553; discovered in the literature">[</span><span class="verified-equal" aria-label="Upper bound 2187 verified by certificate covering-code-3-14-3-upper-2187; discovered in the literature">]</span></span></div></a></td>
+        <td class="constant-cell value-bounded"><a href="/constants/covering-code-3-14-4" class="cell-link"><div><span>$273$</span><br><span>$729$</span><span class="verified-brackets"><span class="verified-weaker" aria-label="Weaker lower bound 255 verified by certificate covering-code-3-14-4-lower-255; the current bound isn't verified">[</span><span class="verified-equal" aria-label="Upper bound 729 verified by certificate covering-code-3-14-4-upper-729; discovered in the literature">]</span></span></div></a></td>
+        <td class="constant-cell value-bounded"><a href="/constants/covering-code-3-14-5" class="cell-link"><div><span>$69$</span><br><span>$243$</span><span class="verified-brackets"><span class="verified-weaker" aria-label="Weaker lower bound 60 verified by certificate covering-code-3-14-5-lower-60; the current bound isn't verified">[</span><span class="verified-equal" aria-label="Upper bound 243 verified by certificate covering-code-3-14-5-upper-243; discovered in the literature">]</span></span></div></a></td>
+        <td class="constant-cell value-bounded"><a href="/constants/covering-code-3-14-6" class="cell-link"><div><span>$24$</span><br><span>$81$</span><span class="verified-brackets"><span class="verified-weaker" aria-label="Weaker lower bound 21 verified by certificate covering-code-3-14-6-lower-21; the current bound isn't verified">[</span><span class="verified-equal" aria-label="Upper bound 81 verified by certificate covering-code-3-14-6-upper-81; discovered in the literature">]</span></span></div></a></td>
+        <td class="constant-cell value-bounded"><a href="/constants/covering-code-3-14-7" class="cell-link"><div><span>$11$</span><br><span>$27$</span><span class="verified-brackets"><span class="verified-weaker" aria-label="Weaker lower bound 9 verified by certificate covering-code-3-14-7-lower-9; the current bound isn't verified">[</span><span class="verified-equal" aria-label="Upper bound 27 verified by certificate covering-code-3-14-7-upper-27; discovered in the literature">]</span></span></div></a></td>
+        <td class="constant-cell value-exact"><a href="/constants/covering-code-3-14-8" class="cell-link"><div><span>$9$</span><span class="verified-brackets"><span class="verified-weaker" aria-label="Weaker lower bound 4 verified by certificate covering-code-3-14-8-lower-4; the current bound isn't verified">[</span><span class="verified-equal" aria-label="Upper bound 9 verified by certificate covering-code-3-14-8-upper-9; discovered in the literature">]</span></span></div></a></td>
+        <td class="table-secondary"></td>
+        <td class="table-secondary"></td>
+      </tr>
+      <tr><th scope="row">(4, 3)</th>
+        <td class="constant-cell value-exact"><a href="/constants/covering-code-4-3-1" class="cell-link"><div><span>$8$</span><span class="verified-brackets"><span class="verified-equal" aria-label="Lower bound 8 verified by certificate covering-code-4-3-1-lower-8; discovered in the literature">[</span><span class="verified-equal" aria-label="Upper bound 8 verified by certificate covering-code-4-3-1-upper-8; discovered in the literature">]</span></span></div></a></td>
+        <td class="table-secondary"></td>
+        <td class="table-secondary"></td>
+        <td class="table-secondary"></td>
+        <td class="table-secondary"></td>
+        <td class="table-secondary"></td>
+        <td class="table-secondary"></td>
+        <td class="table-secondary"></td>
+        <td class="table-secondary"></td>
+        <td class="table-secondary"></td>
+      </tr>
+      <tr><th scope="row">(4, 4)</th>
+        <td class="constant-cell value-exact"><a href="/constants/covering-code-4-4-1" class="cell-link"><div><span>$24$</span><span class="verified-brackets"><span></span><span class="verified-equal" aria-label="Upper bound 24 verified by certificate covering-code-4-4-1-upper-24; discovered in the literature">]</span></span></div></a></td>
+        <td class="constant-cell value-exact"><a href="/constants/covering-code-4-4-2" class="cell-link"><div><span>$7$</span><span class="verified-brackets"><span class="verified-weaker" aria-label="Weaker lower bound 6 verified by certificate covering-code-4-4-2-lower-6; the current bound isn't verified">[</span><span class="verified-equal" aria-label="Upper bound 7 verified by certificate covering-code-4-4-2-upper-7; discovered in the literature">]</span></span></div></a></td>
+        <td class="table-secondary"></td>
+        <td class="table-secondary"></td>
+        <td class="table-secondary"></td>
+        <td class="table-secondary"></td>
+        <td class="table-secondary"></td>
+        <td class="table-secondary"></td>
+        <td class="table-secondary"></td>
+        <td class="table-secondary"></td>
+      </tr>
+      <tr><th scope="row">(4, 5)</th>
+        <td class="constant-cell value-exact"><a href="/constants/covering-code-4-5-1" class="cell-link"><div><span>$64$</span><span class="verified-brackets"><span class="verified-equal" aria-label="Lower bound 64 verified by certificate covering-code-4-5-1-lower-64; discovered in the literature">[</span><span class="verified-equal" aria-label="Upper bound 64 verified by certificate covering-code-4-5-1-upper-64; discovered in the literature">]</span></span></div></a></td>
+        <td class="constant-cell value-exact"><a href="/constants/covering-code-4-5-2" class="cell-link"><div><span>$16$</span><span class="verified-brackets"><span></span><span class="verified-equal" aria-label="Upper bound 16 verified by certificate covering-code-4-5-2-upper-16; discovered in the literature">]</span></span></div></a></td>
+        <td class="table-secondary"></td>
+        <td class="table-secondary"></td>
+        <td class="table-secondary"></td>
+        <td class="table-secondary"></td>
+        <td class="table-secondary"></td>
+        <td class="table-secondary"></td>
+        <td class="table-secondary"></td>
+        <td class="table-secondary"></td>
+      </tr>
+      <tr><th scope="row">(4, 6)</th>
+        <td class="constant-cell value-bounded"><a href="/constants/covering-code-4-6-1" class="cell-link"><div><span>$229$</span><br><span>$256$</span><span class="verified-brackets"><span class="verified-weaker" aria-label="Weaker lower bound 228 verified by certificate covering-code-4-6-1-lower-228; the current bound isn't verified">[</span><span class="verified-equal" aria-label="Upper bound 256 verified by certificate covering-code-4-6-1-upper-256; discovered in the literature">]</span></span></div></a></td>
+        <td class="constant-cell value-bounded"><a href="/constants/covering-code-4-6-2" class="cell-link"><div><span>$33$</span><br><span>$48$</span><span class="verified-brackets"><span class="verified-weaker" aria-label="Weaker lower bound 27 verified by certificate covering-code-4-6-2-lower-27; the current bound isn't verified">[</span><span class="verified-equal" aria-label="Upper bound 48 verified by certificate covering-code-4-6-2-upper-48; discovered in the literature">]</span></span></div></a></td>
+        <td class="constant-cell value-bounded"><a href="/constants/covering-code-4-6-3" class="cell-link"><div><span>$11$</span><br><span>$14$</span><span class="verified-brackets"><span class="verified-weaker" aria-label="Weaker lower bound 8 verified by certificate covering-code-4-6-3-lower-8; the current bound isn't verified">[</span><span class="verified-equal" aria-label="Upper bound 14 verified by certificate covering-code-4-6-3-upper-14; discovered in the literature">]</span></span></div></a></td>
+        <td class="table-secondary"></td>
+        <td class="table-secondary"></td>
+        <td class="table-secondary"></td>
+        <td class="table-secondary"></td>
+        <td class="table-secondary"></td>
+        <td class="table-secondary"></td>
+        <td class="table-secondary"></td>
+      </tr>
+      <tr><th scope="row">(4, 7)</th>
+        <td class="constant-cell value-bounded"><a href="/constants/covering-code-4-7-1" class="cell-link"><div><span>$776$</span><br><span>$992$</span><span class="verified-brackets"><span class="verified-weaker" aria-label="Weaker lower bound 746 verified by certificate covering-code-4-7-1-lower-746; the current bound isn't verified">[</span><span></span></span></div></a></td>
+        <td class="constant-cell value-bounded"><a href="/constants/covering-code-4-7-2" class="cell-link"><div><span>$88$</span><br><span>$128$</span><span class="verified-brackets"><span class="verified-weaker" aria-label="Weaker lower bound 80 verified by certificate covering-code-4-7-2-lower-80; the current bound isn't verified">[</span><span class="verified-equal" aria-label="Upper bound 128 verified by certificate covering-code-4-7-2-upper-128; discovered in the literature">]</span></span></div></a></td>
+        <td class="constant-cell value-bounded"><a href="/constants/covering-code-4-7-3" class="cell-link"><div><span>$19$</span><br><span>$32$</span><span class="verified-brackets"><span class="verified-equal" aria-label="Lower bound 19 verified by certificate covering-code-4-7-3-lower-19; discovered in the literature">[</span><span class="verified-equal" aria-label="Upper bound 32 verified by certificate covering-code-4-7-3-upper-32; discovered in the literature">]</span></span></div></a></td>
+        <td class="constant-cell value-bounded"><a href="/constants/covering-code-4-7-4" class="cell-link"><div><span>$9$</span><br><span>$10$</span><span class="verified-brackets"><span class="verified-weaker" aria-label="Weaker lower bound 7 verified by certificate covering-code-4-7-4-lower-7; the current bound isn't verified">[</span><span class="verified-equal" aria-label="Upper bound 10 verified by certificate covering-code-4-7-4-upper-10; discovered in the literature">]</span></span></div></a></td>
+        <td class="table-secondary"></td>
+        <td class="table-secondary"></td>
+        <td class="table-secondary"></td>
+        <td class="table-secondary"></td>
+        <td class="table-secondary"></td>
+        <td class="table-secondary"></td>
+      </tr>
+      <tr><th scope="row">(4, 8)</th>
+        <td class="constant-cell value-bounded"><a href="/constants/covering-code-4-8-1" class="cell-link"><div><span>$2731$</span><br><span>$3456$</span><span class="verified-brackets"><span class="verified-equal" aria-label="Lower bound 2731 verified by certificate covering-code-4-8-1-lower-2731; discovered in the literature">[</span><span></span></span></div></a></td>
+        <td class="constant-cell value-bounded"><a href="/constants/covering-code-4-8-2" class="cell-link"><div><span>$251$</span><br><span>$256$</span><span class="verified-brackets"><span class="verified-weaker" aria-label="Weaker lower bound 241 verified by certificate covering-code-4-8-2-lower-241; the current bound isn't verified">[</span><span class="verified-equal" aria-label="Upper bound 256 verified by certificate covering-code-4-8-2-upper-256; discovered in the literature">]</span></span></div></a></td>
+        <td class="constant-cell value-bounded"><a href="/constants/covering-code-4-8-3" class="cell-link"><div><span>$46$</span><br><span>$96$</span><span class="verified-brackets"><span class="verified-weaker" aria-label="Weaker lower bound 39 verified by certificate covering-code-4-8-3-lower-39; the current bound isn't verified">[</span><span></span></span></div></a></td>
+        <td class="constant-cell value-bounded"><a href="/constants/covering-code-4-8-4" class="cell-link"><div><span>$13$</span><br><span>$27$</span><span class="verified-brackets"><span class="verified-weaker" aria-label="Weaker lower bound 12 verified by certificate covering-code-4-8-4-lower-12; the current bound isn't verified">[</span><span class="verified-new" aria-label="Upper bound 27 verified by certificate covering-code-4-8-4-upper-27; discovered by that certificate">]</span></span></div></a></td>
+        <td class="constant-cell value-exact"><a href="/constants/covering-code-4-8-5" class="cell-link"><div><span>$8$</span><span class="verified-brackets"><span class="verified-weaker" aria-label="Weaker lower bound 6 verified by certificate covering-code-4-8-5-lower-6; the current bound isn't verified">[</span><span class="verified-equal" aria-label="Upper bound 8 verified by certificate covering-code-4-8-5-upper-8; discovered in the literature">]</span></span></div></a></td>
+        <td class="table-secondary"></td>
+        <td class="table-secondary"></td>
+        <td class="table-secondary"></td>
+        <td class="table-secondary"></td>
+        <td class="table-secondary"></td>
+      </tr>
+      <tr><th scope="row">(4, 9)</th>
+        <td class="constant-cell value-bounded"><a href="/constants/covering-code-4-9-1" class="cell-link"><div><span>$9368$</span><br><span>$12288$</span><span class="verified-brackets"><span class="verified-weaker" aria-label="Weaker lower bound 9363 verified by certificate covering-code-4-9-1-lower-9363; the current bound isn't verified">[</span><span class="verified-equal" aria-label="Upper bound 12288 verified by certificate covering-code-4-9-1-upper-12288; discovered in the literature">]</span></span></div></a></td>
+        <td class="constant-cell value-bounded"><a href="/constants/covering-code-4-9-2" class="cell-link"><div><span>$775$</span><br><span>$1024$</span><span class="verified-brackets"><span class="verified-weaker" aria-label="Weaker lower bound 746 verified by certificate covering-code-4-9-2-lower-746; the current bound isn't verified">[</span><span class="verified-equal" aria-label="Upper bound 1024 verified by certificate covering-code-4-9-2-upper-1024; discovered in the literature">]</span></span></div></a></td>
+        <td class="constant-cell value-bounded"><a href="/constants/covering-code-4-9-3" class="cell-link"><div><span>$116$</span><br><span>$256$</span><span class="verified-brackets"><span class="verified-weaker" aria-label="Weaker lower bound 109 verified by certificate covering-code-4-9-3-lower-109; the current bound isn't verified">[</span><span class="verified-equal" aria-label="Upper bound 256 verified by certificate covering-code-4-9-3-upper-256; discovered in the literature">]</span></span></div></a></td>
+        <td class="constant-cell value-bounded"><a href="/constants/covering-code-4-9-4" class="cell-link"><div><span>$27$</span><br><span>$64$</span><span class="verified-brackets"><span class="verified-weaker" aria-label="Weaker lower bound 21 verified by certificate covering-code-4-9-4-lower-21; the current bound isn't verified">[</span><span class="verified-equal" aria-label="Upper bound 64 verified by certificate covering-code-4-9-4-upper-64; discovered in the literature">]</span></span></div></a></td>
+        <td class="constant-cell value-bounded"><a href="/constants/covering-code-4-9-5" class="cell-link"><div><span>$10$</span><br><span>$16$</span><span class="verified-brackets"><span class="verified-equal" aria-label="Lower bound 10 verified by certificate covering-code-4-9-5-lower-10; discovered in the literature">[</span><span class="verified-equal" aria-label="Upper bound 16 verified by certificate covering-code-4-9-5-upper-16; discovered in the literature">]</span></span></div></a></td>
+        <td class="table-secondary"></td>
+        <td class="table-secondary"></td>
+        <td class="table-secondary"></td>
+        <td class="table-secondary"></td>
+        <td class="table-secondary"></td>
+      </tr>
+      <tr><th scope="row">(4, 10)</th>
+        <td class="constant-cell value-bounded"><a href="/constants/covering-code-4-10-1" class="cell-link"><div><span>$34953$</span><br><span>$49152$</span><span class="verified-brackets"><span class="verified-equal" aria-label="Lower bound 34953 verified by certificate covering-code-4-10-1-lower-34953; discovered in the literature">[</span><span class="verified-equal" aria-label="Upper bound 49152 verified by certificate covering-code-4-10-1-upper-49152; discovered in the literature">]</span></span></div></a></td>
+        <td class="constant-cell value-bounded"><a href="/constants/covering-code-4-10-2" class="cell-link"><div><span>$2460$</span><br><span>$4096$</span><span class="verified-brackets"><span class="verified-weaker" aria-label="Weaker lower bound 2406 verified by certificate covering-code-4-10-2-lower-2406; the current bound isn't verified">[</span><span class="verified-equal" aria-label="Upper bound 4096 verified by certificate covering-code-4-10-2-upper-4096; discovered in the literature">]</span></span></div></a></td>
+        <td class="constant-cell value-bounded"><a href="/constants/covering-code-4-10-3" class="cell-link"><div><span>$314$</span><br><span>$736$</span><span class="verified-brackets"><span class="verified-weaker" aria-label="Weaker lower bound 313 verified by certificate covering-code-4-10-3-lower-313; the current bound isn't verified">[</span><span class="verified-new" aria-label="Upper bound 736 verified by certificate covering-code-4-10-3-upper-736; discovered by that certificate">]</span></span></div></a></td>
+        <td class="constant-cell value-bounded"><a href="/constants/covering-code-4-10-4" class="cell-link"><div><span>$62$</span><br><span>$192$</span><span class="verified-brackets"><span class="verified-weaker" aria-label="Weaker lower bound 55 verified by certificate covering-code-4-10-4-lower-55; the current bound isn't verified">[</span><span class="verified-new" aria-label="Upper bound 192 verified by certificate covering-code-4-10-4-upper-192; discovered by that certificate">]</span></span></div></a></td>
+        <td class="constant-cell value-bounded"><a href="/constants/covering-code-4-10-5" class="cell-link"><div><span>$18$</span><br><span>$54$</span><span class="verified-brackets"><span class="verified-weaker" aria-label="Weaker lower bound 15 verified by certificate covering-code-4-10-5-lower-15; the current bound isn't verified">[</span><span></span></span></div></a></td>
+        <td class="constant-cell value-bounded"><a href="/constants/covering-code-4-10-6" class="cell-link"><div><span>$8$</span><br><span>$16$</span><span class="verified-brackets"><span class="verified-equal" aria-label="Lower bound 8 verified by certificate covering-code-4-10-6-lower-8; discovered in the literature">[</span><span class="verified-equal" aria-label="Upper bound 16 verified by certificate covering-code-4-10-6-upper-16; discovered in the literature">]</span></span></div></a></td>
+        <td class="table-secondary"></td>
+        <td class="table-secondary"></td>
+        <td class="table-secondary"></td>
+        <td class="table-secondary"></td>
+      </tr>
+      <tr><th scope="row">(4, 11)</th>
+        <td class="constant-cell value-bounded"><a href="/constants/covering-code-4-11-1" class="cell-link"><div><span>$124941$</span><br><span>$131072$</span><span class="verified-brackets"><span class="verified-weaker" aria-label="Weaker lower bound 123362 verified by certificate covering-code-4-11-1-lower-123362; the current bound isn't verified">[</span><span class="verified-equal" aria-label="Upper bound 131072 verified by certificate covering-code-4-11-1-upper-131072; discovered in the literature">]</span></span></div></a></td>
+        <td class="constant-cell value-bounded"><a href="/constants/covering-code-4-11-2" class="cell-link"><div><span>$8072$</span><br><span>$15872$</span><span class="verified-brackets"><span class="verified-weaker" aria-label="Weaker lower bound 7979 verified by certificate covering-code-4-11-2-lower-7979; the current bound isn't verified">[</span><span></span></span></div></a></td>
+        <td class="constant-cell value-bounded"><a href="/constants/covering-code-4-11-3" class="cell-link"><div><span>$885$</span><br><span>$2032$</span><span class="verified-brackets"><span class="verified-weaker" aria-label="Weaker lower bound 850 verified by certificate covering-code-4-11-3-lower-850; the current bound isn't verified">[</span><span class="verified-new" aria-label="Upper bound 2032 verified by certificate covering-code-4-11-3-upper-2032; discovered by that certificate">]</span></span></div></a></td>
+        <td class="constant-cell value-bounded"><a href="/constants/covering-code-4-11-4" class="cell-link"><div><span>$152$</span><br><span>$512$</span><span class="verified-brackets"><span class="verified-weaker" aria-label="Weaker lower bound 148 verified by certificate covering-code-4-11-4-lower-148; the current bound isn't verified">[</span><span class="verified-equal" aria-label="Upper bound 512 verified by certificate covering-code-4-11-4-upper-512; discovered in the literature">]</span></span></div></a></td>
+        <td class="constant-cell value-bounded"><a href="/constants/covering-code-4-11-5" class="cell-link"><div><span>$37$</span><br><span>$128$</span><span class="verified-brackets"><span class="verified-weaker" aria-label="Weaker lower bound 31 verified by certificate covering-code-4-11-5-lower-31; the current bound isn't verified">[</span><span class="verified-equal" aria-label="Upper bound 128 verified by certificate covering-code-4-11-5-upper-128; discovered in the literature">]</span></span></div></a></td>
+        <td class="constant-cell value-bounded"><a href="/constants/covering-code-4-11-6" class="cell-link"><div><span>$14$</span><br><span>$32$</span><span class="verified-brackets"><span class="verified-weaker" aria-label="Weaker lower bound 11 verified by certificate covering-code-4-11-6-lower-11; the current bound isn't verified">[</span><span class="verified-equal" aria-label="Upper bound 32 verified by certificate covering-code-4-11-6-upper-32; discovered in the literature">]</span></span></div></a></td>
+        <td class="constant-cell value-bounded"><a href="/constants/covering-code-4-11-7" class="cell-link"><div><span>$8$</span><br><span>$11$</span><span class="verified-brackets"><span class="verified-weaker" aria-label="Weaker lower bound 7 verified by certificate covering-code-4-11-7-lower-7; the current bound isn't verified">[</span><span class="verified-equal" aria-label="Upper bound 11 verified by certificate covering-code-4-11-7-upper-11; discovered in the literature">]</span></span></div></a></td>
+        <td class="table-secondary"></td>
+        <td class="table-secondary"></td>
+        <td class="table-secondary"></td>
+      </tr>
+      <tr><th scope="row">(5, 3)</th>
+        <td class="constant-cell value-exact"><a href="/constants/covering-code-5-3-1" class="cell-link"><div><span>$13$</span><span class="verified-brackets"><span class="verified-equal" aria-label="Lower bound 13 verified by certificate covering-code-5-3-1-lower-13; discovered in the literature">[</span><span class="verified-equal" aria-label="Upper bound 13 verified by certificate covering-code-5-3-1-upper-13; discovered in the literature">]</span></span></div></a></td>
+        <td class="table-secondary"></td>
+        <td class="table-secondary"></td>
+        <td class="table-secondary"></td>
+        <td class="table-secondary"></td>
+        <td class="table-secondary"></td>
+        <td class="table-secondary"></td>
+        <td class="table-secondary"></td>
+        <td class="table-secondary"></td>
+        <td class="table-secondary"></td>
+      </tr>
+      <tr><th scope="row">(5, 4)</th>
+        <td class="constant-cell value-bounded"><a href="/constants/covering-code-5-4-1" class="cell-link"><div><span>$46$</span><br><span>$51$</span><span class="verified-brackets"><span class="verified-weaker" aria-label="Weaker lower bound 38 verified by certificate covering-code-5-4-1-lower-38; the current bound isn't verified">[</span><span class="verified-equal" aria-label="Upper bound 51 verified by certificate covering-code-5-4-1-upper-51; discovered in the literature">]</span></span></div></a></td>
+        <td class="constant-cell value-exact"><a href="/constants/covering-code-5-4-2" class="cell-link"><div><span>$11$</span><span class="verified-brackets"><span class="verified-weaker" aria-label="Weaker lower bound 9 verified by certificate covering-code-5-4-2-lower-9; the current bound isn't verified">[</span><span class="verified-equal" aria-label="Upper bound 11 verified by certificate covering-code-5-4-2-upper-11; discovered in the literature">]</span></span></div></a></td>
+        <td class="table-secondary"></td>
+        <td class="table-secondary"></td>
+        <td class="table-secondary"></td>
+        <td class="table-secondary"></td>
+        <td class="table-secondary"></td>
+        <td class="table-secondary"></td>
+        <td class="table-secondary"></td>
+        <td class="table-secondary"></td>
+      </tr>
+      <tr><th scope="row">(5, 5)</th>
+        <td class="constant-cell value-bounded"><a href="/constants/covering-code-5-5-1" class="cell-link"><div><span>$162$</span><br><span>$184$</span><span class="verified-brackets"><span class="verified-weaker" aria-label="Weaker lower bound 151 verified by certificate covering-code-5-5-1-lower-151; the current bound isn't verified">[</span><span class="verified-equal" aria-label="Upper bound 184 verified by certificate covering-code-5-5-1-upper-184; discovered in the literature">]</span></span></div></a></td>
+        <td class="constant-cell value-bounded"><a href="/constants/covering-code-5-5-2" class="cell-link"><div><span>$29$</span><br><span>$35$</span><span class="verified-brackets"><span class="verified-new" aria-label="Lower bound 29 verified by certificate covering-code-5-5-2-lower-29; discovered by that certificate">[</span><span class="verified-equal" aria-label="Upper bound 35 verified by certificate covering-code-5-5-2-upper-35; discovered in the literature">]</span></span></div></a></td>
+        <td class="constant-cell value-exact"><a href="/constants/covering-code-5-5-3" class="cell-link"><div><span>$9$</span><span class="verified-brackets"><span class="verified-weaker" aria-label="Weaker lower bound 7 verified by certificate covering-code-5-5-3-lower-7; the current bound isn't verified">[</span><span class="verified-equal" aria-label="Upper bound 9 verified by certificate covering-code-5-5-3-upper-9; discovered in the literature">]</span></span></div></a></td>
+        <td class="table-secondary"></td>
+        <td class="table-secondary"></td>
+        <td class="table-secondary"></td>
+        <td class="table-secondary"></td>
+        <td class="table-secondary"></td>
+        <td class="table-secondary"></td>
+        <td class="table-secondary"></td>
+      </tr>
+      <tr><th scope="row">(5, 6)</th>
+        <td class="constant-cell value-exact"><a href="/constants/covering-code-5-6-1" class="cell-link"><div><span>$625$</span><span class="verified-brackets"><span class="verified-equal" aria-label="Lower bound 625 verified by certificate covering-code-5-6-1-lower-625; discovered in the literature">[</span><span class="verified-equal" aria-label="Upper bound 625 verified by certificate covering-code-5-6-1-upper-625; discovered in the literature">]</span></span></div></a></td>
+        <td class="constant-cell value-bounded"><a href="/constants/covering-code-5-6-2" class="cell-link"><div><span>$71$</span><br><span>$109$</span><span class="verified-brackets"><span class="verified-weaker" aria-label="Weaker lower bound 65 verified by certificate covering-code-5-6-2-lower-65; the current bound isn't verified">[</span><span class="verified-new" aria-label="Upper bound 109 verified by certificate covering-code-5-6-2-upper-109; discovered by that certificate">]</span></span></div></a></td>
+        <td class="constant-cell value-bounded"><a href="/constants/covering-code-5-6-3" class="cell-link"><div><span>$20$</span><br><span>$24$</span><span class="verified-brackets"><span class="verified-new" aria-label="Lower bound 20 verified by certificate covering-code-5-6-3-lower-20; discovered by that certificate">[</span><span class="verified-new" aria-label="Upper bound 24 verified by certificate covering-code-5-6-3-upper-24; discovered by that certificate">]</span></span></div></a></td>
+        <td class="table-secondary"></td>
+        <td class="table-secondary"></td>
+        <td class="table-secondary"></td>
+        <td class="table-secondary"></td>
+        <td class="table-secondary"></td>
+        <td class="table-secondary"></td>
+        <td class="table-secondary"></td>
+      </tr>
+      <tr><th scope="row">(5, 7)</th>
+        <td class="constant-cell value-bounded"><a href="/constants/covering-code-5-7-1" class="cell-link"><div><span>$2765$</span><br><span>$3125$</span><span class="verified-brackets"><span class="verified-weaker" aria-label="Weaker lower bound 2696 verified by certificate covering-code-5-7-1-lower-2696; the current bound isn't verified">[</span><span class="verified-equal" aria-label="Upper bound 3125 verified by certificate covering-code-5-7-1-upper-3125; discovered in the literature">]</span></span></div></a></td>
+        <td class="constant-cell value-bounded"><a href="/constants/covering-code-5-7-2" class="cell-link"><div><span>$236$</span><br><span>$500$</span><span class="verified-brackets"><span class="verified-weaker" aria-label="Weaker lower bound 222 verified by certificate covering-code-5-7-2-lower-222; the current bound isn't verified">[</span><span class="verified-new" aria-label="Upper bound 500 verified by certificate covering-code-5-7-2-upper-500; discovered by that certificate">]</span></span></div></a></td>
+        <td class="constant-cell value-bounded"><a href="/constants/covering-code-5-7-3" class="cell-link"><div><span>$38$</span><br><span>$95$</span><span class="verified-brackets"><span class="verified-weaker" aria-label="Weaker lower bound 31 verified by certificate covering-code-5-7-3-lower-31; the current bound isn't verified">[</span><span class="verified-new" aria-label="Upper bound 95 verified by certificate covering-code-5-7-3-upper-95; discovered by that certificate">]</span></span></div></a></td>
+        <td class="constant-cell value-bounded"><a href="/constants/covering-code-5-7-4" class="cell-link"><div><span>$12$</span><br><span>$21$</span><span class="verified-brackets"><span class="verified-equal" aria-label="Lower bound 12 verified by certificate covering-code-5-7-4-lower-12; discovered in the literature">[</span><span class="verified-equal" aria-label="Upper bound 21 verified by certificate covering-code-5-7-4-upper-21; discovered in the literature">]</span></span></div></a></td>
+        <td class="table-secondary"></td>
+        <td class="table-secondary"></td>
+        <td class="table-secondary"></td>
+        <td class="table-secondary"></td>
+        <td class="table-secondary"></td>
+        <td class="table-secondary"></td>
+      </tr>
+      <tr><th scope="row">(5, 8)</th>
+        <td class="constant-cell value-bounded"><a href="/constants/covering-code-5-8-1" class="cell-link"><div><span>$12134$</span><br><span>$15625$</span><span class="verified-brackets"><span class="verified-weaker" aria-label="Weaker lower bound 11888 verified by certificate covering-code-5-8-1-lower-11888; the current bound isn't verified">[</span><span class="verified-equal" aria-label="Upper bound 15625 verified by certificate covering-code-5-8-1-upper-15625; discovered in the literature">]</span></span></div></a></td>
+        <td class="constant-cell value-bounded"><a href="/constants/covering-code-5-8-2" class="cell-link"><div><span>$861$</span><br><span>$1625$</span><span class="verified-brackets"><span class="verified-weaker" aria-label="Weaker lower bound 814 verified by certificate covering-code-5-8-2-lower-814; the current bound isn't verified">[</span><span></span></span></div></a></td>
+        <td class="constant-cell value-bounded"><a href="/constants/covering-code-5-8-3" class="cell-link"><div><span>$111$</span><br><span>$323$</span><span class="verified-brackets"><span class="verified-weaker" aria-label="Weaker lower bound 97 verified by certificate covering-code-5-8-3-lower-97; the current bound isn't verified">[</span><span class="verified-new" aria-label="Upper bound 323 verified by certificate covering-code-5-8-3-upper-323; discovered by that certificate">]</span></span></div></a></td>
+        <td class="constant-cell value-bounded"><a href="/constants/covering-code-5-8-4" class="cell-link"><div><span>$25$</span><br><span>$63$</span><span class="verified-brackets"><span class="verified-equal" aria-label="Lower bound 25 verified by certificate covering-code-5-8-4-lower-25; discovered in the literature">[</span><span class="verified-new" aria-label="Upper bound 63 verified by certificate covering-code-5-8-4-upper-63; discovered by that certificate">]</span></span></div></a></td>
+        <td class="constant-cell value-bounded"><a href="/constants/covering-code-5-8-5" class="cell-link"><div><span>$11$</span><br><span>$15$</span><span class="verified-brackets"><span class="verified-weaker" aria-label="Weaker lower bound 9 verified by certificate covering-code-5-8-5-lower-9; the current bound isn't verified">[</span><span class="verified-equal" aria-label="Upper bound 15 verified by certificate covering-code-5-8-5-upper-15; discovered in the literature">]</span></span></div></a></td>
+        <td class="table-secondary"></td>
+        <td class="table-secondary"></td>
+        <td class="table-secondary"></td>
+        <td class="table-secondary"></td>
+        <td class="table-secondary"></td>
+      </tr>
+      <tr><th scope="row">(5, 9)</th>
+        <td class="constant-cell value-bounded"><a href="/constants/covering-code-5-9-1" class="cell-link"><div><span>$53896$</span><br><span>$78125$</span><span class="verified-brackets"><span class="verified-weaker" aria-label="Weaker lower bound 52793 verified by certificate covering-code-5-9-1-lower-52793; the current bound isn't verified">[</span><span class="verified-equal" aria-label="Upper bound 78125 verified by certificate covering-code-5-9-1-upper-78125; discovered in the literature">]</span></span></div></a></td>
+        <td class="constant-cell value-bounded"><a href="/constants/covering-code-5-9-2" class="cell-link"><div><span>$3367$</span><br><span>$6375$</span><span class="verified-brackets"><span class="verified-weaker" aria-label="Weaker lower bound 3362 verified by certificate covering-code-5-9-2-lower-3362; the current bound isn't verified">[</span><span></span></span></div></a></td>
+        <td class="constant-cell value-bounded"><a href="/constants/covering-code-5-9-3" class="cell-link"><div><span>$354$</span><br><span>$1250$</span><span class="verified-brackets"><span class="verified-weaker" aria-label="Weaker lower bound 330 verified by certificate covering-code-5-9-3-lower-330; the current bound isn't verified">[</span><span class="verified-new" aria-label="Upper bound 1250 verified by certificate covering-code-5-9-3-upper-1250; discovered by that certificate">]</span></span></div></a></td>
+        <td class="constant-cell value-bounded"><a href="/constants/covering-code-5-9-4" class="cell-link"><div><span>$64$</span><br><span>$240$</span><span class="verified-brackets"><span class="verified-weaker" aria-label="Weaker lower bound 52 verified by certificate covering-code-5-9-4-lower-52; the current bound isn't verified">[</span><span class="verified-new" aria-label="Upper bound 240 verified by certificate covering-code-5-9-4-upper-240; discovered by that certificate">]</span></span></div></a></td>
+        <td class="constant-cell value-bounded"><a href="/constants/covering-code-5-9-5" class="cell-link"><div><span>$19$</span><br><span>$50$</span><span class="verified-brackets"><span class="verified-equal" aria-label="Lower bound 19 verified by certificate covering-code-5-9-5-lower-19; discovered in the literature">[</span><span class="verified-new" aria-label="Upper bound 50 verified by certificate covering-code-5-9-5-upper-50; discovered by that certificate">]</span></span></div></a></td>
+        <td class="constant-cell value-bounded"><a href="/constants/covering-code-5-9-6" class="cell-link"><div><span>$10$</span><br><span>$12$</span><span class="verified-brackets"><span class="verified-weaker" aria-label="Weaker lower bound 8 verified by certificate covering-code-5-9-6-lower-8; the current bound isn't verified">[</span><span></span></span></div></a></td>
+        <td class="table-secondary"></td>
+        <td class="table-secondary"></td>
+        <td class="table-secondary"></td>
+        <td class="table-secondary"></td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+
+
+
+<h2 id="updates" class="h4 mt-5">Bound updates over time</h2>
+<p class="text-muted small">Each mark is an improvement to a bound, and each row a constant. Recent years are stretched. Hover for a constant's history, and click to open its page. See the <a href="/visualizations/">visualizations</a> for all families.</p>
+<div class="viz-legend">
+  <span><svg width="12" height="12"><path transform="translate(6,7)" d="M0,-5L4.3,2.5L-4.3,2.5Z" fill="#2a78d6"/></svg>Lower bound</span>
+  <span><svg width="12" height="12"><path transform="translate(6,5) rotate(180)" d="M0,-5L4.3,2.5L-4.3,2.5Z" fill="#eb6834"/></svg>Upper bound</span>
+  <span><svg width="12" height="12"><path transform="translate(6,6)" d="M0,-6L3.6,0L0,6L-3.6,0Z" fill="#1a9e5c"/></svg>Bounds meet (exact)</span>
+</div>
+
+<div id="timeline"></div>
+
+
+<h2 id="recent-progress" class="h4 mt-5">Recent progress</h2>
+
+<div class="table-responsive">
+<table class="table table-sm small">
+<thead><tr><th>Date</th><th class="w-50">Bounds</th><th>Discovery</th></tr></thead>
+<tbody>
+<tr><td class="text-nowrap">2026-12-28</td><td><span class="text-nowrap"><a href="/constants/covering-code-2-18-2/">$K_{2}(18,2)$</a> $\ge 1702 \to 1703$</span></td><td>Certificate by <a href="/contributors/calderaprime/">calderaprime</a></td></tr>
+<tr><td class="text-nowrap">2026-12-27</td><td><span class="text-nowrap"><a href="/constants/covering-code-2-18-2/">$K_{2}(18,2)$</a> $\le 2944 \to 2912$</span>; <span class="text-nowrap"><a href="/constants/covering-code-2-22-5/">$K_{2}(22,5)$</a> $\le 494 \to 416$</span></td><td>Certificates by <a href="/contributors/jallocates/">Jason Pantano</a></td></tr>
+<tr><td class="text-nowrap">2026-12-26</td><td><span class="text-nowrap"><a href="/constants/covering-code-2-22-5/">$K_{2}(22,5)$</a> $\le 507 \to 494$</span>; <span class="text-nowrap"><a href="/constants/covering-code-4-8-4/">$K_{4}(8,4)$</a> $\le 28 \to 27$</span>; <span class="text-nowrap"><a href="/constants/covering-code-5-6-2/">$K_{5}(6,2)$</a> $\le 111 \to 109$</span>; <span class="text-nowrap"><a href="/constants/covering-code-5-7-3/">$K_{5}(7,3)$</a> $\le 96 \to 95$</span>; <span class="text-nowrap"><a href="/constants/covering-code-5-9-4/">$K_{5}(9,4)$</a> $\le 247 \to 240$</span></td><td>Certificates by <a href="/contributors/minfengzhu/">Minfeng Zhu (ZJUVAI)</a></td></tr>
+<tr><td class="text-nowrap">2026-12-26</td><td><span class="text-nowrap"><a href="/constants/covering-code-5-6-3/">$K_{5}(6,3)$</a> $\ge 16 \to 20$</span></td><td>Certificate by <a href="/contributors/dkrotov/">dkrotov</a></td></tr>
+<tr><td class="text-nowrap">2026-12-25</td><td><span class="text-nowrap"><a href="/constants/covering-code-5-5-2/">$K_{5}(5,2)$</a> $\ge 22 \to 29$</span></td><td>Certificate by <a href="/contributors/dkrotov/">dkrotov</a></td></tr>
+<tr><td class="text-nowrap">2026-12-25</td><td><span class="text-nowrap"><a href="/constants/covering-code-5-7-3/">$K_{5}(7,3)$</a> $\le 100 \to 96$</span>; <span class="text-nowrap"><a href="/constants/covering-code-5-8-3/">$K_{5}(8,3)$</a> $\le 325 \to 323$</span>; <span class="text-nowrap"><a href="/constants/covering-code-5-8-4/">$K_{5}(8,4)$</a> $\le 65 \to 63$</span></td><td>Certificates by <a href="/contributors/borkchop/">Dan Borkhus (Independent)</a></td></tr>
+<tr><td class="text-nowrap">2026-12-24</td><td><span class="text-nowrap"><a href="/constants/covering-code-5-6-2/">$K_{5}(6,2)$</a> $\le 125 \to 111$</span>; <span class="text-nowrap"><a href="/constants/covering-code-5-6-3/">$K_{5}(6,3)$</a> $\le 25 \to 24$</span></td><td>Certificates by <a href="/contributors/pinetail-a/">pinetail-a</a></td></tr>
+<tr><td class="text-nowrap">2026-12-22</td><td><span class="text-nowrap"><a href="/constants/covering-code-2-22-5/">$K_{2}(22,5)$</a> $\le 512 \to 507$</span></td><td>Certificate by <a href="/contributors/pinetail-a/">pinetail-a</a></td></tr>
+</tbody>
+</table>
+</div>
+<p class="text-muted small">Each constant's page has its full history.</p>
+
+
+
+<h2 id="contributing" class="h4 mt-5">Contributing</h2>
+
+
+
+
+<ul>
+  <li><a href="https://github.com/daniel-munro/leaps-in-bounds/blob/main/notes/covering-code.md">Search notes</a>: dead ends and pitfalls that people and AI agents have met in searching for better bounds</li>
+  <li><a href="https://github.com/daniel-munro/leaps-in-bounds/blob/main/certificates/README.md#covering-codes-covering-code-q-n-r">Certificate format</a>: how to submit a new bound, or evidence for a known one, and how it's checked, with the <a href="https://github.com/daniel-munro/leaps-in-bounds/blob/main/formal/LeapsInBounds/Statements/CoveringCode.lean">formal statement</a> in Lean</li>
+  <li><a href="/unverified/#covering-code">Unverified bounds</a>: 167 current bounds without a verified certificate yet</li>
+  <li><a href="https://github.com/daniel-munro/leaps-in-bounds/blob/main/literature/README.md">Adding bounds from the literature</a>, with what's known to be missing or doubtful listed in the <a href="https://github.com/daniel-munro/leaps-in-bounds/blob/main/literature/gaps.yml">gaps file</a></li>
+</ul>
+
+
+
+
+
+<p class="small">
+  Is a bound missing or wrong?
+  <a href="https://github.com/daniel-munro/leaps-in-bounds/issues/new?template=correction.yml&amp;title=Correction%3A+Covering+codes&amp;constant=Covering+codes+%28https%3A%2F%2Fleapsinbounds.org%2Ffamilies%2Fcovering-code%2F%29">Suggest a correction</a>
+  on GitHub,
+  or <a href="mailto:daniel@leapsinbounds.org?subject=Correction%3A%20Covering%20codes&amp;body=https%3A%2F%2Fleapsinbounds.org%2Ffamilies%2Fcovering-code%2F%0D%0A%0D%0AWhat%27s%20wrong%20or%20missing%2C%20and%20a%20reference%20if%20you%20have%20one%3A%0D%0A%0D%0A">by email</a>.
+</p>
+
+
+<script defer src="/assets/js/constant_cards.js"></script>
+
+<script defer src="https://cdn.jsdelivr.net/npm/d3@7.9.0/dist/d3.min.js"></script>
+<script>window.SITE_BASEURL = "";</script>
+<script defer src="/assets/js/visualizations/common.js"></script>
+<script defer src="/assets/js/visualizations/timeline.js"></script>
+<script>
+// The scripts are deferred, so wait for them before drawing.
+document.addEventListener('DOMContentLoaded', () => {
+  loadData("covering-code").then(data => drawTimeline(d3.select('#timeline'), data, { single: true }));
+});
+</script>
+
+
+    </div>
+    
+  </main>
+</body>
+</html>

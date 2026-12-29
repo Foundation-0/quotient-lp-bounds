@@ -1,0 +1,54 @@
+CPython 3.14.8   CUDA_VISIBLE_DEVICES=""   Lean compiled_verified
+
+python3 -I -B verify_subspace_covering_wave2_exact.py
+Source audit: 14 Python files, 0 bare assertions. Lean compiled_verified, data matched.
+Published subspace comparators: 430 printed values, 333 distinct cells, 1 mutation rejected
+Codimension two at n=3k-2: q>=2 and k>=4, 616 coefficient mutations rejected
+Codimension two: 220 trials, 48 strict vs literature, universal q>=3 polynomial, 3779 mutations rejected
+Plane tests: 440 scalar witnesses, no further exclusion
+Recomputed subspace mutations rejected: 5100
+Conditional moments: 40 trials, 41 polynomial checks, {'crossing': 10, 'variance': 1857, 'cubic': 1593, 'third': 2, 'pair': 1023, 'weighted': 5}
+OBSTRUCTION: 220 feasible scalar codimension-two relaxations at submitted base ceilings
+Pair certificates: 40, Johnson steps including terminal edges: 580
+Subspaces: {('base', 'N0'): 172, ('base', 'N1'): 48, ('Johnson', 'N1'): 156}, 38279 field mutations rejected
+Covering lower bounds: 153 duals, 2981 terms, 133 support and 15 opposite-parity rows, 3684 mutations rejected.
+comparators=153 upper cells=114 ties=59 trials=32 unsuccessful=23 review=0 mutations=59
+Covering lower verdicts: {'WEAKER': 118, 'N0': 7, 'N1': 3, 'UNRATED': 25}
+PASS subspace covering exact audit
+exit=0 stderr=empty sha256=523fb157bb21d7f180d9f8d642a51a1645354ad906c7aa3aade290f0b3a90899
+
+python3 -I -O -B verify_subspace_covering_wave2_exact.py
+Source audit: 14 Python files, 0 bare assertions. Lean compiled_verified, data matched.
+Published subspace comparators: 430 printed values, 333 distinct cells, 1 mutation rejected
+Codimension two at n=3k-2: q>=2 and k>=4, 616 coefficient mutations rejected
+Codimension two: 220 trials, 48 strict vs literature, universal q>=3 polynomial, 3779 mutations rejected
+Plane tests: 440 scalar witnesses, no further exclusion
+Recomputed subspace mutations rejected: 5100
+Conditional moments: 40 trials, 41 polynomial checks, {'crossing': 10, 'variance': 1857, 'cubic': 1593, 'third': 2, 'pair': 1023, 'weighted': 5}
+OBSTRUCTION: 220 feasible scalar codimension-two relaxations at submitted base ceilings
+Pair certificates: 40, Johnson steps including terminal edges: 580
+Subspaces: {('base', 'N0'): 172, ('base', 'N1'): 48, ('Johnson', 'N1'): 156}, 38279 field mutations rejected
+Covering lower bounds: 153 duals, 2981 terms, 133 support and 15 opposite-parity rows, 3684 mutations rejected.
+comparators=153 upper cells=114 ties=59 trials=32 unsuccessful=23 review=0 mutations=59
+Covering lower verdicts: {'WEAKER': 118, 'N0': 7, 'N1': 3, 'UNRATED': 25}
+PASS subspace covering exact audit
+exit=0 stderr=empty sha256=523fb157bb21d7f180d9f8d642a51a1645354ad906c7aa3aade290f0b3a90899
+
+python3 -I -B -W error verify_subspace_covering_wave2_exact.py
+Source audit: 14 Python files, 0 bare assertions. Lean compiled_verified, data matched.
+Published subspace comparators: 430 printed values, 333 distinct cells, 1 mutation rejected
+Codimension two at n=3k-2: q>=2 and k>=4, 616 coefficient mutations rejected
+Codimension two: 220 trials, 48 strict vs literature, universal q>=3 polynomial, 3779 mutations rejected
+Plane tests: 440 scalar witnesses, no further exclusion
+Recomputed subspace mutations rejected: 5100
+Conditional moments: 40 trials, 41 polynomial checks, {'crossing': 10, 'variance': 1857, 'cubic': 1593, 'third': 2, 'pair': 1023, 'weighted': 5}
+OBSTRUCTION: 220 feasible scalar codimension-two relaxations at submitted base ceilings
+Pair certificates: 40, Johnson steps including terminal edges: 580
+Subspaces: {('base', 'N0'): 172, ('base', 'N1'): 48, ('Johnson', 'N1'): 156}, 38279 field mutations rejected
+Covering lower bounds: 153 duals, 2981 terms, 133 support and 15 opposite-parity rows, 3684 mutations rejected.
+comparators=153 upper cells=114 ties=59 trials=32 unsuccessful=23 review=0 mutations=59
+Covering lower verdicts: {'WEAKER': 118, 'N0': 7, 'N1': 3, 'UNRATED': 25}
+PASS subspace covering exact audit
+exit=0 stderr=empty sha256=523fb157bb21d7f180d9f8d642a51a1645354ad906c7aa3aade290f0b3a90899
+
+PASS 3/3. Byte-identical stdout.
