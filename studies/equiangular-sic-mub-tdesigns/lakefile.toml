@@ -1,0 +1,6 @@
+name = "equiangular_sic_mub_tdesigns"
+version = "0.1.0"
+defaultTargets = ["EquiangularFrames"]
+
+[[lean_lib]]
+name = "EquiangularFrames"

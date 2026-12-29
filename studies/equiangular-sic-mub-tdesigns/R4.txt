@@ -1,0 +1,49 @@
+CPU only | CUDA_VISIBLE_DEVICES=""
+AST audit passed | 5 Python files | 0 bare asserts | 0 inexact numeric literals
+verify_sic_mub_exact.py also runs verify_mub_exact.py with the same flags.
+
+$ python3 -I -B verify_equiangular_exact.py --mutations
+lines: 65 frames and sections (19 real ETFs, 37 harmonic ETFs), 148 fixed-angle bounds, 4 excluded tuples, 222764965 Taylor weight checks
+lines mutations rejected: 280
+
+$ python3 -I -O -B verify_equiangular_exact.py --mutations
+lines: 65 frames and sections (19 real ETFs, 37 harmonic ETFs), 148 fixed-angle bounds, 4 excluded tuples, 222764965 Taylor weight checks
+lines mutations rejected: 280
+
+$ python3 -I -B -W error verify_equiangular_exact.py --mutations
+lines: 65 frames and sections (19 real ETFs, 37 harmonic ETFs), 148 fixed-angle bounds, 4 excluded tuples, 222764965 Taylor weight checks
+lines mutations rejected: 280
+
+$ python3 -I -B verify_sic_mub_exact.py --mutations
+SIC PASS | 20 dimensions | 22 fiducials | 2 Newton/LLL recoveries | all WH displacements, order-three actions, field degrees and Galois groups
+SIC mutations rejected 489
+MUB PASS | 12 sharp real dimensions | 48 Fourier vectors | 16 unextendible triples | C6 order-6 auxiliary equations exclude seven bases
+MUB mutations rejected 341
+
+$ python3 -I -O -B verify_sic_mub_exact.py --mutations
+SIC PASS | 20 dimensions | 22 fiducials | 2 Newton/LLL recoveries | all WH displacements, order-three actions, field degrees and Galois groups
+SIC mutations rejected 489
+MUB PASS | 12 sharp real dimensions | 48 Fourier vectors | 16 unextendible triples | C6 order-6 auxiliary equations exclude seven bases
+MUB mutations rejected 341
+
+$ python3 -I -B -W error verify_sic_mub_exact.py --mutations
+SIC PASS | 20 dimensions | 22 fiducials | 2 Newton/LLL recoveries | all WH displacements, order-three actions, field degrees and Galois groups
+SIC mutations rejected 489
+MUB PASS | 12 sharp real dimensions | 48 Fourier vectors | 16 unextendible triples | C6 order-6 auxiliary equations exclude seven bases
+MUB mutations rejected 341
+
+$ python3 -I -B verify_spherical_tdesign_exact.py --mutations
+spherical OK boxes=17 shells=37 signed=46 weighted=46 McLaren=1 obstructions=2 table_improvements=5
+spherical mutations rejected=187
+
+$ python3 -I -O -B verify_spherical_tdesign_exact.py --mutations
+spherical OK boxes=17 shells=37 signed=46 weighted=46 McLaren=1 obstructions=2 table_improvements=5
+spherical mutations rejected=187
+
+$ python3 -I -B -W error verify_spherical_tdesign_exact.py --mutations
+spherical OK boxes=17 shells=37 signed=46 weighted=46 McLaren=1 obstructions=2 table_improvements=5
+spherical mutations rejected=187
+
+PASS | 1297 rejections per mode | 3891 total
+Three identical outputs per verifier | unchanged inputs | no stderr
+Lean 4.37.1 compiled | leanchecker --fresh RC=0 | 39 theorems | 0 sorry/admit/axiom/native_decide/unsafe
