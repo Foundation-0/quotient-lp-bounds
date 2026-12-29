@@ -1,0 +1,13 @@
+2026-12-29T17:26:31Z
+Python 3.14.8
+CUDA_VISIBLE_DEVICES=""
+python3 -I -B | python3 -I -O -B | python3 -I -B -W error
+4670a932ceef3f9a5dd547b1649aa8a8d79f81d3534dc98f38b23e9f6a006f86  verify_spherical_codes.py
+8b429f54748476181f5779486fb2a2bc53c17a12be3437cb17e71b46fc1c6414  codes/SHA256SUMS
+0012f55a23746252db34c8e0f4418c7bf7a20103838eb8bcaa9cab4836fc366c  comparisons.csv
+e407b8a99c50a770a7171a8932cfbba27beb125402226a7d9cf524d01f961a2a  receipts/isolated.txt
+e407b8a99c50a770a7171a8932cfbba27beb125402226a7d9cf524d01f961a2a  receipts/optimized.txt
+e407b8a99c50a770a7171a8932cfbba27beb125402226a7d9cf524d01f961a2a  receipts/warnings.txt
+PASS certificates=97 pairs=2824408 below-decimal-files=91 lower-ceilings=80 nonredundant=77 seed-witnesses=75 corruptions=20
+Improved sizes d=21 (1), d=22 (11), d=23 (62), d=24 (6)
+3/3 exit zero and byte-identical stdout, no bare assertions
