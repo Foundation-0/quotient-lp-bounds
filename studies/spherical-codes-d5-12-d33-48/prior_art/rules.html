@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="format-detection" content="telephone=no">
+    <title>Upload spherical codes</title>
+    <link type="text/css" rel="stylesheet" href="/static/style.css">
+  </head>
+  <body>
+
+    <h2>Upload spherical codes</h2>
+
+    <p>You can use this form to upload additions or improvements to the <a href="/">table of spherical codes</a>. Uploads are processed in the background in the order in which they arrive. Within an upload, files are taken in order of dimension, with larger codes first, so a code that a larger code in the same upload makes redundant is not added. After uploading, you will get a private link showing the result for each file.</p>
+    <p>References cannot be checked automatically, so accepted codes are labeled &ldquo;Uploaded by anonymous internet user, 2026.&rdquo; until they are reviewed. Please provide either a reference to a paper (by you or others) or your name, so that you can be credited. Please also give an email address so we can contact you; it will not be shown publicly. Your reference may be replaced if we learn of an earlier reference, or if the code has not been optimized to at least twelve digits, and it may be edited for style. Minimal polynomials are added only by the maintainers; if you know one, mention it in the reference field.</p>
+    <p>You can upload up to 10,000 files at once, individually or in .zip or .tar archives (at most 256 MiB per upload and 8 MiB per file). For automated or larger uploads, ask for an API token.</p>
+    <form class="upload" method="post" enctype="multipart/form-data" action="/upload-code">
+      <input type="hidden" name="csrfmiddlewaretoken" value="Ebz5wn6VjhsSB4avmwyfbvQpYF7laCsqOsNtqcuS6drwPLUYC7s52G0IKG8jixB2">
+      <label>Files: <input type="file" name="file" multiple required></label>
+      <label>Reference or name (at most 2000 characters):<br><textarea name="reference" rows="3" maxlength="2000"></textarea></label>
+      <label>Email: <input type="email" name="email" size="40" required value=""></label>
+      <p><button type="submit">Upload</button></p>
+    </form>
+    <p>Spherical codes should be described by plain text files with UTF-8 encoding. Each line specifies a single point, with coordinates separated by commas (at most 128 characters per coordinate). Blank lines, lines containing text, and lines consisting only of brackets are ignored. Brackets around a point, a trailing comma, and exponents such as <code>1.5e-3</code> or <code>1.5*^-3</code> are allowed. For example, here are the vertices of a regular octahedron in three dimensions:</p>
+<pre>1.0,0.0,0.0
+0.0,1.0,0.0
+0.0,0.0,1.0
+-1.0,0.0,0.0
+0.0,-1.0,0.0
+0.0,0.0,-1.0</pre>
+    <p>The dimension must be from 3 to 32, and the number of points must be greater than twice the dimension and at most 1024. A code is added if its cosine, rounded up to twelve decimal places, is smaller than the current value for that dimension and number of points, including values derived from other entries. Accepted codes are stored and served as unit vectors in double precision.</p>
+
+  </body>
+</html>

@@ -1,0 +1,301 @@
+dimension,N,coordinates_file,our_max_cosine_truncated,previous_best_value,previous_holder,note,status
+3,481,f98_cliff3/coords/coords_3_481.txt,0.9857848625103962,0.985785156651,"A. Jay, 2026",,record
+5,171,f94_cliffsweep/coords/coords_5_171.txt,0.7565265129621744,0.756593661726,"A. Jay, 2026",,record
+5,191,f94_cliffsweep/coords/coords_5_191.txt,0.7678331590371312,0.767840675119,"Vahteristo, arXiv:2610.19988",,record
+5,220,f98_cliff3/coords/coords_5_220.txt,0.7855478634709758,0.785603539656,"Vahteristo, arXiv:2610.19988","beats the main table, but a better code by B. Meadows (packing-records v1.6, zenodo 24386804) was uploaded to the table keeper 11-15 Nov; not a record",not-record (Meadows)
+5,504,sc_downward/coords/coords_5_504.txt,0.8592379815747431,0.859298772137,"Vahteristo, arXiv:2610.19988","beats the main table as listed on 19-20 Nov, but a better code by A. Jay (2026) is now listed on spherical-codes.mit.edu (0.859197305374); not a record",not-record (Jay)
+6,105,sc_downward/coords/coords_6_105.txt,0.5826345825010919,0.582634862975,"A. Jay, 2026",,record
+6,115,f94_cliffsweep/coords/coords_6_115.txt,0.5960044967550931,0.596004657476,"Jay et al., 2026",,record
+6,121,f98_cliff3/coords/coords_6_121.txt,0.6036844657972227,0.603688760597,"Jay et al., 2026",,record
+6,140,sc_downward2/coords/coords_6_140.txt,0.6364093157180156,0.636752821181,"A. Jay, 2026",,record
+6,143,sc_downward3/coords/coords_6_143.txt,0.6383436532450788,0.638428780808,"B. Meadows, 2026",,record
+6,149,f98_cliff3/coords/coords_6_149.txt,0.6445270843708960,0.644705619024,"Vahteristo, arXiv:2610.19988",,record
+6,150,sc_downward/coords/coords_6_150.txt,0.6449723878840075,0.645096694542,"Vahteristo, arXiv:2610.19988","beats the main table, but a better code by B. Meadows (packing-records v1.6, zenodo 24386804) was uploaded to the table keeper 11-15 Nov; not a record",not-record (Meadows)
+6,151,sc_downward/coords/coords_6_151.txt,0.6450095965113755,0.645121145146,"Vahteristo, arXiv:2610.19988","beats the main table, but a better code by B. Meadows (packing-records v1.6, zenodo 24386804) was uploaded to the table keeper 11-15 Nov; not a record",not-record (Meadows)
+6,152,sc_downward/coords/coords_6_152.txt,0.6450095965127315,0.645203925972,"Vahteristo, arXiv:2610.19988",,record
+6,285,sc_downward3/coords/coords_6_285.txt,0.7232127552617584,0.723268654005,"Vahteristo, arXiv:2610.19988",,record
+6,289,f98_cliff3/coords/coords_6_289.txt,0.7247357852258823,0.724833672242,"Vahteristo, arXiv:2610.19988",,record
+6,398,f98_cliff3/coords/coords_6_398.txt,0.7618338019131118,0.762274497553,"A. Jay, 2026","beats the main table as listed on 19-20 Nov, but a better code by A. Jay (2026) is now listed on spherical-codes.mit.edu (0.761786544496); not a record",not-record (Jay)
+6,440,sc_downward3/coords/coords_6_440.txt,0.7721667444998697,0.772207948217,"Vahteristo, arXiv:2610.19988",,record
+6,463,sc_downward2/coords/coords_6_463.txt,0.7767906129631209,0.776812795705,"Vahteristo, arXiv:2610.19988",,record
+6,567,f95_cliff2/coords/coords_6_567.txt,0.7899357997570367,0.790191628218,"A. Jay, 2026",,record
+6,601,f95_cliff2/coords/coords_6_601.txt,0.7957064706563363,0.795848156913,"A. Jay, 2026","beats the main table, but a better code by B. Meadows (packing-records v1.6, zenodo 24386804) was uploaded to the table keeper 11-15 Nov; not a record",not-record (Meadows)
+6,689,f98_cliff3/coords/coords_6_689.txt,0.8091929018149875,0.809238639715,"Vahteristo, arXiv:2610.19988",,record
+7,380,sc_downward2/coords/coords_7_380.txt,0.6750602691359663,0.675368079332,"A. Jay, 2026",,record
+7,381,sc_downward2/coords/coords_7_381.txt,0.6751852684396729,0.675633572057,"A. Jay, 2026",,record
+7,382,sc_downward2/coords/coords_7_382.txt,0.6755003004073004,0.675923934478,"A. Jay, 2026",,record
+7,383,sc_downward2/coords/coords_7_383.txt,0.6758599725251246,0.676302941347,"A. Jay, 2026",,record
+7,384,sc_downward2/coords/coords_7_384.txt,0.6760283035417315,0.676436787067,"A. Jay, 2026",,record
+7,385,sc_downward2/coords/coords_7_385.txt,0.6761179996759940,0.676680374220,"A. Jay, 2026",,record
+7,386,sc_downward2/coords/coords_7_386.txt,0.6763679991786363,0.676938432216,"A. Jay, 2026",,record
+7,387,sc_downward2/coords/coords_7_387.txt,0.6765420012148072,0.677132909131,"A. Jay, 2026",,record
+7,388,sc_downward2/coords/coords_7_388.txt,0.6767542273434111,0.677327458258,"A. Jay, 2026",,record
+7,389,sc_downward2/coords/coords_7_389.txt,0.6770979763975110,0.677545591825,"A. Jay, 2026",,record
+7,390,sc_downward/coords/coords_7_390.txt,0.6778332392594407,0.677910268702,"A. Jay, 2026",,record
+7,391,sc_downward/coords/coords_7_391.txt,0.6778344897623124,0.678147725589,"A. Jay, 2026",,record
+7,396,f98_cliff3/coords/coords_7_396.txt,0.6794705787918388,0.679744651748,"A. Canli, 2026",,record
+8,173,f98_cliff3/coords/coords_8_173.txt,0.4990569280127837,0.499105256774,"A. Jay, 2026",,record
+8,297,sc_downward/coords/coords_8_297.txt,0.5860108930122649,0.586015232254,"Vahteristo, arXiv:2610.19988","beats the main table, but a better code by B. Meadows (his 300-point code, by deleting points; packing-records v1.6, zenodo 24386804) was uploaded to the table keeper 11-15 Nov; not a record; the live table now lists A. Jay (2026) at 0.585701757052 (checked 20 Nov)",not-record (Jay; Meadows)
+8,298,sc_downward/coords/coords_8_298.txt,0.5860102360692823,0.586015597979,"Vahteristo, arXiv:2610.19988","beats the main table, but a better code by B. Meadows (his 300-point code, by deleting points; packing-records v1.6, zenodo 24386804) was uploaded to the table keeper 11-15 Nov; not a record",not-record (Meadows)
+8,299,sc_downward/coords/coords_8_299.txt,0.5860112710843321,0.586015618477,"Vahteristo, arXiv:2610.19988","beats the main table, but a better code by B. Meadows (his 300-point code, by deleting points; packing-records v1.6, zenodo 24386804) was uploaded to the table keeper 11-15 Nov; not a record",not-record (Meadows)
+8,301,f94_cliffsweep/coords/coords_8_301.txt,0.5860159496978895,0.586019086073,"Vahteristo, arXiv:2610.19988","beats the main table, but a better code by B. Meadows (packing-records v1.6, zenodo 24386804) was uploaded to the table keeper 11-15 Nov; not a record",not-record (Meadows)
+8,302,f95_cliff2/coords/coords_8_302.txt,0.5860159325901333,0.586019094591,"Vahteristo, arXiv:2610.19988","beats the main table, but a better code by B. Meadows (his 303-point code, by deleting points for N = 302; packing-records v1.6, zenodo 24386804) was uploaded to the table keeper 11-15 Nov; not a record",not-record (Meadows)
+8,303,f95_cliff2/coords/coords_8_303.txt,0.5860159649053405,0.586019264900,"Vahteristo, arXiv:2610.19988","beats the main table, but a better code by B. Meadows (his 303-point code, by deleting points for N = 302; packing-records v1.6, zenodo 24386804) was uploaded to the table keeper 11-15 Nov; not a record",not-record (Meadows)
+8,304,f95_cliff2/coords/coords_8_304.txt,0.5860162348634606,0.586019294083,"Vahteristo, arXiv:2610.19988",,record
+8,305,f95_cliff2/coords/coords_8_305.txt,0.5860162588818728,0.586019301410,"Vahteristo, arXiv:2610.19988",,record
+8,306,f95_cliff2/coords/coords_8_306.txt,0.5860162589339700,0.586019334774,"Vahteristo, arXiv:2610.19988",,record
+8,307,f95_cliff2/coords/coords_8_307.txt,0.5860164796609358,0.586019376439,"Vahteristo, arXiv:2610.19988",,record
+8,308,f95_cliff2/coords/coords_8_308.txt,0.5860167891804562,0.586019452027,"Vahteristo, arXiv:2610.19988",,record
+8,309,f95_cliff2/coords/coords_8_309.txt,0.5860174934641574,0.586031719097,"Vahteristo, arXiv:2610.19988",,record
+8,310,f95_cliff2/coords/coords_8_310.txt,0.5860182919999562,0.586042174409,"Vahteristo, arXiv:2610.19988",,record
+8,311,f96_d8chain/coords/coords_8_311.txt,0.5860183962005531,0.586042196137,"Vahteristo, arXiv:2610.19988",,record
+8,312,f96_d8chain/coords/coords_8_312.txt,0.5860184415499311,0.586045967936,"Vahteristo, arXiv:2610.19988",,record
+8,313,f96_d8chain/coords/coords_8_313.txt,0.5860184623418971,0.586045979773,"Vahteristo, arXiv:2610.19988",,record
+8,314,f96_d8chain/coords/coords_8_314.txt,0.5860205970138955,0.586047842011,"Vahteristo, arXiv:2610.19988",no separate table row; best known value from N = 315,record
+8,315,f96_d8chain/coords/coords_8_315.txt,0.5860238269487141,0.586047842011,"Vahteristo, arXiv:2610.19988",,record
+8,316,f96_d8chain/coords/coords_8_316.txt,0.5860265396319149,0.586069473529,"Vahteristo, arXiv:2610.19988",,record
+8,317,f96_d8chain/coords/coords_8_317.txt,0.5860295031552305,0.586087492508,"Vahteristo, arXiv:2610.19988",,record
+8,318,f96_d8chain/coords/coords_8_318.txt,0.5860325722445273,0.586089716610,"Vahteristo, arXiv:2610.19988",,record
+8,319,f96_d8chain/coords/coords_8_319.txt,0.5860325724078499,0.586090913838,"Vahteristo, arXiv:2610.19988",,record
+8,320,f96_d8chain/coords/coords_8_320.txt,0.5860325740001805,0.586127751646,"Vahteristo, arXiv:2610.19988",best known value 0.586032573054 comes from our N321 code by deleting one point; the N320 file itself is 0.586032574000,record
+8,321,f96_d8chain/coords/coords_8_321.txt,0.5860325730538096,0.586137681788,"Vahteristo, arXiv:2610.19988",,record
+8,322,f96_d8chain/coords/coords_8_322.txt,0.5860456274088560,0.586181180100,"Vahteristo, arXiv:2610.19988",no separate table row; best known value from N = 324,record
+8,323,f96_d8chain/coords/coords_8_323.txt,0.5860511918095312,0.586181180100,"Vahteristo, arXiv:2610.19988",no separate table row; best known value from N = 324,record
+8,324,f96_d8chain/coords/coords_8_324.txt,0.5860662447493643,0.586181180100,"Vahteristo, arXiv:2610.19988",,record
+8,325,f96_d8chain/coords/coords_8_325.txt,0.5860838550921905,0.586201033835,"Vahteristo, arXiv:2610.19988",no separate table row; best known value from N = 332,record
+8,326,f96_d8chain/coords/coords_8_326.txt,0.5861102038832884,0.586201033835,"Vahteristo, arXiv:2610.19988",no separate table row; best known value from N = 332,record
+8,327,f98_cliff3/coords/coords_8_327.txt,0.5861220617874230,0.586201033835,"Vahteristo, arXiv:2610.19988",no separate table row; best known value from N = 332,record
+8,328,f98_cliff3/coords/coords_8_328.txt,0.5861811810695500,0.586201033835,"Vahteristo, arXiv:2610.19988",no separate table row; best known value from N = 332,record
+8,679,f94_cliffsweep/coords/coords_8_679.txt,0.6724748412766463,0.673146557538,"C. Smolen, 2026",,record
+8,680,f95_cliff2/coords/coords_8_680.txt,0.6728151327412980,0.673409014619,"C. Smolen, 2026",,record
+8,681,f95_cliff2/coords/coords_8_681.txt,0.6732324837840659,0.673440497783,"C. Smolen, 2026",,record
+8,682,f95_cliff2/coords/coords_8_682.txt,0.6732752885663344,0.673479037506,"C. Smolen, 2026",,record
+9,240,sc_hidim_cliff/coords/coords_9_240.txt,0.4992700886157750,0.499281280424,"Vahteristo, arXiv:2610.19988",,record
+9,241,sc_hidim_cliff/coords/coords_9_241.txt,0.4993038856348251,0.499390148971,"Vahteristo, arXiv:2610.19988",,record
+10,262,sc_hidim_cliff/coords/coords_10_262.txt,0.4753979476456377,0.475657537944,"C. Smolen, 2026",,record
+10,263,sc_hidim_cliff/coords/coords_10_263.txt,0.4757301838070803,0.475795839887,"B. Meadows, 2026",,record
+10,264,sc_hidim_cliff/coords/coords_10_264.txt,0.4759786867303444,0.476137523732,"B. Meadows, 2026",,record
+10,265,sc_hidim_cliff/coords/coords_10_265.txt,0.4760113257054250,0.476188016935,"V. Borisov, 2026",,record
+11,111,sc_hidim_cliff/coords/coords_11_111.txt,0.3220695192157003,0.322192544229,"A. Canli, 2026",,record
+11,210,sc_hidim_cliff/coords/coords_11_210.txt,0.4055621297459557,0.405609872100,"Vahteristo, arXiv:2610.19988",,record
+11,213,sc_hidim_cliff/coords/coords_11_213.txt,0.4061787132665109,0.406192123357,"Vahteristo, arXiv:2610.19988",,record
+11,218,sc_hidim_cliff/coords/coords_11_218.txt,0.4120103498335403,0.412120687575,"Vahteristo, arXiv:2610.19988",,record
+11,219,sc_hidim_cliff/coords/coords_11_219.txt,0.4120122320915920,0.412283759118,"Vahteristo, arXiv:2610.19988",,record
+11,626,sc_hidim_cliff/coords/coords_11_626.txt,0.5159345279170794,0.516014992788,"Vahteristo, arXiv:2610.19988",,record
+11,627,sc_hidim_cliff/coords/coords_11_627.txt,0.5160796684938556,0.516277098567,"Vahteristo, arXiv:2610.19988",,record
+12,182,sc_hidim_cliff/coords/coords_12_182.txt,0.3454085524358004,0.345527156300,"V. Borisov, 2026",,record
+9,623,sc_hidim_cliff2/coords/coords_9_623.txt,0.6101278652870362,0.610534888498,"V. Borisov, 2026",,record
+9,624,sc_hidim_cliff2/coords/coords_9_624.txt,0.6103778645826383,0.610806384286,"V. Borisov, 2026",,record
+11,103,sc_hidim_cliff2/coords/coords_11_103.txt,0.3045397717898021,0.304540282949,"B. Meadows, 2026",,record
+11,625,sc_hidim_cliff2/coords/coords_11_625.txt,0.5154345286325105,0.515647140198,"Vahteristo, arXiv:2610.19988",,record
+13,120,sc_hidim_cliff2/coords/coords_13_120.txt,0.2707292186140445,0.271249760569,"A. Jay, 2026",,record
+13,121,sc_hidim_cliff2/coords/coords_13_121.txt,0.2711240255514140,0.271315922618,"A. Jay, 2026",,record
+13,647,sc_hidim_cliff2/coords/coords_13_647.txt,0.4767788836202896,0.476805204716,"B. Meadows, 2026",,record
+13,648,sc_hidim_cliff2/coords/coords_13_648.txt,0.4771226327414459,0.477170199458,"C. Smolen, 2026",,record
+13,649,sc_hidim_cliff2/coords/coords_13_649.txt,0.4772476325394631,0.477412844177,"C. Smolen, 2026",,record
+13,650,sc_hidim_cliff2/coords/coords_13_650.txt,0.4774584457249846,0.477527666987,"B. Meadows, 2026",,record
+13,651,sc_hidim_cliff2/coords/coords_13_651.txt,0.4775834456272088,0.477707958409,"V. Borisov, 2026",,record
+13,652,sc_hidim_cliff2/coords/coords_13_652.txt,0.4777179011513306,0.477912116404,"V. Borisov, 2026",,record
+13,653,sc_hidim_cliff2/coords/coords_13_653.txt,0.4779063757579219,0.478129025447,"C. Smolen, 2026",,record
+13,654,sc_hidim_cliff2/coords/coords_13_654.txt,0.4781563755294170,0.478243998249,"C. Smolen, 2026",,record
+13,655,sc_hidim_cliff2/coords/coords_13_655.txt,0.4782813753242285,0.478402436259,"C. Smolen, 2026",,record
+14,222,sc_hidim_cliff2/coords/coords_14_222.txt,0.3196684786852389,0.319955244806,"A. Jay, 2026",,record
+15,332,sc_hidim_cliff2/coords/coords_15_332.txt,0.3457336954098347,0.345738226336,"C. Smolen, 2026",,record
+15,333,sc_hidim_cliff2/coords/coords_15_333.txt,0.3462549486459530,0.346487047675,"C. Smolen, 2026",,record
+15,386,sc_hidim_cliff2/coords/coords_15_386.txt,0.3633382153625192,0.363440881450,"C. Smolen, 2026",,record
+16,353,sc_hidim_cliff2/coords/coords_16_353.txt,0.3310816816253977,0.331233324050,"B. Meadows, 2026",,record
+16,354,sc_hidim_cliff2/coords/coords_16_354.txt,0.3312535554659674,0.331454708698,"B. Meadows, 2026",,record
+16,357,sc_hidim_cliff2/coords/coords_16_357.txt,0.3318040191448604,0.331818489444,"C. Smolen, 2026",,record
+16,358,sc_hidim_cliff2/coords/coords_16_358.txt,0.3319349875657847,0.332027286009,"C. Smolen, 2026",,record
+13,660,sc_hidim_cliff3/coords/coords_13_660.txt,0.4790301534138910,0.479062364290,"B. Meadows, 2026",,record
+13,661,sc_hidim_cliff3/coords/coords_13_661.txt,0.4791551532501861,0.479263986111,"B. Meadows, 2026",,record
+13,662,sc_hidim_cliff3/coords/coords_13_662.txt,0.4792801530906726,0.479438478218,"B. Meadows, 2026",,record
+13,663,sc_hidim_cliff3/coords/coords_13_663.txt,0.4795301526970218,0.479588381200,"B. Meadows, 2026",,record
+13,664,sc_hidim_cliff3/coords/coords_13_664.txt,0.4796551527084640,0.479697094581,"C. Smolen, 2026",,record
+13,665,sc_hidim_cliff3/coords/coords_13_665.txt,0.4797801523692630,0.479829396581,"C. Smolen, 2026",,record
+14,203,sc_hidim_cliff3/coords/coords_14_203.txt,0.3113972133831064,0.311632103966,"A. Jay, 2026",,record
+14,204,sc_hidim_cliff3/coords/coords_14_204.txt,0.3118102748565203,0.312254501590,"A. Jay, 2026",,record
+14,205,sc_hidim_cliff3/coords/coords_14_205.txt,0.3122194283536868,0.312547935231,"B. Meadows, 2026",,record
+14,206,sc_hidim_cliff3/coords/coords_14_206.txt,0.3124852028497134,0.312967421585,"A. Jay, 2026",,record
+14,207,sc_hidim_cliff3/coords/coords_14_207.txt,0.3127620345663118,0.313480358751,"A. Jay, 2026",,record
+14,208,sc_hidim_cliff3/coords/coords_14_208.txt,0.3133509191809858,0.313728008540,"A. Jay, 2026",,record
+14,209,sc_hidim_cliff3/coords/coords_14_209.txt,0.3138348237350826,0.314188989692,"A. Jay, 2026",,record
+14,210,sc_hidim_cliff3/coords/coords_14_210.txt,0.3144142430765131,0.314460992164,"A. Jay, 2026",,record
+15,336,sc_hidim_cliff3/coords/coords_15_336.txt,0.3473661736695107,0.347429683090,"B. Meadows, 2026",,record
+15,349,sc_hidim_cliff3/coords/coords_15_349.txt,0.3507503991460178,0.350824212665,"C. Smolen, 2026",,record
+15,350,sc_hidim_cliff3/coords/coords_15_350.txt,0.3509464418648511,0.351096045873,"C. Smolen, 2026",,record
+15,351,sc_hidim_cliff3/coords/coords_15_351.txt,0.3510831597048474,0.351295754524,"C. Smolen, 2026",,record
+17,136,sc_hidim_cliff3/coords/coords_17_136.txt,0.1999463003806333,0.199963607611,"C. Smolen, 2026",,record
+17,137,sc_hidim_cliff3/coords/coords_17_137.txt,0.1999677708931901,0.199982429944,"C. Smolen, 2026",,record
+17,138,sc_hidim_cliff3/coords/coords_17_138.txt,0.1999952427225772,0.199998850847,"V. Borisov, 2026",,record
+18,328,sc_hidim_cliff3/coords/coords_18_328.txt,0.2600203460404548,0.260155960213,"Vahteristo, arXiv:2610.19988",,record
+18,329,sc_hidim_cliff3/coords/coords_18_329.txt,0.2600828445580148,0.260178954039,"Vahteristo, arXiv:2610.19988",,record
+18,330,sc_hidim_cliff3/coords/coords_18_330.txt,0.2601356602563968,0.260233710507,"C. Smolen, 2026",,record
+18,331,sc_hidim_cliff3/coords/coords_18_331.txt,0.2601884884792372,0.260267019283,"C. Smolen, 2026",,record
+18,332,sc_hidim_cliff3/coords/coords_18_332.txt,0.2602251306041629,0.260284329837,"B. Meadows, 2026",,record
+18,333,sc_hidim_cliff3/coords/coords_18_333.txt,0.2602572414980533,0.260325948011,"V. Borisov, 2026",,record
+19,308,sc_hidim_cliff3/coords/coords_19_308.txt,0.2497811546252856,0.249844348650,"B. Meadows, 2026",,record
+19,309,sc_hidim_cliff3/coords/coords_19_309.txt,0.2497946495135055,0.249883468995,"C. Smolen, 2026",,record
+19,310,sc_hidim_cliff3/coords/coords_19_310.txt,0.2498013122447774,0.249890465746,"C. Smolen, 2026",,record
+19,311,sc_hidim_cliff3/coords/coords_19_311.txt,0.2498150375248874,0.249894642175,"C. Smolen, 2026",,record
+19,312,sc_hidim_cliff3/coords/coords_19_312.txt,0.2498404371423378,0.249897396154,"V. Borisov, 2026",,record
+22,385,sc_hidim_cliff3/coords/coords_22_385.txt,0.2071708534631882,0.207171072309,"C. Smolen, 2026",,record
+24,82,sc_hidim_cliff3/coords/coords_24_82.txt,0.0832114383487409,0.083237917964,"Vahteristo, arXiv:2610.19988",,record
+24,97,sc_hidim_cliff3/coords/coords_24_97.txt,0.0909079184451180,0.090908237174,"Vahteristo, arXiv:2610.19988",,record
+19,313,sc_hidim_cliff4/coords/coords_19_313.txt,0.2498855899955822,0.249897400946,"V. Borisov, 2026",,record
+19,314,sc_hidim_cliff4/coords/coords_19_314.txt,0.2498880645119232,0.249899772262,"V. Borisov, 2026",,record
+19,315,sc_hidim_cliff4/coords/coords_19_315.txt,0.2498909377558957,0.249904120887,"V. Borisov, 2026",,record
+19,316,sc_hidim_cliff4/coords/coords_19_316.txt,0.2498928269797874,0.249906025953,"C. Smolen, 2026",,record
+19,317,sc_hidim_cliff4/coords/coords_19_317.txt,0.2498990834199833,0.249934908004,"V. Borisov, 2026",,record
+19,318,sc_hidim_cliff4/coords/coords_19_318.txt,0.2499060285748037,0.249937967384,"C. Smolen, 2026",,record
+19,319,sc_hidim_cliff4/coords/coords_19_319.txt,0.2499199348623519,0.249950715794,"V. Borisov, 2026",,record
+19,343,sc_hidim_cliff5/coords/coords_19_343.txt,0.2587481278810281,0.258804052958,"C. Smolen, 2026",improved in version 12 (sc_hidim_cliff5); the version 11 code (0.2587508593933476) stays in sc_hidim_cliff4,record
+19,344,sc_hidim_cliff5/coords/coords_19_344.txt,0.2587540508074970,0.258815752873,"C. Smolen, 2026","improved in version 12 (sc_hidim_cliff5; the version 11 code 0.2587821090307339 stays in sc_hidim_cliff4); the live table now lists N = 344 as our own N = 345 code minus one point (0.258754050808), which has the same maximal cosine, so this cell is a tie and is not counted as a separate record",tie (not a strict record)
+24,79,sc_hidim_cliff4/coords/coords_24_79.txt,0.0830908395640832,0.083101543818,"C. Smolen, 2026",,record
+24,80,sc_hidim_cliff4/coords/coords_24_80.txt,0.0831801585430816,0.083184602029,"C. Smolen, 2026",,record
+24,132,sc_hidim_cliff4/coords/coords_24_132.txt,0.1317575803002700,0.131773832293,"C. Smolen, 2026",,record
+24,133,sc_hidim_cliff4/coords/coords_24_133.txt,0.1317615749496903,0.131777975683,"C. Smolen, 2026",,record
+25,75,sc_hidim_cliff4/coords/coords_25_75.txt,0.0769108589104153,0.076914972932,"Vahteristo, arXiv:2610.19988",,record
+27,65,sc_hidim_cliff4/coords/coords_27_65.txt,0.0517725081084194,0.051788044767,"B. Meadows, 2026",,record
+27,66,sc_hidim_cliff4/coords/coords_27_66.txt,0.0517847674347035,0.051789238416,"B. Meadows, 2026",,record
+27,415,sc_hidim_cliff4/coords/coords_27_415.txt,0.1996197157437746,0.199640015695,"A. C. Özgen, 2026",,record
+27,416,sc_hidim_cliff4/coords/coords_27_416.txt,0.1996449827468933,0.199668168628,"V. Borisov, 2026",,record
+28,346,sc_hidim_cliff4/coords/coords_28_346.txt,0.1815676696973678,0.181646950507,"V. Borisov, 2026",,record
+29,91,sc_hidim_cliff4/coords/coords_29_91.txt,0.0769180832825625,0.076947824055,"C. Smolen, 2026",,record
+29,92,sc_hidim_cliff4/coords/coords_29_92.txt,0.0770261340184616,0.077121856059,"C. Smolen, 2026",,record
+30,153,sc_hidim_cliff4/coords/coords_30_153.txt,0.1110757228878740,0.111085433659,"C. Smolen, 2026",,record
+30,154,sc_hidim_cliff4/coords/coords_30_154.txt,0.1110793554418279,0.111090468539,"C. Smolen, 2026",,record
+17,124,sc_hidim_cliff5/coords/coords_17_124.txt,0.1928817006962255,0.192908016514,"H. Cohn, 2026",,record
+17,125,sc_hidim_cliff5/coords/coords_17_125.txt,0.1928894473219642,0.192908036827,"H. Cohn, 2026",,record
+17,310,sc_hidim_cliff6/coords/coords_17_310.txt,0.2609951827152811,0.261001171578,"Vahteristo, arXiv:2610.19988",improved in version 13 (sc_hidim_cliff6); the earlier code (0.2609982889563644) stays in sc_hidim_cliff5,record
+17,311,sc_hidim_cliff6/coords/coords_17_311.txt,0.2610084035602946,0.261035169109,"C. Smolen, 2026",improved in version 13 (sc_hidim_cliff6); the earlier code (0.2610179212476261) stays in sc_hidim_cliff5,record
+18,316,sc_f107b/coords/coords_18_316.txt,0.2584442692999901,0.258557635131,"C. Smolen, 2026",improved in version 15 (sc_f107b); the earlier code (0.2585478147859845) stays in sc_hidim_cliff5,record
+18,317,sc_f107b/coords/coords_18_317.txt,0.2585302053966846,0.258676711927,"B. Meadows, 2026",improved in version 15 (sc_f107b); the earlier code (0.2586103140856101) stays in sc_hidim_cliff5,record
+18,318,sc_f107b/coords/coords_18_318.txt,0.2585927050258221,0.258726771752,"C. Smolen, 2026",improved in version 15 (sc_f107b); the earlier code (0.2586805266949191) stays in sc_hidim_cliff5,record
+18,319,sc_f107/coords/coords_18_319.txt,0.2586554389697011,0.258856996406,"B. Meadows, 2026",improved in version 14 (sc_f107); the earlier code (0.2587430257380176) stays in sc_hidim_cliff5,record
+18,320,sc_f107/coords/coords_18_320.txt,0.2587767539229526,0.259042195045,"C. Smolen, 2026",improved in version 14 (sc_f107); the earlier code (0.2588680250450287) stays in sc_hidim_cliff5,record
+18,321,sc_f107/coords/coords_18_321.txt,0.2588877236519248,0.259161352622,"C. Smolen, 2026",improved in version 14 (sc_f107); the earlier code (0.2589930207178959) stays in sc_hidim_cliff5,record
+18,338,sc_hidim_cliff5/coords/coords_18_338.txt,0.2605409402623998,0.260725921945,"C. Smolen, 2026",,record
+18,339,sc_hidim_cliff5/coords/coords_18_339.txt,0.2605939357962847,0.260732565303,"C. Smolen, 2026",,record
+18,340,sc_hidim_cliff5/coords/coords_18_340.txt,0.2606855198283087,0.260770424758,"C. Smolen, 2026",,record
+18,341,sc_hidim_cliff5/coords/coords_18_341.txt,0.2607549331689030,0.260835478683,"C. Smolen, 2026",,record
+18,342,sc_hidim_cliff5/coords/coords_18_342.txt,0.2607883567259070,0.260852737278,"C. Smolen, 2026",,record
+18,343,sc_hidim_cliff6/coords/coords_18_343.txt,0.2608234835943846,0.260865543359,"C. Smolen, 2026",improved in version 13 (sc_hidim_cliff6); the earlier code (0.2608348274915696) stays in sc_hidim_cliff5,record
+18,347,sc_hidim_cliff5/coords/coords_18_347.txt,0.2609239861952636,0.260939493222,"B. Meadows, 2026",,record
+18,348,sc_hidim_cliff5/coords/coords_18_348.txt,0.2609444240920476,0.260955420103,"C. Smolen, 2026",,record
+18,495,sc_hidim_cliff5/coords/coords_18_495.txt,0.3108018193656680,0.310873337332,"C. Smolen, 2026",,record
+18,538,sc_hidim_cliff5/coords/coords_18_538.txt,0.3270360351407327,0.327355113934,"B. Meadows, 2026",,record
+18,539,sc_hidim_cliff5/coords/coords_18_539.txt,0.3272860348148297,0.327667367109,"B. Meadows, 2026",,record
+18,540,sc_f107b/coords/coords_18_540.txt,0.3275993852225148,0.328002792662,"B. Meadows, 2026",improved in version 15 (sc_f107b); the earlier code (0.3277860345606932) stays in sc_hidim_cliff5,record
+19,320,sc_hidim_cliff5/coords/coords_19_320.txt,0.2499391783292615,0.249950872970,"V. Borisov, 2026",,record
+19,345,sc_hidim_cliff5/coords/coords_19_345.txt,0.2587540508074970,0.258816546321,"C. Smolen, 2026",,record
+19,346,sc_hidim_cliff5/coords/coords_19_346.txt,0.2587649007811577,0.258826067039,"C. Smolen, 2026",,record
+23,76,sc_hidim_cliff5/coords/coords_23_76.txt,0.0833035799667594,0.083304001789,"A. Jay, 2026",,record
+23,77,sc_hidim_cliff5/coords/coords_23_77.txt,0.0833196630216180,0.083319986482,"A. Canli, 2026",,record
+27,399,sc_hidim_cliff5/coords/coords_27_399.txt,0.1990518994590708,0.199086446245,"A. C. Özgen, 2026",,record
+27,400,sc_hidim_cliff5/coords/coords_27_400.txt,0.1990669806583615,0.199159840162,"B. Meadows, 2026",,record
+27,401,sc_hidim_cliff5/coords/coords_27_401.txt,0.1990752039537944,0.199186332517,"A. C. Özgen, 2026",,record
+27,402,sc_hidim_cliff5/coords/coords_27_402.txt,0.1991229516911298,0.199212413123,"B. Meadows, 2026",,record
+27,414,sc_hidim_cliff5/coords/coords_27_414.txt,0.1995949991650820,0.199619770907,"A. C. Özgen, 2026",,record
+28,68,sc_f107/coords/coords_28_68.txt,0.0515992022194207,0.051755035493,"V. Borisov, 2026",improved in version 14 (sc_f107); the earlier code (0.0517063729330780) stays in sc_hidim_cliff5,record
+17,312,sc_hidim_cliff6/coords/coords_17_312.txt,0.2610356170010400,0.261039233456,"C. Smolen, 2026",,record
+17,313,sc_hidim_cliff6/coords/coords_17_313.txt,0.2610414649920136,0.261048000334,"C. Smolen, 2026",,record
+18,245,sc_hidim_cliff6/coords/coords_18_245.txt,0.2442205299165996,0.244284942803,"C. Smolen, 2026",,record
+18,246,sc_hidim_cliff6/coords/coords_18_246.txt,0.2443601123138280,0.244421880428,"C. Smolen, 2026",,record
+18,247,sc_hidim_cliff6/coords/coords_18_247.txt,0.2445277241299618,0.244595110462,"C. Smolen, 2026",,record
+18,248,sc_hidim_cliff6/coords/coords_18_248.txt,0.2447241118026969,0.244849346454,"B. Meadows, 2026",,record
+18,251,sc_hidim_cliff6/coords/coords_18_251.txt,0.2453202411045173,0.245418402980,"B. Meadows, 2026",,record
+18,252,sc_hidim_cliff6/coords/coords_18_252.txt,0.2454494459693574,0.245576456095,"B. Meadows, 2026",,record
+18,253,sc_hidim_cliff6/coords/coords_18_253.txt,0.2455603294605340,0.245678502714,"B. Meadows, 2026",,record
+18,335,sc_hidim_cliff6/coords/coords_18_335.txt,0.2604691716498005,0.260486976939,"C. Smolen, 2026",,record
+18,336,sc_hidim_cliff6/coords/coords_18_336.txt,0.2604857321155912,0.260596256445,"C. Smolen, 2026",,record
+18,337,sc_hidim_cliff6/coords/coords_18_337.txt,0.2605096935906053,0.260669506329,"C. Smolen, 2026",,record
+18,344,sc_hidim_cliff6/coords/coords_18_344.txt,0.2608343017798298,0.260867595906,"C. Smolen, 2026",,record
+18,345,sc_hidim_cliff6/coords/coords_18_345.txt,0.2608650621978723,0.260888912603,"B. Meadows, 2026",,record
+18,346,sc_hidim_cliff6/coords/coords_18_346.txt,0.2608847326593609,0.260905424159,"C. Smolen, 2026",,record
+23,59,sc_hidim_cliff6/coords/coords_23_59.txt,0.0658968713575651,0.065898054218,"Vahteristo, arXiv:2610.19988",,record
+23,60,sc_hidim_cliff6/coords/coords_23_60.txt,0.0662169521234415,0.066268741606,"A. Canli, 2026",,record
+25,100,sc_hidim_cliff6/coords/coords_25_100.txt,0.0908220084984680,0.090823896794,"Vahteristo, arXiv:2610.19988",,record
+27,321,sc_hidim_cliff6/coords/coords_27_321.txt,0.1807743247054177,0.180806283521,"V. Borisov, 2026",,record
+27,338,sc_hidim_cliff6/coords/coords_27_338.txt,0.1818209950618683,0.181822009683,"V. Borisov, 2026",,record
+28,253,sc_hidim_cliff6/coords/coords_28_253.txt,0.1619993818086120,0.162021158557,"C. Smolen, 2026",,record
+31,136,sc_hidim_cliff6/coords/coords_31_136.txt,0.0944648649791582,0.094800816343,"B. Meadows, 2026",,record
+31,186,sc_hidim_cliff6/coords/coords_31_186.txt,0.1282349456428171,0.128235799841,"V. Borisov, 2026",,record
+31,259,sc_hidim_cliff6/coords/coords_31_259.txt,0.1485770993709631,0.148593550089,"V. Borisov, 2026",,record
+32,75,sc_hidim_cliff6/coords/coords_32_75.txt,0.0461570498689184,0.046379356397,"Vahteristo, arXiv:2610.19988",,record
+27,412,subsets/coords_27_412.txt,0.1995949991650820,0.199602289048,"A. C. Özgen, 2026",first 412 points of our N = 414 code (sc_hidim_cliff5),record
+27,413,subsets/coords_27_413.txt,0.1995949991650820,0.199603719054,"A. C. Özgen, 2026",first 413 points of our N = 414 code (sc_hidim_cliff5),record
+17,237,sc_f107/coords/coords_17_237.txt,0.2493709279203070,0.249389253472,"C. Smolen, 2026",,record
+18,257,sc_f107/coords/coords_18_257.txt,0.2459299450293716,0.245965904239,"B. Meadows, 2026",,record
+18,258,sc_f107/coords/coords_18_258.txt,0.2459811694667325,0.246019595359,"B. Meadows, 2026",,record
+18,260,sc_f107/coords/coords_18_260.txt,0.2461594864968814,0.246185179664,"B. Meadows, 2026",,record
+18,322,sc_f107/coords/coords_18_322.txt,0.2590082381083036,0.259164844820,"C. Smolen, 2026",,record
+19,352,sc_f107/coords/coords_19_352.txt,0.2591498009997673,0.259220579277,"C. Smolen, 2026",,record
+19,353,sc_f107/coords/coords_19_353.txt,0.2591977140094911,0.259287439910,"C. Smolen, 2026",,record
+19,354,sc_f107/coords/coords_19_354.txt,0.2593206582982890,0.259352364652,"B. Meadows, 2026",,record
+19,355,sc_f107/coords/coords_19_355.txt,0.2593259426689377,0.259407189034,"C. Smolen, 2026",,record
+24,141,sc_f107/coords/coords_24_141.txt,0.1345051166129987,0.134507762835,"B. Meadows, 2026",,record
+25,87,sc_f107/coords/coords_25_87.txt,0.0832426110410315,0.083249586073,"Vahteristo, arXiv:2610.19988",,record
+27,82,sc_f107/coords/coords_27_82.txt,0.0767597200845162,0.076766679649,"A. Canli, 2026",,record
+27,154,sc_f107/coords/coords_27_154.txt,0.1317816501610406,0.131835717356,"V. Borisov, 2026",,record
+27,333,sc_f107/coords/coords_27_333.txt,0.1817176117495899,0.181737996154,"V. Borisov, 2026","same maximal cosine as our N = 335 code; the live table lists this cell as a prefix of our N = 335 code, so it is not counted separately",covered by our N = 335 (not counted)
+27,334,sc_f107/coords/coords_27_334.txt,0.1817176117495899,0.181757545979,"V. Borisov, 2026","same maximal cosine as our N = 335 code; the live table lists this cell as a prefix of our N = 335 code, so it is not counted separately",covered by our N = 335 (not counted)
+27,335,sc_f107/coords/coords_27_335.txt,0.1817176117495899,0.181779644543,"V. Borisov, 2026",,record
+28,67,sc_f107/coords/coords_28_67.txt,0.0515365734588182,0.051619283330,"C. Smolen, 2026",,record
+28,69,sc_f107/coords/coords_28_69.txt,0.0517113654700264,0.051759500978,"C. Smolen, 2026",,record
+28,252,sc_f107/coords/coords_28_252.txt,0.1619739276242027,0.161998686369,"C. Smolen, 2026",,record
+32,86,sc_f107/coords/coords_32_86.txt,0.0611577357299624,0.061513234655,"B. Meadows, 2026",,record
+19,351,sc_f107b/coords/coords_19_351.txt,0.2591185532094777,0.259173480193,"C. Smolen, 2026",improved in version 15 (sc_f107b); the earlier code (0.2591498009997673) stays in subsets,record
+5,484,s4_484_495/coords_484.txt,0.8553916985130383,0.855803927986,"B. Meadows, 2026",first published 18 Nov 2026 in a separate record (zenodo 24343765); previous value as listed on the live table before our upload on 21 Nov 2026,record
+5,485,s4_484_495/coords_485.txt,0.8557656508579598,0.856320000169,"B. Meadows, 2026",first published 18 Nov 2026 in a separate record (zenodo 24344672); previous value as listed on the live table before our upload on 21 Nov 2026,record
+5,486,s4_484_495/coords_486.txt,0.8560184214402131,0.856605764480,"B. Meadows, 2026",first published 18 Nov 2026 in a separate record (zenodo concept 24348686); previous value as listed on the live table before our upload on 21 Nov 2026,record
+5,487,s4_484_495/coords_487.txt,0.8562855356927996,0.856780934271,"B. Meadows, 2026",first published 18 Nov 2026 in a separate record (zenodo concept 24348686); previous value as listed on the live table before our upload on 21 Nov 2026,record
+5,488,s4_484_495/coords_488.txt,0.8566810270321877,0.856926872104,"B. Meadows, 2026",first published 18 Nov 2026 in a separate record (zenodo concept 24348686); previous value as listed on the live table before our upload on 21 Nov 2026,record
+5,489,s4_484_495/coords_489.txt,0.8568065815910341,0.857032138835,"B. Meadows, 2026",first published 18 Nov 2026 in a separate record (zenodo concept 24348686); previous value as listed on the live table before our upload on 21 Nov 2026,record
+5,490,s4_484_495/coords_490.txt,0.8570930953404468,0.857315360501,"Vahteristo, arXiv:2610.19988",first published 18 Nov 2026 in a separate record (zenodo concept 24348686); previous value as listed on the live table before our upload on 21 Nov 2026,record
+5,491,s4_484_495/coords_491.txt,0.8571292863219229,0.857419798181,"Vahteristo, arXiv:2610.19988",first published 18 Nov 2026 in a separate record (zenodo concept 24348686); previous value as listed on the live table before our upload on 21 Nov 2026,record
+5,492,s4_484_495/coords_492.txt,0.8572906637585091,0.857605788666,"Vahteristo, arXiv:2610.19988",first published 18 Nov 2026 in a separate record (zenodo concept 24348686); previous value as listed on the live table before our upload on 21 Nov 2026,record
+5,493,s4_484_495/coords_493.txt,0.8575492009156960,0.857744196019,"Vahteristo, arXiv:2610.19988",first published 18 Nov 2026 in a separate record (zenodo concept 24348686); previous value as listed on the live table before our upload on 21 Nov 2026,record
+5,494,s4_484_495/coords_494.txt,0.8577379853262057,0.857798082994,"Vahteristo, arXiv:2610.19988",first published 18 Nov 2026 in a separate record (zenodo concept 24348686); previous value as listed on the live table before our upload on 21 Nov 2026,record
+5,495,s4_484_495/coords_495.txt,0.8579722445084795,0.857974025889,"A. Jay, 2026",first published 18 Nov 2026 in a separate record (zenodo concept 24348686); previous value as listed on the live table before our upload on 21 Nov 2026,record
+17,233,sc_f107b/coords/coords_17_233.txt,0.2491792315022167,0.249231542844,"C. Smolen, 2026",,record
+17,245,sc_f107b/coords/coords_17_245.txt,0.2497484257429434,0.249752742790,"C. Smolen, 2026",,record
+17,247,sc_f107b/coords/coords_17_247.txt,0.2497754082083949,0.249799948684,"C. Smolen, 2026",,record
+18,238,sc_f107b/coords/coords_18_238.txt,0.2419797878584685,0.242012162471,"A. Jay, 2026",,record
+18,239,sc_f107b/coords/coords_18_239.txt,0.2422515778292096,0.242532435187,"A. Jay, 2026",,record
+18,240,sc_f107b/coords/coords_18_240.txt,0.2425256059186745,0.242762586579,"C. Smolen, 2026",,record
+18,241,sc_f107b/coords/coords_18_241.txt,0.2429037507504095,0.243031624145,"C. Smolen, 2026",,record
+18,255,sc_f107b/coords/coords_18_255.txt,0.2457660889591697,0.245822670659,"B. Meadows, 2026",,record
+18,315,sc_f107b/coords/coords_18_315.txt,0.2583429278783187,0.258482948242,"C. Smolen, 2026",,record
+18,541,sc_f107b/coords/coords_18_541.txt,0.3277372763309814,0.328036034335,"B. Meadows, 2026",,record
+18,542,sc_f107b/coords/coords_18_542.txt,0.3282372760135925,0.328363398949,"B. Meadows, 2026",,record
+19,217,sc_f107b/coords/coords_19_217.txt,0.2175098880637944,0.217537729813,"A. Jay, 2026",,record
+24,73,sc_f107b/coords/coords_24_73.txt,0.0776270780849564,0.077724157119,"C. Smolen, 2026",,record
+9,307,sc_f108/coords/coords_9_307.txt,0.5169583990311511,0.516998733609,"A. Canli, 2026",,record
+11,605,sc_f108/coords/coords_11_605.txt,0.5074010214923599,0.507413184507,"C. Smolen, 2026",,record
+20,272,sc_f109/coords/coords_20_272.txt,0.2138600706197277,0.213882969851,"B. Meadows, 2026",,record
+20,273,sc_f109/coords/coords_20_273.txt,0.2141530545177944,0.214278782790,"A. Canli, 2026",,record
+20,280,sc_f109/coords/coords_20_280.txt,0.2164413378560314,0.216469720523,"B. Meadows, 2026",,record
+20,381,sc_f109/coords/coords_20_381.txt,0.2393924093837824,0.239659637090,"B. Meadows, 2026",,record
+20,382,sc_f109/coords/coords_20_382.txt,0.2394549091649978,0.239795254973,"B. Meadows, 2026",,record
+20,383,sc_f109/coords/coords_20_383.txt,0.2395308577418818,0.239907487134,"B. Meadows, 2026",,record
+20,384,sc_f109/coords/coords_20_384.txt,0.2396167937582299,0.239933475815,"B. Meadows, 2026",,record
+20,385,sc_f109/coords/coords_20_385.txt,0.2397084350241600,0.239964758344,"B. Meadows, 2026",,record
+20,386,sc_f109/coords/coords_20_386.txt,0.2397990505425674,0.240000358862,"B. Meadows, 2026",,record
+20,387,sc_f109/coords/coords_20_387.txt,0.2398615504647099,0.240034709791,"B. Meadows, 2026",,record
+20,388,sc_f109/coords/coords_20_388.txt,0.2399474872576271,0.240086970566,"B. Meadows, 2026",,record
+20,389,sc_f109/coords/coords_20_389.txt,0.2399608074662823,0.240133194210,"B. Meadows, 2026",,record
+20,390,sc_f109/coords/coords_20_390.txt,0.2400233071728770,0.240154498956,"B. Meadows, 2026",,record
+20,391,sc_f109/coords/coords_20_391.txt,0.2400858068243918,0.240194236136,"B. Meadows, 2026",,record
+20,392,sc_f109/coords/coords_20_392.txt,0.2401717435880113,0.240236084368,"B. Meadows, 2026",,record
+20,393,sc_f109/coords/coords_20_393.txt,0.2402076156957419,0.240329500576,"B. Meadows, 2026",,record
+20,394,sc_f109/coords/coords_20_394.txt,0.2402818336297963,0.240361841098,"B. Meadows, 2026",,record
+20,395,sc_f109/coords/coords_20_395.txt,0.2403677701442166,0.240405635349,"B. Meadows, 2026",,record
+20,396,sc_f109/coords/coords_20_396.txt,0.2404302698869463,0.240461115322,"B. Meadows, 2026",,record
+20,397,sc_f109/coords/coords_20_397.txt,0.2404927697126370,0.240521356987,"B. Meadows, 2026",,record
+26,245,sc_f109/coords/coords_26_245.txt,0.1657725783571060,0.165792063511,"B. Meadows, 2026",,record
+26,246,sc_f109/coords/coords_26_246.txt,0.1657889059560019,0.165900869324,"B. Meadows, 2026",,record
+9,309,sc_f110/coords/coords_9_309.txt,0.5200361665639844,0.520113189100,"Vahteristo, arXiv:2610.19988",,record
+9,310,sc_f110/coords/coords_9_310.txt,0.5201143003091958,0.520131186110,"Vahteristo, arXiv:2610.19988",,record
+20,379,sc_f110/coords/coords_20_379.txt,0.2392622682821813,0.239589889398,"V. Borisov, 2026",previous value as listed before our uploads of 21 Nov 2026 (the live table then listed our N = 381 code minus points),record
+20,380,sc_f110/coords/coords_20_380.txt,0.2393032554327923,0.239629912233,"B. Meadows, 2026",previous value as listed before our uploads of 21 Nov 2026 (the live table then listed our N = 381 code minus points),record

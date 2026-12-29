@@ -1,0 +1,18 @@
+Python 3.14.8
+CUDA_VISIBLE_DEVICES=""
+Started 2026-12-29T20:00:00Z
+exit 0  python3 -I -B  2026-12-29T20:00:42Z
+exit 0  python3 -I -O -B  2026-12-29T20:00:42Z
+exit 0  python3 -I -B -W error  2026-12-29T20:00:42Z
+1c464bd2588e1501a9043fb24a474fe873aa0df2b540184e1666f1b419029b33  verify_spherical.py
+e554d1be4cce07d1a446e45496faba9a1f1081490eede44560e90a0f3f047165  R4.txt
+e554d1be4cce07d1a446e45496faba9a1f1081490eede44560e90a0f3f047165  isolated.txt
+e554d1be4cce07d1a446e45496faba9a1f1081490eede44560e90a0f3f047165  optimized.txt
+e554d1be4cce07d1a446e45496faba9a1f1081490eede44560e90a0f3f047165  warnings.txt
+b72dd0cc91624811c099bf7e8d88a1b71983412576e82a007739d28126ff786e  screen-isolated.txt
+b72dd0cc91624811c099bf7e8d88a1b71983412576e82a007739d28126ff786e  screen-optimized.txt
+b72dd0cc91624811c099bf7e8d88a1b71983412576e82a007739d28126ff786e  screen-warnings.txt
+9460ff1b428cecc2ef9f000f05a3ba885a5d8721fb9cb66d86fe7ac540bf5ee2  supplement-isolated.txt
+9460ff1b428cecc2ef9f000f05a3ba885a5d8721fb9cb66d86fe7ac540bf5ee2  supplement-optimized.txt
+9460ff1b428cecc2ef9f000f05a3ba885a5d8721fb9cb66d86fe7ac540bf5ee2  supplement-warnings.txt
+R4 PASS. Byte-identical stdout in all three modes for each program.

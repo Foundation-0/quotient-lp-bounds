@@ -1,0 +1,17 @@
+PIN plain.txt low rows 6111 high rows 0
+PIN next-plain.txt low rows 6112 high rows 0
+PIN third-plain.txt low rows 6112 high rows 0
+PIN release-plain.txt low rows 6112 high rows 0
+PIN closing-plain.txt low rows 6112 high rows 0
+PIN post-plain.txt low rows 6112 high rows 0
+PIN final-plain.txt low rows 6112 high rows 0
+REJECTED 31 mutations
+TESTS code-R code-N code-d code-pair code-maximum code-energy_ticks code-baseline norm denominator type duplicate-vector same-norm-overlap overlapping-blocks inflated-distance binary-dependence splice-parity LP-floor LP-cap LP-constant LP-negative interior-positive wrong-endpoint false-square atom-support atom-weight atom-mass nonpositive-moment format-decimal format-boolean format-nan format-repeated-key
+DUALS 1057 SQUARE 551 BERNSTEIN 506 STRONGER FLOORS 273
+ALL-DEGREE BRACKETS 395 KISSING 44 WIDTH < 1/10^18
+KISSING FLOORS 46 82 140 240 380 595 915 1416 2233 3492 5431 8313 12218 17877 25900 37974 56851 86537 128095 196560 278364 396976 560690 790708 1130873 1653914 2438559 3522526 5218244 7519512 10510137 14712728 20307210 28368884 40378936 58577700 83058041 118523067 173139805 245781827 341653123 473143583 646517419 895493993
+LIFTS 39 direct embedding wins 39 with poles 37
+SEEDS 1563 CODES 358 VECTORS 101575 PAIRS 16432753
+CATEGORIES control=4 extended=63 projected=11 refined=279 tetrahedra=1
+UNIVERSAL ENERGY 485 ORTHOPLEX EQUALITIES 44
+PASS spherical codes
