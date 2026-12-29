@@ -1,0 +1,181 @@
+[
+  {
+    "name": "Five",
+    "n": 5,
+    "k": 1,
+    "d": 3,
+    "pure": true,
+    "rows": [
+      "XZZXI",
+      "IXZZX",
+      "XIXZZ",
+      "ZXIXZ"
+    ],
+    "logical": "XZIIZ"
+  },
+  {
+    "name": "Steane",
+    "n": 7,
+    "k": 1,
+    "d": 3,
+    "pure": true,
+    "rows": [
+      "XXXXIII",
+      "XXIIXXI",
+      "XIXIXIX",
+      "ZZZZIII",
+      "ZZIIZZI",
+      "ZIZIZIZ"
+    ],
+    "logical": "XXIIIIX"
+  },
+  {
+    "name": "Shor",
+    "n": 9,
+    "k": 1,
+    "d": 3,
+    "pure": false,
+    "rows": [
+      "ZZIIIIIII",
+      "IZZIIIIII",
+      "IIIZZIIII",
+      "IIIIZZIII",
+      "IIIIIIZZI",
+      "IIIIIIIZZ",
+      "XXXXXXIII",
+      "IIIXXXXXX"
+    ],
+    "logical": "XXXIIIIII"
+  },
+  {
+    "name": "Eight",
+    "n": 8,
+    "k": 3,
+    "d": 3,
+    "pure": true,
+    "rows": [
+      "XXXXXXXX",
+      "ZZZZZZZZ",
+      "IXIXZYZY",
+      "IZXYZIYX",
+      "IIZZXXYY"
+    ],
+    "logical": "IIXIIIZY"
+  },
+  {
+    "name": "Controlled Steane",
+    "n": 8,
+    "k": 1,
+    "d": 3,
+    "pure": true,
+    "rows": [
+      "XXXXIIIZ",
+      "XXIIXXIZ",
+      "XIXIXIXI",
+      "ZZZZIIIZ",
+      "ZZIIZZIZ",
+      "ZIZIZIZZ",
+      "XZIIIIIX"
+    ],
+    "logical": "XIXIIXII"
+  },
+  {
+    "name": "Five with ancilla",
+    "n": 6,
+    "k": 1,
+    "d": 3,
+    "pure": false,
+    "rows": [
+      "XZZXII",
+      "IXZZXI",
+      "XIXZZI",
+      "ZXIXZI",
+      "IIIIIZ"
+    ],
+    "logical": "XZIIZI"
+  },
+  {
+    "name": "Five with 1 repetition blocks",
+    "n": 6,
+    "k": 1,
+    "d": 3,
+    "pure": false,
+    "rows": [
+      "ZZIIII",
+      "XXZZXI",
+      "IIXZZX",
+      "XXIXZZ",
+      "ZIXIXZ"
+    ],
+    "logical": "IIYIZZ"
+  },
+  {
+    "name": "Five with 5 repetition blocks",
+    "n": 10,
+    "k": 1,
+    "d": 4,
+    "pure": false,
+    "rows": [
+      "ZZIIIIIIII",
+      "IIZZIIIIII",
+      "IIIIZZIIII",
+      "IIIIIIZZII",
+      "IIIIIIIIZZ",
+      "XXZIZIXXII",
+      "IIXXZIZIXX",
+      "XXIIXXZIZI",
+      "ZIXXIIXXZI"
+    ],
+    "logical": "XXIZIIIIIZ"
+  },
+  {
+    "name": "Reed-Muller",
+    "n": 15,
+    "k": 1,
+    "d": 3,
+    "pure": true,
+    "rows": [
+      "XIXIXIXIXIXIXIX",
+      "IXXIIXXIIXXIIXX",
+      "IIIXXXXIIIIXXXX",
+      "IIIIIIIXXXXXXXX",
+      "ZIZIZIZIZIZIZIZ",
+      "IZZIIZZIIZZIIZZ",
+      "IIIZZZZIIIIZZZZ",
+      "IIIIIIIZZZZZZZZ",
+      "IIZIIIZIIIZIIIZ",
+      "IIIIZIZIIIIIZIZ",
+      "IIIIIZZIIIIIIZZ",
+      "IIIIIIIIZIZIZIZ",
+      "IIIIIIIIIZZIIZZ",
+      "IIIIIIIIIIIZZZZ"
+    ],
+    "logical": "ZIIIIIIIIIIIIZZ"
+  },
+  {
+    "name": "Transformed cyclic",
+    "n": 17,
+    "k": 1,
+    "d": 5,
+    "pure": true,
+    "rows": [
+      "YIZYYXXXZZXXXYXZY",
+      "YZXYXXXZZXXXYXZYI",
+      "XZYYXXZZXXXYXZYIY",
+      "XYXXXZZXXXYXZYIYZ",
+      "YZXIXZYYXXYYZXZXX",
+      "ZZZYZYYXXYYZXZXXI",
+      "XZXZYYXXYYZXZXXIX",
+      "XZZXYXXYYZXZXXIXX",
+      "YZYIXZZZYYZZZXZYX",
+      "XYZXZZZYYZZZXZYXI",
+      "IXXIZZYYZZZXZYXIX",
+      "ZXZZZYYZZZXZYXIXY",
+      "IZZYZYXXZZXXYZYZZ",
+      "ZZYZYXXZZXXYZYZZI",
+      "ZYZYXXZZXXYZYZZIZ",
+      "YZYXXZZXXYZYZZIZZ"
+    ],
+    "logical": "XIIIIIYXIIZIIIIIZ"
+  }
+]
