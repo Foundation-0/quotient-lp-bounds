@@ -1,0 +1,4 @@
+PASS 7 3 {'line': 6440, 'residual': 203, 'residue': 354, 'spaces': 128}
+PASS 8 3 {'line': 10584, 'residual': 262, 'residue': 525, 'spaces': 161}
+PASS 9 3 {'line': 16470, 'residual': 329, 'residue': 744, 'spaces': 198}
+PASS 2 6 {'boundary_failure': 2276, 'line': 277722, 'moments': 1875, 'residual': 8582, 'spaces': 3289, 'zero_gauss': 981}
