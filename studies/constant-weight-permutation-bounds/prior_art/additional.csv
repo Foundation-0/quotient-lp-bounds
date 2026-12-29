@@ -1,0 +1,8 @@
+id,url,status,utc,bytes,sha256
+student,https://users.ox.ac.uk/~coml0531/student_pubs/Kokkalis_3rd_year_Project.pdf,404,2026-12-29T19:30:23Z,196,80c3fe2ae1062abf56456f52518bd670f9ec3917b7f85e152b347ac6b6faf880
+Bogaerts,https://www.combinatorics.org/ojs/index.php/eljc/article/view/v17i1r135,200,2026-12-29T19:30:23Z,17514,ba0d092590823a1f6b6551f77a7284e3123311d979039bf9f2079eb453b81f6f
+Barta,https://www.aimsciences.org/article/doi/10.3934/amc.2021058,200,2026-12-29T19:30:23Z,118705,21e48d5e3f068eaa7fdd36d1d53b36f44e2f741f405b1fd3b99941132593358c
+Lindzey,https://www.mat.univie.ac.at/~slc/wpapers/FPSAC2020/133-Lindzey.pdf,200,2026-12-29T19:30:24Z,196669,a8cbdd2a4285ea7d3fb613854dbe7925babf8c3286840d70403a85adaa18ae63
+op0,https://api.openalex.org/works?per_page=200&search=%22permutation%20codes%22%20AND%20%22Tarnanen%22,429,2026-12-29T19:30:23Z,823,60c21bcfd6cfb8fccd23a2e159e055cd4b3ffb79c9209bd4bf22284bc495aae3
+op1,https://api.openalex.org/works?per_page=200&search=%22permutation%20codes%22%20AND%20%22Hamming%22%20AND%20%22upper%20bounds%22,429,2026-12-29T19:30:23Z,823,60c21bcfd6cfb8fccd23a2e159e055cd4b3ffb79c9209bd4bf22284bc495aae3
+op2,https://api.openalex.org/works?per_page=200&search=%22permutation%20codes%22%20AND%20%22Bogaerts%22,429,2026-12-29T19:30:23Z,823,60c21bcfd6cfb8fccd23a2e159e055cd4b3ffb79c9209bd4bf22284bc495aae3

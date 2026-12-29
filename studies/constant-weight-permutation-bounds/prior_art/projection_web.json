@@ -1,0 +1,108 @@
+[
+ {
+  "q": "\"M(9,5)\" upper bounds permutation Hamming 7128 2026",
+  "utc": "2026-12-29 19:27:22 UTC",
+  "urls": [
+   "https://www.researchgate.net/publication/220638265_A_new_table_of_permutation_codes",
+   "https://pure.tudelft.nl/ws/portalfiles/portal/90251637/Zanten2019_Article_PrimitiveIdempotentTablesOfCyc.pdf#page=23",
+   "https://pure.tudelft.nl/ws/files/90251637/Zanten2019_Article_PrimitiveIdempotentTablesOfCyc.pdf#page=23",
+   "https://www.academia.edu/figures/28455002/figure-3-in-the-pignose-diagram-of-if-we-draw-vertical-line"
+  ]
+ },
+ {
+  "q": "\"M(9,6)\" permutation arrays upper bounds 1962 codes semidefinite Bogaerts",
+  "utc": "2026-12-29 19:27:24 UTC",
+  "urls": [
+   "https://www.researchgate.net/publication/220638265_A_new_table_of_permutation_codes",
+   "https://www.worldradiohistory.com/UK/Practical-Computing/70s/Practical-Computing-1979-12-S-OCR.pdf#page=141",
+   "https://manuals.plus/m/5f0a674f748c38db8a5c0c749db830fc1c09deddc74512c571d7965e2b9c5cb0.pdf#page=141",
+   "https://worldradiohistory.com/UK/Practical-Computing/70s/Practical-Computing-1979-12-S-OCR.pdf#page=141",
+   "https://www.developpez.net/forums/d435756/general-developpement/algorithme-mathematiques/algorithmes-structures-donnees/demande-d-aide-elaborer-algo-pb-simple-long/"
+  ]
+ },
+ {
+  "q": "\"M(10,6)\" upper bounds Hamming permutation codes 2026 16941",
+  "utc": "2026-12-29 19:27:25 UTC",
+  "urls": [
+   "https://www.researchgate.net/publication/220638265_A_new_table_of_permutation_codes",
+   "https://patrick.lidstone.net/wiki/protocols/p25/",
+   "https://www.researchgate.net/publication/324900693_Maximizing_Hamming_Distance_in_Contraction_of_Permutation_Arrays",
+   "https://leapsinbounds.org/unverified/",
+   "https://www.arxiv.symmetricfunctions.com/category/math.NT"
+  ]
+ },
+ {
+  "q": "permutation codes Hamming upper bound linear programming Table Bogaerts Dukes 4699 n 10 7",
+  "utc": "2026-12-29 19:27:27 UTC",
+  "urls": [
+   "https://www.combinatorics.org/ojs/index.php/eljc/article/view/v17i1r135",
+   "https://www.combinatorics.org/ojs/index.php/eljc/article/download/v17i1r135/pdf/#page=1",
+   "https://www.sciencedirect.com/science/article/pii/S0012365X14000879",
+   "https://arxiv.org/abs/1212.1185",
+   "https://www.sciencedirect.com/science/article/pii/S0195669898902724",
+   "https://link.springer.com/content/pdf/10.1007/s10801-009-0191-2.pdf#page=1",
+   "https://www.researchgate.net/publication/220343133_New_Upper_Bounds_for_the_Size_of_Permutation_Codes_via_Linear_Programming",
+   "https://amath2.nchu.edu.tw/comb2019/%E5%85%A9%E5%B2%B8%E6%9C%83%E8%AD%B0%E6%8A%95%E5%BD%B1%E7%89%87/%E6%A5%8A%E5%A5%95%E6%8C%BA.pdf#page=9",
+   "https://www.mat.univie.ac.at/~slc/wpapers/FPSAC2020/133-Lindzey.pdf#page=9",
+   "https://portal.mardi4nfdi.de/wiki/New_upper_bounds_for_the_size_of_permutation_codes_via_linear_programming",
+   "https://www.arxiv.symmetricfunctions.com/paper/1212.1185v3",
+   "https://www2.math.ethz.ch/EMIS/journals/SLC/wpapers/FPSAC2020/133-Lindzey.pdf#page=9",
+   "https://www.sambuz.com/doc/an-improvement-to-the-gilbert-varshamov-bound-for-ppt-presentation-887620",
+   "https://studylib.net/doc/10959260/bounds-on-permutation-codes-of-distance-four-p.-dukes-%C2%B7-n...",
+   "https://docs.gap-system.org/pkg/guava/doc/chap7.html",
+   "https://www.alphaxiv.org/abs/1212.1185v3",
+   "https://difusion.ulb.ac.be/vufind/Record/ULB-DIPOT%3Aoai%3Adipot.ulb.ac.be%3A2013/134608/TOC",
+   "https://sporadic.stanford.edu/reference/coding/sage/coding/code_bounds.html",
+   "https://arxiv.cnoctave.top/pdf/2611.14819#page=9",
+   "https://en.wikipedia.org/wiki/Permutation_code",
+   "https://arxiv.org/abs/1202.0241"
+  ]
+ },
+ {
+  "q": "site:arxiv.org \"permutation codes\" \"upper bounds\" 2026 Hamming agreed positions Tarnanen integer projections",
+  "utc": "2026-12-29 19:27:28 UTC",
+  "urls": [
+   "https://arxiv.org/abs/1611.07188",
+   "https://arxiv.org/abs/2406.06029",
+   "https://arxiv.org/abs/1202.0241",
+   "https://arxiv.org/pdf/1005.1598#page=7",
+   "https://arxiv.org/pdf/0811.2475#page=35",
+   "https://arxiv.org/pdf/1803.04314#page=4"
+  ]
+ },
+ {
+  "q": "site:github.com Hamming permutation codes upper bounds n=10 2026 integer projections",
+  "utc": "2026-12-29 19:27:30 UTC",
+  "urls": [
+   "https://github.com/lisresearchgroup/math-rsi/blob/main/docs/V8_CHANGES.md",
+   "https://github.com/ricemath/ricemath-finite-fields-codes/blob/main/docs/perl.md",
+   "https://github.com/ricemath/ricemath-finite-fields-codes/blob/main/docs/excel.md",
+   "https://github.com/elder-plinius/V3R1T4S/blob/main/known-knowns/bigger-codes/README.md",
+   "https://github.com/Lcrypto/BG2_Number_Geometry_Code_Distance",
+   "https://github.com/demam5424-cloud/hamming-bsc",
+   "https://github.com/rdeager/doubly-even",
+   "https://github.com/jpbruneton/open_quantum_problems/blob/main/docs/reviews/2026-12-21-literature-update.md",
+   "https://github.com/sagemath/sage/blob/develop/src/sage/coding/delsarte_bounds.py",
+   "https://github.com/RodrigoSanJose/GHWs",
+   "https://github.com/ericrenone/The-H-Matrix"
+  ]
+ },
+ {
+  "q": "site:zenodo.org permutation Hamming 2026 bounds codes signed actions",
+  "utc": "2026-12-29 19:27:32 UTC",
+  "urls": [
+   "https://zenodo.org/records/10687821/files/graham13.pdf#page=4",
+   "https://zenodo.org/records/18408366/files/A%20Theory%20of%20Everything-%20C.M.%20Baird.%2C%20%282026%29.pdf?download=1#page=3273",
+   "https://zenodo.org/records/12755054",
+   "https://zenodo.org/record/2560066/files/25-years-turbo.pdf#page=4",
+   "https://zenodo.org/records/10687821/files/graham13.pdf#page=6",
+   "https://zenodo.org/records/18371853",
+   "https://zenodo.org/records/15076435/files/ENTRUST-D4.2-Runtime%20Assurance%20%26%20Certification%20Framework%20%E2%80%93%20First%20Release-v1.0.pdf?download=1#page=65",
+   "https://zenodo.org/records/21893115",
+   "https://zenodo.org/record/43957/files/1569924275.pdf#page=5",
+   "https://zenodo.org/records/21912315",
+   "https://zenodo.org/records/22109975",
+   "https://zenodo.org/records/22084106"
+  ]
+ }
+]

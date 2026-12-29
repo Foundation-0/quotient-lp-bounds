@@ -1,0 +1,237 @@
+{
+  "targets": [
+    [
+      21,
+      4,
+      9,
+      17177,
+      17190
+    ],
+    [
+      23,
+      4,
+      9,
+      41413,
+      41445
+    ]
+  ],
+  "method": "Downloaded response bodies, UTC at completion. Screened arXiv full texts via pdftotext, archive filenames and selected README files. Search terms included both parameter triples and the four sizes. This is a finite search of public material.",
+  "receipts": [
+    {
+      "url": "https://www.win.tue.nl/~aeb/preprints/cw4p.pdf",
+      "utc": "2026-12-29T19:21:28Z",
+      "sha256": "4c0cdacc0d3963d050289f7f2430d0dee53e67d6f19aa7a3adbed18a9c67e8c5",
+      "check": "Table 1 gives 17177 and 41413. See sections 4 and 4.1 for products and the special pair."
+    },
+    {
+      "url": "https://etzion.net.technion.ac.il/files/2016/02/P41.pdf",
+      "utc": "2026-12-29T19:21:27Z",
+      "sha256": "feca7c9597e3a93cddfe9957a2c461e3c6cdcc5c1e96889cce4b340b80acfa3d",
+      "check": "The A(21,4,9) construction has 16897 and uses the same reserved pair technique."
+    },
+    {
+      "url": "https://arxiv.org/pdf/2603.00174",
+      "utc": "2026-12-29T19:21:28Z",
+      "sha256": "2747ba758b981ac1206d642ae0ff8b69a747c2a2568d0914fd3e7b407cacd79f",
+      "check": "No equal or larger bound found by targeted text screening."
+    },
+    {
+      "url": "https://arxiv.org/pdf/2607.19550",
+      "utc": "2026-12-29T19:21:28Z",
+      "sha256": "68db592694b9eea0717d1b56909539b760b4da52fff0dfca69c1e693142c52fa",
+      "check": "No equal or larger bound found by targeted text screening."
+    },
+    {
+      "url": "https://arxiv.org/pdf/2608.13906",
+      "utc": "2026-12-29T19:21:28Z",
+      "sha256": "915cfa5ebbcdb1cda97bd7c9bb2038a9bc42188538ffd0a4eca409f13c7fcf50",
+      "check": "No equal or larger bound found by targeted text screening."
+    },
+    {
+      "url": "https://arxiv.org/pdf/2610.24025",
+      "utc": "2026-12-29T19:21:28Z",
+      "sha256": "664915a11626c3f63a2f78011349c6f9d8cc72045df8037b7a076f8440e429a5",
+      "check": "No equal or larger bound found by targeted text screening."
+    },
+    {
+      "url": "https://zenodo.org/records/24544651",
+      "utc": "2026-12-29T19:21:27Z",
+      "sha256": "1f585a2cb48eebb05251af29b8185c86398626dcc73f64c2cc6cb5024889dc87",
+      "check": "Race, n from 24 to 30."
+    },
+    {
+      "url": "https://zenodo.org/records/25155105",
+      "utc": "2026-12-29T19:21:43Z",
+      "sha256": "9e60ad7ea41d8fe45ba32cc326b3be4de7ae6c33027aadb1d11485055dbee6b0",
+      "check": "Porto, 22 cells, archive checked separately."
+    },
+    {
+      "url": "https://zenodo.org/records/25364908",
+      "utc": "2026-12-29T19:21:27Z",
+      "sha256": "fb8f8f2cf560fe885b0a4e23064664cf0633f6470e876767765d351b5d1140be",
+      "check": "Gupta, resolves to version 25575599. Archive checked separately."
+    },
+    {
+      "url": "https://zenodo.org/records/25155105/files/d4-publicacao.zip?download=1",
+      "utc": "2026-12-29T19:22:29Z",
+      "sha256": "4fcc0e05ef7aeaf3e6b966b00770fac7afeb31b29440e9ee759dde22297662ba",
+      "check": "No file for either target in d4_diffs."
+    },
+    {
+      "url": "https://zenodo.org/records/25575599/files/track1_zenodo_cwc_bounds.zip?download=1",
+      "utc": "2026-12-29T19:21:51Z",
+      "sha256": "d3032c98d7c04624cf8faf65371403b734ac26cbee534219f92bd819a507f0b3",
+      "check": "Neither target among the listed improvements or compact certificate names."
+    },
+    {
+      "url": "https://raw.githubusercontent.com/elder-plinius/V3R1T4S/main/known-knowns/bigger-codes/README.md",
+      "utc": "2026-12-29T19:21:27Z",
+      "sha256": "1e6607970031e25195c59f5bbd895d236e3e739f20b6d3763f543d563b8e449e",
+      "check": "No equal or larger bound found by targeted text screening."
+    },
+    {
+      "url": "https://raw.githubusercontent.com/RafaTyro/Constant-weight-code-records/main/README.md",
+      "utc": "2026-12-29T19:22:26Z",
+      "sha256": "9381970ac69ad03c0754e865a10a96207c8174fade58ecfa2f91673c110063b2",
+      "check": "No equal or larger bound found by targeted text screening."
+    },
+    {
+      "url": "https://api.github.com/repos/RafaTyro/Constant-weight-code-records/git/trees/main?recursive=1",
+      "utc": "2026-12-29T19:22:27Z",
+      "sha256": "055ab29e800df24849d925007debb79ecee8ecea162e0efd56ccb5c56d0c0c43",
+      "check": "No equal or larger bound found by targeted text screening."
+    },
+    {
+      "url": "https://api.github.com/search/repositories?q=constant-weight+codes+Brouwer&per_page=50",
+      "utc": "2026-12-29T19:22:27Z",
+      "sha256": "96afe3cb9bc63697f2888e611d7e26cae6cc8dce9140a30ba136e5f9002f9cc8",
+      "check": "Repository search. Screened selected README files below."
+    },
+    {
+      "url": "https://api.github.com/search/repositories?q=constant+weight+codes+in%3Aname%2Cdescription&per_page=100",
+      "utc": "2026-12-29T19:22:29Z",
+      "sha256": "a1ab83e4be1c57b8734979ec6a1fac97fb52a75376e4fee04723192956776b2c",
+      "check": "Repository search. Screened selected README files below."
+    },
+    {
+      "url": "https://raw.githubusercontent.com/DenysPiven/constant-weight-codes/main/README.md",
+      "utc": "2026-12-29T19:22:45Z",
+      "sha256": "86feefc9ef77bb2d494e6463e5544977d7fda305594b41b14150fd9f9fc02dac",
+      "check": "No equal or larger bound found by targeted text screening."
+    },
+    {
+      "url": "https://raw.githubusercontent.com/ekrenzke/constant-weight-codes/main/README.md",
+      "utc": "2026-12-29T19:22:45Z",
+      "sha256": "af7c864ce945fdf38aef4923528c0a776f0b94c84bc3c1dc25642b9ec82a6fd5",
+      "check": "No equal or larger bound found by targeted text screening."
+    },
+    {
+      "url": "https://raw.githubusercontent.com/ShrishPremkrishna/constant-weight-codes-36-43/main/README.md",
+      "utc": "2026-12-29T19:22:45Z",
+      "sha256": "91871fcf05485ed99e9ea55d6bd101a00c83594dfc9f36dbc0bcb59aca59fa4a",
+      "check": "No equal or larger bound found by targeted text screening."
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Calera-Labs/bt008-constant-weight-a-n-4-5/main/README.md",
+      "utc": "2026-12-29T19:22:45Z",
+      "sha256": "f609db57551792fa4aa48220aa9310ba45c809ffb5424e9d55f6d79c3307fa5e",
+      "check": "No equal or larger bound found by targeted text screening."
+    },
+    {
+      "url": "https://raw.githubusercontent.com/waydelyle/constant-weight-code-records-2026/main/README.md",
+      "utc": "2026-12-29T19:22:45Z",
+      "sha256": "c25f6c0cbc46f79b07becdb2e9650408882da85cb46621f5edd4b125f2f7d0de",
+      "check": "No equal or larger bound found by targeted text screening."
+    },
+    {
+      "url": "https://raw.githubusercontent.com/RMac-triadicIntelligence/open-commons-cw-codes/main/README.md",
+      "utc": "2026-12-29T19:22:45Z",
+      "sha256": "d917d90b2b01ad8664594654b3040982e17d2535e4037fd0110a0079c121f7bf",
+      "check": "No equal or larger bound found by targeted text screening."
+    },
+    {
+      "url": "https://raw.githubusercontent.com/RMac-triadicIntelligence/a29-12-length-29-codes/main/README.md",
+      "utc": "2026-12-29T19:22:45Z",
+      "sha256": "ca14dadb2f1455099aa657faca9df99eef0ff8430144163f5d5d088f3cd05034",
+      "check": "No equal or larger bound found by targeted text screening."
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Alphoenixx/certificate-guided-constant-weight-binary-code-construction/main/README.md",
+      "utc": "2026-12-29T19:22:45Z",
+      "sha256": "aa57cf549552a9fbce659971e69e8644a4a297bdd8bfbbdec5308aa351d608d0",
+      "check": "No equal or larger bound found by targeted text screening."
+    },
+    {
+      "url": "https://raw.githubusercontent.com/karma012382/binary-constant-weight-sdp-lean4-v1/main/README.md",
+      "utc": "2026-12-29T19:22:45Z",
+      "sha256": "6485ce4d6bfde3ea255073b9d0315e63eacdd6c84278091ca131dc48ba27affe",
+      "check": "No equal or larger bound found by targeted text screening."
+    },
+    {
+      "url": "https://raw.githubusercontent.com/warrensmith-omega/mathematical-constructions/main/README.md",
+      "utc": "2026-12-29T19:22:45Z",
+      "sha256": "6d8b59cfac9965eab7053a6af3a317a772bf94657a2ecda339c15295fdf6f73f",
+      "check": "No equal or larger bound found by targeted text screening."
+    },
+    {
+      "url": "https://raw.githubusercontent.com/wille614/cw-code-upper-bounds/main/README.md",
+      "utc": "2026-12-29T19:22:45Z",
+      "sha256": "5387f29dbc772907c5d12ac9357f55f260740fcabee33d0960cdd80911f5b29e",
+      "check": "No equal or larger bound found by targeted text screening."
+    },
+    {
+      "url": "https://raw.githubusercontent.com/innov8ion/thirteen-improved-binary/main/README.md",
+      "utc": "2026-12-29T19:22:45Z",
+      "sha256": "a4f59a1507332a09ae77013899f7825fb7093ab1b94815a7a11e7d08b9c2f3d1",
+      "check": "No equal or larger bound found by targeted text screening."
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Musab-Banat/constant-weight-codes-records/main/README.md",
+      "utc": "2026-12-29T19:22:45Z",
+      "sha256": "01dd825a58302205397e0f2fe85e6cbd3eb53c818b6361b245e7edee733930e3",
+      "check": "No equal or larger bound found by targeted text screening."
+    },
+    {
+      "url": "https://raw.githubusercontent.com/RafaTyro/Constant-weight-code-records/main/README.md",
+      "utc": "2026-12-29T19:22:44Z",
+      "sha256": "9381970ac69ad03c0754e865a10a96207c8174fade58ecfa2f91673c110063b2",
+      "check": "No equal or larger bound found by targeted text screening."
+    },
+    {
+      "url": "https://raw.githubusercontent.com/TheBenMeadows/brouwer-cwc-mirror/main/README.md",
+      "utc": "2026-12-29T19:22:45Z",
+      "sha256": "1652489228fd0cde96d5279d7b4a2790d5bd3324d6e98f697a70a9190cbb9390",
+      "check": "No equal or larger bound found by targeted text screening."
+    },
+    {
+      "url": "https://raw.githubusercontent.com/owhs/code-table-improvements/main/README.md",
+      "utc": "2026-12-29T19:22:45Z",
+      "sha256": "022f5dcc04043a4ab37e1aae0e6305f0d9f7d4b7caab763fbf368fffdf666bd1",
+      "check": "No equal or larger bound found by targeted text screening."
+    },
+    {
+      "url": "https://raw.githubusercontent.com/RoaminS/brouwer-cw-bounds-lean4/main/README.md",
+      "utc": "2026-12-29T19:22:45Z",
+      "sha256": "ceed2ee9aaa5b80c0b7e39943065d2d61445e3ad6843e1af512b8f2b81a7d84e",
+      "check": "No equal or larger bound found by targeted text screening."
+    },
+    {
+      "url": "https://raw.githubusercontent.com/thibaud360/constant-weight-codes/main/README.md",
+      "utc": "2026-12-29T19:22:45Z",
+      "sha256": "773a96e80413a1050079275de15fd8f798cc09eaab58e1f24ea88faea366e6c5",
+      "check": "No equal or larger bound found by targeted text screening."
+    },
+    {
+      "url": "https://raw.githubusercontent.com/jboisclair1/binary-constant-weight-codes/main/README.md",
+      "utc": "2026-12-29T19:22:45Z",
+      "sha256": "2d40c8e3ff69efe79e8194ea921626a19abe247cad6ec60bf9368a6ebb0a60f4",
+      "check": "No equal or larger bound found by targeted text screening."
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Calera-Labs/bt011-constant-weight-codes/main/README.md",
+      "utc": "2026-12-29T19:22:45Z",
+      "sha256": "34366bac2fd70cbf395180f30445f2f6d062177d913c4db0d8b9f2df138e724c",
+      "check": "No equal or larger bound found by targeted text screening."
+    }
+  ]
+}

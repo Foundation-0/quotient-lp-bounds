@@ -1,0 +1,6 @@
+id,url,status,utc,bytes,sha256
+cw_recheck,https://www.win.tue.nl/~aeb/codes/Andw.html,200,2026-12-29T19:35:43Z,134617,cef981d8ded2d2444e625c9f0a1cbc010db4782a8d43f75e1d7debe6ba07cd55
+cw2_recheck,https://www.win.tue.nl/~aeb/codes/Andw2.html,404,2026-12-29T19:35:43Z,808,b9347f234dc3c8d56e015e86d88a1400415db8f7a5ad91f02b6a2323c10a4187
+bin_recheck,https://www.win.tue.nl/~aeb/codes/binary-1.html,200,2026-12-29T19:35:43Z,13453,21dda8ab39fc20d696c77e1aa1c1cef94a7f1f6c4d45edd779c2d902404c678c
+avz,https://codes.se/bounds/cw.html,200,2026-12-29T19:35:42Z,20255,26da28782d0662064be0351800f5d967ec296e87421f3cc8a4fffb777c1f21c7
+avz2,https://webfiles.portal.chalmers.se/s2/research/kit/bounds/cw.html,200,2026-12-29T19:35:44Z,19466,bed329c77b0edc0a42e3f0b4133549dc5272b6b77016a8d4b99cea2549d207d2

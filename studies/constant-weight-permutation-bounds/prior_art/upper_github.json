@@ -1,0 +1,50 @@
+[
+ {
+  "q": "\"constant weight codes\" \"upper bounds\" is:public",
+  "utc": "2026-12-29 19:15:34 UTC",
+  "error": false,
+  "urls": []
+ },
+ {
+  "q": "\"constant-weight codes\" \"semidefinite\" is:public",
+  "utc": "2026-12-29 19:15:37 UTC",
+  "error": false,
+  "urls": []
+ },
+ {
+  "q": "\"A(30,12,10)\" \"constant\" is:public",
+  "utc": "2026-12-29 19:15:39 UTC",
+  "error": false,
+  "urls": []
+ },
+ {
+  "q": "\"A(25,10,9)\" \"upper\" is:public",
+  "utc": "2026-12-29 19:15:40 UTC",
+  "error": false,
+  "urls": []
+ },
+ {
+  "q": "\"A(33,10,7)\" \"upper\" is:public",
+  "utc": "2026-12-29 19:15:41 UTC",
+  "error": false,
+  "urls": []
+ },
+ {
+  "q": "\"A(19,6,9)\" \"upper\" is:public",
+  "utc": "2026-12-29 19:15:41 UTC",
+  "error": false,
+  "urls": []
+ },
+ {
+  "q": "\"A(32,12,11)\" \"upper\" is:public",
+  "utc": "2026-12-29 19:15:43 UTC",
+  "error": false,
+  "urls": []
+ },
+ {
+  "q": "\"A(34,10,8)\" \"upper\" is:public",
+  "utc": "2026-12-29 19:15:43 UTC",
+  "error": false,
+  "urls": []
+ }
+]

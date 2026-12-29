@@ -1,0 +1,14 @@
+id,url,status,utc,bytes,sha256
+ghp0r,https://api.github.com/search/repositories?q=%22permutation%20codes%22%20%22Hamming%22%20is%3Apublic&per_page=100,200,2026-12-29T19:36:10Z,55,4af480b8ee5b87b369a76c49bd22c9a783908272ebffbe97898f8ab0f0772a5f
+ghp0i,https://api.github.com/search/issues?q=%22permutation%20codes%22%20%22Hamming%22%20is%3Apublic&per_page=100,200,2026-12-29T19:36:12Z,928198,26f484c74adbe2aa4fe7238eb1283252733b83d7bb40c5cb091f769f9c0915b3
+ghp1r,https://api.github.com/search/repositories?q=%22permutation%20codes%22%20%22upper%20bounds%22%20is%3Apublic&per_page=100,200,2026-12-29T19:36:10Z,5661,fb2f476fb191f6b21e6cb5561f938ac362f830d9df5cd91afcc877b849d723bb
+ghp1i,https://api.github.com/search/issues?q=%22permutation%20codes%22%20%22upper%20bounds%22%20is%3Apublic&per_page=100,200,2026-12-29T19:36:12Z,791525,eb9d061e2bfc98502841c0df197546a05c5d112a0312b375588f3efee38dd2ba
+ghp2r,https://api.github.com/search/repositories?q=%22integer%20projections%22%20%22Hamming%22%20is%3Apublic&per_page=100,200,2026-12-29T19:36:10Z,55,4af480b8ee5b87b369a76c49bd22c9a783908272ebffbe97898f8ab0f0772a5f
+ghp2i,https://api.github.com/search/issues?q=%22integer%20projections%22%20%22Hamming%22%20is%3Apublic&per_page=100,200,2026-12-29T19:36:11Z,183333,ea4e6d49a67b4fdabb40c6cb0af8f2ef99dbe172c315b3c8f8dcfddb462f7366
+ghp3i,https://api.github.com/search/issues?q=%22Bogaerts%22%20%22permutation%22%20is%3Apublic&per_page=100,200,2026-12-29T19:36:11Z,103607,2922332bc6fd35d03c4c809619e752e67c0e774436caca8493f536276ea67b12
+ghp4i,https://api.github.com/search/issues?q=%22M%289%2C5%29%22%20%22permutation%22%20is%3Apublic&per_page=100,200,2026-12-29T19:36:12Z,28299,8f43997b1da5fdf6b3210e4385d0ade7ad1131ddb8f61cb273fc2b0e61110e3f
+ghp5i,https://api.github.com/search/issues?q=%22M%2814%2C6%29%22%20%22permutation%22%20is%3Apublic&per_page=100,200,2026-12-29T19:36:12Z,21245,1b85336cec3a7adc9d3167b32b99743d67c21f62626ae4fa6c0005d592135da0
+ghp6i,https://api.github.com/search/issues?q=%22permutation%20arrays%22%20%22upper%20bound%22%20is%3Apublic&per_page=100,200,2026-12-29T19:36:15Z,1227506,cb3004a1c23b4d6177e8c4596726b6b6e8ccc1205cd9b0e3c3cdc9d1e1aaed93
+ghp7i,https://api.github.com/search/issues?q=%22M%2819%2C17%29%22%20%22permutation%22%20is%3Apublic&per_page=100,200,2026-12-29T19:36:12Z,3693,aae1023c8a6f1ca642cc0a10dbd87935b08c2402795a4bd914e694f75823eea7
+ghp8i,https://api.github.com/search/issues?q=%22A%2833%2C10%2C7%29%22%20%22134%22%20is%3Apublic&per_page=100,200,2026-12-29T19:36:14Z,407944,9ce428a20e2527b2f4317bb14c6efa1848750fb83079e415e0d326359aa05089
+ghp9i,https://api.github.com/search/issues?q=%22A%2824%2C4%2C9%29%22%20%22constant%20weight%22%20is%3Apublic&per_page=100,200,2026-12-29T19:36:13Z,79,c9938edecb99d754b2d039ac9eec320a94c769b6a6417921e2dcbef9e2fe01a0

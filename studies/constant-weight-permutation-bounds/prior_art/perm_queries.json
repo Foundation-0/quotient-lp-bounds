@@ -1,0 +1,2013 @@
+{
+  "github": [
+    {
+      "utc_start": "2026-12-29 19:12:38 UTC",
+      "kind": "repo",
+      "query": "\"permutation arrays\" Hamming",
+      "count": 0,
+      "screened_urls": []
+    },
+    {
+      "utc_start": "2026-12-29 19:12:39 UTC",
+      "kind": "repo",
+      "query": "\"permutation codes\" Hamming",
+      "count": 0,
+      "screened_urls": []
+    },
+    {
+      "utc_start": "2026-12-29 19:12:40 UTC",
+      "kind": "repo",
+      "query": "\"permutation arrays\"",
+      "count": 12,
+      "screened_urls": [
+        "https://github.com/luismojica/pa_research",
+        "https://github.com/gerardomojica/pa_research",
+        "https://github.com/abhijeetdinkale-arch/permutation-array-bounds",
+        "https://github.com/MildlyMeticulous/permutation-array-records",
+        "https://github.com/waydelyle/permutation-array-records"
+      ]
+    },
+    {
+      "utc_start": "2026-12-29 19:12:42 UTC",
+      "kind": "file",
+      "query": "\"M(19,17)\" permutation",
+      "count": 0,
+      "screened_urls": []
+    },
+    {
+      "utc_start": "2026-12-29 19:12:43 UTC",
+      "kind": "file",
+      "query": "\"M(19, 17)\" Hamming",
+      "count": 0,
+      "screened_urls": []
+    },
+    {
+      "utc_start": "2026-12-29 19:12:45 UTC",
+      "kind": "file",
+      "query": "\"permutation arrays\" Hamming",
+      "count": 30,
+      "screened_urls": [
+        "https://github.com/joshmackwilliams/matlab-permutation-hamming-toolbox/blob/143d7c07db1fc7c21da7d7beb7ec9342f37af6c7/README.md"
+      ]
+    },
+    {
+      "utc_start": "2026-12-29 19:13:05 UTC",
+      "kind": "repo",
+      "query": "\"permutation codes\"",
+      "count": 15,
+      "screened_urls": [
+        "https://github.com/mhajiaghayi/permutation_pe",
+        "https://github.com/MESS-2020-1/PcEA-solver",
+        "https://github.com/Keven-Crick/permutation-codes-beyond-character-bound",
+        "https://github.com/addy4/PcEA-solver",
+        "https://github.com/jfdm/perma-search"
+      ]
+    },
+    {
+      "utc_start": "2026-12-29 19:13:07 UTC",
+      "kind": "prs",
+      "query": "\"permutation arrays\" Hamming",
+      "count": 35,
+      "screened_urls": [
+        "https://github.com/Foundation-0/math0/pull/412",
+        "https://github.com/Foundation-0/math0/pull/405",
+        "https://github.com/tomato414941/truth-mines/pull/182"
+      ]
+    },
+    {
+      "utc_start": "2026-12-29 19:13:10 UTC",
+      "kind": "prs",
+      "query": "\"permutation codes\" Hamming",
+      "count": 35,
+      "screened_urls": [
+        "https://github.com/Foundation-0/math0/pull/412",
+        "https://github.com/tomato414941/truth-mines/pull/251",
+        "https://github.com/tomato414941/truth-mines/pull/443"
+      ]
+    },
+    {
+      "utc_start": "2026-12-29 19:13:12 UTC",
+      "kind": "issues",
+      "query": "\"M(19,17)\" permutation",
+      "count": 0,
+      "screened_urls": []
+    },
+    {
+      "utc_start": "2026-12-29 19:13:13 UTC",
+      "kind": "issues",
+      "query": "\"M(19, 17)\" Hamming",
+      "count": 11,
+      "screened_urls": []
+    },
+    {
+      "utc_start": "2026-12-29 19:13:15 UTC",
+      "kind": "commits",
+      "query": "\"M(19,17)\" permutation",
+      "count": 0,
+      "screened_urls": []
+    },
+    {
+      "utc_start": "2026-12-29 19:13:16 UTC",
+      "kind": "commits",
+      "query": "\"permutation arrays\" Hamming",
+      "count": 7,
+      "screened_urls": []
+    }
+  ],
+  "web": [
+    {
+      "start": "2026-12-29 19:17:34 UTC",
+      "end": "2026-12-29 19:17:36 UTC",
+      "queries": [
+        "\"M(19,17)\" \"permutation\" 494 Hamming 2026",
+        "\"M(19, 17)\" permutation array 494 361",
+        "\"permutation arrays\" \"19,17\" lower bounds 2026",
+        "\"permutation codes\" Hamming M(19,17) 343 after:2011-01-01"
+      ],
+      "screened_urls": [
+        "https://www.researchgate.net/publication/220638265_A_new_table_of_permutation_codes",
+        "https://jonathanc.net/agents/permutation-codes/",
+        "https://www.researchgate.net/publication/265340332_Permutation_codes_a_branch_and_bound_approach"
+      ]
+    },
+    {
+      "start": "2026-12-29 19:17:36 UTC",
+      "end": "2026-12-29 19:17:38 UTC",
+      "queries": [
+        "site:arxiv.org \"permutation arrays\" \"Hamming\" \"n-2\" lower bounds 2026",
+        "site:zenodo.org \"permutation arrays\" Hamming \"19\"",
+        "site:github.com \"permutation array\" M(19,17)",
+        "site:huggingface.co \"permutation array\" Hamming record"
+      ],
+      "screened_urls": [
+        "https://arxiv.org/abs/2612.06826",
+        "https://arxiv.org/abs/1511.04494",
+        "https://arxiv.org/abs/2109.13585"
+      ]
+    },
+    {
+      "start": "2026-12-29 19:17:38 UTC",
+      "end": "2026-12-29 19:17:41 UTC",
+      "queries": [
+        "\"permutation arrays\" \"n − 2\" new lower bounds Hamming 2026",
+        "permutation arrays cosine cyclic APN q−2 19 distances Hamming M(n,n-2)",
+        "\"M(q,q-2)\" \"permutation\" Hamming n² lower bounds permutation polynomial",
+        "\"M(n, n − 2)\" permutation array order 19 lower prime 2026"
+      ],
+      "screened_urls": [
+        "https://arxiv.org/abs/2612.06826",
+        "https://www.mdpi.com/1099-4300/27/10/1031",
+        "https://arxiv.org/abs/1511.04494",
+        "https://zga-arxiv.unionpdf.com/pdf/2612.06826#page=1",
+        "https://arxiv.org/abs/1804.03768",
+        "https://arxiv.org/abs/2003.10072",
+        "https://www.mdpi.com/1099-4300/27/10/1031/pdf?version=1759311715#page=2",
+        "https://www.scribd.com/document/843960813/B-DESI-0000029212-52214-71"
+      ]
+    },
+    {
+      "start": "2026-12-29 19:17:41 UTC",
+      "end": "2026-12-29 19:17:42 UTC",
+      "queries": [
+        "\"permutation arrays\" \"19\" Hamming Sudborough Bereg after:2025-01-01",
+        "\"permutation codes\" Hamming lower bounds after:2025-01-01 -Kendall -Ulam",
+        "site:github.com permutation-array exhaustive Hamming witness table 2026"
+      ],
+      "screened_urls": [
+        "https://www.researchgate.net/publication/265340332_Permutation_codes_a_branch_and_bound_approach",
+        "https://arxiv.cnoctave.top/pdf/2612.06826#page=1",
+        "https://arxiv.org/abs/2406.06029",
+        "https://arxiv.org/abs/2611.14819",
+        "https://arxiv.org/abs/2406.16656",
+        "https://www.academia.edu/77913439/Constructing_permutation_arrays_using_partition_and_extension"
+      ]
+    }
+  ],
+  "preliminary_web": [
+    [
+      "\"permutation arrays\" \"M(18, 17)\" lower bound",
+      "\"permutation codes\" \"M(10,9)\" 49 lower bound Hamming 2026",
+      "\"M(14,13)\" permutation codes 60 2025 Hamming"
+    ],
+    [
+      "\"Permutation codes invariant under isometries\" M(14,13)",
+      "\"permutation codes\" \"14,13\" Hamming code 59 group lower bounds",
+      "Hamming permutation arrays lower bounds tables new 2026 2025 Huczynska Isometries"
+    ],
+    [
+      "\"lower bounds\" \"M(19, 17)\" permutation array Hamming",
+      "\"M(19,17)\" permutation arrays bounds d=n-2 Hamming",
+      "arxiv \"Constructing Permutation Arrays using Partition and Extension\"",
+      "arxiv permutation arrays tables n-2 Hamming codes bounds 2026",
+      "arxiv \"New Lower Bounds For Permutation Codes Using Linear Block Codes\""
+    ],
+    [
+      "\"M (19, 17)\" permutation arrays 342 Hamming lower",
+      "\"M(19,17)\" Hamming distance permutation arrays 342",
+      "\"M(19, 17)\" \"permutation arrays\"",
+      "\"M(q,q-2)\" \"permutation arrays\" Bereg hamming 2026",
+      "\"permutation arrays\" \"APN\" q q−2 maximum"
+    ],
+    [
+      "\"permutation codes\" 19 17 Hamming \"M(19, 17)\" bound 343",
+      "site:arxiv.org \"M(19, 17)\" permutation Hamming 2026",
+      "site:github.com \"permutation codes\" Hamming distance 19 17",
+      "\"permutation codes\" Montemanni Hamming distance \"M(19,17)\" \"lower\"",
+      "\"19, 17\" \"permutation arrays\" isometries bounds M(19,17) 2026"
+    ],
+    [
+      "\"M(19, 17)\" \"permutation\" 343 2013..2026",
+      "\"M(19,17)\" \"permutation\" 343 2013..2026",
+      "\"M (19, 17)\" \"permutations\" 361 380 418 437 456",
+      "\"M (19, 17)\" \"permutation\" Smith Montemanni 342 2015..2026",
+      "\"permutation codes\" \"19, 17\" isometries Janiszczak clique M(19, 17)"
+    ]
+  ],
+  "portal_receipts": [
+    {
+      "url": "https://api.github.com/repos/MildlyMeticulous/permutation-array-records/branches?per_page=100",
+      "utc_start": "2026-12-29T19:16:40.346113+00:00",
+      "utc_end": "2026-12-29T19:16:40.708260+00:00",
+      "bytes": 224,
+      "sha256": "5d79acdc1c3fc3e92e45d139c6e6cfb28664262982f9a845f8d881a44b65c1ca",
+      "result": {
+        "count": 1,
+        "refs": {
+          "main": "6d620b54389861bb2d9fd1cae47eff4926c73fda"
+        }
+      }
+    },
+    {
+      "url": "https://api.github.com/repos/MildlyMeticulous/permutation-array-records/pulls?state=open&per_page=100",
+      "utc_start": "2026-12-29T19:16:40.708591+00:00",
+      "utc_end": "2026-12-29T19:16:41.008772+00:00",
+      "bytes": 2,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "result": {
+        "count": 0,
+        "matches": []
+      }
+    },
+    {
+      "url": "https://api.github.com/users/MildlyMeticulous/repos?per_page=100&type=owner",
+      "utc_start": "2026-12-29T19:16:41.009053+00:00",
+      "utc_end": "2026-12-29T19:16:41.876447+00:00",
+      "bytes": 86749,
+      "sha256": "41fc1e488ea685ba9b463607db331a6efe5c5d8d5aeb7d038047431ce852a17e",
+      "result": {
+        "public": 15,
+        "relevant": [
+          "MildlyMeticulous/combinatorial-bounds-2026",
+          "MildlyMeticulous/permutation-array-records"
+        ]
+      }
+    },
+    {
+      "url": "https://api.github.com/repos/waydelyle/permutation-array-records/branches?per_page=100",
+      "utc_start": "2026-12-29T19:16:41.876822+00:00",
+      "utc_end": "2026-12-29T19:16:42.273248+00:00",
+      "bytes": 217,
+      "sha256": "78a3e0faf14b43835d7403e0a6441045be2f73662b1a7c31fe62b4fb62eb2ae1",
+      "result": {
+        "count": 1,
+        "refs": {
+          "main": "abc506e533bc120eef900ff780e1f5bc4d20e47c"
+        }
+      }
+    },
+    {
+      "url": "https://api.github.com/repos/waydelyle/permutation-array-records/pulls?state=open&per_page=100",
+      "utc_start": "2026-12-29T19:16:42.273457+00:00",
+      "utc_end": "2026-12-29T19:16:42.557708+00:00",
+      "bytes": 2,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "result": {
+        "count": 0,
+        "matches": []
+      }
+    },
+    {
+      "url": "https://api.github.com/users/waydelyle/repos?per_page=100&type=owner",
+      "utc_start": "2026-12-29T19:16:42.557914+00:00",
+      "utc_end": "2026-12-29T19:16:43.733647+00:00",
+      "bytes": 579009,
+      "sha256": "bccf6a5e51d56d21e9f0c9c9d4baf3cae559aa60b9d80092cc6765c9185bc6b2",
+      "result": {
+        "public": 100,
+        "relevant": []
+      }
+    },
+    {
+      "url": "https://api.github.com/user/16001190/repos?per_page=100&type=owner&page=2",
+      "utc_start": "2026-12-29T19:16:43.734387+00:00",
+      "utc_end": "2026-12-29T19:16:44.795794+00:00",
+      "bytes": 563342,
+      "sha256": "12f484cbdfe879c207dd8cf5e6b613252da1d8d60070bac58170fa9446f2a1b2",
+      "result": {
+        "public": 100,
+        "relevant": [
+          "waydelyle/permutation-array-records"
+        ]
+      }
+    },
+    {
+      "url": "https://api.github.com/user/16001190/repos?per_page=100&type=owner&page=3",
+      "utc_start": "2026-12-29T19:16:44.796339+00:00",
+      "utc_end": "2026-12-29T19:16:45.619599+00:00",
+      "bytes": 81372,
+      "sha256": "f039710f6e8447c2f89b376aaae4735ee7be9913e3872310eba05e5c495df7cd",
+      "result": {
+        "public": 15,
+        "relevant": []
+      }
+    },
+    {
+      "url": "https://api.github.com/repos/abhijeetdinkale-arch/permutation-array-bounds/branches?per_page=100",
+      "utc_start": "2026-12-29T19:16:45.620971+00:00",
+      "utc_end": "2026-12-29T19:16:46.418903+00:00",
+      "bytes": 227,
+      "sha256": "1005507ac9d8e8262ecfdff54a4d22eb08fd1c832e6f6971a375f24ae700a230",
+      "result": {
+        "count": 1,
+        "refs": {
+          "main": "f59e58f0055ec640cf3e1a4580d69ffa0b4a610c"
+        }
+      }
+    },
+    {
+      "url": "https://api.github.com/repos/abhijeetdinkale-arch/permutation-array-bounds/pulls?state=open&per_page=100",
+      "utc_start": "2026-12-29T19:16:46.419164+00:00",
+      "utc_end": "2026-12-29T19:16:46.710825+00:00",
+      "bytes": 2,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "result": {
+        "count": 0,
+        "matches": []
+      }
+    },
+    {
+      "url": "https://api.github.com/users/abhijeetdinkale-arch/repos?per_page=100&type=owner",
+      "utc_start": "2026-12-29T19:16:46.711080+00:00",
+      "utc_end": "2026-12-29T19:16:48.017480+00:00",
+      "bytes": 127884,
+      "sha256": "72c603aaddb2b33b005eaa0924bed3989e6bb6fdb852f0cfd8de51d7aab2bcc7",
+      "result": {
+        "public": 21,
+        "relevant": [
+          "abhijeetdinkale-arch/permutation-array-bounds"
+        ]
+      }
+    },
+    {
+      "url": "https://api.github.com/repos/luismojica/pa_research/branches?per_page=100",
+      "utc_start": "2026-12-29T19:16:48.017838+00:00",
+      "utc_end": "2026-12-29T19:16:48.375358+00:00",
+      "bytes": 206,
+      "sha256": "74f4641c13ca1dbd90f85fb7e5b7d5d8b01e567c58119e45f4b654f6b630fdda",
+      "result": {
+        "count": 1,
+        "refs": {
+          "master": "3913bd6580c75d50bd1150c082dc655640f73d39"
+        }
+      }
+    },
+    {
+      "url": "https://api.github.com/repos/luismojica/pa_research/pulls?state=open&per_page=100",
+      "utc_start": "2026-12-29T19:16:48.375572+00:00",
+      "utc_end": "2026-12-29T19:16:48.669560+00:00",
+      "bytes": 2,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "result": {
+        "count": 0,
+        "matches": []
+      }
+    },
+    {
+      "url": "https://api.github.com/users/luismojica/repos?per_page=100&type=owner",
+      "utc_start": "2026-12-29T19:16:48.669744+00:00",
+      "utc_end": "2026-12-29T19:16:49.450605+00:00",
+      "bytes": 31057,
+      "sha256": "f9c4e7cbf0a1b6c804466974bd6b05556b1c5a50b5bbae6d89ff3d5ab3765910",
+      "result": {
+        "public": 6,
+        "relevant": [
+          "luismojica/pa_research"
+        ]
+      }
+    },
+    {
+      "url": "https://api.github.com/repos/gerardomojica/pa_research/branches?per_page=100",
+      "utc_start": "2026-12-29T19:16:49.450849+00:00",
+      "utc_end": "2026-12-29T19:16:49.882074+00:00",
+      "bytes": 209,
+      "sha256": "314e66fde7a208b75c627b893429c0d9d95347f4a5c51e971a747aecb6f0877f",
+      "result": {
+        "count": 1,
+        "refs": {
+          "master": "117f1280b4d0160ddf8d09cf9c079c9b998ebbfb"
+        }
+      }
+    },
+    {
+      "url": "https://api.github.com/repos/gerardomojica/pa_research/pulls?state=open&per_page=100",
+      "utc_start": "2026-12-29T19:16:49.882313+00:00",
+      "utc_end": "2026-12-29T19:16:50.171303+00:00",
+      "bytes": 2,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "result": {
+        "count": 0,
+        "matches": []
+      }
+    },
+    {
+      "url": "https://api.github.com/users/gerardomojica/repos?per_page=100&type=owner",
+      "utc_start": "2026-12-29T19:16:50.171498+00:00",
+      "utc_end": "2026-12-29T19:16:50.726233+00:00",
+      "bytes": 15666,
+      "sha256": "aa9e5c0c49d1e0af85222fe1f5cd11fa71915a188b41c77838e8ac531453985d",
+      "result": {
+        "public": 3,
+        "relevant": [
+          "gerardomojica/pa_research"
+        ]
+      }
+    },
+    {
+      "url": "https://api.github.com/repos/Keven-Crick/permutation-codes-beyond-character-bound/branches?per_page=100",
+      "utc_start": "2026-12-29T19:16:50.726436+00:00",
+      "utc_end": "2026-12-29T19:16:51.053206+00:00",
+      "bytes": 234,
+      "sha256": "1c59c6c5a6c187a6607b8fda860cd8224c089bce6a75730df79e337e04aa6710",
+      "result": {
+        "count": 1,
+        "refs": {
+          "main": "1a3a108396e54974efa281382c0bf072bee772a8"
+        }
+      }
+    },
+    {
+      "url": "https://api.github.com/repos/Keven-Crick/permutation-codes-beyond-character-bound/pulls?state=open&per_page=100",
+      "utc_start": "2026-12-29T19:16:51.053414+00:00",
+      "utc_end": "2026-12-29T19:16:51.378547+00:00",
+      "bytes": 2,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "result": {
+        "count": 0,
+        "matches": []
+      }
+    },
+    {
+      "url": "https://api.github.com/users/Keven-Crick/repos?per_page=100&type=owner",
+      "utc_start": "2026-12-29T19:16:51.378757+00:00",
+      "utc_end": "2026-12-29T19:16:52.636678+00:00",
+      "bytes": 595672,
+      "sha256": "93796bc3d6a251595cb311f6b46b1bb866c10d335d0aa6b394faa92c694dfb8d",
+      "result": {
+        "public": 94,
+        "relevant": [
+          "Keven-Crick/permutation-codes-beyond-character-bound"
+        ]
+      }
+    },
+    {
+      "url": "https://api.github.com/repos/mhajiaghayi/permutation_pe/branches?per_page=100",
+      "utc_start": "2026-12-29T19:16:52.637193+00:00",
+      "utc_end": "2026-12-29T19:16:53.025361+00:00",
+      "bytes": 210,
+      "sha256": "f0e27dfdaacdb849422b33718d0f7f10089d47c781daff081008f550f43fc309",
+      "result": {
+        "count": 1,
+        "refs": {
+          "master": "6857b75c1fad7c89a622a481ccd2a77c5d05485b"
+        }
+      }
+    },
+    {
+      "url": "https://api.github.com/repos/mhajiaghayi/permutation_pe/pulls?state=open&per_page=100",
+      "utc_start": "2026-12-29T19:16:53.025497+00:00",
+      "utc_end": "2026-12-29T19:16:53.323227+00:00",
+      "bytes": 2,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "result": {
+        "count": 0,
+        "matches": []
+      }
+    },
+    {
+      "url": "https://api.github.com/users/mhajiaghayi/repos?per_page=100&type=owner",
+      "utc_start": "2026-12-29T19:16:53.323387+00:00",
+      "utc_end": "2026-12-29T19:16:53.840785+00:00",
+      "bytes": 26926,
+      "sha256": "8de87841d19213da37c4753e191772715e4c87780a2af87068380531080a612f",
+      "result": {
+        "public": 5,
+        "relevant": [
+          "mhajiaghayi/permutation_pe"
+        ]
+      }
+    },
+    {
+      "url": "https://api.github.com/repos/tomato414941/truth-mines/branches?per_page=100",
+      "utc_start": "2026-12-29T19:16:53.841034+00:00",
+      "utc_end": "2026-12-29T19:16:54.153606+00:00",
+      "bytes": 425,
+      "sha256": "c9df25421189d9f9a540f70e7e2f7cdc226b8aa1259d481316b76d21672dcacd",
+      "result": {
+        "count": 2,
+        "refs": {
+          "main": "3d93cf6a9c2c20f209cea3c90e942c64b6782185",
+          "power-sixth-moment": "d058a962aecaee07c6cb59bc68637797be5b9b64"
+        }
+      }
+    },
+    {
+      "url": "https://api.github.com/repos/tomato414941/truth-mines/pulls?state=open&per_page=100",
+      "utc_start": "2026-12-29T19:16:54.153783+00:00",
+      "utc_end": "2026-12-29T19:16:54.757563+00:00",
+      "bytes": 151272,
+      "sha256": "e4f8011224007e4f9ee75c68cd6babb7ae5ee3daf2320441eed0d695a41652fe",
+      "result": {
+        "count": 7,
+        "matches": []
+      }
+    },
+    {
+      "url": "https://api.github.com/users/tomato414941/repos?per_page=100&type=owner",
+      "utc_start": "2026-12-29T19:16:54.758223+00:00",
+      "utc_end": "2026-12-29T19:16:55.609319+00:00",
+      "bytes": 149594,
+      "sha256": "9dc3f3ab893624c2dcf2051f25db4d09542bfc2fa30c96914623f334a1baf9d8",
+      "result": {
+        "public": 27,
+        "relevant": []
+      }
+    },
+    {
+      "url": "https://api.github.com/repos/Foundation-0/math0/branches?per_page=100",
+      "utc_start": "2026-12-29T19:16:55.609553+00:00",
+      "utc_end": "2026-12-29T19:16:56.179257+00:00",
+      "bytes": 23182,
+      "sha256": "e101d27096b7182d6692a0349faa013c1d5c3202afd12a3052f16a8950684052",
+      "result": {
+        "count": 100,
+        "refs": {}
+      }
+    },
+    {
+      "url": "https://api.github.com/repositories/1423416050/branches?per_page=100&page=2",
+      "utc_start": "2026-12-29T19:16:56.179392+00:00",
+      "utc_end": "2026-12-29T19:16:56.573110+00:00",
+      "bytes": 5542,
+      "sha256": "e0001eb7f288d5a4528a3b5ef2b69d8cc501fed3c9d88f9406796277ae56c0c1",
+      "result": {
+        "count": 24,
+        "refs": {
+          "study/constant-weight-code-upper-lower-bounds": "6602eee42b6fa3e1655808d48cc29c2b8c8d4698",
+          "study/permutation-arrays-affine-shifts": "2823e2e44b1fa1fbd78ee8792194065de06367ad"
+        }
+      }
+    },
+    {
+      "url": "https://api.github.com/repos/Foundation-0/math0/pulls?state=open&per_page=100",
+      "utc_start": "2026-12-29T19:16:56.573315+00:00",
+      "utc_end": "2026-12-29T19:16:57.599957+00:00",
+      "bytes": 1876738,
+      "sha256": "006e18e6e88d92c927db89575e83f06f479ef798962913dfa1561e84b2d40883",
+      "result": {
+        "count": 100,
+        "matches": [
+          "https://github.com/Foundation-0/math0/pull/412"
+        ]
+      }
+    },
+    {
+      "url": "https://api.github.com/repositories/1423416050/pulls?state=open&per_page=100&page=2",
+      "utc_start": "2026-12-29T19:16:57.600727+00:00",
+      "utc_end": "2026-12-29T19:16:58.114757+00:00",
+      "bytes": 76460,
+      "sha256": "fd409e99d8c2c28c9023ad46c4ca99c60bc505326d1e657800ed72f1321287c8",
+      "result": {
+        "count": 4,
+        "matches": []
+      }
+    },
+    {
+      "url": "https://api.github.com/users/Foundation-0/repos?per_page=100&type=owner",
+      "utc_start": "2026-12-29T19:17:04.000131+00:00",
+      "utc_end": "2026-12-29T19:17:04.634325+00:00",
+      "bytes": 611773,
+      "sha256": "1a5c67165419139fbd5e147a448560a15bbf1266bb618efd91d9727b4ed3aca4",
+      "result": {
+        "public": 100,
+        "relevant": []
+      }
+    },
+    {
+      "url": "https://api.openalex.org/works?search=permutation+arrays+Hamming&per-page=100",
+      "utc_start": "2026-12-29T19:17:00.705882+00:00",
+      "utc_end": "2026-12-29T19:17:01.928090+00:00",
+      "bytes": 1748338,
+      "sha256": "cf93e8dd7ded0c6f64fa9ebcc7fa225edc9aa011a4260606957c2182c32122e0",
+      "result": {
+        "screened_title_count": 53,
+        "selected_doi": [
+          "https://doi.org/10.48550/arxiv.2612.06826",
+          "https://doi.org/10.1023/b:desi.0000029212.52214.71",
+          "https://doi.org/10.1007/s10623-017-0381-1",
+          "https://doi.org/10.1007/s10623-011-9551-8",
+          "https://doi.org/10.1007/s10623-019-00607-y",
+          "https://doi.org/10.1007/s10623-014-9930-z",
+          "https://doi.org/10.3390/e27101031",
+          "https://doi.org/10.1007/s10623-019-00684-z",
+          "https://doi.org/10.1007/978-3-030-68869-1_14",
+          "https://doi.org/10.1007/s10623-016-0321-5"
+        ]
+      }
+    },
+    {
+      "url": "https://api.github.com/user/343134089/repos?per_page=100&type=owner&page=2",
+      "utc_start": "2026-12-29T19:17:04.634813+00:00",
+      "utc_end": "2026-12-29T19:17:05.212840+00:00",
+      "bytes": 611163,
+      "sha256": "8c61e2c2792a17b7f81149cc5e40e1ed36dbcbda8cae2c99ebbc894787e6c7b7",
+      "result": {
+        "public": 100,
+        "relevant": []
+      }
+    },
+    {
+      "url": "https://api.github.com/user/343134089/repos?per_page=100&type=owner&page=3",
+      "utc_start": "2026-12-29T19:17:05.213357+00:00",
+      "utc_end": "2026-12-29T19:17:05.514787+00:00",
+      "bytes": 16389,
+      "sha256": "9a9737160f70661d50e8a9698b57e57222258e7c4a49e95fd0f3768ab09699f0",
+      "result": {
+        "public": 3,
+        "relevant": []
+      }
+    },
+    {
+      "url": "https://api.github.com/repos/Foundation-0/quotient-lp-bounds/branches?per_page=100",
+      "utc_start": "2026-12-29T19:17:02.918942+00:00",
+      "utc_end": "2026-12-29T19:17:03.350728+00:00",
+      "bytes": 7065,
+      "sha256": "a1d0d4e656a316ea07878a7d440bf4883e3e53e6442356121c8c764d34802152",
+      "result": {
+        "count": 29,
+        "refs": {
+          "feat/trio-quotient-dichotomy-lean": "e72a6d697c65851fdf22eec8794f99249095ed05"
+        }
+      }
+    },
+    {
+      "url": "https://api.github.com/repos/Foundation-0/quotient-lp-bounds/pulls?state=open&per_page=100",
+      "utc_start": "2026-12-29T19:17:03.350881+00:00",
+      "utc_end": "2026-12-29T19:17:03.999744+00:00",
+      "bytes": 402147,
+      "sha256": "ef16459b5606ea1ffece03e68f4085e6589c23f326dcfdc347ee21ff23d42a93",
+      "result": {
+        "count": 20,
+        "matches": []
+      }
+    },
+    {
+      "url": "https://api.github.com/repos/MildlyMeticulous/permutation-array-records/git/trees/HEAD?recursive=1",
+      "utc_start": "2026-12-29T19:17:05.515763+00:00",
+      "utc_end": "2026-12-29T19:17:05.921301+00:00",
+      "bytes": 32462,
+      "sha256": "975620c45b740c9946145bf99af9049997a442b96b187db828fa2d21fb9f7d52",
+      "result": {
+        "truncated": false,
+        "matches": []
+      }
+    },
+    {
+      "url": "https://api.github.com/repos/waydelyle/permutation-array-records/git/trees/HEAD?recursive=1",
+      "utc_start": "2026-12-29T19:17:05.921534+00:00",
+      "utc_end": "2026-12-29T19:17:06.290906+00:00",
+      "bytes": 7007,
+      "sha256": "607df6696c6c6aa19f15048d9bb918666df8e884cbdc2e214b320e386bad8afb",
+      "result": {
+        "truncated": false,
+        "matches": []
+      }
+    },
+    {
+      "url": "https://api.github.com/repos/abhijeetdinkale-arch/permutation-array-bounds/git/trees/HEAD?recursive=1",
+      "utc_start": "2026-12-29T19:17:06.291125+00:00",
+      "utc_end": "2026-12-29T19:17:06.676856+00:00",
+      "bytes": 3004,
+      "sha256": "1388c6dc85a2210df0fafa8e6621c5ec8abb27ebe49e02fa9889ea650473f3c7",
+      "result": {
+        "truncated": false,
+        "matches": []
+      }
+    },
+    {
+      "url": "https://api.github.com/repos/luismojica/pa_research/git/trees/HEAD?recursive=1",
+      "utc_start": "2026-12-29T19:17:06.677028+00:00",
+      "utc_end": "2026-12-29T19:17:07.050518+00:00",
+      "bytes": 5244,
+      "sha256": "cce98deaffdd19fcf93f7dfe2e9bb6a274d3afc0cba45dfeae9cdd1b2f51144a",
+      "result": {
+        "truncated": false,
+        "matches": []
+      }
+    },
+    {
+      "url": "https://api.github.com/repos/gerardomojica/pa_research/git/trees/HEAD?recursive=1",
+      "utc_start": "2026-12-29T19:17:07.050728+00:00",
+      "utc_end": "2026-12-29T19:17:07.510936+00:00",
+      "bytes": 415,
+      "sha256": "8b104c6436b325956eeaea723a4d013343282aa4ebfba45ae0a407780deb0fb5",
+      "result": {
+        "truncated": false,
+        "matches": []
+      }
+    },
+    {
+      "url": "https://api.crossref.org/works?query.bibliographic=permutation+arrays+Hamming&rows=80&select=DOI%2Ctitle",
+      "utc_start": "2026-12-29T19:17:01.930265+00:00",
+      "utc_end": "2026-12-29T19:17:07.757217+00:00",
+      "bytes": 9411,
+      "sha256": "b9d9b7219c54a246bc5f75a59dc5cdc76528c939e308d5cdb85a0b3f20954108",
+      "result": {
+        "screened_title_count": 45,
+        "selected_doi": [
+          "10.3390/e27101031",
+          "10.1007/s10623-016-0321-5",
+          "10.1007/s10623-017-0381-1",
+          "10.1109/tit.2004.828150",
+          "10.1007/s10623-019-00684-z",
+          "10.1007/978-3-030-68869-1_14"
+        ]
+      }
+    },
+    {
+      "url": "https://api.github.com/repos/Keven-Crick/permutation-codes-beyond-character-bound/git/trees/HEAD?recursive=1",
+      "utc_start": "2026-12-29T19:17:07.511144+00:00",
+      "utc_end": "2026-12-29T19:17:07.860297+00:00",
+      "bytes": 8375,
+      "sha256": "57538deb87d14023c7da6b60cd323a6aa0fbff96d0e39c5dd84dd2927ca87f50",
+      "result": {
+        "truncated": false,
+        "matches": []
+      }
+    },
+    {
+      "url": "https://api.github.com/repos/mhajiaghayi/permutation_pe/git/trees/HEAD?recursive=1",
+      "utc_start": "2026-12-29T19:17:07.860487+00:00",
+      "utc_end": "2026-12-29T19:17:08.189455+00:00",
+      "bytes": 8970,
+      "sha256": "f115f1f0e69cf9adbe3913bfceaf13a223b4e9d5b79141d99d160a966acf6301",
+      "result": {
+        "truncated": false,
+        "matches": []
+      }
+    },
+    {
+      "url": "https://huggingface.co/api/datasets?search=permutation-array&limit=100",
+      "utc_start": "2026-12-29T19:17:15.884097+00:00",
+      "utc_end": "2026-12-29T19:17:15.997488+00:00",
+      "bytes": 2,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "result": {
+        "count": 0,
+        "matches": []
+      }
+    },
+    {
+      "url": "https://huggingface.co/api/datasets?search=permutation-code&limit=100",
+      "utc_start": "2026-12-29T19:17:15.997710+00:00",
+      "utc_end": "2026-12-29T19:17:16.088337+00:00",
+      "bytes": 2,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "result": {
+        "count": 0,
+        "matches": []
+      }
+    },
+    {
+      "url": "https://huggingface.co/api/models?search=permutation-array&limit=100",
+      "utc_start": "2026-12-29T19:17:16.088534+00:00",
+      "utc_end": "2026-12-29T19:17:16.181728+00:00",
+      "bytes": 2,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "result": {
+        "count": 0,
+        "matches": []
+      }
+    },
+    {
+      "url": "https://huggingface.co/api/models?search=permutation-code&limit=100",
+      "utc_start": "2026-12-29T19:17:16.181927+00:00",
+      "utc_end": "2026-12-29T19:17:16.277869+00:00",
+      "bytes": 2,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "result": {
+        "count": 0,
+        "matches": []
+      }
+    },
+    {
+      "url": "https://huggingface.co/api/spaces?search=permutation-array&limit=100",
+      "utc_start": "2026-12-29T19:17:16.278053+00:00",
+      "utc_end": "2026-12-29T19:17:16.368134+00:00",
+      "bytes": 2,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "result": {
+        "count": 0,
+        "matches": []
+      }
+    },
+    {
+      "url": "https://huggingface.co/api/spaces?search=permutation-code&limit=100",
+      "utc_start": "2026-12-29T19:17:16.368335+00:00",
+      "utc_end": "2026-12-29T19:17:16.446518+00:00",
+      "bytes": 2,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "result": {
+        "count": 0,
+        "matches": []
+      }
+    },
+    {
+      "url": "https://api.openalex.org/works?search=permutation+codes+Hamming+distance&per-page=100",
+      "utc_start": "2026-12-29T19:17:08.210381+00:00",
+      "utc_end": "2026-12-29T19:17:09.368275+00:00",
+      "bytes": 1665099,
+      "sha256": "c1f27926569d0f7f846104e92d4e5918b75a88ad0a9b8dcfeb6550153c0714bd",
+      "result": {
+        "screened_title_count": 46,
+        "selected_doi": [
+          "https://doi.org/10.1023/b:desi.0000029212.52214.71",
+          "https://doi.org/10.1007/s10623-016-0321-5",
+          "https://doi.org/10.1007/s10623-014-9930-z",
+          "https://doi.org/10.1007/s10623-011-9551-8",
+          "https://doi.org/10.15421/242107",
+          "https://doi.org/10.48550/arxiv.2612.06826",
+          "https://doi.org/10.1007/s10623-019-00684-z",
+          "https://doi.org/10.1007/s10623-019-00607-y",
+          "https://doi.org/10.1007/978-3-030-68869-1_14"
+        ]
+      }
+    },
+    {
+      "url": "https://huggingface.co/api/datasets?author=MildlyMeticulous&limit=100",
+      "utc_start": "2026-12-29T19:17:17.303915+00:00",
+      "utc_end": "2026-12-29T19:17:17.410610+00:00",
+      "bytes": 2,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "result": {
+        "count": 0,
+        "matches": []
+      }
+    },
+    {
+      "url": "https://huggingface.co/api/models?author=MildlyMeticulous&limit=100",
+      "utc_start": "2026-12-29T19:17:17.410802+00:00",
+      "utc_end": "2026-12-29T19:17:17.496347+00:00",
+      "bytes": 2,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "result": {
+        "count": 0,
+        "matches": []
+      }
+    },
+    {
+      "url": "https://huggingface.co/api/spaces?author=MildlyMeticulous&limit=100",
+      "utc_start": "2026-12-29T19:17:17.496582+00:00",
+      "utc_end": "2026-12-29T19:17:17.585584+00:00",
+      "bytes": 2,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "result": {
+        "count": 0,
+        "matches": []
+      }
+    },
+    {
+      "url": "https://huggingface.co/api/collections?owner=MildlyMeticulous&limit=100",
+      "utc_start": "2026-12-29T19:17:17.585827+00:00",
+      "utc_end": "2026-12-29T19:17:17.672039+00:00",
+      "bytes": 2,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "result": {
+        "count": 0,
+        "matches": []
+      }
+    },
+    {
+      "url": "https://huggingface.co/api/datasets?author=waydelyle&limit=100",
+      "utc_start": "2026-12-29T19:17:17.672271+00:00",
+      "utc_end": "2026-12-29T19:17:17.786524+00:00",
+      "bytes": 2,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "result": {
+        "count": 0,
+        "matches": []
+      }
+    },
+    {
+      "url": "https://huggingface.co/api/models?author=waydelyle&limit=100",
+      "utc_start": "2026-12-29T19:17:17.786739+00:00",
+      "utc_end": "2026-12-29T19:17:17.873717+00:00",
+      "bytes": 2,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "result": {
+        "count": 0,
+        "matches": []
+      }
+    },
+    {
+      "url": "https://huggingface.co/api/spaces?author=waydelyle&limit=100",
+      "utc_start": "2026-12-29T19:17:17.873928+00:00",
+      "utc_end": "2026-12-29T19:17:18.019081+00:00",
+      "bytes": 2,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "result": {
+        "count": 0,
+        "matches": []
+      }
+    },
+    {
+      "url": "https://huggingface.co/api/collections?owner=waydelyle&limit=100",
+      "utc_start": "2026-12-29T19:17:18.019272+00:00",
+      "utc_end": "2026-12-29T19:17:18.116590+00:00",
+      "bytes": 2,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "result": {
+        "count": 0,
+        "matches": []
+      }
+    },
+    {
+      "url": "https://huggingface.co/api/datasets?author=abhijeetdinkale-arch&limit=100",
+      "utc_start": "2026-12-29T19:17:18.116780+00:00",
+      "utc_end": "2026-12-29T19:17:18.206908+00:00",
+      "bytes": 2,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "result": {
+        "count": 0,
+        "matches": []
+      }
+    },
+    {
+      "url": "https://huggingface.co/api/models?author=abhijeetdinkale-arch&limit=100",
+      "utc_start": "2026-12-29T19:17:18.207093+00:00",
+      "utc_end": "2026-12-29T19:17:18.315658+00:00",
+      "bytes": 2,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "result": {
+        "count": 0,
+        "matches": []
+      }
+    },
+    {
+      "url": "https://huggingface.co/api/spaces?author=abhijeetdinkale-arch&limit=100",
+      "utc_start": "2026-12-29T19:17:18.315847+00:00",
+      "utc_end": "2026-12-29T19:17:18.396342+00:00",
+      "bytes": 2,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "result": {
+        "count": 0,
+        "matches": []
+      }
+    },
+    {
+      "url": "https://huggingface.co/api/collections?owner=abhijeetdinkale-arch&limit=100",
+      "utc_start": "2026-12-29T19:17:18.396534+00:00",
+      "utc_end": "2026-12-29T19:17:18.481328+00:00",
+      "bytes": 2,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "result": {
+        "count": 0,
+        "matches": []
+      }
+    },
+    {
+      "url": "https://api.crossref.org/works?query.bibliographic=permutation+codes+Hamming+distance&rows=80&select=DOI%2Ctitle",
+      "utc_start": "2026-12-29T19:17:09.371700+00:00",
+      "utc_end": "2026-12-29T19:17:18.564545+00:00",
+      "bytes": 10001,
+      "sha256": "ea3259b60d1c79df881d9f63193653c45c7714650cce4ec5529e95d29cec2782",
+      "result": {
+        "screened_title_count": 18,
+        "selected_doi": [
+          "10.1007/s10623-016-0321-5"
+        ]
+      }
+    },
+    {
+      "url": "https://huggingface.co/api/datasets?author=luismojica&limit=100",
+      "utc_start": "2026-12-29T19:17:18.481509+00:00",
+      "utc_end": "2026-12-29T19:17:18.569858+00:00",
+      "bytes": 2,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "result": {
+        "count": 0,
+        "matches": []
+      }
+    },
+    {
+      "url": "https://huggingface.co/api/models?author=luismojica&limit=100",
+      "utc_start": "2026-12-29T19:17:18.570022+00:00",
+      "utc_end": "2026-12-29T19:17:18.654292+00:00",
+      "bytes": 2,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "result": {
+        "count": 0,
+        "matches": []
+      }
+    },
+    {
+      "url": "https://huggingface.co/api/spaces?author=luismojica&limit=100",
+      "utc_start": "2026-12-29T19:17:18.654451+00:00",
+      "utc_end": "2026-12-29T19:17:18.735764+00:00",
+      "bytes": 2,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "result": {
+        "count": 0,
+        "matches": []
+      }
+    },
+    {
+      "url": "https://huggingface.co/api/collections?owner=luismojica&limit=100",
+      "utc_start": "2026-12-29T19:17:18.735914+00:00",
+      "utc_end": "2026-12-29T19:17:18.827364+00:00",
+      "bytes": 2,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "result": {
+        "count": 0,
+        "matches": []
+      }
+    },
+    {
+      "url": "https://huggingface.co/api/datasets?author=gerardomojica&limit=100",
+      "utc_start": "2026-12-29T19:17:18.827566+00:00",
+      "utc_end": "2026-12-29T19:17:18.924288+00:00",
+      "bytes": 2,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "result": {
+        "count": 0,
+        "matches": []
+      }
+    },
+    {
+      "url": "https://huggingface.co/api/models?author=gerardomojica&limit=100",
+      "utc_start": "2026-12-29T19:17:18.924477+00:00",
+      "utc_end": "2026-12-29T19:17:19.006326+00:00",
+      "bytes": 2,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "result": {
+        "count": 0,
+        "matches": []
+      }
+    },
+    {
+      "url": "https://huggingface.co/api/spaces?author=gerardomojica&limit=100",
+      "utc_start": "2026-12-29T19:17:19.006505+00:00",
+      "utc_end": "2026-12-29T19:17:19.094824+00:00",
+      "bytes": 2,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "result": {
+        "count": 0,
+        "matches": []
+      }
+    },
+    {
+      "url": "https://huggingface.co/api/collections?owner=gerardomojica&limit=100",
+      "utc_start": "2026-12-29T19:17:19.094989+00:00",
+      "utc_end": "2026-12-29T19:17:19.180461+00:00",
+      "bytes": 2,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "result": {
+        "count": 0,
+        "matches": []
+      }
+    },
+    {
+      "url": "https://huggingface.co/api/datasets?author=Keven-Crick&limit=100",
+      "utc_start": "2026-12-29T19:17:19.180584+00:00",
+      "utc_end": "2026-12-29T19:17:19.270835+00:00",
+      "bytes": 2,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "result": {
+        "count": 0,
+        "matches": []
+      }
+    },
+    {
+      "url": "https://huggingface.co/api/models?author=Keven-Crick&limit=100",
+      "utc_start": "2026-12-29T19:17:19.271001+00:00",
+      "utc_end": "2026-12-29T19:17:19.356347+00:00",
+      "bytes": 2,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "result": {
+        "count": 0,
+        "matches": []
+      }
+    },
+    {
+      "url": "https://huggingface.co/api/spaces?author=Keven-Crick&limit=100",
+      "utc_start": "2026-12-29T19:17:19.356544+00:00",
+      "utc_end": "2026-12-29T19:17:19.448312+00:00",
+      "bytes": 2,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "result": {
+        "count": 0,
+        "matches": []
+      }
+    },
+    {
+      "url": "https://huggingface.co/api/collections?owner=Keven-Crick&limit=100",
+      "utc_start": "2026-12-29T19:17:19.448489+00:00",
+      "utc_end": "2026-12-29T19:17:19.534297+00:00",
+      "bytes": 2,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "result": {
+        "count": 0,
+        "matches": []
+      }
+    },
+    {
+      "url": "https://api.openalex.org/works?search=%22M%2819%2C17%29%22+permutation&per-page=100",
+      "utc_start": "2026-12-29T19:17:19.208952+00:00",
+      "utc_end": "2026-12-29T19:17:19.588750+00:00",
+      "bytes": 1207,
+      "sha256": "c80d22725d4e1bc1205f93114e5c272537586843e28cadce24183392808f3cec",
+      "result": {
+        "screened_title_count": 0,
+        "selected_doi": []
+      }
+    },
+    {
+      "url": "https://huggingface.co/api/datasets?author=mhajiaghayi&limit=100",
+      "utc_start": "2026-12-29T19:17:19.534458+00:00",
+      "utc_end": "2026-12-29T19:17:19.620989+00:00",
+      "bytes": 2,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "result": {
+        "count": 0,
+        "matches": []
+      }
+    },
+    {
+      "url": "https://huggingface.co/api/models?author=mhajiaghayi&limit=100",
+      "utc_start": "2026-12-29T19:17:19.621117+00:00",
+      "utc_end": "2026-12-29T19:17:19.709835+00:00",
+      "bytes": 2,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "result": {
+        "count": 0,
+        "matches": []
+      }
+    },
+    {
+      "url": "https://huggingface.co/api/spaces?author=mhajiaghayi&limit=100",
+      "utc_start": "2026-12-29T19:17:19.709987+00:00",
+      "utc_end": "2026-12-29T19:17:19.791566+00:00",
+      "bytes": 2,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "result": {
+        "count": 0,
+        "matches": []
+      }
+    },
+    {
+      "url": "https://huggingface.co/api/collections?owner=mhajiaghayi&limit=100",
+      "utc_start": "2026-12-29T19:17:19.791722+00:00",
+      "utc_end": "2026-12-29T19:17:19.881132+00:00",
+      "bytes": 2,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "result": {
+        "count": 0,
+        "matches": []
+      }
+    },
+    {
+      "url": "https://huggingface.co/api/datasets?author=tomato414941&limit=100",
+      "utc_start": "2026-12-29T19:17:19.881298+00:00",
+      "utc_end": "2026-12-29T19:17:19.961274+00:00",
+      "bytes": 2,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "result": {
+        "count": 0,
+        "matches": []
+      }
+    },
+    {
+      "url": "https://huggingface.co/api/models?author=tomato414941&limit=100",
+      "utc_start": "2026-12-29T19:17:19.961427+00:00",
+      "utc_end": "2026-12-29T19:17:20.051120+00:00",
+      "bytes": 2,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "result": {
+        "count": 0,
+        "matches": []
+      }
+    },
+    {
+      "url": "https://huggingface.co/api/spaces?author=tomato414941&limit=100",
+      "utc_start": "2026-12-29T19:17:20.051355+00:00",
+      "utc_end": "2026-12-29T19:17:20.141871+00:00",
+      "bytes": 2,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "result": {
+        "count": 0,
+        "matches": []
+      }
+    },
+    {
+      "url": "https://huggingface.co/api/collections?owner=tomato414941&limit=100",
+      "utc_start": "2026-12-29T19:17:20.142105+00:00",
+      "utc_end": "2026-12-29T19:17:20.234241+00:00",
+      "bytes": 2,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "result": {
+        "count": 0,
+        "matches": []
+      }
+    },
+    {
+      "url": "https://huggingface.co/api/datasets?author=Foundation-0&limit=100",
+      "utc_start": "2026-12-29T19:17:20.581801+00:00",
+      "utc_end": "2026-12-29T19:17:20.693956+00:00",
+      "bytes": 2,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "result": {
+        "count": 0,
+        "matches": []
+      }
+    },
+    {
+      "url": "https://huggingface.co/api/models?author=Foundation-0&limit=100",
+      "utc_start": "2026-12-29T19:17:20.694131+00:00",
+      "utc_end": "2026-12-29T19:17:20.776278+00:00",
+      "bytes": 2,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "result": {
+        "count": 0,
+        "matches": []
+      }
+    },
+    {
+      "url": "https://huggingface.co/api/spaces?author=Foundation-0&limit=100",
+      "utc_start": "2026-12-29T19:17:20.776401+00:00",
+      "utc_end": "2026-12-29T19:17:20.863757+00:00",
+      "bytes": 2,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "result": {
+        "count": 0,
+        "matches": []
+      }
+    },
+    {
+      "url": "https://huggingface.co/api/collections?owner=Foundation-0&limit=100",
+      "utc_start": "2026-12-29T19:17:20.863892+00:00",
+      "utc_end": "2026-12-29T19:17:20.953646+00:00",
+      "bytes": 2,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "result": {
+        "count": 0,
+        "matches": []
+      }
+    },
+    {
+      "url": "https://api.crossref.org/works?query.bibliographic=%22M%2819%2C17%29%22+permutation&rows=80&select=DOI%2Ctitle",
+      "utc_start": "2026-12-29T19:17:19.588918+00:00",
+      "utc_end": "2026-12-29T19:17:24.894340+00:00",
+      "bytes": 7819,
+      "sha256": "02781ee4e7cdb364d77abca865a84c28de1372839a58d79eb0f4e41c157629c1",
+      "result": {
+        "screened_title_count": 1,
+        "selected_doi": []
+      }
+    },
+    {
+      "url": "https://api.openalex.org/works?search=permutation+arrays+n-2&per-page=100",
+      "utc_start": "2026-12-29T19:17:43.196409+00:00",
+      "utc_end": "2026-12-29T19:17:44.170660+00:00",
+      "bytes": 1553386,
+      "sha256": "2a330e15d3006af1adac2eba9437ca5c62854b9be9efe8942077c42b4a9d951c",
+      "result": {
+        "screened_title_count": 35,
+        "selected_doi": [
+          "https://doi.org/10.1007/s10623-017-0381-1",
+          "https://doi.org/10.1007/s10623-019-00607-y",
+          "https://doi.org/10.48550/arxiv.2612.06826",
+          "https://doi.org/10.1109/iwsda.2011.6159399",
+          "https://doi.org/10.3390/e27101031",
+          "https://doi.org/10.1007/978-3-030-68869-1_14",
+          "https://doi.org/10.1007/s10623-019-00684-z"
+        ]
+      }
+    },
+    {
+      "url": "https://api.crossref.org/works?query.bibliographic=permutation+arrays+n-2&rows=80&select=DOI%2Ctitle",
+      "utc_start": "2026-12-29T19:17:44.172700+00:00",
+      "utc_end": "2026-12-29T19:17:50.926161+00:00",
+      "bytes": 8918,
+      "sha256": "0f194f0022886251a9855d0caf7851fdc8b086c86733e7fb95e045e9f71352f0",
+      "result": {
+        "screened_title_count": 47,
+        "selected_doi": [
+          "10.3390/e27101031",
+          "10.1007/s10623-017-0381-1",
+          "10.1109/tit.2004.828150",
+          "10.1007/s10623-019-00684-z",
+          "10.1007/978-3-030-68869-1_14",
+          "10.1109/iwsda.2011.6159399",
+          "10.1007/s10623-019-00607-y"
+        ]
+      }
+    },
+    {
+      "url": "https://api.github.com/repos/MildlyMeticulous/combinatorial-bounds-2026/branches?per_page=100",
+      "utc_start": "2026-12-29T19:17:59.903996+00:00",
+      "utc_end": "2026-12-29T19:18:00.330243+00:00",
+      "bytes": 224,
+      "sha256": "7dad62f544e1328a22ffca223fef66ee24316fe5d7f54468a99d136863946eb9",
+      "result": {
+        "count": 1,
+        "refs": {
+          "main": "7a5c20c0ca8eab8fddab3d7b4894fa544b8e2e15"
+        }
+      }
+    },
+    {
+      "url": "https://api.github.com/repos/MildlyMeticulous/combinatorial-bounds-2026/pulls?state=open&per_page=100",
+      "utc_start": "2026-12-29T19:18:00.330423+00:00",
+      "utc_end": "2026-12-29T19:18:00.560427+00:00",
+      "bytes": 2,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "result": {
+        "count": 0,
+        "matches": []
+      }
+    },
+    {
+      "url": "https://api.github.com/repos/MildlyMeticulous/combinatorial-bounds-2026/git/trees/HEAD?recursive=1",
+      "utc_start": "2026-12-29T19:18:00.560587+00:00",
+      "utc_end": "2026-12-29T19:18:00.959651+00:00",
+      "bytes": 5327,
+      "sha256": "43ecf19a2c6461b8ff88a56be65d6d4d238df8a1f31e8fd8ca1c038001e3ed1b",
+      "result": {
+        "truncated": false,
+        "matches": []
+      }
+    },
+    {
+      "url": "https://zenodo.org/api/records?q=%22permutation+arrays%22&size=20",
+      "utc_start": "2026-12-29T19:17:48.940235+00:00",
+      "utc_end": "2026-12-29T19:18:04.788066+00:00",
+      "bytes": 80683,
+      "sha256": "12b475adbf41ee397933fa26f37cc9e5aa2d79ea9741eb7bd633b5322c5a9747",
+      "result": {
+        "screened_ids": [
+          25530199,
+          25506338,
+          25762149,
+          25648259,
+          25644508,
+          25701761
+        ]
+      }
+    },
+    {
+      "url": "https://zenodo.org/api/records?q=%22permutation+codes%22+AND+Hamming&size=20",
+      "utc_start": "2026-12-29T19:18:04.788345+00:00",
+      "utc_end": "2026-12-29T19:18:05.474195+00:00",
+      "bytes": 39781,
+      "sha256": "201c45b8d8a4a0bff405fffcdc846be6e29fdc5e0f1301066866f06a189dc59a",
+      "result": {
+        "screened_ids": [
+          25530199,
+          25506338,
+          25663180
+        ]
+      }
+    },
+    {
+      "url": "https://zenodo.org/api/records?q=%22M%2819%2C17%29%22+AND+permutation&size=20",
+      "utc_start": "2026-12-29T19:18:05.474421+00:00",
+      "utc_end": "2026-12-29T19:18:07.057651+00:00",
+      "bytes": 456,
+      "sha256": "ba5e048889c6fb9d2d1e51a941c223bd66796817c5c5923758d36bee3c40fa4e",
+      "result": {
+        "screened_ids": []
+      }
+    },
+    {
+      "url": "https://api.github.com/repos/tomato414941/truth-mines/pulls/182",
+      "utc_start": "2026-12-29T19:18:07.057796+00:00",
+      "utc_end": "2026-12-29T19:18:07.623067+00:00",
+      "bytes": 22724,
+      "sha256": "e39bb9609ac973fdfe0431b700e155c7f95471b0fc52f2a7b531ce198426e8df",
+      "result": {
+        "title": "Add TruthMines.PermutationArrays: quadratic-extension M(n, n-1) bounds improving 36 records and sharp parallel-insertion threshold",
+        "state": "closed",
+        "sha": "101c02608df90941454aea95e5779ac6500814ae"
+      }
+    },
+    {
+      "url": "https://api.github.com/repos/Foundation-0/math0/pulls/405",
+      "utc_start": "2026-12-29T19:18:07.623261+00:00",
+      "utc_end": "2026-12-29T19:18:07.970235+00:00",
+      "bytes": 18636,
+      "sha256": "649f144d4349c13a2716d543468a41a441f40ed311e2a13ea3c92db0d2a8166c",
+      "result": {
+        "title": "Add eleven zero-axiom permutation array M(n, n-1) lower bounds with Lean proofs",
+        "state": "closed",
+        "sha": "e1425a5edd79e83a67829772f5379fc6927f8756"
+      }
+    },
+    {
+      "url": "https://api.github.com/repos/Foundation-0/math0/pulls/412",
+      "utc_start": "2026-12-29T19:18:07.970402+00:00",
+      "utc_end": "2026-12-29T19:18:08.521517+00:00",
+      "bytes": 17591,
+      "sha256": "0b800c85668dc0d33434aa0e2529e201ee4d5ff237ccc953d88d5e93588ce764",
+      "result": {
+        "title": "Add 21 zero-axiom permutation array bounds via affine-plane cyclic shifts (up to +5,111)",
+        "state": "open",
+        "sha": "2823e2e44b1fa1fbd78ee8792194065de06367ad"
+      }
+    },
+    {
+      "url": "https://api.github.com/repos/jfdm/perma-search/branches?per_page=100",
+      "utc_start": "2026-12-29T19:18:13.533250+00:00",
+      "utc_end": "2026-12-29T19:18:13.928750+00:00",
+      "bytes": 201,
+      "sha256": "665a4a4121f5adfc803fca2fb3e0d7aa87c495de64cb9a774c2e5563556c6cde",
+      "result": {
+        "count": 1,
+        "refs": {
+          "master": "c5ca0317114dd09a5e00063f8e3b626dc7bb1bda"
+        }
+      }
+    },
+    {
+      "url": "https://api.github.com/repos/jfdm/perma-search/pulls?state=open&per_page=100",
+      "utc_start": "2026-12-29T19:18:13.928942+00:00",
+      "utc_end": "2026-12-29T19:18:14.249766+00:00",
+      "bytes": 2,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "result": {
+        "count": 0,
+        "matches": []
+      }
+    },
+    {
+      "url": "https://api.github.com/users/jfdm/repos?per_page=100&type=owner",
+      "utc_start": "2026-12-29T19:18:14.249897+00:00",
+      "utc_end": "2026-12-29T19:18:16.275341+00:00",
+      "bytes": 265433,
+      "sha256": "f32c74086e4fb168a3ea033681130494072e32e3fbabdc57d61ca31e15580da3",
+      "result": {
+        "public": 53,
+        "relevant": [
+          "jfdm/perma-search"
+        ]
+      }
+    },
+    {
+      "url": "https://api.github.com/repos/jfdm/perma-search/git/trees/HEAD?recursive=1",
+      "utc_start": "2026-12-29T19:18:16.275664+00:00",
+      "utc_end": "2026-12-29T19:18:17.222520+00:00",
+      "bytes": 26362,
+      "sha256": "d7d51da4e4094f9937a2f4205a4d04717f553bbd6268cefb3bde9d862b2749e7",
+      "result": {
+        "truncated": false,
+        "matches": []
+      }
+    },
+    {
+      "url": "https://api.github.com/repos/MESS-2020-1/PcEA-solver/branches?per_page=100",
+      "utc_start": "2026-12-29T19:18:17.222676+00:00",
+      "utc_end": "2026-12-29T19:18:17.580261+00:00",
+      "bytes": 205,
+      "sha256": "28df053cc4908c840e3d7ca0a98dc759002be28bb78954276f470d84bab74d2c",
+      "result": {
+        "count": 1,
+        "refs": {
+          "main": "28091e8d8f76ee11edc97d1fab22ae9804fb4365"
+        }
+      }
+    },
+    {
+      "url": "https://api.github.com/repos/MESS-2020-1/PcEA-solver/pulls?state=open&per_page=100",
+      "utc_start": "2026-12-29T19:18:17.580398+00:00",
+      "utc_end": "2026-12-29T19:18:17.884806+00:00",
+      "bytes": 2,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "result": {
+        "count": 0,
+        "matches": []
+      }
+    },
+    {
+      "url": "https://api.github.com/users/MESS-2020-1/repos?per_page=100&type=owner",
+      "utc_start": "2026-12-29T19:18:17.884938+00:00",
+      "utc_end": "2026-12-29T19:18:18.469937+00:00",
+      "bytes": 36662,
+      "sha256": "c72546a2ec8f14db69fbdfd5cf021481e99a23517f786c4b0cd0412be168bb46",
+      "result": {
+        "public": 7,
+        "relevant": [
+          "MESS-2020-1/PcEA-solver"
+        ]
+      }
+    },
+    {
+      "url": "https://api.github.com/repos/MESS-2020-1/PcEA-solver/git/trees/HEAD?recursive=1",
+      "utc_start": "2026-12-29T19:18:18.470179+00:00",
+      "utc_end": "2026-12-29T19:18:18.812785+00:00",
+      "bytes": 1316,
+      "sha256": "b56435261fc27dd5ec6b47bd7954ff664a93b6cf1330a480c40884fb06a07c73",
+      "result": {
+        "truncated": false,
+        "matches": []
+      }
+    },
+    {
+      "url": "https://api.github.com/repos/addy4/PcEA-solver/branches?per_page=100",
+      "utc_start": "2026-12-29T19:18:18.812909+00:00",
+      "utc_end": "2026-12-29T19:18:19.262227+00:00",
+      "bytes": 199,
+      "sha256": "7435afe18d4b5b986d96ad2f2405befb1a47b6ae8f1d636fa8cf873f483e63a2",
+      "result": {
+        "count": 1,
+        "refs": {
+          "main": "2a0ce38f133c107330918d5fe858b5fb440e4504"
+        }
+      }
+    },
+    {
+      "url": "https://api.github.com/repos/addy4/PcEA-solver/pulls?state=open&per_page=100",
+      "utc_start": "2026-12-29T19:18:19.262367+00:00",
+      "utc_end": "2026-12-29T19:18:19.535818+00:00",
+      "bytes": 2,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "result": {
+        "count": 0,
+        "matches": []
+      }
+    },
+    {
+      "url": "https://api.github.com/users/addy4/repos?per_page=100&type=owner",
+      "utc_start": "2026-12-29T19:18:19.535968+00:00",
+      "utc_end": "2026-12-29T19:18:20.896986+00:00",
+      "bytes": 73126,
+      "sha256": "9737d98bd8bf83ab46640a1665bb4caed204e678bc570f2cc54001600088a6ac",
+      "result": {
+        "public": 14,
+        "relevant": [
+          "addy4/PcEA-solver"
+        ]
+      }
+    },
+    {
+      "url": "https://api.github.com/repos/addy4/PcEA-solver/git/trees/HEAD?recursive=1",
+      "utc_start": "2026-12-29T19:18:20.897209+00:00",
+      "utc_end": "2026-12-29T19:18:21.283429+00:00",
+      "bytes": 2140,
+      "sha256": "54e4cf91c140e7b0cd1775973e6b4a24939ff7f707df8cf75f1a77e62f73178e",
+      "result": {
+        "truncated": false,
+        "matches": []
+      }
+    },
+    {
+      "url": "https://api.github.com/repos/joshmackwilliams/matlab-permutation-hamming-toolbox/branches?per_page=100",
+      "utc_start": "2026-12-29T19:18:21.283562+00:00",
+      "utc_end": "2026-12-29T19:18:21.676459+00:00",
+      "bytes": 235,
+      "sha256": "bc8fa242b7da10ce6eaf84c6cf7404738c2a99b502e8b612543217ea5532f988",
+      "result": {
+        "count": 1,
+        "refs": {
+          "master": "143d7c07db1fc7c21da7d7beb7ec9342f37af6c7"
+        }
+      }
+    },
+    {
+      "url": "https://api.github.com/repos/joshmackwilliams/matlab-permutation-hamming-toolbox/pulls?state=open&per_page=100",
+      "utc_start": "2026-12-29T19:18:21.676593+00:00",
+      "utc_end": "2026-12-29T19:18:22.031592+00:00",
+      "bytes": 2,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "result": {
+        "count": 0,
+        "matches": []
+      }
+    },
+    {
+      "url": "https://api.github.com/users/joshmackwilliams/repos?per_page=100&type=owner",
+      "utc_start": "2026-12-29T19:18:22.031719+00:00",
+      "utc_end": "2026-12-29T19:18:22.596001+00:00",
+      "bytes": 47588,
+      "sha256": "d25268e4e2239b5576663fbbd3e442c2fa7691b00d0b73bfa034e7e4505b167e",
+      "result": {
+        "public": 8,
+        "relevant": [
+          "joshmackwilliams/matlab-permutation-hamming-toolbox"
+        ]
+      }
+    },
+    {
+      "url": "https://api.github.com/repos/joshmackwilliams/matlab-permutation-hamming-toolbox/git/trees/HEAD?recursive=1",
+      "utc_start": "2026-12-29T19:18:22.596187+00:00",
+      "utc_end": "2026-12-29T19:18:22.943080+00:00",
+      "bytes": 3866,
+      "sha256": "047238f19255dead09190b5c5fee1aa2f0fd1ee432989db33f7fe4a2e825df0f",
+      "result": {
+        "truncated": false,
+        "matches": []
+      }
+    },
+    {
+      "url": "https://zenodo.org/api/records?q=title%3A%22permutation+array%22&size=25&sort=mostrecent",
+      "utc_start": "2026-12-29T19:18:53.230885+00:00",
+      "utc_end": "2026-12-29T19:18:54.852413+00:00",
+      "bytes": 6497,
+      "sha256": "f4a3e3065a00fd19bc50f6504df13ae7eb634414895d100c77b5866b5cc7af56",
+      "result": {
+        "screened_ids": [
+          25530199
+        ]
+      }
+    },
+    {
+      "url": "https://zenodo.org/api/records?q=title%3A%22permutation+codes%22&size=25&sort=mostrecent",
+      "utc_start": "2026-12-29T19:20:11.290217+00:00",
+      "utc_end": "2026-12-29T19:20:13.696971+00:00",
+      "bytes": 48013,
+      "sha256": "6c9a993eedf61b723d0c3c92b2cc865087477eea473589fe71c4268c61598260",
+      "result": {
+        "screened_ids": [
+          25506338,
+          25663180,
+          25644508,
+          25218996,
+          23607672
+        ]
+      }
+    },
+    {
+      "url": "https://zenodo.org/api/records?q=%22M%2819%2C+17%29%22&size=25&sort=mostrecent",
+      "utc_start": "2026-12-29T19:19:13.153383+00:00",
+      "utc_end": "2026-12-29T19:19:19.059626+00:00",
+      "bytes": 442,
+      "sha256": "32e0a38bdac3b3d35ccf4db6f6c3e99fd26f4c83d5c4850d576c57e40235d17e",
+      "result": {
+        "screened_ids": []
+      }
+    },
+    {
+      "url": "https://zenodo.org/api/records?q=%22M%28q%2B2%2Cq%29%22&size=25&sort=mostrecent",
+      "utc_start": "2026-12-29T19:19:19.059894+00:00",
+      "utc_end": "2026-12-29T19:19:29.195495+00:00",
+      "bytes": 9669,
+      "sha256": "8ebda76294167f618f902cf24bf3746093d9c057948d5eb3f0a41d22f96124c5",
+      "result": {
+        "screened_ids": []
+      }
+    },
+    {
+      "url": "https://zenodo.org/api/records?q=%22permutation+arrays%22+AND+%22Hamming%22&size=25&sort=mostrecent",
+      "utc_start": "2026-12-29T19:20:11.290579+00:00",
+      "utc_end": "2026-12-29T19:20:13.124456+00:00",
+      "bytes": 31133,
+      "sha256": "47ca3ff222698ebbff2f0d3113e15d4886698ce2996169e400dbdf33e1015cef",
+      "result": {
+        "screened_ids": [
+          25530199,
+          25506338
+        ]
+      }
+    },
+    {
+      "url": "https://api.github.com/repos/elder-plinius/V3R1T4S/branches?per_page=100",
+      "utc_start": "2026-12-29T19:19:47.859447+00:00",
+      "utc_end": "2026-12-29T19:19:48.745899+00:00",
+      "bytes": 691,
+      "sha256": "186de533630e83e9224113c336a174e9c5b405adf40a3097f2b279c3fc47bc99",
+      "result": {
+        "count": 3,
+        "refs": {
+          "main": "f74d96a764569e8c1b6c59984784c593bca07cc4",
+          "maintenance/release-1186-0a5e182579-f74d96a764": "145b82c6a6662ffac97fa1c3850180a162e99291",
+          "maintenance/release-1527-8f578c9df3-f74d96a764": "885f7fd6861252392189d8275ac5a3530eb1002d"
+        }
+      }
+    },
+    {
+      "url": "https://api.github.com/repos/elder-plinius/V3R1T4S/pulls?state=open&per_page=100",
+      "utc_start": "2026-12-29T19:19:48.746079+00:00",
+      "utc_end": "2026-12-29T19:19:49.725045+00:00",
+      "bytes": 1961375,
+      "sha256": "3fbb820379a7942fc5331b3029aca624a9ad09b0c1e97a25821f6234b180ac96",
+      "result": {
+        "count": 100,
+        "matches": []
+      }
+    },
+    {
+      "url": "https://api.github.com/repositories/1011751194/pulls?state=open&per_page=100&page=2",
+      "utc_start": "2026-12-29T19:19:49.726119+00:00",
+      "utc_end": "2026-12-29T19:19:50.874886+00:00",
+      "bytes": 1956811,
+      "sha256": "b31ce61a05a2788e16fbe415485844d9208af270dee7b7ad941698d0b9ad4c82",
+      "result": {
+        "count": 100,
+        "matches": []
+      }
+    },
+    {
+      "url": "https://api.github.com/repositories/1011751194/pulls?state=open&per_page=100&page=3",
+      "utc_start": "2026-12-29T19:19:50.875899+00:00",
+      "utc_end": "2026-12-29T19:19:52.324794+00:00",
+      "bytes": 2033538,
+      "sha256": "48feddf7da541e6b690eeb11f4cd3f71af6e73276c81fda09963ce259cffdd4c",
+      "result": {
+        "count": 100,
+        "matches": []
+      }
+    },
+    {
+      "url": "https://api.github.com/repositories/1011751194/pulls?state=open&per_page=100&page=4",
+      "utc_start": "2026-12-29T19:19:52.325548+00:00",
+      "utc_end": "2026-12-29T19:19:53.406074+00:00",
+      "bytes": 1941426,
+      "sha256": "e4e46cd015c00ce8aeb428c8ed7470c83a7ee01e0b26cf0f8a6a37943a2faec5",
+      "result": {
+        "count": 100,
+        "matches": []
+      }
+    },
+    {
+      "url": "https://api.github.com/repositories/1011751194/pulls?state=open&per_page=100&page=5",
+      "utc_start": "2026-12-29T19:19:53.406778+00:00",
+      "utc_end": "2026-12-29T19:19:54.404865+00:00",
+      "bytes": 1948628,
+      "sha256": "c45b0f8a31129093672b2806af96478b7f8cf855b46c897a7daf8aaa9ec47473",
+      "result": {
+        "count": 100,
+        "matches": []
+      }
+    },
+    {
+      "url": "https://api.github.com/repositories/1011751194/pulls?state=open&per_page=100&page=6",
+      "utc_start": "2026-12-29T19:19:54.405595+00:00",
+      "utc_end": "2026-12-29T19:19:55.617737+00:00",
+      "bytes": 2112503,
+      "sha256": "ad1fa8bc348a150f211f8f875608fa345bf8a3a22ea92bdaa8462d3949d25956",
+      "result": {
+        "count": 100,
+        "matches": []
+      }
+    },
+    {
+      "url": "https://api.github.com/repositories/1011751194/pulls?state=open&per_page=100&page=7",
+      "utc_start": "2026-12-29T19:19:55.618433+00:00",
+      "utc_end": "2026-12-29T19:19:56.155247+00:00",
+      "bytes": 353154,
+      "sha256": "4925d825442c4017f00a1950f3ede9ea0457853bc28198cced3df713aa117a1e",
+      "result": {
+        "count": 18,
+        "matches": []
+      }
+    },
+    {
+      "url": "https://api.github.com/users/elder-plinius/repos?per_page=100&type=owner",
+      "utc_start": "2026-12-29T19:19:56.160154+00:00",
+      "utc_end": "2026-12-29T19:19:56.760951+00:00",
+      "bytes": 270985,
+      "sha256": "ab3c18225b3fd284830095559e4be7cbe365fad15ac582390eab6df88e7dcf32",
+      "result": {
+        "public": 49,
+        "relevant": []
+      }
+    },
+    {
+      "url": "https://huggingface.co/api/datasets?author=jfdm&limit=100",
+      "utc_start": "2026-12-29T19:20:13.697652+00:00",
+      "utc_end": "2026-12-29T19:20:13.809418+00:00",
+      "bytes": 2,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "result": {
+        "count": 0,
+        "matches": []
+      }
+    },
+    {
+      "url": "https://huggingface.co/api/models?author=jfdm&limit=100",
+      "utc_start": "2026-12-29T19:20:13.809563+00:00",
+      "utc_end": "2026-12-29T19:20:13.901594+00:00",
+      "bytes": 2,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "result": {
+        "count": 0,
+        "matches": []
+      }
+    },
+    {
+      "url": "https://huggingface.co/api/spaces?author=jfdm&limit=100",
+      "utc_start": "2026-12-29T19:20:13.901757+00:00",
+      "utc_end": "2026-12-29T19:20:13.986190+00:00",
+      "bytes": 2,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "result": {
+        "count": 0,
+        "matches": []
+      }
+    },
+    {
+      "url": "https://huggingface.co/api/collections?owner=jfdm&limit=100",
+      "utc_start": "2026-12-29T19:20:13.986329+00:00",
+      "utc_end": "2026-12-29T19:20:14.070608+00:00",
+      "bytes": 2,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "result": {
+        "count": 0,
+        "matches": []
+      }
+    },
+    {
+      "url": "https://huggingface.co/api/datasets?author=MESS-2020-1&limit=100",
+      "utc_start": "2026-12-29T19:20:14.070739+00:00",
+      "utc_end": "2026-12-29T19:20:14.161274+00:00",
+      "bytes": 2,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "result": {
+        "count": 0,
+        "matches": []
+      }
+    },
+    {
+      "url": "https://huggingface.co/api/models?author=MESS-2020-1&limit=100",
+      "utc_start": "2026-12-29T19:20:14.161405+00:00",
+      "utc_end": "2026-12-29T19:20:14.259365+00:00",
+      "bytes": 2,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "result": {
+        "count": 0,
+        "matches": []
+      }
+    },
+    {
+      "url": "https://huggingface.co/api/spaces?author=MESS-2020-1&limit=100",
+      "utc_start": "2026-12-29T19:20:14.259493+00:00",
+      "utc_end": "2026-12-29T19:20:14.349656+00:00",
+      "bytes": 2,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "result": {
+        "count": 0,
+        "matches": []
+      }
+    },
+    {
+      "url": "https://huggingface.co/api/collections?owner=MESS-2020-1&limit=100",
+      "utc_start": "2026-12-29T19:20:14.349770+00:00",
+      "utc_end": "2026-12-29T19:20:14.432319+00:00",
+      "bytes": 2,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "result": {
+        "count": 0,
+        "matches": []
+      }
+    },
+    {
+      "url": "https://huggingface.co/api/datasets?author=addy4&limit=100",
+      "utc_start": "2026-12-29T19:20:14.432486+00:00",
+      "utc_end": "2026-12-29T19:20:14.518178+00:00",
+      "bytes": 2,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "result": {
+        "count": 0,
+        "matches": []
+      }
+    },
+    {
+      "url": "https://huggingface.co/api/models?author=addy4&limit=100",
+      "utc_start": "2026-12-29T19:20:14.518300+00:00",
+      "utc_end": "2026-12-29T19:20:14.606890+00:00",
+      "bytes": 2,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "result": {
+        "count": 0,
+        "matches": []
+      }
+    },
+    {
+      "url": "https://huggingface.co/api/spaces?author=addy4&limit=100",
+      "utc_start": "2026-12-29T19:20:14.607076+00:00",
+      "utc_end": "2026-12-29T19:20:14.701825+00:00",
+      "bytes": 2,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "result": {
+        "count": 0,
+        "matches": []
+      }
+    },
+    {
+      "url": "https://huggingface.co/api/collections?owner=addy4&limit=100",
+      "utc_start": "2026-12-29T19:20:14.701951+00:00",
+      "utc_end": "2026-12-29T19:20:14.791173+00:00",
+      "bytes": 2,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "result": {
+        "count": 0,
+        "matches": []
+      }
+    },
+    {
+      "url": "https://huggingface.co/api/datasets?author=joshmackwilliams&limit=100",
+      "utc_start": "2026-12-29T19:20:14.791318+00:00",
+      "utc_end": "2026-12-29T19:20:14.877338+00:00",
+      "bytes": 2,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "result": {
+        "count": 0,
+        "matches": []
+      }
+    },
+    {
+      "url": "https://huggingface.co/api/models?author=joshmackwilliams&limit=100",
+      "utc_start": "2026-12-29T19:20:14.877467+00:00",
+      "utc_end": "2026-12-29T19:20:14.970125+00:00",
+      "bytes": 2,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "result": {
+        "count": 0,
+        "matches": []
+      }
+    },
+    {
+      "url": "https://huggingface.co/api/spaces?author=joshmackwilliams&limit=100",
+      "utc_start": "2026-12-29T19:20:14.970251+00:00",
+      "utc_end": "2026-12-29T19:20:15.074463+00:00",
+      "bytes": 2,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "result": {
+        "count": 0,
+        "matches": []
+      }
+    },
+    {
+      "url": "https://huggingface.co/api/collections?owner=joshmackwilliams&limit=100",
+      "utc_start": "2026-12-29T19:20:15.074641+00:00",
+      "utc_end": "2026-12-29T19:20:15.160789+00:00",
+      "bytes": 2,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "result": {
+        "count": 0,
+        "matches": []
+      }
+    },
+    {
+      "url": "https://huggingface.co/api/datasets?author=elder-plinius&limit=100",
+      "utc_start": "2026-12-29T19:20:15.160916+00:00",
+      "utc_end": "2026-12-29T19:20:15.247399+00:00",
+      "bytes": 2,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "result": {
+        "count": 0,
+        "matches": []
+      }
+    },
+    {
+      "url": "https://huggingface.co/api/models?author=elder-plinius&limit=100",
+      "utc_start": "2026-12-29T19:20:15.247527+00:00",
+      "utc_end": "2026-12-29T19:20:15.338882+00:00",
+      "bytes": 2,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "result": {
+        "count": 0,
+        "matches": []
+      }
+    },
+    {
+      "url": "https://huggingface.co/api/spaces?author=elder-plinius&limit=100",
+      "utc_start": "2026-12-29T19:20:15.339014+00:00",
+      "utc_end": "2026-12-29T19:20:15.468550+00:00",
+      "bytes": 2,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "result": {
+        "count": 0,
+        "matches": []
+      }
+    },
+    {
+      "url": "https://huggingface.co/api/collections?owner=elder-plinius&limit=100",
+      "utc_start": "2026-12-29T19:20:15.468694+00:00",
+      "utc_end": "2026-12-29T19:20:15.558373+00:00",
+      "bytes": 2,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "result": {
+        "count": 0,
+        "matches": []
+      }
+    }
+  ]
+}

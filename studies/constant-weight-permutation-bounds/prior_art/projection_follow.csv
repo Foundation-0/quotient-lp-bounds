@@ -1,0 +1,13 @@
+id,url,status,utc,bytes,sha256
+crick,https://raw.githubusercontent.com/Keven-Crick/permutation-codes-beyond-character-bound/HEAD/latex/main.pdf,200,2026-12-29T19:28:28Z,667770,3c6122fd05121b9efcedf6d0820795dbec33b8ca9de04a3fdde479ed4962af20
+cricktex,https://raw.githubusercontent.com/Keven-Crick/permutation-codes-beyond-character-bound/HEAD/latex/main.tex,200,2026-12-29T19:28:28Z,89773,c9db525d5e2267784284ed3235704c791d31ffb3ce2779cc5bb074a0922eb881
+permd0,https://api.datacite.org/dois?page%5Bsize%5D=250&query=%22permutation%20codes%22%20AND%20%22upper%20bounds%22%20AND%20%22Hamming%22,200,2026-12-29T19:28:43Z,130601,c6f0149fc9948a294592fc5d8ba91febd66ed7d3bfd21f11d4d5c14f76addcda
+permz0,https://zenodo.org/api/records?size=25&q=%22permutation%20codes%22%20AND%20%22upper%20bounds%22%20AND%20%22Hamming%22,200,2026-12-29T19:28:31Z,34571,02bdee0c552f7d12e15e82931f522b8c0c97273ed44c3e25cde8c8a076e318a5
+permd1,https://api.datacite.org/dois?page%5Bsize%5D=250&query=%22M%289%2C5%29%22%20AND%20%22permutation%22,200,2026-12-29T19:28:41Z,178,93290a8f1f71111c63daef1d1a667740f917363b826dcddf80fba2021d2be92b
+permz1,https://zenodo.org/api/records?size=25&q=%22M%289%2C5%29%22%20AND%20%22permutation%22,200,2026-12-29T19:28:30Z,460,d4dee85b4c034a9b0a804e6356a5000d30b7dd9d797a15c5e94122f2533a3f3e
+permd2,https://api.datacite.org/dois?page%5Bsize%5D=250&query=%22M%2810%2C5%29%22%20AND%20%22permutation%22,200,2026-12-29T19:28:48Z,9334,77cc6b93e5bd4411d10701abebaf0566d136f71d2bd86df4395cd272b4c5a944
+permz2,https://zenodo.org/api/records?size=25&q=%22M%2810%2C5%29%22%20AND%20%22permutation%22,200,2026-12-29T19:28:34Z,8002,1a64a4abd344554a1131765b9efffe1b3b2bf1406c53270ea8d23e9da5f12bfe
+permd3,https://api.datacite.org/dois?page%5Bsize%5D=250&query=%22permutation%20codes%22%20AND%20%22Tarnanen%22,200,2026-12-29T19:28:48Z,182,619e288122da392b1a14bb0b0e8a3821ba280d9ca338715b20d816fcbe094f81
+permz3,https://zenodo.org/api/records?size=25&q=%22permutation%20codes%22%20AND%20%22Tarnanen%22,200,2026-12-29T19:28:43Z,468,1d166d1c271759adb799a8b9673e44948446dbeb0c029649c8a9dd9d252d0887
+permd4,https://api.datacite.org/dois?page%5Bsize%5D=250&query=%22permutation%20codes%22%20AND%20%22character%22,200,2026-12-29T19:28:58Z,20844,1c69a20bfb6492520a01f60157983336bce86ac4255e02e78c127dad3bfa068b
+permz4,https://zenodo.org/api/records?size=25&q=%22permutation%20codes%22%20AND%20%22character%22,200,2026-12-29T19:28:44Z,10167,2cacf9d3efa64b831c964fbfd01529ad119a9c59b724e0d1454ea6e40105ea86

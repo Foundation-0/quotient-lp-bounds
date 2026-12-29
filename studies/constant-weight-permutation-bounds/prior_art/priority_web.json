@@ -1,0 +1,97 @@
+[
+ {
+  "q": "\"A(33,10,7)\" \"135\" upper codes Johnson shift Krenzke 2026",
+  "utc": "2026-12-29 19:21:42 UTC",
+  "urls": [
+   "https://www.scribd.com/document/143734458/Muthu-Nabi-%E0%B4%AE%E0%B5%81%E0%B4%A4-%E0%B4%A4-%E0%B4%A8%E0%B4%AC%E0%B4%BF",
+   "https://dokumen.pub/vite-parallele-vol-iv-4-8802049416.html",
+   "https://www.academia.edu/126725798/La_competenza_tecnica_dei_giuristi_nellambito_del_tessile_lesempio_dei_legati_di_abbigliamento",
+   "https://www.academia.edu/126426545/S_Antolini_J_Piccinini_Studi_sul_tessile_e_la_tessitura_nel_Mediterraneo_antico_Macerata_2024"
+  ]
+ },
+ {
+  "q": "\"A(33, 10, 7)\" \"136\" upper bounds constant-weight code shell bound 2026",
+  "utc": "2026-12-29 19:21:43 UTC",
+  "urls": [
+   "https://interplane.io/library/",
+   "https://studylib.net/doc/28542894/hacker-s-delight-2nd-edition",
+   "https://www.academia.edu/184024310/Null_Constraint_Theory_Mass_as_the_Failure_of_Closure",
+   "https://lnb.com.br/wp-content/uploads/2026/04/SUMULA-355-UFC-CAX-NBB-2025-2026-09-04-2026-19-30.pdf#page=1"
+  ]
+ },
+ {
+  "q": "site:github.com \"33,10,7\" \"135\" constant weight codes upper bound",
+  "utc": "2026-12-29 19:21:45 UTC",
+  "urls": []
+ },
+ {
+  "q": "site:github.com \"33-10-7\" upper bound constant weight SDP",
+  "utc": "2026-12-29 19:21:47 UTC",
+  "urls": [
+   "https://gist.github.com/cyanseek/32687fde4d82ed391b8058a6a621beba/e3a9851d261bf979cbf37fe324fffaa60383a42d"
+  ]
+ },
+ {
+  "q": "site:zenodo.org \"A(33,10,7)\" upper bounds 135 136",
+  "utc": "2026-12-29 19:21:48 UTC",
+  "urls": []
+ },
+ {
+  "q": "site:hexagonmath.org \"constant weight\" code upper bounds 33 10 7",
+  "utc": "2026-12-29 19:21:50 UTC",
+  "urls": [
+   "https://hexagonmath.org/pdf/2612.08592v1#page=16",
+   "https://hexagonmath.org/2612.08592v1",
+   "https://hexagonmath.org/pdf/2612.08592v1#page=3",
+   "https://hexagonmath.org/pdf/2612.05743v1#page=12",
+   "https://hexagonmath.org/2612.05743v1",
+   "https://hexagonmath.org/pdf/2611.00358v2#page=2",
+   "https://hexagonmath.org/pdf/2612.10582v1#page=22"
+  ]
+ },
+ {
+  "q": "\"19,17\" 494 permutation arrays PA(19,17) permutation codes new bound polynomials",
+  "utc": "2026-12-29 19:21:52 UTC",
+  "urls": [
+   "https://www.researchgate.net/publication/220638265_A_new_table_of_permutation_codes",
+   "https://www.math.rwth-aachen.de/~Frank.Luebeck/data/ConwayPol/CP19.html",
+   "https://www.scribd.com/document/93200373/Proceedings-of-IC2IT2012",
+   "https://ftp.math.rwth-aachen.de/~Frank.Luebeck/data/ConwayPol/CP19.html"
+  ]
+ },
+ {
+  "q": "site:github.com \"M(19,17)\" \"permutation\" 494 new bounds",
+  "utc": "2026-12-29 19:21:54 UTC",
+  "urls": []
+ },
+ {
+  "q": "site:arxiv.org permutation arrays Hamming distance n-2 prime permutation codes union affine 19 length",
+  "utc": "2026-12-29 19:21:55 UTC",
+  "urls": [
+   "https://arxiv.org/abs/1511.04494",
+   "https://arxiv.org/abs/2612.06826",
+   "https://arxiv.org/pdf/1005.1598#page=1",
+   "https://arxiv.org/abs/0801.3983",
+   "https://arxiv.org/abs/1804.03768",
+   "https://arxiv.org/pdf/2111.02119#page=2",
+   "https://arxiv.org/pdf/1408.1147#page=3",
+   "https://arxiv.org/pdf/cs/0506087#page=1",
+   "https://arxiv.org/pdf/1408.1147#page=2"
+  ]
+ },
+ {
+  "q": "site:github.com \"A(21,4,9)\" \"A(23,4,9)\" constant weight codes",
+  "utc": "2026-12-29 19:21:58 UTC",
+  "urls": []
+ },
+ {
+  "q": "\"A(21,4,9)\" \"17190\" binary constant weight codes",
+  "utc": "2026-12-29 19:22:00 UTC",
+  "urls": []
+ },
+ {
+  "q": "\"A(23,4,9)\" \"41445\" upper or lower bound binary constant weight codes",
+  "utc": "2026-12-29 19:22:01 UTC",
+  "urls": []
+ }
+]

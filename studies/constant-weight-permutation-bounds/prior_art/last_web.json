@@ -1,0 +1,70 @@
+[
+ {
+  "q": "\"A(24,4,9)\" \"59981\" binary constant weight Brouwer Gupta \"59,981\"",
+  "utc": "2026-12-29 19:32:42 UTC",
+  "urls": []
+ },
+ {
+  "q": "\"24,4,9\" \"59908\" \"Gupta\" \"59981\" codes Brouwer",
+  "utc": "2026-12-29 19:32:44 UTC",
+  "urls": []
+ },
+ {
+  "q": "site:github.com \"A(24,4,9)\" \"59981\" constant weight code",
+  "utc": "2026-12-29 19:32:46 UTC",
+  "urls": []
+ },
+ {
+  "q": "site:iris.unimore.it \"The Maximum Clique Problem\" Barta permutation hamming \"Results\" graph n = 7 Table clique number bounds",
+  "utc": "2026-12-29 19:32:48 UTC",
+  "urls": [
+   "https://iris.unimore.it/retrieve/e31e1250-6e9a-987f-e053-3705fe0a095a/Barta-Montemanni2022_Article_TheMaximumCliqueProblemForPerm.pdf#page=13",
+   "https://iris.unimore.it/retrieve/fedc0580-82f7-4b2e-bbb9-27a0ce754bd6/algorithms-13-00253-v2.pdf#page=4",
+   "https://iris.unimore.it/retrieve/b81c8fd5-0563-4f1f-a6f2-a681dac53a2b/9781643684093.pdf#page=4",
+   "https://iris.unimore.it/retrieve/e2d56e6b-9aae-4802-9f36-29a1cbc1fd88/1-s2.0-S2192440622000259-main.pdf#page=5"
+  ]
+ },
+ {
+  "q": "site:github.com \"Hamming\" permutation codes integer \"upper bounds\" Bogaerts distance coset 2026 M(9,6)",
+  "utc": "2026-12-29 19:32:50 UTC",
+  "urls": [
+   "https://github.com/jpbruneton/open_quantum_problems/blob/main/docs/reviews/2026-12-21-literature-update.md",
+   "https://github.com/sagemath/sage/blob/develop/src/sage/coding/delsarte_bounds.py",
+   "https://github.com/Lcrypto/BG2_Number_Geometry_Code_Distance",
+   "https://github.com/elder-plinius/V3R1T4S/blob/main/known-knowns/bigger-codes/README.md",
+   "https://github.com/Robby955/mo-413935-research/blob/main/LITERATURE.md",
+   "https://github.com/Stavan-Jain/qec-lab/blob/main/experiments/bb_lab/HANDOFF.md",
+   "https://github.com/piatra-institute/frontier-atlas/blob/main/mathematics/36_covering_codes_football_pool/01_baseline/prompt.md",
+   "https://github.com/sagemath/sagelib/blob/master/sage/coding/linear_code.py",
+   "https://github.com/Lcrypto/Upper-bound-on-code-distance-of-QC-LDPC-codes-based-on-MacKay-Vontobel-Smarandache"
+  ]
+ },
+ {
+  "q": "site:arxiv.org Hamming permutation code bounds length 13 14 integer character 2026 coset",
+  "utc": "2026-12-29 19:32:51 UTC",
+  "urls": [
+   "https://arxiv.org/abs/2612.06826",
+   "https://arxiv.org/abs/1611.07188",
+   "https://arxiv.org/abs/0801.3986",
+   "https://arxiv.org/pdf/1808.06555#page=2",
+   "https://arxiv.org/abs/2612.04713",
+   "https://arxiv.org/pdf/1103.3933#page=3",
+   "https://arxiv.org/pdf/quant-ph/0112105#page=5",
+   "https://arxiv.org/pdf/2111.02119#page=2",
+   "https://arxiv.org/pdf/1512.07634#page=8"
+  ]
+ },
+ {
+  "q": "site:zenodo.org \"permutation codes\" \"upper bounds\" Hamming 2026 \"Bogaerts\"",
+  "utc": "2026-12-29 19:32:53 UTC",
+  "urls": []
+ },
+ {
+  "q": "site:github.com \"permutation codes\" \"upper bounds\" 2026 S_n character method LP 2026",
+  "utc": "2026-12-29 19:32:54 UTC",
+  "urls": [
+   "https://github.com/openai/math/blob/main/overview.tex?utm_source=chatgpt.com",
+   "https://gist.github.com/Benjins/7d849283780f6e9151057bf0139a2c84?permalink_comment_id=6511011"
+  ]
+ }
+]
