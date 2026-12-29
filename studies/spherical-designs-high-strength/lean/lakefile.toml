@@ -1,0 +1,6 @@
+name = "SphericalDesignsCert"
+version = "0.1.0"
+defaultTargets = ["SphericalDesignsCert"]
+
+[[lean_lib]]
+name = "SphericalDesignsCert"
