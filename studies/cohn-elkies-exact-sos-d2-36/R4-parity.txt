@@ -1,0 +1,7 @@
+Python 3.14.8
+-I -B  25630c36611543f928d8b8aeec879ab65ab86f62435717171c366ca80a00f6ad
+-I -O -B  25630c36611543f928d8b8aeec879ab65ab86f62435717171c366ca80a00f6ad
+-I -B -W error  25630c36611543f928d8b8aeec879ab65ab86f62435717171c366ca80a00f6ad
+PASS 3/3 byte-identical verifier outputs (SHA-256 above)
+PASS 3/3 byte-identical theta audits
+PASS 9 theta enclosures (68 decimal places), lower displays and relative shortfalls
