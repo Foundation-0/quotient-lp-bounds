@@ -1,0 +1,316 @@
+Source audit passed
+REJECT increment numerator | off sphere
+REJECT distinct near-copy | pair at or above benchmark
+REJECT repeated unit vector | pair at or above benchmark
+REJECT lost column | noninteger or wrong width
+REJECT boolean | noninteger or wrong width
+REJECT negative denominator | nonpositive denominator
+REJECT missing point | row count
+REJECT wrong dimension | dimension or size
+REJECT forged incumbent | incorrect baseline
+REJECT forged inheritance | incorrect baseline
+REJECT understated maximum | wrong exact maximum
+REJECT wrong witness | wrong contact
+REJECT wrong multiplicity | wrong contact
+REJECT duplicate field | duplicate JSON key
+REJECT decimal JSON | noninteger JSON number
+REJECT NaN | noninteger JSON number
+REJECT equality | pair at or above benchmark
+REJECT half tick | same twelve-place ceiling
+PASS 13 107 refinement explicit 107 0.257042800957 -> 0.257042800956 ticks 1 pairs 5671
+PASS 13 114 refinement explicit 114 0.262874490554 -> 0.262874490553 ticks 1 pairs 6441
+PASS 13 124 refinement explicit 124 0.274769039949 -> 0.274769039948 ticks 1 pairs 7626
+PASS 13 126 refinement explicit 126 0.275876734053 -> 0.275876734046 ticks 7 pairs 7875
+PASS 13 130 refinement explicit 130 0.282233511043 -> 0.282233511042 ticks 1 pairs 8385
+PASS 13 143 refinement explicit 143 0.294223253538 -> 0.294223253537 ticks 1 pairs 10153
+PASS 13 186 refinement explicit 186 0.316361147451 -> 0.316361147450 ticks 1 pairs 17205
+PASS 13 190 refinement explicit 190 0.320578201120 -> 0.320578201119 ticks 1 pairs 17955
+PASS 13 191 refinement explicit 191 0.321359026119 -> 0.321359026118 ticks 1 pairs 18145
+PASS 13 199 refinement explicit 199 0.328605962761 -> 0.328605962760 ticks 1 pairs 19701
+PASS 13 201 refinement explicit 201 0.329053446404 -> 0.329053446403 ticks 1 pairs 20100
+PASS 14 129 refinement explicit 129 0.255280861870 -> 0.255280861869 ticks 1 pairs 8256
+PASS 14 142 refinement explicit 142 0.269113702551 -> 0.269113702550 ticks 1 pairs 10011
+PASS 14 157 refinement explicit 157 0.275913526186 -> 0.275913526185 ticks 1 pairs 12246
+PASS 14 180 refinement explicit 180 0.294059207765 -> 0.294059207764 ticks 1 pairs 16110
+PASS 14 185 refinement explicit 185 0.294068463938 -> 0.294068463937 ticks 1 pairs 17020
+PASS 14 187 refinement explicit 187 0.294112766749 -> 0.294112766748 ticks 1 pairs 17391
+PASS 15 159 refinement explicit 159 0.252537788257 -> 0.252537788254 ticks 3 pairs 12561
+PASS 15 176 refinement explicit 176 0.256930781260 -> 0.256930781259 ticks 1 pairs 15400
+PASS 15 179 refinement explicit 179 0.257104460494 -> 0.257104460493 ticks 1 pairs 15931
+PASS 16 87 refinement explicit 87 0.168557452058 -> 0.168557452057 ticks 1 pairs 3741
+PASS 16 116 refinement explicit 116 0.192447736184 -> 0.192447736183 ticks 1 pairs 6670
+PASS 16 125 refinement explicit 125 0.199987402886 -> 0.199987402885 ticks 1 pairs 7750
+PASS 16 127 refinement explicit 127 0.199994127971 -> 0.199994127970 ticks 1 pairs 8001
+PASS 16 170 refinement explicit 170 0.237375015057 -> 0.237375015056 ticks 1 pairs 14365
+PASS 16 201 refinement explicit 201 0.249711506991 -> 0.249711506990 ticks 1 pairs 20100
+PASS 16 202 refinement explicit 202 0.249792389583 -> 0.249792389582 ticks 1 pairs 20301
+PASS 16 205 refinement explicit 205 0.249868396851 -> 0.249868396850 ticks 1 pairs 20910
+PASS 16 206 refinement explicit 206 0.249911680724 -> 0.249911680723 ticks 1 pairs 21115
+PASS 16 207 refinement explicit 207 0.249933130015 -> 0.249933130014 ticks 1 pairs 21321
+PASS 16 208 refinement explicit 208 0.249953564492 -> 0.249953564491 ticks 1 pairs 21528
+PASS 16 210 refinement explicit 210 0.249967717276 -> 0.249967717275 ticks 1 pairs 21945
+PASS 16 211 refinement explicit 211 0.249983096984 -> 0.249983096983 ticks 1 pairs 22155
+PASS 16 212 refinement explicit 212 0.249986386272 -> 0.249986386271 ticks 1 pairs 22366
+PASS 16 213 refinement explicit 213 0.249988770758 -> 0.249988770757 ticks 1 pairs 22578
+PASS 17 90 refinement explicit 90 0.163881972900 -> 0.163881972899 ticks 1 pairs 4005
+PASS 17 98 refinement explicit 98 0.168144371433 -> 0.168144371432 ticks 1 pairs 4753
+PASS 17 105 refinement explicit 105 0.170735590197 -> 0.170735590196 ticks 1 pairs 5460
+PASS 17 138 refinement explicit 138 0.199947922928 -> 0.199947922927 ticks 1 pairs 9453
+PASS 17 143 refinement explicit 143 0.201916550715 -> 0.201916550714 ticks 1 pairs 10153
+PASS 17 146 refinement explicit 146 0.202332298616 -> 0.202332298615 ticks 1 pairs 10585
+PASS 17 148 refinement explicit 148 0.202583388843 -> 0.202583388842 ticks 1 pairs 10878
+PASS 17 151 refinement explicit 151 0.202865462736 -> 0.202865462735 ticks 1 pairs 11325
+PASS 17 152 refinement explicit 152 0.202891147497 -> 0.202891147496 ticks 1 pairs 11476
+PASS 17 153 refinement explicit 153 0.202896145404 -> 0.202896145403 ticks 1 pairs 11628
+PASS 17 154 refinement explicit 154 0.202901262081 -> 0.202901262080 ticks 1 pairs 11781
+PASS 17 158 refinement explicit 158 0.202906523342 -> 0.202906523341 ticks 1 pairs 12403
+PASS 17 160 refinement inherited 161 0.202913542172 -> 0.202913489481 ticks 52691 pairs 12720
+PASS 17 161 refinement explicit 161 0.202913542172 -> 0.202913541349 ticks 823 pairs 12880
+PASS 17 181 refinement explicit 181 0.225828025932 -> 0.225828025931 ticks 1 pairs 16290
+PASS 17 183 refinement explicit 183 0.227162617307 -> 0.227162617306 ticks 1 pairs 16653
+PASS 17 219 refinement explicit 219 0.246859934930 -> 0.246859934929 ticks 1 pairs 23871
+PASS 17 220 refinement explicit 220 0.247061028111 -> 0.247061028110 ticks 1 pairs 24090
+PASS 18 103 refinement explicit 103 0.159342025560 -> 0.159342025558 ticks 2 pairs 5253
+PASS 18 137 refinement explicit 137 0.190045978515 -> 0.190045978514 ticks 1 pairs 9316
+PASS 18 138 refinement explicit 138 0.190182055296 -> 0.190182055295 ticks 1 pairs 9453
+PASS 18 169 refinement explicit 169 0.202877227909 -> 0.202877227908 ticks 1 pairs 14196
+PASS 18 170 refinement explicit 170 0.202899110018 -> 0.202899110017 ticks 1 pairs 14365
+PASS 18 179 refinement explicit 179 0.214550494296 -> 0.214550494295 ticks 1 pairs 15931
+PASS 18 180 refinement explicit 180 0.214564967907 -> 0.214564967906 ticks 1 pairs 16110
+PASS 18 181 refinement explicit 181 0.214575408499 -> 0.214575408498 ticks 1 pairs 16290
+PASS 18 182 refinement explicit 182 0.214576180415 -> 0.214576180414 ticks 1 pairs 16471
+PASS 18 183 refinement explicit 183 0.214579023231 -> 0.214579023230 ticks 1 pairs 16653
+PASS 18 184 refinement explicit 184 0.214579570278 -> 0.214579570277 ticks 1 pairs 16836
+PASS 18 185 refinement explicit 185 0.214580160220 -> 0.214580160219 ticks 1 pairs 17020
+PASS 19 95 algebraic inherited 102 0.142857142858 -> 0.142857142850 ticks 8 pairs 4465
+PASS 19 96 algebraic inherited 102 0.142857142858 -> 0.142857142853 ticks 5 pairs 4560
+PASS 19 97 algebraic inherited 102 0.142857142858 -> 0.142857142856 ticks 2 pairs 4656
+PASS 19 98 algebraic inherited 102 0.142857142858 -> 0.142857142857 ticks 1 pairs 4753
+PASS 19 107 refinement explicit 107 0.152719005910 -> 0.152719005909 ticks 1 pairs 5671
+PASS 19 111 refinement explicit 111 0.153408787822 -> 0.153408787821 ticks 1 pairs 6105
+PASS 19 144 refinement explicit 144 0.179561431737 -> 0.179561431736 ticks 1 pairs 10296
+PASS 19 146 refinement explicit 146 0.180685022964 -> 0.180685022963 ticks 1 pairs 10585
+PASS 20 184 refinement inherited 188 0.189189175770 -> 0.189189175686 ticks 84 pairs 16836
+PASS 20 185 refinement inherited 188 0.189189175770 -> 0.189189175691 ticks 79 pairs 17020
+PASS 20 186 refinement inherited 188 0.189189175770 -> 0.189189175696 ticks 74 pairs 17205
+PASS 20 187 refinement inherited 188 0.189189175770 -> 0.189189175701 ticks 69 pairs 17391
+PASS 20 188 refinement explicit 188 0.189189175770 -> 0.189189175730 ticks 40 pairs 17578
+PASS 20 189 refinement inherited 190 0.189189176133 -> 0.189189176095 ticks 38 pairs 17766
+PASS 20 190 refinement explicit 190 0.189189176133 -> 0.189189176130 ticks 3 pairs 17955
+PASS 25 68 refinement explicit 68 0.066215359356 -> 0.066215359348 ticks 8 pairs 2278
+PASS 25 103 refinement explicit 103 0.090790413003 -> 0.090790413002 ticks 1 pairs 5253
+PASS 25 104 refinement explicit 104 0.090821932761 -> 0.090821932760 ticks 1 pairs 5356
+PASS 25 105 refinement explicit 105 0.090839267775 -> 0.090839267774 ticks 1 pairs 5460
+PASS 25 108 refinement explicit 108 0.090909088925 -> 0.090909088924 ticks 1 pairs 5778
+PASS 25 110 refinement explicit 110 0.099480967523 -> 0.099480967522 ticks 1 pairs 5995
+PASS 25 115 refinement explicit 115 0.104983766612 -> 0.104983766610 ticks 2 pairs 6555
+PASS 25 126 refinement explicit 126 0.111103881112 -> 0.111103881111 ticks 1 pairs 7875
+PASS 25 136 refinement explicit 136 0.125771556901 -> 0.125771556900 ticks 1 pairs 9180
+PASS 25 157 refinement explicit 157 0.135091911946 -> 0.135091911945 ticks 1 pairs 12246
+PASS 25 159 refinement explicit 159 0.135825531832 -> 0.135825531831 ticks 1 pairs 12561
+PASS 25 167 refinement explicit 167 0.142680935067 -> 0.142680935066 ticks 1 pairs 13861
+PASS 25 169 refinement explicit 169 0.142731801085 -> 0.142731800995 ticks 90 pairs 14196
+PASS 25 170 refinement explicit 170 0.142741278224 -> 0.142741278214 ticks 10 pairs 14365
+PASS 25 171 refinement explicit 171 0.142814554349 -> 0.142814554340 ticks 9 pairs 14535
+PASS 25 172 refinement explicit 172 0.142817209607 -> 0.142817209606 ticks 1 pairs 14706
+PASS 25 176 refinement explicit 176 0.142831840101 -> 0.142831840100 ticks 1 pairs 15400
+PASS 25 177 refinement explicit 177 0.142834968096 -> 0.142834968095 ticks 1 pairs 15576
+PASS 25 179 refinement explicit 179 0.142854472890 -> 0.142854472889 ticks 1 pairs 15931
+PASS 25 213 refinement explicit 213 0.156888660114 -> 0.156888660113 ticks 1 pairs 22578
+PASS 26 66 refinement explicit 66 0.051797462892 -> 0.051797462891 ticks 1 pairs 2145
+PASS 26 72 algebraic explicit 72 0.067311028588 -> 0.067311028490 ticks 98 pairs 2556
+PASS 26 73 algebraic inherited 74 0.067311028589 -> 0.067311028560 ticks 29 pairs 2628
+PASS 26 74 algebraic explicit 74 0.067311028589 -> 0.067311028570 ticks 19 pairs 2701
+PASS 26 102 refinement explicit 102 0.089663459731 -> 0.089663459730 ticks 1 pairs 5151
+PASS 26 103 refinement explicit 103 0.090044431518 -> 0.090044431509 ticks 9 pairs 5253
+PASS 26 106 refinement explicit 106 0.090355745655 -> 0.090355745654 ticks 1 pairs 5565
+PASS 26 109 refinement explicit 109 0.090604604561 -> 0.090604604560 ticks 1 pairs 5886
+PASS 26 121 refinement explicit 121 0.103326734717 -> 0.103326734716 ticks 1 pairs 7260
+PASS 26 127 refinement explicit 127 0.108976847988 -> 0.108976847987 ticks 1 pairs 8001
+PASS 26 131 refinement explicit 131 0.111052234841 -> 0.111052234833 ticks 8 pairs 8515
+PASS 26 141 refinement explicit 141 0.124909480155 -> 0.124908754746 ticks 725409 pairs 9870
+PASS 26 147 refinement explicit 147 0.128234141610 -> 0.128234141609 ticks 1 pairs 10731
+PASS 26 161 refinement explicit 161 0.135016434965 -> 0.135016434964 ticks 1 pairs 12880
+PASS 26 167 refinement explicit 167 0.136691097731 -> 0.136691097730 ticks 1 pairs 13861
+PASS 26 175 refinement explicit 175 0.142276926680 -> 0.142276926679 ticks 1 pairs 15225
+PASS 26 176 refinement explicit 176 0.142305865392 -> 0.142305865386 ticks 6 pairs 15400
+PASS 26 179 refinement explicit 179 0.142412577154 -> 0.142412577144 ticks 10 pairs 15931
+PASS 26 181 refinement explicit 181 0.142604497659 -> 0.142603547220 ticks 950439 pairs 16290
+PASS 26 182 refinement explicit 182 0.142703323869 -> 0.142699076507 ticks 4247362 pairs 16471
+PASS 26 184 refinement explicit 184 0.142788062920 -> 0.142788062919 ticks 1 pairs 16836
+PASS 26 185 refinement explicit 185 0.142856160676 -> 0.142856160675 ticks 1 pairs 17020
+PASS 26 187 refinement explicit 187 0.142856486253 -> 0.142856486252 ticks 1 pairs 17391
+PASS 26 190 refinement explicit 190 0.143823332002 -> 0.143823332001 ticks 1 pairs 17955
+PASS 26 191 refinement explicit 191 0.145099460312 -> 0.145099460311 ticks 1 pairs 18145
+PASS 26 192 refinement explicit 192 0.145365834851 -> 0.145365834850 ticks 1 pairs 18336
+PASS 26 195 refinement explicit 195 0.146113759348 -> 0.146113759347 ticks 1 pairs 18915
+PASS 26 197 refinement explicit 197 0.146369319763 -> 0.146369319762 ticks 1 pairs 19306
+PASS 26 198 refinement explicit 198 0.146579161217 -> 0.146579161216 ticks 1 pairs 19503
+PASS 26 200 refinement explicit 200 0.147091945084 -> 0.147091945083 ticks 1 pairs 19900
+PASS 26 204 refinement explicit 204 0.147182831636 -> 0.147182831635 ticks 1 pairs 20706
+PASS 27 59 algebraic explicit 59 0.039966730086 -> 0.039966671416 ticks 58670 pairs 1711
+PASS 27 74 refinement explicit 74 0.065988777782 -> 0.065988777781 ticks 1 pairs 2701
+PASS 27 107 refinement explicit 107 0.089593746568 -> 0.089593746567 ticks 1 pairs 5671
+PASS 27 108 refinement explicit 108 0.089639652912 -> 0.089639652904 ticks 8 pairs 5778
+PASS 27 109 refinement explicit 109 0.089907438965 -> 0.089907438964 ticks 1 pairs 5886
+PASS 27 111 refinement explicit 111 0.090148239892 -> 0.090148239891 ticks 1 pairs 6105
+PASS 27 112 refinement explicit 112 0.090635278280 -> 0.090629131980 ticks 6146300 pairs 6216
+PASS 27 127 refinement explicit 127 0.104506140387 -> 0.104506140386 ticks 1 pairs 8001
+PASS 27 132 refinement explicit 132 0.109148025234 -> 0.109148025233 ticks 1 pairs 8646
+PASS 27 133 refinement explicit 133 0.110390121716 -> 0.110385681329 ticks 4440387 pairs 8778
+PASS 27 134 refinement explicit 134 0.110931217852 -> 0.110931217851 ticks 1 pairs 8911
+PASS 27 135 refinement explicit 135 0.110974012242 -> 0.110974012241 ticks 1 pairs 9045
+PASS 27 151 refinement explicit 151 0.126642382573 -> 0.126642382572 ticks 1 pairs 11325
+PASS 27 152 refinement explicit 152 0.126862935284 -> 0.126862935283 ticks 1 pairs 11476
+PASS 27 156 refinement explicit 156 0.128234483594 -> 0.128234483593 ticks 1 pairs 12090
+PASS 27 166 refinement explicit 166 0.129703625022 -> 0.129703625021 ticks 1 pairs 13695
+PASS 27 170 refinement explicit 170 0.133426029557 -> 0.133426029556 ticks 1 pairs 14365
+PASS 27 173 refinement explicit 173 0.134789111063 -> 0.134789111062 ticks 1 pairs 14878
+PASS 27 184 refinement explicit 184 0.141961576171 -> 0.141960441928 ticks 1134243 pairs 16836
+PASS 27 185 refinement explicit 185 0.141991439364 -> 0.141990667269 ticks 772095 pairs 17020
+PASS 27 186 refinement explicit 186 0.142101088829 -> 0.142101088822 ticks 7 pairs 17205
+PASS 27 187 refinement explicit 187 0.142261463316 -> 0.142261463315 ticks 1 pairs 17391
+PASS 27 189 refinement explicit 189 0.142510276833 -> 0.142509504750 ticks 772083 pairs 17766
+PASS 27 190 refinement explicit 190 0.142682399717 -> 0.142682399716 ticks 1 pairs 17955
+PASS 27 201 refinement explicit 201 0.145842953867 -> 0.145842953866 ticks 1 pairs 20100
+PASS 27 205 refinement explicit 205 0.146512518335 -> 0.146512518334 ticks 1 pairs 20910
+PASS 27 206 refinement inherited 207 0.146789310974 -> 0.146789310385 ticks 589 pairs 21115
+PASS 27 207 refinement explicit 207 0.146789310974 -> 0.146789310768 ticks 206 pairs 21321
+PASS 27 208 refinement explicit 208 0.146859248464 -> 0.146859248458 ticks 6 pairs 21528
+PASS 27 210 refinement explicit 210 0.147035151422 -> 0.147035151411 ticks 11 pairs 21945
+PASS 27 220 refinement explicit 220 0.149248980138 -> 0.149248980137 ticks 1 pairs 24090
+PASS 28 95 refinement explicit 95 0.079410319070 -> 0.079410319069 ticks 1 pairs 4465
+PASS 28 101 refinement explicit 101 0.080684603156 -> 0.080684603148 ticks 8 pairs 5050
+PASS 28 108 refinement explicit 108 0.087809251227 -> 0.087809251226 ticks 1 pairs 5778
+PASS 28 111 refinement explicit 111 0.088913979089 -> 0.088913979081 ticks 8 pairs 6105
+PASS 28 114 refinement explicit 114 0.089676194374 -> 0.089676194373 ticks 1 pairs 6441
+PASS 28 154 refinement explicit 154 0.120180878350 -> 0.120180878349 ticks 1 pairs 11781
+PASS 28 158 refinement explicit 158 0.127291845426 -> 0.127291845425 ticks 1 pairs 12403
+PASS 28 164 refinement explicit 164 0.128088631999 -> 0.128088631914 ticks 85 pairs 13366
+PASS 28 190 refinement explicit 190 0.135372301554 -> 0.135372301553 ticks 1 pairs 17955
+PASS 28 198 refinement explicit 198 0.138143052027 -> 0.138143052026 ticks 1 pairs 19503
+PASS 28 204 refinement explicit 204 0.142862361752 -> 0.142862361751 ticks 1 pairs 20706
+PASS 28 205 refinement explicit 205 0.142881229533 -> 0.142881229532 ticks 1 pairs 20910
+PASS 28 211 refinement explicit 211 0.145627237680 -> 0.145627237677 ticks 3 pairs 22155
+PASS 28 212 refinement explicit 212 0.145775473629 -> 0.145775473543 ticks 86 pairs 22366
+PASS 28 213 refinement explicit 213 0.145953572078 -> 0.145953572077 ticks 1 pairs 22578
+PASS 28 214 refinement explicit 214 0.146118210746 -> 0.146118210745 ticks 1 pairs 22791
+PASS 29 90 refinement explicit 90 0.075185552497 -> 0.075185547778 ticks 4719 pairs 4005
+PASS 29 94 refinement explicit 94 0.077312416233 -> 0.077312416228 ticks 5 pairs 4371
+PASS 29 105 refinement explicit 105 0.080684710877 -> 0.080684710876 ticks 1 pairs 5460
+PASS 29 117 refinement explicit 117 0.089001711073 -> 0.089001711072 ticks 1 pairs 6786
+PASS 29 131 refinement explicit 131 0.097102988665 -> 0.097102988664 ticks 1 pairs 8515
+PASS 29 140 refinement explicit 140 0.105795450001 -> 0.105795450000 ticks 1 pairs 9730
+PASS 29 141 refinement explicit 141 0.106158470526 -> 0.106158470522 ticks 4 pairs 9870
+PASS 29 144 refinement explicit 144 0.106586178774 -> 0.106586178773 ticks 1 pairs 10296
+PASS 29 145 refinement explicit 145 0.106839185551 -> 0.106839185550 ticks 1 pairs 10440
+PASS 29 146 refinement explicit 146 0.106933476819 -> 0.106933476808 ticks 11 pairs 10585
+PASS 29 148 refinement explicit 148 0.111104419508 -> 0.111104419507 ticks 1 pairs 10878
+PASS 29 150 refinement explicit 150 0.111106527038 -> 0.111106527037 ticks 1 pairs 11175
+PASS 29 153 refinement explicit 153 0.111111019541 -> 0.111111019540 ticks 1 pairs 11628
+PASS 29 167 refinement explicit 167 0.127090921908 -> 0.127090921907 ticks 1 pairs 13861
+PASS 29 168 refinement explicit 168 0.127093034774 -> 0.127093034773 ticks 1 pairs 14028
+PASS 29 170 refinement explicit 170 0.127441048555 -> 0.127440952629 ticks 95926 pairs 14365
+PASS 29 171 refinement explicit 171 0.127650089661 -> 0.127649993150 ticks 96511 pairs 14535
+PASS 29 172 refinement explicit 172 0.127802510963 -> 0.127802510891 ticks 72 pairs 14706
+PASS 29 173 refinement explicit 173 0.127995909813 -> 0.127995909812 ticks 1 pairs 14878
+PASS 29 203 refinement explicit 203 0.137762019940 -> 0.137762019899 ticks 41 pairs 20503
+PASS 29 206 refinement explicit 206 0.142526783553 -> 0.142526783552 ticks 1 pairs 21115
+PASS 29 208 refinement explicit 208 0.142802470521 -> 0.142802470520 ticks 1 pairs 21528
+PASS 29 211 refinement explicit 211 0.142853334113 -> 0.142853334107 ticks 6 pairs 22155
+PASS 29 212 refinement explicit 212 0.142853808698 -> 0.142853808694 ticks 4 pairs 22366
+PASS 29 213 refinement explicit 213 0.142854166419 -> 0.142854166414 ticks 5 pairs 22578
+PASS 29 215 refinement explicit 215 0.142856791773 -> 0.142856791772 ticks 1 pairs 23005
+PASS 29 220 refinement explicit 220 0.145613527572 -> 0.145613527562 ticks 10 pairs 24090
+PASS 30 89 refinement explicit 89 0.070916383089 -> 0.070916348642 ticks 34447 pairs 3916
+PASS 30 90 refinement explicit 90 0.071353471408 -> 0.071353471407 ticks 1 pairs 4005
+PASS 30 113 refinement explicit 113 0.085011343750 -> 0.085011343749 ticks 1 pairs 6328
+PASS 30 115 refinement explicit 115 0.086211515405 -> 0.086211515356 ticks 49 pairs 6555
+PASS 30 116 refinement explicit 116 0.086227248269 -> 0.086227248261 ticks 8 pairs 6670
+PASS 30 117 refinement explicit 117 0.086258924361 -> 0.086258924360 ticks 1 pairs 6786
+PASS 30 120 refinement explicit 120 0.088436216089 -> 0.088436216088 ticks 1 pairs 7140
+PASS 30 121 refinement explicit 121 0.088692662556 -> 0.088692662489 ticks 67 pairs 7260
+PASS 30 130 refinement explicit 130 0.092615776994 -> 0.092615776993 ticks 1 pairs 8385
+PASS 30 131 refinement explicit 131 0.092940149607 -> 0.092940149606 ticks 1 pairs 8515
+PASS 30 133 refinement explicit 133 0.094599405424 -> 0.094599405423 ticks 1 pairs 8778
+PASS 30 137 refinement explicit 137 0.096551234826 -> 0.096551234825 ticks 1 pairs 9316
+PASS 30 147 refinement explicit 147 0.105125752095 -> 0.105125752094 ticks 1 pairs 10731
+PASS 30 148 refinement explicit 148 0.105323293036 -> 0.105323293035 ticks 1 pairs 10878
+PASS 30 149 refinement explicit 149 0.105508659379 -> 0.105503590073 ticks 5069306 pairs 11026
+PASS 30 150 refinement explicit 150 0.105696811350 -> 0.105696811349 ticks 1 pairs 11175
+PASS 30 156 refinement explicit 156 0.111086811369 -> 0.111086811368 ticks 1 pairs 12090
+PASS 30 167 refinement explicit 167 0.121912676310 -> 0.121912676309 ticks 1 pairs 13861
+PASS 30 175 refinement explicit 175 0.127326596268 -> 0.127326596267 ticks 1 pairs 15225
+PASS 30 177 refinement explicit 177 0.127643553945 -> 0.127638933967 ticks 4619978 pairs 15576
+PASS 30 178 refinement explicit 178 0.128221097128 -> 0.128221082855 ticks 14273 pairs 15753
+PASS 30 218 refinement explicit 218 0.142827967701 -> 0.142827967700 ticks 1 pairs 23653
+PASS 30 219 refinement explicit 219 0.142828275856 -> 0.142828275855 ticks 1 pairs 23871
+PASS 30 220 refinement explicit 220 0.142829719395 -> 0.142829719394 ticks 1 pairs 24090
+PASS 31 100 refinement explicit 100 0.073126226753 -> 0.073126226752 ticks 1 pairs 4950
+PASS 31 107 refinement explicit 107 0.078317366913 -> 0.078317366907 ticks 6 pairs 5671
+PASS 31 110 refinement explicit 110 0.078473608814 -> 0.078473608801 ticks 13 pairs 5995
+PASS 31 138 refinement explicit 138 0.093224603668 -> 0.093224603667 ticks 1 pairs 9453
+PASS 31 162 refinement explicit 162 0.111109464372 -> 0.111109464371 ticks 1 pairs 13041
+PASS 31 168 refinement explicit 168 0.116168419157 -> 0.116167647062 ticks 772095 pairs 14028
+PASS 31 169 refinement explicit 169 0.117243620431 -> 0.117243419549 ticks 200882 pairs 14196
+PASS 31 171 refinement explicit 171 0.119857643413 -> 0.119857643412 ticks 1 pairs 14535
+PASS 31 181 refinement explicit 181 0.126254029741 -> 0.126253640895 ticks 388846 pairs 16290
+PASS 31 184 refinement explicit 184 0.127844609438 -> 0.127844609437 ticks 1 pairs 16836
+PASS 31 185 refinement explicit 185 0.128013492928 -> 0.128013492927 ticks 1 pairs 17020
+PASS 31 188 refinement explicit 188 0.128169197736 -> 0.128169101225 ticks 96511 pairs 17578
+PASS 31 189 refinement inherited 190 0.128222883465 -> 0.128221285614 ticks 1597851 pairs 17766
+PASS 31 190 refinement explicit 190 0.128222883465 -> 0.128222879705 ticks 3760 pairs 17955
+PASS 31 192 refinement explicit 192 0.128227599846 -> 0.128227599845 ticks 1 pairs 18336
+PASS 31 193 refinement explicit 193 0.128228700571 -> 0.128228700570 ticks 1 pairs 18528
+PASS 31 197 refinement explicit 197 0.128235807943 -> 0.128235807942 ticks 1 pairs 19306
+PASS 31 201 refinement inherited 202 0.128237974317 -> 0.128237916159 ticks 58158 pairs 20100
+PASS 31 202 refinement explicit 202 0.128237974317 -> 0.128237974314 ticks 3 pairs 20301
+PASS 31 203 refinement explicit 203 0.128238130042 -> 0.128238130041 ticks 1 pairs 20503
+PASS 32 82 refinement explicit 82 0.050065704896 -> 0.050065704885 ticks 11 pairs 3321
+PASS 32 105 refinement explicit 105 0.075870095484 -> 0.075870095476 ticks 8 pairs 5460
+PASS 32 107 refinement explicit 107 0.076928311780 -> 0.076928311772 ticks 8 pairs 5671
+PASS 32 109 refinement explicit 109 0.077461473303 -> 0.077461473302 ticks 1 pairs 5886
+PASS 32 112 refinement explicit 112 0.078058775642 -> 0.078058775641 ticks 1 pairs 6216
+PASS 32 113 refinement explicit 113 0.078059800929 -> 0.078059800928 ticks 1 pairs 6328
+PASS 32 116 refinement explicit 116 0.079658503430 -> 0.079658503429 ticks 1 pairs 6670
+PASS 32 118 refinement explicit 118 0.080924719219 -> 0.080924719218 ticks 1 pairs 6903
+PASS 32 119 refinement explicit 119 0.081434459347 -> 0.081434459344 ticks 3 pairs 7021
+PASS 32 129 refinement explicit 129 0.085894905691 -> 0.085894905690 ticks 1 pairs 8256
+PASS 32 139 refinement explicit 139 0.090691021764 -> 0.090691021763 ticks 1 pairs 9591
+PASS 32 170 refinement explicit 170 0.112394507020 -> 0.112394507019 ticks 1 pairs 14365
+PASS 32 176 refinement explicit 176 0.118264593779 -> 0.118263821692 ticks 772087 pairs 15400
+PASS 32 177 refinement explicit 177 0.119524059424 -> 0.118758823604 ticks 765235820 pairs 15576
+PASS 32 178 refinement inherited 179 0.120307105730 -> 0.118996955225 ticks 1310150505 pairs 15753
+PASS 32 179 refinement explicit 179 0.120307105730 -> 0.120306720837 ticks 384893 pairs 15931
+PASS 32 180 refinement explicit 180 0.120419457723 -> 0.120419457722 ticks 1 pairs 16110
+PASS 32 184 refinement explicit 184 0.123241292098 -> 0.123241292097 ticks 1 pairs 16836
+PASS 32 189 refinement explicit 189 0.126958896882 -> 0.126958124787 ticks 772095 pairs 17766
+PASS 32 190 refinement explicit 190 0.127593226435 -> 0.127593226373 ticks 62 pairs 17955
+PASS 32 191 refinement explicit 191 0.127700806188 -> 0.127694275843 ticks 6530345 pairs 18145
+PASS 32 192 refinement explicit 192 0.127851886373 -> 0.127847330114 ticks 4556259 pairs 18336
+PASS 32 193 refinement explicit 193 0.127942324780 -> 0.127938429203 ticks 3895577 pairs 18528
+PASS 32 196 refinement explicit 196 0.128078799919 -> 0.128078799915 ticks 4 pairs 19110
+PASS 32 197 refinement explicit 197 0.128099816623 -> 0.128099816622 ticks 1 pairs 19306
+PASS 32 198 refinement explicit 198 0.128120119730 -> 0.128120119729 ticks 1 pairs 19503
+PASS 32 199 refinement explicit 199 0.128141798440 -> 0.128141798431 ticks 9 pairs 19701
+PASS 32 200 refinement explicit 200 0.128161265449 -> 0.128161265448 ticks 1 pairs 19900
+PASS 32 201 refinement explicit 201 0.128177238054 -> 0.128177238053 ticks 1 pairs 20100
+PASS 32 202 refinement explicit 202 0.128190861708 -> 0.128190861707 ticks 1 pairs 20301
+PASS 32 211 refinement explicit 211 0.128238535770 -> 0.128238535769 ticks 1 pairs 22155
+Dimension 13 11
+Dimension 14 6
+Dimension 15 3
+Dimension 16 15
+Dimension 17 18
+Dimension 18 12
+Dimension 19 8
+Dimension 20 7
+Dimension 25 20
+Dimension 26 31
+Dimension 27 31
+Dimension 28 16
+Dimension 29 27
+Dimension 30 24
+Dimension 31 20
+Dimension 32 31
+PASS certificates 280 algebraic 8 refinements 272 explicit 265 inherited 15 points 44410 pairs 3714523
