@@ -1,0 +1,1345 @@
+{
+  "all_improved_cells": [
+    {
+      "classification": "IMPROVEMENT_STANDS",
+      "k": 16,
+      "live_hi": 61,
+      "live_lo": 50,
+      "n": 98,
+      "new_hi": 60,
+      "pinned_hi": 61,
+      "pinned_lo": 50
+    },
+    {
+      "classification": "IMPROVEMENT_STANDS",
+      "k": 7,
+      "live_hi": 83,
+      "live_lo": 80,
+      "n": 116,
+      "new_hi": 82,
+      "pinned_hi": 83,
+      "pinned_lo": 80
+    },
+    {
+      "classification": "IMPROVEMENT_STANDS",
+      "k": 13,
+      "live_hi": 97,
+      "live_lo": 86,
+      "n": 143,
+      "new_hi": 96,
+      "pinned_hi": 97,
+      "pinned_lo": 86
+    },
+    {
+      "classification": "IMPROVEMENT_STANDS",
+      "k": 7,
+      "live_hi": 107,
+      "live_lo": 103,
+      "n": 148,
+      "new_hi": 106,
+      "pinned_hi": 107,
+      "pinned_lo": 103
+    },
+    {
+      "classification": "IMPROVEMENT_STANDS",
+      "k": 18,
+      "live_hi": 96,
+      "live_lo": 80,
+      "n": 149,
+      "new_hi": 95,
+      "pinned_hi": 96,
+      "pinned_lo": 80
+    },
+    {
+      "classification": "IMPROVEMENT_STANDS",
+      "k": 7,
+      "live_hi": 110,
+      "live_lo": 106,
+      "n": 152,
+      "new_hi": 109,
+      "pinned_hi": 110,
+      "pinned_lo": 106
+    },
+    {
+      "classification": "IMPROVEMENT_STANDS",
+      "k": 7,
+      "live_hi": 111,
+      "live_lo": 107,
+      "n": 153,
+      "new_hi": 110,
+      "pinned_hi": 111,
+      "pinned_lo": 107
+    },
+    {
+      "classification": "IMPROVEMENT_STANDS",
+      "k": 17,
+      "live_hi": 106,
+      "live_lo": 92,
+      "n": 161,
+      "new_hi": 105,
+      "pinned_hi": 106,
+      "pinned_lo": 92
+    },
+    {
+      "classification": "IMPROVEMENT_STANDS",
+      "k": 15,
+      "live_hi": 109,
+      "live_lo": 97,
+      "n": 163,
+      "new_hi": 108,
+      "pinned_hi": 109,
+      "pinned_lo": 97
+    },
+    {
+      "classification": "IMPROVEMENT_STANDS",
+      "k": 10,
+      "live_hi": 116,
+      "live_lo": 108,
+      "n": 164,
+      "new_hi": 115,
+      "pinned_hi": 116,
+      "pinned_lo": 108
+    },
+    {
+      "classification": "IMPROVEMENT_STANDS",
+      "k": 10,
+      "live_hi": 122,
+      "live_lo": 112,
+      "n": 172,
+      "new_hi": 121,
+      "pinned_hi": 122,
+      "pinned_lo": 112
+    },
+    {
+      "classification": "IMPROVEMENT_STANDS",
+      "k": 10,
+      "live_hi": 136,
+      "live_lo": 128,
+      "n": 191,
+      "new_hi": 135,
+      "pinned_hi": 136,
+      "pinned_lo": 128
+    },
+    {
+      "classification": "IMPROVEMENT_STANDS",
+      "k": 11,
+      "live_hi": 134,
+      "live_lo": 127,
+      "n": 191,
+      "new_hi": 133,
+      "pinned_hi": 134,
+      "pinned_lo": 127
+    },
+    {
+      "classification": "IMPROVEMENT_STANDS",
+      "k": 7,
+      "live_hi": 141,
+      "live_lo": 136,
+      "n": 193,
+      "new_hi": 140,
+      "pinned_hi": 141,
+      "pinned_lo": 136
+    },
+    {
+      "classification": "IMPROVEMENT_STANDS",
+      "k": 19,
+      "live_hi": 127,
+      "live_lo": 108,
+      "n": 193,
+      "new_hi": 126,
+      "pinned_hi": 127,
+      "pinned_lo": 108
+    },
+    {
+      "classification": "IMPROVEMENT_STANDS",
+      "k": 7,
+      "live_hi": 142,
+      "live_lo": 137,
+      "n": 194,
+      "new_hi": 141,
+      "pinned_hi": 142,
+      "pinned_lo": 137
+    },
+    {
+      "classification": "IMPROVEMENT_STANDS",
+      "k": 7,
+      "live_hi": 143,
+      "live_lo": 138,
+      "n": 195,
+      "new_hi": 142,
+      "pinned_hi": 143,
+      "pinned_lo": 138
+    },
+    {
+      "classification": "IMPROVEMENT_STANDS",
+      "k": 10,
+      "live_hi": 139,
+      "live_lo": 130,
+      "n": 195,
+      "new_hi": 138,
+      "pinned_hi": 139,
+      "pinned_lo": 130
+    },
+    {
+      "classification": "IMPROVEMENT_STANDS",
+      "k": 7,
+      "live_hi": 143,
+      "live_lo": 139,
+      "n": 196,
+      "new_hi": 142,
+      "pinned_hi": 143,
+      "pinned_lo": 139
+    },
+    {
+      "classification": "IMPROVEMENT_STANDS",
+      "k": 10,
+      "live_hi": 142,
+      "live_lo": 132,
+      "n": 199,
+      "new_hi": 141,
+      "pinned_hi": 142,
+      "pinned_lo": 132
+    },
+    {
+      "classification": "IMPROVEMENT_STANDS",
+      "k": 7,
+      "live_hi": 147,
+      "live_lo": 142,
+      "n": 201,
+      "new_hi": 146,
+      "pinned_hi": 147,
+      "pinned_lo": 142
+    },
+    {
+      "classification": "IMPROVEMENT_STANDS",
+      "k": 7,
+      "live_hi": 148,
+      "live_lo": 143,
+      "n": 202,
+      "new_hi": 147,
+      "pinned_hi": 148,
+      "pinned_lo": 143
+    },
+    {
+      "classification": "IMPROVEMENT_STANDS",
+      "k": 11,
+      "live_hi": 143,
+      "live_lo": 132,
+      "n": 203,
+      "new_hi": 142,
+      "pinned_hi": 143,
+      "pinned_lo": 132
+    },
+    {
+      "classification": "IMPROVEMENT_STANDS",
+      "k": 11,
+      "live_hi": 144,
+      "live_lo": 133,
+      "n": 204,
+      "new_hi": 143,
+      "pinned_hi": 144,
+      "pinned_lo": 133
+    },
+    {
+      "classification": "IMPROVEMENT_STANDS",
+      "k": 7,
+      "live_hi": 150,
+      "live_lo": 145,
+      "n": 205,
+      "new_hi": 149,
+      "pinned_hi": 150,
+      "pinned_lo": 145
+    },
+    {
+      "classification": "IMPROVEMENT_STANDS",
+      "k": 7,
+      "live_hi": 151,
+      "live_lo": 146,
+      "n": 206,
+      "new_hi": 150,
+      "pinned_hi": 151,
+      "pinned_lo": 146
+    },
+    {
+      "classification": "IMPROVEMENT_STANDS",
+      "k": 7,
+      "live_hi": 152,
+      "live_lo": 147,
+      "n": 207,
+      "new_hi": 151,
+      "pinned_hi": 152,
+      "pinned_lo": 147
+    },
+    {
+      "classification": "IMPROVEMENT_STANDS",
+      "k": 11,
+      "live_hi": 146,
+      "live_lo": 135,
+      "n": 207,
+      "new_hi": 145,
+      "pinned_hi": 146,
+      "pinned_lo": 135
+    },
+    {
+      "classification": "IMPROVEMENT_STANDS",
+      "k": 7,
+      "live_hi": 153,
+      "live_lo": 148,
+      "n": 209,
+      "new_hi": 152,
+      "pinned_hi": 153,
+      "pinned_lo": 148
+    },
+    {
+      "classification": "IMPROVEMENT_STANDS",
+      "k": 7,
+      "live_hi": 154,
+      "live_lo": 148,
+      "n": 210,
+      "new_hi": 153,
+      "pinned_hi": 154,
+      "pinned_lo": 148
+    },
+    {
+      "classification": "IMPROVEMENT_STANDS",
+      "k": 7,
+      "live_hi": 155,
+      "live_lo": 149,
+      "n": 211,
+      "new_hi": 154,
+      "pinned_hi": 155,
+      "pinned_lo": 149
+    },
+    {
+      "classification": "IMPROVEMENT_STANDS",
+      "k": 7,
+      "live_hi": 156,
+      "live_lo": 150,
+      "n": 212,
+      "new_hi": 155,
+      "pinned_hi": 156,
+      "pinned_lo": 150
+    },
+    {
+      "classification": "IMPROVEMENT_STANDS",
+      "k": 7,
+      "live_hi": 156,
+      "live_lo": 151,
+      "n": 213,
+      "new_hi": 155,
+      "pinned_hi": 156,
+      "pinned_lo": 151
+    },
+    {
+      "classification": "IMPROVEMENT_STANDS",
+      "k": 7,
+      "live_hi": 157,
+      "live_lo": 152,
+      "n": 214,
+      "new_hi": 156,
+      "pinned_hi": 157,
+      "pinned_lo": 152
+    },
+    {
+      "classification": "IMPROVEMENT_STANDS",
+      "k": 7,
+      "live_hi": 158,
+      "live_lo": 152,
+      "n": 215,
+      "new_hi": 157,
+      "pinned_hi": 158,
+      "pinned_lo": 152
+    },
+    {
+      "classification": "IMPROVEMENT_STANDS",
+      "k": 7,
+      "live_hi": 159,
+      "live_lo": 153,
+      "n": 216,
+      "new_hi": 158,
+      "pinned_hi": 159,
+      "pinned_lo": 153
+    },
+    {
+      "classification": "IMPROVEMENT_STANDS",
+      "k": 7,
+      "live_hi": 160,
+      "live_lo": 154,
+      "n": 217,
+      "new_hi": 158,
+      "pinned_hi": 160,
+      "pinned_lo": 154
+    },
+    {
+      "classification": "IMPROVEMENT_STANDS",
+      "k": 7,
+      "live_hi": 160,
+      "live_lo": 155,
+      "n": 218,
+      "new_hi": 159,
+      "pinned_hi": 160,
+      "pinned_lo": 155
+    },
+    {
+      "classification": "IMPROVEMENT_STANDS",
+      "k": 7,
+      "live_hi": 168,
+      "live_lo": 163,
+      "n": 229,
+      "new_hi": 167,
+      "pinned_hi": 168,
+      "pinned_lo": 163
+    },
+    {
+      "classification": "IMPROVEMENT_STANDS",
+      "k": 7,
+      "live_hi": 171,
+      "live_lo": 167,
+      "n": 233,
+      "new_hi": 170,
+      "pinned_hi": 171,
+      "pinned_lo": 167
+    },
+    {
+      "classification": "IMPROVEMENT_STANDS",
+      "k": 7,
+      "live_hi": 172,
+      "live_lo": 168,
+      "n": 234,
+      "new_hi": 171,
+      "pinned_hi": 172,
+      "pinned_lo": 168
+    },
+    {
+      "classification": "IMPROVEMENT_STANDS",
+      "k": 7,
+      "live_hi": 174,
+      "live_lo": 170,
+      "n": 237,
+      "new_hi": 173,
+      "pinned_hi": 174,
+      "pinned_lo": 170
+    },
+    {
+      "classification": "IMPROVEMENT_STANDS",
+      "k": 7,
+      "live_hi": 175,
+      "live_lo": 171,
+      "n": 238,
+      "new_hi": 174,
+      "pinned_hi": 175,
+      "pinned_lo": 171
+    },
+    {
+      "classification": "IMPROVEMENT_STANDS",
+      "k": 7,
+      "live_hi": 176,
+      "live_lo": 172,
+      "n": 239,
+      "new_hi": 175,
+      "pinned_hi": 176,
+      "pinned_lo": 172
+    },
+    {
+      "classification": "IMPROVEMENT_STANDS",
+      "k": 8,
+      "live_hi": 177,
+      "live_lo": 172,
+      "n": 244,
+      "new_hi": 176,
+      "pinned_hi": 177,
+      "pinned_lo": 172
+    },
+    {
+      "classification": "IMPROVEMENT_STANDS",
+      "k": 20,
+      "live_hi": 165,
+      "live_lo": 144,
+      "n": 247,
+      "new_hi": 164,
+      "pinned_hi": 165,
+      "pinned_lo": 144
+    },
+    {
+      "classification": "IMPROVEMENT_STANDS",
+      "k": 8,
+      "live_hi": 180,
+      "live_lo": 175,
+      "n": 248,
+      "new_hi": 179,
+      "pinned_hi": 180,
+      "pinned_lo": 175
+    },
+    {
+      "classification": "IMPROVEMENT_STANDS",
+      "k": 9,
+      "live_hi": 180,
+      "live_lo": 172,
+      "n": 249,
+      "new_hi": 179,
+      "pinned_hi": 180,
+      "pinned_lo": 172
+    },
+    {
+      "classification": "IMPROVEMENT_STANDS",
+      "k": 7,
+      "live_hi": 184,
+      "live_lo": 182,
+      "n": 250,
+      "new_hi": 183,
+      "pinned_hi": 184,
+      "pinned_lo": 182
+    },
+    {
+      "classification": "IMPROVEMENT_STANDS",
+      "k": 10,
+      "live_hi": 180,
+      "live_lo": 171,
+      "n": 250,
+      "new_hi": 179,
+      "pinned_hi": 180,
+      "pinned_lo": 171
+    },
+    {
+      "classification": "IMPROVEMENT_STANDS",
+      "k": 11,
+      "live_hi": 179,
+      "live_lo": 171,
+      "n": 251,
+      "new_hi": 178,
+      "pinned_hi": 179,
+      "pinned_lo": 171
+    },
+    {
+      "classification": "IMPROVEMENT_STANDS",
+      "k": 12,
+      "live_hi": 177,
+      "live_lo": 170,
+      "n": 251,
+      "new_hi": 176,
+      "pinned_hi": 177,
+      "pinned_lo": 170
+    },
+    {
+      "classification": "IMPROVEMENT_STANDS",
+      "k": 19,
+      "live_hi": 169,
+      "live_lo": 149,
+      "n": 251,
+      "new_hi": 168,
+      "pinned_hi": 169,
+      "pinned_lo": 149
+    },
+    {
+      "classification": "IMPROVEMENT_STANDS",
+      "k": 20,
+      "live_hi": 168,
+      "live_lo": 147,
+      "n": 251,
+      "new_hi": 167,
+      "pinned_hi": 168,
+      "pinned_lo": 147
+    },
+    {
+      "classification": "IMPROVEMENT_STANDS",
+      "k": 8,
+      "live_hi": 183,
+      "live_lo": 176,
+      "n": 252,
+      "new_hi": 182,
+      "pinned_hi": 183,
+      "pinned_lo": 176
+    },
+    {
+      "classification": "IMPROVEMENT_STANDS",
+      "k": 11,
+      "live_hi": 180,
+      "live_lo": 172,
+      "n": 252,
+      "new_hi": 179,
+      "pinned_hi": 180,
+      "pinned_lo": 172
+    },
+    {
+      "classification": "IMPROVEMENT_STANDS",
+      "k": 12,
+      "live_hi": 178,
+      "live_lo": 171,
+      "n": 252,
+      "new_hi": 177,
+      "pinned_hi": 178,
+      "pinned_lo": 171
+    },
+    {
+      "classification": "IMPROVEMENT_STANDS",
+      "k": 13,
+      "live_hi": 177,
+      "live_lo": 170,
+      "n": 252,
+      "new_hi": 176,
+      "pinned_hi": 177,
+      "pinned_lo": 170
+    },
+    {
+      "classification": "IMPROVEMENT_STANDS",
+      "k": 16,
+      "live_hi": 173,
+      "live_lo": 167,
+      "n": 252,
+      "new_hi": 172,
+      "pinned_hi": 173,
+      "pinned_lo": 167
+    },
+    {
+      "classification": "IMPROVEMENT_STANDS",
+      "k": 19,
+      "live_hi": 170,
+      "live_lo": 150,
+      "n": 252,
+      "new_hi": 169,
+      "pinned_hi": 170,
+      "pinned_lo": 150
+    },
+    {
+      "classification": "IMPROVEMENT_STANDS",
+      "k": 20,
+      "live_hi": 169,
+      "live_lo": 148,
+      "n": 252,
+      "new_hi": 168,
+      "pinned_hi": 169,
+      "pinned_lo": 148
+    },
+    {
+      "classification": "IMPROVEMENT_STANDS",
+      "k": 8,
+      "live_hi": 184,
+      "live_lo": 177,
+      "n": 253,
+      "new_hi": 183,
+      "pinned_hi": 184,
+      "pinned_lo": 177
+    },
+    {
+      "classification": "IMPROVEMENT_STANDS",
+      "k": 9,
+      "live_hi": 183,
+      "live_lo": 175,
+      "n": 253,
+      "new_hi": 182,
+      "pinned_hi": 183,
+      "pinned_lo": 175
+    },
+    {
+      "classification": "IMPROVEMENT_STANDS",
+      "k": 11,
+      "live_hi": 181,
+      "live_lo": 173,
+      "n": 253,
+      "new_hi": 180,
+      "pinned_hi": 181,
+      "pinned_lo": 173
+    },
+    {
+      "classification": "IMPROVEMENT_STANDS",
+      "k": 12,
+      "live_hi": 179,
+      "live_lo": 172,
+      "n": 253,
+      "new_hi": 178,
+      "pinned_hi": 179,
+      "pinned_lo": 172
+    },
+    {
+      "classification": "IMPROVEMENT_STANDS",
+      "k": 13,
+      "live_hi": 178,
+      "live_lo": 171,
+      "n": 253,
+      "new_hi": 177,
+      "pinned_hi": 178,
+      "pinned_lo": 171
+    },
+    {
+      "classification": "IMPROVEMENT_STANDS",
+      "k": 14,
+      "live_hi": 177,
+      "live_lo": 170,
+      "n": 253,
+      "new_hi": 176,
+      "pinned_hi": 177,
+      "pinned_lo": 170
+    },
+    {
+      "classification": "IMPROVEMENT_STANDS",
+      "k": 16,
+      "live_hi": 174,
+      "live_lo": 168,
+      "n": 253,
+      "new_hi": 173,
+      "pinned_hi": 174,
+      "pinned_lo": 168
+    },
+    {
+      "classification": "IMPROVEMENT_STANDS",
+      "k": 17,
+      "live_hi": 173,
+      "live_lo": 155,
+      "n": 253,
+      "new_hi": 172,
+      "pinned_hi": 173,
+      "pinned_lo": 155
+    },
+    {
+      "classification": "IMPROVEMENT_STANDS",
+      "k": 19,
+      "live_hi": 171,
+      "live_lo": 151,
+      "n": 253,
+      "new_hi": 170,
+      "pinned_hi": 171,
+      "pinned_lo": 151
+    },
+    {
+      "classification": "IMPROVEMENT_STANDS",
+      "k": 20,
+      "live_hi": 170,
+      "live_lo": 149,
+      "n": 253,
+      "new_hi": 169,
+      "pinned_hi": 170,
+      "pinned_lo": 149
+    },
+    {
+      "classification": "IMPROVEMENT_STANDS",
+      "k": 7,
+      "live_hi": 187,
+      "live_lo": 186,
+      "n": 254,
+      "new_hi": 186,
+      "pinned_hi": 187,
+      "pinned_lo": 186
+    },
+    {
+      "classification": "IMPROVEMENT_STANDS",
+      "k": 8,
+      "live_hi": 185,
+      "live_lo": 178,
+      "n": 254,
+      "new_hi": 184,
+      "pinned_hi": 185,
+      "pinned_lo": 178
+    },
+    {
+      "classification": "IMPROVEMENT_STANDS",
+      "k": 9,
+      "live_hi": 184,
+      "live_lo": 176,
+      "n": 254,
+      "new_hi": 183,
+      "pinned_hi": 184,
+      "pinned_lo": 176
+    },
+    {
+      "classification": "IMPROVEMENT_STANDS",
+      "k": 10,
+      "live_hi": 183,
+      "live_lo": 175,
+      "n": 254,
+      "new_hi": 182,
+      "pinned_hi": 183,
+      "pinned_lo": 175
+    },
+    {
+      "classification": "IMPROVEMENT_STANDS",
+      "k": 11,
+      "live_hi": 182,
+      "live_lo": 174,
+      "n": 254,
+      "new_hi": 181,
+      "pinned_hi": 182,
+      "pinned_lo": 174
+    },
+    {
+      "classification": "IMPROVEMENT_STANDS",
+      "k": 12,
+      "live_hi": 180,
+      "live_lo": 172,
+      "n": 254,
+      "new_hi": 179,
+      "pinned_hi": 180,
+      "pinned_lo": 172
+    },
+    {
+      "classification": "IMPROVEMENT_STANDS",
+      "k": 13,
+      "live_hi": 179,
+      "live_lo": 172,
+      "n": 254,
+      "new_hi": 178,
+      "pinned_hi": 179,
+      "pinned_lo": 172
+    },
+    {
+      "classification": "IMPROVEMENT_STANDS",
+      "k": 14,
+      "live_hi": 178,
+      "live_lo": 171,
+      "n": 254,
+      "new_hi": 177,
+      "pinned_hi": 178,
+      "pinned_lo": 171
+    },
+    {
+      "classification": "IMPROVEMENT_STANDS",
+      "k": 15,
+      "live_hi": 176,
+      "live_lo": 170,
+      "n": 254,
+      "new_hi": 175,
+      "pinned_hi": 176,
+      "pinned_lo": 170
+    },
+    {
+      "classification": "IMPROVEMENT_STANDS",
+      "k": 16,
+      "live_hi": 175,
+      "live_lo": 169,
+      "n": 254,
+      "new_hi": 174,
+      "pinned_hi": 175,
+      "pinned_lo": 169
+    },
+    {
+      "classification": "IMPROVEMENT_STANDS",
+      "k": 17,
+      "live_hi": 174,
+      "live_lo": 156,
+      "n": 254,
+      "new_hi": 173,
+      "pinned_hi": 174,
+      "pinned_lo": 156
+    },
+    {
+      "classification": "IMPROVEMENT_STANDS",
+      "k": 18,
+      "live_hi": 173,
+      "live_lo": 155,
+      "n": 254,
+      "new_hi": 172,
+      "pinned_hi": 173,
+      "pinned_lo": 155
+    },
+    {
+      "classification": "IMPROVEMENT_STANDS",
+      "k": 19,
+      "live_hi": 172,
+      "live_lo": 152,
+      "n": 254,
+      "new_hi": 171,
+      "pinned_hi": 172,
+      "pinned_lo": 152
+    },
+    {
+      "classification": "IMPROVEMENT_STANDS",
+      "k": 20,
+      "live_hi": 171,
+      "live_lo": 150,
+      "n": 254,
+      "new_hi": 169,
+      "pinned_hi": 171,
+      "pinned_lo": 150
+    },
+    {
+      "classification": "IMPROVEMENT_STANDS",
+      "k": 7,
+      "live_hi": 188,
+      "live_lo": 187,
+      "n": 255,
+      "new_hi": 187,
+      "pinned_hi": 188,
+      "pinned_lo": 187
+    },
+    {
+      "classification": "IMPROVEMENT_STANDS",
+      "k": 8,
+      "live_hi": 186,
+      "live_lo": 179,
+      "n": 255,
+      "new_hi": 185,
+      "pinned_hi": 186,
+      "pinned_lo": 179
+    },
+    {
+      "classification": "IMPROVEMENT_STANDS",
+      "k": 9,
+      "live_hi": 185,
+      "live_lo": 176,
+      "n": 255,
+      "new_hi": 184,
+      "pinned_hi": 185,
+      "pinned_lo": 176
+    },
+    {
+      "classification": "IMPROVEMENT_STANDS",
+      "k": 10,
+      "live_hi": 184,
+      "live_lo": 176,
+      "n": 255,
+      "new_hi": 183,
+      "pinned_hi": 184,
+      "pinned_lo": 176
+    },
+    {
+      "classification": "IMPROVEMENT_STANDS",
+      "k": 11,
+      "live_hi": 183,
+      "live_lo": 175,
+      "n": 255,
+      "new_hi": 181,
+      "pinned_hi": 183,
+      "pinned_lo": 175
+    },
+    {
+      "classification": "IMPROVEMENT_STANDS",
+      "k": 12,
+      "live_hi": 181,
+      "live_lo": 172,
+      "n": 255,
+      "new_hi": 179,
+      "pinned_hi": 181,
+      "pinned_lo": 172
+    },
+    {
+      "classification": "IMPROVEMENT_STANDS",
+      "k": 13,
+      "live_hi": 180,
+      "live_lo": 172,
+      "n": 255,
+      "new_hi": 178,
+      "pinned_hi": 180,
+      "pinned_lo": 172
+    },
+    {
+      "classification": "IMPROVEMENT_STANDS",
+      "k": 14,
+      "live_hi": 179,
+      "live_lo": 172,
+      "n": 255,
+      "new_hi": 178,
+      "pinned_hi": 179,
+      "pinned_lo": 172
+    },
+    {
+      "classification": "IMPROVEMENT_STANDS",
+      "k": 15,
+      "live_hi": 177,
+      "live_lo": 171,
+      "n": 255,
+      "new_hi": 176,
+      "pinned_hi": 177,
+      "pinned_lo": 171
+    },
+    {
+      "classification": "IMPROVEMENT_STANDS",
+      "k": 16,
+      "live_hi": 176,
+      "live_lo": 170,
+      "n": 255,
+      "new_hi": 175,
+      "pinned_hi": 176,
+      "pinned_lo": 170
+    },
+    {
+      "classification": "IMPROVEMENT_STANDS",
+      "k": 17,
+      "live_hi": 175,
+      "live_lo": 157,
+      "n": 255,
+      "new_hi": 174,
+      "pinned_hi": 175,
+      "pinned_lo": 157
+    },
+    {
+      "classification": "IMPROVEMENT_STANDS",
+      "k": 18,
+      "live_hi": 174,
+      "live_lo": 156,
+      "n": 255,
+      "new_hi": 173,
+      "pinned_hi": 174,
+      "pinned_lo": 156
+    },
+    {
+      "classification": "IMPROVEMENT_STANDS",
+      "k": 19,
+      "live_hi": 173,
+      "live_lo": 153,
+      "n": 255,
+      "new_hi": 171,
+      "pinned_hi": 173,
+      "pinned_lo": 153
+    },
+    {
+      "classification": "IMPROVEMENT_STANDS",
+      "k": 20,
+      "live_hi": 172,
+      "live_lo": 151,
+      "n": 255,
+      "new_hi": 170,
+      "pinned_hi": 172,
+      "pinned_lo": 151
+    },
+    {
+      "classification": "IMPROVEMENT_STANDS",
+      "k": 8,
+      "live_hi": 187,
+      "live_lo": 180,
+      "n": 256,
+      "new_hi": 185,
+      "pinned_hi": 187,
+      "pinned_lo": 180
+    },
+    {
+      "classification": "IMPROVEMENT_STANDS",
+      "k": 9,
+      "live_hi": 186,
+      "live_lo": 176,
+      "n": 256,
+      "new_hi": 185,
+      "pinned_hi": 186,
+      "pinned_lo": 176
+    },
+    {
+      "classification": "IMPROVEMENT_STANDS",
+      "k": 10,
+      "live_hi": 185,
+      "live_lo": 176,
+      "n": 256,
+      "new_hi": 184,
+      "pinned_hi": 185,
+      "pinned_lo": 176
+    },
+    {
+      "classification": "IMPROVEMENT_STANDS",
+      "k": 11,
+      "live_hi": 184,
+      "live_lo": 176,
+      "n": 256,
+      "new_hi": 182,
+      "pinned_hi": 184,
+      "pinned_lo": 176
+    },
+    {
+      "classification": "IMPROVEMENT_STANDS",
+      "k": 12,
+      "live_hi": 182,
+      "live_lo": 172,
+      "n": 256,
+      "new_hi": 180,
+      "pinned_hi": 182,
+      "pinned_lo": 172
+    },
+    {
+      "classification": "IMPROVEMENT_STANDS",
+      "k": 13,
+      "live_hi": 181,
+      "live_lo": 172,
+      "n": 256,
+      "new_hi": 179,
+      "pinned_hi": 181,
+      "pinned_lo": 172
+    },
+    {
+      "classification": "IMPROVEMENT_STANDS",
+      "k": 14,
+      "live_hi": 180,
+      "live_lo": 172,
+      "n": 256,
+      "new_hi": 178,
+      "pinned_hi": 180,
+      "pinned_lo": 172
+    },
+    {
+      "classification": "IMPROVEMENT_STANDS",
+      "k": 15,
+      "live_hi": 178,
+      "live_lo": 172,
+      "n": 256,
+      "new_hi": 177,
+      "pinned_hi": 178,
+      "pinned_lo": 172
+    },
+    {
+      "classification": "IMPROVEMENT_STANDS",
+      "k": 16,
+      "live_hi": 177,
+      "live_lo": 171,
+      "n": 256,
+      "new_hi": 175,
+      "pinned_hi": 177,
+      "pinned_lo": 171
+    },
+    {
+      "classification": "IMPROVEMENT_STANDS",
+      "k": 17,
+      "live_hi": 176,
+      "live_lo": 158,
+      "n": 256,
+      "new_hi": 175,
+      "pinned_hi": 176,
+      "pinned_lo": 158
+    },
+    {
+      "classification": "IMPROVEMENT_STANDS",
+      "k": 18,
+      "live_hi": 175,
+      "live_lo": 156,
+      "n": 256,
+      "new_hi": 174,
+      "pinned_hi": 175,
+      "pinned_lo": 156
+    },
+    {
+      "classification": "IMPROVEMENT_STANDS",
+      "k": 19,
+      "live_hi": 174,
+      "live_lo": 154,
+      "n": 256,
+      "new_hi": 172,
+      "pinned_hi": 174,
+      "pinned_lo": 154
+    },
+    {
+      "classification": "IMPROVEMENT_STANDS",
+      "k": 20,
+      "live_hi": 173,
+      "live_lo": 152,
+      "n": 256,
+      "new_hi": 171,
+      "pinned_hi": 173,
+      "pinned_lo": 152
+    }
+  ],
+  "delsarte_hits": [],
+  "license_deps": [],
+  "strict_wins": [
+    {
+      "classification": "N1_LIVE_STRICT_EXT_LICENSED",
+      "d": 61,
+      "dependency": {
+        "license_cells": [
+          [
+            99,
+            16,
+            62
+          ]
+        ],
+        "requires": "no [n+1,k-j,>=d+1]_4 code for j=0..mmax-2 (table)"
+      },
+      "dependency_live_check": [
+        {
+          "cell": [
+            99,
+            16,
+            62
+          ],
+          "license_holds_live": true,
+          "license_holds_pinned": true,
+          "live_hi": 61,
+          "pinned_hi": 61
+        }
+      ],
+      "k": 16,
+      "license_tag": "EXTENSION_LICENSED",
+      "live_hi": 61,
+      "live_lo": 50,
+      "mode": "2D-hermitian(extension-licensed)",
+      "n": 98,
+      "new_hi": 60,
+      "pinned_hi": 61,
+      "pinned_lo": 50,
+      "pinned_match_live": true,
+      "unconditional_m1": false
+    },
+    {
+      "classification": "N1_LIVE_STRICT_EXT_LICENSED",
+      "d": 83,
+      "dependency": {
+        "license_cells": [
+          [
+            117,
+            7,
+            84
+          ]
+        ],
+        "requires": "no [n+1,k-j,>=d+1]_4 code for j=0..mmax-2 (table)"
+      },
+      "dependency_live_check": [
+        {
+          "cell": [
+            117,
+            7,
+            84
+          ],
+          "license_holds_live": true,
+          "license_holds_pinned": true,
+          "live_hi": 83,
+          "pinned_hi": 83
+        }
+      ],
+      "k": 7,
+      "license_tag": "EXTENSION_LICENSED",
+      "live_hi": 83,
+      "live_lo": 80,
+      "mode": "2D-hermitian(extension-licensed)",
+      "n": 116,
+      "new_hi": 82,
+      "pinned_hi": 83,
+      "pinned_lo": 80,
+      "pinned_match_live": true,
+      "unconditional_m1": false
+    },
+    {
+      "classification": "N1_LIVE_STRICT_EXT_LICENSED",
+      "d": 97,
+      "dependency": {
+        "license_cells": [
+          [
+            144,
+            13,
+            98
+          ]
+        ],
+        "requires": "no [n+1,k-j,>=d+1]_4 code for j=0..mmax-2 (table)"
+      },
+      "dependency_live_check": [
+        {
+          "cell": [
+            144,
+            13,
+            98
+          ],
+          "license_holds_live": true,
+          "license_holds_pinned": true,
+          "live_hi": 97,
+          "pinned_hi": 97
+        }
+      ],
+      "k": 13,
+      "license_tag": "EXTENSION_LICENSED",
+      "live_hi": 97,
+      "live_lo": 86,
+      "mode": "2D-hermitian(extension-licensed)",
+      "n": 143,
+      "new_hi": 96,
+      "pinned_hi": 97,
+      "pinned_lo": 86,
+      "pinned_match_live": true,
+      "unconditional_m1": false
+    },
+    {
+      "classification": "N1_LIVE_STRICT_UNCONDITIONAL",
+      "d": 136,
+      "dependency": null,
+      "k": 10,
+      "license_tag": "UNCONDITIONAL",
+      "live_hi": 136,
+      "live_lo": 128,
+      "mode": "1D-hermitian(case-split)",
+      "n": 191,
+      "new_hi": 135,
+      "pinned_hi": 136,
+      "pinned_lo": 128,
+      "pinned_match_live": true,
+      "unconditional_m1": true
+    },
+    {
+      "classification": "N1_LIVE_STRICT_UNCONDITIONAL",
+      "d": 139,
+      "dependency": {
+        "license_cells": [
+          [
+            196,
+            10,
+            140
+          ]
+        ],
+        "requires": "no [n+1,k-j,>=d+1]_4 code for j=0..mmax-2 (table)"
+      },
+      "dependency_live_check": [
+        {
+          "cell": [
+            196,
+            10,
+            140
+          ],
+          "license_holds_live": true,
+          "license_holds_pinned": true,
+          "live_hi": 139,
+          "pinned_hi": 139
+        }
+      ],
+      "k": 10,
+      "license_tag": "UNCONDITIONAL",
+      "live_hi": 139,
+      "live_lo": 130,
+      "mode": "2D-hermitian(extension-licensed)",
+      "n": 195,
+      "new_hi": 138,
+      "pinned_hi": 139,
+      "pinned_lo": 130,
+      "pinned_match_live": true,
+      "unconditional_m1": true
+    },
+    {
+      "classification": "N1_LIVE_STRICT_EXT_LICENSED",
+      "d": 143,
+      "dependency": {
+        "license_cells": [
+          [
+            197,
+            7,
+            144
+          ]
+        ],
+        "requires": "no [n+1,k-j,>=d+1]_4 code for j=0..mmax-2 (table)"
+      },
+      "dependency_live_check": [
+        {
+          "cell": [
+            197,
+            7,
+            144
+          ],
+          "license_holds_live": true,
+          "license_holds_pinned": true,
+          "live_hi": 143,
+          "pinned_hi": 143
+        }
+      ],
+      "k": 7,
+      "license_tag": "EXTENSION_LICENSED",
+      "live_hi": 143,
+      "live_lo": 139,
+      "mode": "2D-hermitian(extension-licensed)",
+      "n": 196,
+      "new_hi": 142,
+      "pinned_hi": 143,
+      "pinned_lo": 139,
+      "pinned_match_live": true,
+      "unconditional_m1": false
+    }
+  ],
+  "summary": {
+    "all_improved": {
+      "IMPROVEMENT_STANDS": 112
+    },
+    "delsarte_cells": 106,
+    "strict_wins": {
+      "N1_LIVE_STRICT_EXT_LICENSED": 4,
+      "N1_LIVE_STRICT_UNCONDITIONAL": 2
+    },
+    "total_cells_queried": 117
+  }
+}
