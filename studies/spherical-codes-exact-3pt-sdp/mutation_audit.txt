@@ -1,0 +1,78 @@
+AST OK. Imports fractions hashlib json math pathlib sys
+Float literals 0. True divisions 0. Assertions 0. Float calls 0.
+KILL negative a
+KILL a magnitude
+KILL missing harmonic
+KILL nonzero LP harmonic
+KILL changed multiplicity
+KILL swap dimension
+KILL dimension range
+KILL domain enlargement
+KILL endpoint collapse
+KILL domain beyond sphere
+KILL objective drift
+KILL false floor
+KILL Tammes index
+KILL radial degree
+KILL null pivot row
+KILL interval Gram diagonal
+KILL interval Gram off diagonal
+KILL pair identity with PSD
+KILL ragged PSD
+KILL boolean dimension
+KILL boolean rational
+KILL null matrix
+KILL integer rational
+KILL unreduced
+KILL unit denominator
+KILL negative zero
+KILL zero denominator
+KILL padded numerator
+KILL plus sign
+KILL Unicode digits
+KILL rational whitespace
+KILL decimal string
+KILL giant rational
+KILL double slash
+KILL array as domain
+KILL unknown SOS type
+KILL path injection
+KILL negative F pivot
+KILL indefinite F minor
+KILL B determinant
+KILL negative trivariate Gram
+KILL indefinite localizer
+KILL pair harmonic perturbation
+KILL triangle coefficient
+KILL deleted localizer
+KILL patch coefficient
+KILL patch duplicate
+KILL patch outside degree
+KILL patch sign
+KILL negative patch constant
+KILL contact basis swap
+KILL bad UTF8
+KILL truncated
+KILL deep nesting
+KILL depth cap
+KILL huge int
+KILL duplicate key
+KILL nested duplicate
+KILL extra field
+KILL fractional JSON
+KILL scientific notation
+KILL NaN
+KILL infinity
+KILL trailing data
+KILL top-level string
+KILL certificate swap
+KILL catalog binding
+KILL outside support
+KILL violated moment
+KILL negative LP weight
+KILL LP mass
+KILL SHA256SUMS digest
+KILL SHA256SUMS duplicate
+KILL SHA256SUMS traversal
+KILL SHA256SUMS omission
+PASS 75 families killed. 0 survivors.

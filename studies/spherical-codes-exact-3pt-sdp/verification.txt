@@ -1,0 +1,30 @@
+OK ico d 3 s 223607/500000 N 0 D 0 L 4 U 96480889700313638/8040066011156819 floor 12 blocks 4 patch 0
+OK cell24 d 4 s 1/2 N 0 D 7 L 14 U 61857/2500 floor 24 blocks 26 patch 145
+OK e8 d 8 s 1/2 N 0 D 0 L 6 U 240 floor 240 blocks 4 patch 0
+OK t15 d 3 s 573/1000 N 15 D 10 L 24 U 29951/2000 floor 14 blocks 29 patch 357
+OK t16 d 3 s 299/500 N 16 D 10 L 24 U 159939/10000 floor 15 blocks 29 patch 354
+OK t17 d 3 s 619/1000 N 17 D 10 L 24 U 169551/10000 floor 16 blocks 29 patch 357
+OK t28 d 3 s 757/1000 N 28 D 12 L 28 U 139843/5000 floor 27 blocks 31 patch 574
+OK s13 d 4 s 27/100 N 13 D 8 L 20 U 64717/5000 floor 12 blocks 27 patch 203
+LP s13 all degrees >= 13 tail from 16
+OK s16 d 4 s 9/25 N 16 D 9 L 22 U 159841/10000 floor 15 blocks 28 patch 273
+LP s16 all degrees >= 16 tail from 24
+OK s19 d 4 s 81/200 N 19 D 9 L 22 U 11639/625 floor 18 blocks 28 patch 273
+LP s19 all degrees >= 19 tail from 32
+OK s21 d 4 s 89/200 N 21 D 9 L 22 U 104143/5000 floor 20 blocks 28 patch 272
+LP s21 all degrees >= 21 tail from 32
+OK b4 d 4 s 12/25 N 0 D 8 L 20 U 22917/1000 floor 22 blocks 27 patch 203
+LP b4 all degrees >= 24 tail from 32
+OK b5 d 5 s 9/20 N 0 D 9 L 22 U 179447/5000 floor 35 blocks 28 patch 273
+LP b5 all degrees >= 38 tail from 24
+OK b52 d 5 s 12/25 N 0 D 9 L 22 U 3259/80 floor 40 blocks 28 patch 273
+LP b52 all degrees >= 42 tail from 24
+OK b6 d 6 s 9/20 N 0 D 9 L 22 U 598469/10000 floor 59 blocks 28 patch 273
+LP b6 all degrees >= 62 tail from 16
+OK b62 d 6 s 12/25 N 0 D 9 L 22 U 708551/10000 floor 70 blocks 28 patch 273
+LP b62 all degrees >= 72 tail from 16
+OK b7 d 7 s 9/20 N 0 D 9 L 22 U 978041/10000 floor 97 blocks 28 patch 273
+LP b7 all degrees >= 99 tail from 16
+OK b72 d 7 s 12/25 N 0 D 9 L 22 U 1189847/10000 floor 118 blocks 28 patch 272
+LP b72 all degrees >= 123 tail from 16
+PASS 18 certificates. Exact pair and triple identities, LDL and floors.

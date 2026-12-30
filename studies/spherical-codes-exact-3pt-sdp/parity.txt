@@ -1,0 +1,12 @@
+CUDA_VISIBLE_DEVICES="" PYTHONDONTWRITEBYTECODE=1 LC_ALL=C
+Python 3.14.8
+python -I -B verify_spherical_codes.py exit=0 stderr=0 bytes=1868 sha256=c0322ed201f6530dae48d3b026903c7ebd7253da6eae0a0ff73f32e3e172fab8
+python -I -O -B verify_spherical_codes.py exit=0 stderr=0 bytes=1868 sha256=c0322ed201f6530dae48d3b026903c7ebd7253da6eae0a0ff73f32e3e172fab8
+python -I -B -W error verify_spherical_codes.py exit=0 stderr=0 bytes=1868 sha256=c0322ed201f6530dae48d3b026903c7ebd7253da6eae0a0ff73f32e3e172fab8
+python -I -B mutate_spherical_codes.py exit=0 stderr=0 bytes=1750 sha256=54b9fbdf04adeb5e9d2d0884b8a64728dedd5e4c8f68b45d5f79af550fb0b4cb
+python -I -O -B mutate_spherical_codes.py exit=0 stderr=0 bytes=1750 sha256=54b9fbdf04adeb5e9d2d0884b8a64728dedd5e4c8f68b45d5f79af550fb0b4cb
+python -I -B -W error mutate_spherical_codes.py exit=0 stderr=0 bytes=1750 sha256=54b9fbdf04adeb5e9d2d0884b8a64728dedd5e4c8f68b45d5f79af550fb0b4cb
+python -I -B check_known_codes.py exit=0 stderr=0 bytes=2643 sha256=52e68813a9789dd3591e051c8cc2ad00b7db97dc985ec5606918ca7ff105a265
+python -I -O -B check_known_codes.py exit=0 stderr=0 bytes=2643 sha256=52e68813a9789dd3591e051c8cc2ad00b7db97dc985ec5606918ca7ff105a265
+python -I -B -W error check_known_codes.py exit=0 stderr=0 bytes=2643 sha256=52e68813a9789dd3591e051c8cc2ad00b7db97dc985ec5606918ca7ff105a265
+PASS 9 clean exits and byte-identical stdout per script
