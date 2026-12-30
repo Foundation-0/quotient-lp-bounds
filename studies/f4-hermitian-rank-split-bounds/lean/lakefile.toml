@@ -1,0 +1,12 @@
+name = "f4_hsplit_sweep_certs"
+version = "0.1.0"
+defaultTargets = ["Main"]
+
+[leanOptions]
+warningAsError = true
+autoImplicit = false
+maxHeartbeats = 0
+
+[[lean_lib]]
+name = "F4HsplitSweepCerts"
+roots = ["LibPart", "LPPart", "CertData", "Main"]

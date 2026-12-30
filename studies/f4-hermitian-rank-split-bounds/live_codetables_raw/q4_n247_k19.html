@@ -1,0 +1,79 @@
+<HTML>
+<HEAD>
+<TITLE>Bounds on the minimum distance of linear codes</TITLE>
+<link rel="SHORTCUT ICON" href="../MG.ico"> 
+<link rel="stylesheet" type="text/css" href="../codetables.css">
+</HEAD>
+<BODY>
+
+<H2>Bounds on the minimum distance of linear codes</H2>
+
+<H3>Bounds on linear codes [247,19] over GF(4)</H3><TABLE><TR><TD>lower bound:</TD><TD>145</TD></TR><TR><TD>upper bound:</TD><TD>166</TD></TR></TABLE><H3>Construction</H3><PRE>Construction of a linear code [247,19,145] over GF(4):
+[1]:  [255, 19, 153] Cyclic Linear Code over GF(2^2)
+     CyclicCode of length 255 with generating polynomial x^236 + w*x^235 + x^234 + x^231 + w*x^230 + x^229 + w^2*x^228 + w*x^227 + w*x^226 + w*x^225 + w^2*x^224 + x^223 + x^222 + w*x^221 + w*x^220 + w*x^219 + w^2*x^217 + w*x^216 + x^215 + w^2*x^212 + w^2*x^209 + w*x^208 + w^2*x^207 + w*x^205 + w^2*x^204 + w*x^203 + w^2*x^202 + x^201 + x^200 + w^2*x^198 + x^197 + w^2*x^196 + w^2*x^195 + w*x^194 + x^193 + x^191 + x^190 + w*x^189 + w^2*x^188 + w*x^186 + w*x^185 + w*x^184 + w*x^182 + w*x^180 + w*x^178 + x^177 + x^175 + x^173 + w*x^172 + x^171 + x^170 + w*x^169 + w*x^168 + x^167 + x^166 + w*x^165 + x^164 + w*x^163 + w*x^162 + w*x^161 + w^2*x^159 + w*x^158 + w^2*x^156 + w*x^154 + x^153 + w^2*x^152 + w*x^151 + w^2*x^150 + w^2*x^149 + w*x^148 + x^147 + w*x^146 + w^2*x^145 + w^2*x^142 + w*x^141 + w^2*x^139 + w*x^137 + w*x^136 + w*x^135 + x^133 + w^2*x^132 + w^2*x^131 + w*x^129 + w*x^128 + w^2*x^127 + w*x^125 + w*x^124 + w^2*x^123 + x^120 + w*x^119 + w*x^118 + w*x^117 + w^2*x^116 + x^115 + x^114 + w*x^113 + w^2*x^112 + w^2*x^111 + w*x^110 + w^2*x^108 + w*x^107 + w*x^106 + x^104 + w^2*x^103 + w^2*x^102 + x^101 + w^2*x^99 + x^98 + x^97 + x^96 + x^95 + x^91 + w*x^90 + x^88 + w*x^87 + w*x^86 + w^2*x^85 + x^83 + w*x^82 + w*x^81 + w^2*x^80 + w*x^79 + w*x^78 + w^2*x^77 + w*x^75 + w*x^74 + w*x^72 + w*x^71 + w*x^70 + w^2*x^69 + w*x^68 + w*x^65 + w^2*x^63 + w^2*x^62 + x^61 + w^2*x^59 + x^58 + w*x^57 + w^2*x^56 + x^55 + x^53 + w*x^52 + x^51 + w^2*x^50 + w^2*x^48 + w*x^46 + x^45 + x^44 + x^43 + x^42 + x^41 + w*x^40 + w*x^39 + w*x^38 + w*x^37 + w*x^36 + w*x^33 + x^32 + w*x^31 + w*x^30 + x^29 + w^2*x^28 + x^27 + x^25 + w*x^24 + x^23 + x^21 + w^2*x^20 + w^2*x^16 + w^2*x^14 + w*x^13 + w*x^11 + x^10 + w^2*x^9 + w^2*x^8 + w^2*x^5 + w*x^3 + w^2*x^2 + w
+[2]:  [247, 19, 145] Linear Code over GF(2^2)
+     Puncturing of [1] at { 248 .. 255 }
+
+last modified: 2016-04-01
+</PRE><H3>From Brouwer's table (as of 2007-02-13)</H3>
+<PRE>
+Lb(247,19) = 144 is found by lengthening of:
+Lb(245,19) = 144 BZ 
+
+Ub(247,19) = 166 is found by considering shortening to:
+Ub(244,16) = 166 DM4
+</PRE>
+<H6> References </H6>
+<b> BZ: </b>
+E. L. Blokh & V. V. Zyablov, <i>Coding of generalized concatenated codes</i>, 
+Probl. Inform. Transm. <b>10</b> (1974) 218-222.
+<P>
+<b> DM4: </b>
+R. N. Daskalov & E. Metodieva, <i>The Linear Programming Bound for Ternary and 
+Quaternary Linear Codes</i>, preprint, Jan 2002.
+<P>
+
+
+<TABLE WIDTH=600 CELLPADDING=0 CELLSPACING=0>
+<TR><TD>
+<H3>Notes</H3>
+<UL>
+<LI>All codes establishing the lower bounds were constructed using 
+     <A target="MAGMA" HREF="http://magma.maths.usyd.edu.au">MAGMA</A>.
+<LI>Upper bounds are taken from the <A target="Brouwer" HREF="http://www.win.tue.nl/~aeb/voorlincod.html">tables</A> of Andries E. Brouwer, with the exception of codes over GF(7) with <EM>n&gt;50</EM>.  
+For most of these codes, the upper bounds are rather weak.  
+Upper bounds for codes over GF(7) with small dimension have been provided by <B>Rumen Daskalov</B>.
+<LI>Special thanks to <B>John Cannon</B> for his support in this project.
+<LI>A prototype version of MAGMA's code database  over GF(2) was
+written by <B>Tat Chan</B> in 1999 and extended later that year by 
+<B>Damien Fisher</B>. The current release version was 
+developed by <B>Greg White</B> over the period 2001-2006.
+<LI>Thanks also to <B>Allan Steel</B> for his MAGMA support.
+<LI>My apologies to all authors that have contributed codes to this table for not giving specific credits.
+<P>
+<LI>If you have found any code improving the bounds or some errors, please send me an e-mail:<BR>
+<A HREF="mailto:codes [at] codetables.de">codes [at] codetables.de</A>
+</UL>
+</TD><TR>
+</TABLE>
+
+<HR>
+<A class="tab" target="_parent" HREF="../index.html">Homepage</A> | 
+<A class="tab" HREF="BKLC_query.php">New Query</A> | 
+<A class="tab" HREF="mailto:codes [at] codetables.de">Contact</A>
+
+<HR>
+<SMALL>
+<ADDRESS>
+This page is maintained by 
+<A target="mg" HREF="http://www.markus-grassl.de/index.html">Markus Grassl</A>
+ (<A HREF="mailto:codes@codetables.de">codes@codetables.de</A>).
+<!-- HHMTS START -->
+Last change: 30.12.2011<!-- HHMTS END -->
+</ADDRESS>
+</SMALL>
+<HR>
+
+
+</BODY>
+</HTML>

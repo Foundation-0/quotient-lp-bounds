@@ -1,0 +1,84 @@
+<HTML>
+<HEAD>
+<TITLE>Bounds on the minimum distance of linear codes</TITLE>
+<link rel="SHORTCUT ICON" href="../MG.ico"> 
+<link rel="stylesheet" type="text/css" href="../codetables.css">
+</HEAD>
+<BODY>
+
+<H2>Bounds on the minimum distance of linear codes</H2>
+
+<H3>Bounds on linear codes [172,10] over GF(4)</H3><TABLE><TR><TD>lower bound:</TD><TD>112</TD></TR><TR><TD>upper bound:</TD><TD>122</TD></TR></TABLE><H3>Construction</H3><PRE>Construction of a linear code [172,10,112] over GF(4):
+[1]:  [170, 10, 112] Quasicyclic of degree 2 Linear Code over GF(2^2)
+     QuasiCyclicCode of length 170 with generating polynomials: w^2*x^83 + x^82 + x^81 + x^80 + w*x^79 + x^78 + w*x^77 + x^76 + w^2*x^75 + x^73 + w^2*x^72 + w*x^71 + w*x^70 + x^69 + x^68 + w^2*x^67 + w^2*x^66 + x^63 + x^62 + w^2*x^61 + w^2*x^60 + w^2*x^59 + w*x^58 + x^57 + w^2*x^56 + w*x^54 + w^2*x^53 + x^52 + w^2*x^51 + x^50 + x^49 + w^2*x^47 + w*x^45 + x^43 + w^2*x^42 + w*x^41 + w^2*x^40 + w^2*x^39 + w^2*x^38 + w^2*x^37 + w^2*x^36 + w^2*x^35 + w*x^34 + x^33 + w*x^32 + x^31 + w^2*x^30 + w*x^29 + w^2*x^27 + w^2*x^26 + x^25 + w^2*x^24 + x^23 + x^22 + x^21 + x^20 + w*x^19 + w*x^17 + w^2*x^16 + x^15 + w^2*x^14 + x^10 + w*x^9 + w*x^8 + x^7 + w*x^5 + x^4 + w^2*x^3 + w^2*x + w^2,  w*x^84 + w^2*x^83 + x^81 + x^80 + w^2*x^79 + w^2*x^76 + x^75 + x^74 + w^2*x^73 + w*x^72 + x^70 + x^69 + x^68 + w^2*x^66 + w*x^65 + w^2*x^64 + w^2*x^63 + w^2*x^62 + w*x^60 + x^59 + x^58 + w*x^57 + w^2*x^56 + w*x^55 + w^2*x^54 + x^53 + x^52 + w*x^51 + w*x^50 + x^49 + w*x^48 + w^2*x^47 + w*x^46 + w^2*x^45 + x^42 + w^2*x^41 + x^40 + w*x^39 + w^2*x^37 + w*x^35 + x^34 + w^2*x^33 + w*x^32 + x^30 + w*x^29 + w^2*x^28 + x^26 + w^2*x^25 + w^2*x^23 + w^2*x^21 + w*x^19 + w^2*x^18 + w^2*x^17 + w^2*x^16 + x^15 + w^2*x^14 + w*x^13 + w^2*x^12 + w^2*x^11 + x^9 + w^2*x^7 + w^2*x^6 + w*x^5 + x^3 + w*x + w^2
+[2]:  [172, 10, 112] Linear Code over GF(2^2)
+     ExtendCode [1] by 2
+
+last modified: 2002-11-16
+</PRE><H3>From Brouwer's table (as of 2007-02-13)</H3>
+<PRE>
+Lb(172,10) = 112 is found by lengthening of:
+Lb(170,10) = 112 DaH
+
+Ub(172,10) = 122 is found by considering shortening to:
+Ub(169,7) = 122 is found by considering truncation to:
+Ub(168,7) = 121 DM3
+</PRE>
+<H6> References </H6>
+<b> DM3: </b>
+R. N. Daskalov & E. Metodieva, <i>Bounds on minimum length for quaternary linear
+codes in dimensions six and seven</i>, Mathematics and Education in Mathematics,
+Sofia, (1994) 156-161.
+<P>
+<b> DaH: </b>
+Rumen Daskalov & Plamen Hristov, <i>New One-Generator Quasi-Cyclic Codes over 
+GF(7)</i>, preprint, Oct 2001. R. Daskalov & P Hristov, <i>New One-Generator 
+Quasi-Twisted Codes over GF(5), (preprint) Oct. 2001. R. Daskalov & P Hristov, 
+<i>New Quasi-Twisted Degenerate Ternary Linear Codes</i>, preprint, Nov 2001. 
+Email, 2002-2003.
+<P>
+
+
+<TABLE WIDTH=600 CELLPADDING=0 CELLSPACING=0>
+<TR><TD>
+<H3>Notes</H3>
+<UL>
+<LI>All codes establishing the lower bounds were constructed using 
+     <A target="MAGMA" HREF="http://magma.maths.usyd.edu.au">MAGMA</A>.
+<LI>Upper bounds are taken from the <A target="Brouwer" HREF="http://www.win.tue.nl/~aeb/voorlincod.html">tables</A> of Andries E. Brouwer, with the exception of codes over GF(7) with <EM>n&gt;50</EM>.  
+For most of these codes, the upper bounds are rather weak.  
+Upper bounds for codes over GF(7) with small dimension have been provided by <B>Rumen Daskalov</B>.
+<LI>Special thanks to <B>John Cannon</B> for his support in this project.
+<LI>A prototype version of MAGMA's code database  over GF(2) was
+written by <B>Tat Chan</B> in 1999 and extended later that year by 
+<B>Damien Fisher</B>. The current release version was 
+developed by <B>Greg White</B> over the period 2001-2006.
+<LI>Thanks also to <B>Allan Steel</B> for his MAGMA support.
+<LI>My apologies to all authors that have contributed codes to this table for not giving specific credits.
+<P>
+<LI>If you have found any code improving the bounds or some errors, please send me an e-mail:<BR>
+<A HREF="mailto:codes [at] codetables.de">codes [at] codetables.de</A>
+</UL>
+</TD><TR>
+</TABLE>
+
+<HR>
+<A class="tab" target="_parent" HREF="../index.html">Homepage</A> | 
+<A class="tab" HREF="BKLC_query.php">New Query</A> | 
+<A class="tab" HREF="mailto:codes [at] codetables.de">Contact</A>
+
+<HR>
+<SMALL>
+<ADDRESS>
+This page is maintained by 
+<A target="mg" HREF="http://www.markus-grassl.de/index.html">Markus Grassl</A>
+ (<A HREF="mailto:codes@codetables.de">codes@codetables.de</A>).
+<!-- HHMTS START -->
+Last change: 30.12.2011<!-- HHMTS END -->
+</ADDRESS>
+</SMALL>
+<HR>
+
+
+</BODY>
+</HTML>

@@ -1,0 +1,947 @@
+{
+ "116,7": {
+  "bytes": 5857,
+  "hi": 83,
+  "lo": 80,
+  "sha256": "c27faa598ebd3e6b113c6ac06714478c4b730ce6a7dbadaa08e15ff65593c74f",
+  "ub_reason": "Ub(116,7) = 83 follows by a one-step Griesmer bound from: Ub(32,6) = 20 is found by considering shortening to: Ub(31,5) = 20 Bou"
+ },
+ "117,7": {
+  "bytes": 3298,
+  "hi": 83,
+  "lo": 80,
+  "sha256": "0644df012ac3ee4d1a0426737060fdb3f49f6d20fe7db29cd9598b4a833f207a",
+  "ub_reason": "Ub(117,7) = 83 LP"
+ },
+ "143,13": {
+  "bytes": 9487,
+  "hi": 97,
+  "lo": 86,
+  "sha256": "30e2db20ace6a7b524ee6c7c8c8a252eee44f12d4c641a33a0af844cea5a5a09",
+  "ub_reason": "Ub(143,13) = 97 is found by considering shortening to: Ub(140,10) = 97 Da1"
+ },
+ "144,13": {
+  "bytes": 4086,
+  "hi": 97,
+  "lo": 86,
+  "sha256": "9d5a9518777bf0f9d5bd9b05303a2d20e74aed48fc1631655fec5e5ca51aa8be",
+  "ub_reason": "Ub(144,13) = 97 is found by considering shortening to: Ub(142,11) = 97 Da1"
+ },
+ "148,7": {
+  "bytes": 6542,
+  "hi": 107,
+  "lo": 103,
+  "sha256": "fe717030bf07d85ba648d9cdaee69d419745f2d3b65c4f24c93413be36c95254",
+  "ub_reason": "Ub(148,7) = 107 is found by considering truncation to: Ub(144,7) = 103 DM3"
+ },
+ "149,18": {
+  "bytes": 3679,
+  "hi": 96,
+  "lo": 80,
+  "sha256": "f7a1c925e4188b67b680bf968221828ff3d647ab5d4eb21d838d10674c82acb9",
+  "ub_reason": "Ub(149,18) = 96 is found by considering shortening to: Ub(145,14) = 96 Da1"
+ },
+ "152,7": {
+  "bytes": 6495,
+  "hi": 110,
+  "lo": 106,
+  "sha256": "26c89db75b34055341ad5fffc77a7004470a7f072199598bb40494378418ea4c",
+  "ub_reason": "Ub(152,7) = 110 follows by a one-step Griesmer bound from: Ub(41,6) = 27 Da"
+ },
+ "153,7": {
+  "bytes": 6617,
+  "hi": 111,
+  "lo": 107,
+  "sha256": "71f001d419d57ec63a8fb4c51b7c7d9a5fa891abd59bc50c841e896c614c7ccb",
+  "ub_reason": "Ub(153,7) = 111 follows by a one-step Griesmer bound from: Ub(41,6) = 27 Da"
+ },
+ "160,11": {
+  "bytes": 3899,
+  "hi": 111,
+  "lo": 101,
+  "sha256": "66940d1d63a32c585d0466f9bfc9bdbccacc4ec0b8448439efd301b3fb0ed955",
+  "ub_reason": "Ub(160,11) = 111 is found by considering truncation to: Ub(157,11) = 108 Da1"
+ },
+ "161,11": {
+  "bytes": 3870,
+  "hi": 111,
+  "lo": 102,
+  "sha256": "745bec8f5e5110497a354606858b03e9dd5fbc1065256d70374a35d3780050fa",
+  "ub_reason": "Ub(161,11) = 111 Da1"
+ },
+ "161,17": {
+  "bytes": 3671,
+  "hi": 106,
+  "lo": 92,
+  "sha256": "78523438fac65bccd2c7f094e8edd58fcc11df08a0d1678494df979f361dadf2",
+  "ub_reason": "Ub(161,17) = 106 is found by considering shortening to: Ub(158,14) = 106 is found by considering truncation to: Ub(157,14) = 105 Da1"
+ },
+ "163,15": {
+  "bytes": 3859,
+  "hi": 109,
+  "lo": 97,
+  "sha256": "1d01fa5e8846d0c659a87cad5347d207db8d49265e647fa02597968cec491d90",
+  "ub_reason": "Ub(163,15) = 109 is found by considering shortening to: Ub(162,14) = 109 is found by considering truncation to: Ub(161,14) = 108 Da1"
+ },
+ "164,10": {
+  "bytes": 3884,
+  "hi": 116,
+  "lo": 108,
+  "sha256": "9b7a62d3bcff2b30ea729de7b3dd14d835a421756b70a67561d754f55af5bc58",
+  "ub_reason": "Ub(164,10) = 116 follows by a one-step Griesmer bound from: Ub(47,9) = 29 is found by considering truncation to: Ub(46,9) = 28 is found by construction B: [consider deleting the"
+ },
+ "165,20": {
+  "bytes": 3601,
+  "hi": 106,
+  "lo": 88,
+  "sha256": "f911073607c22b8c1981b67e8cf869dceada1304bb2587ed687a75ada32ed2c5",
+  "ub_reason": "Ub(165,20) = 106 is found by considering shortening to: Ub(160,15) = 106 Da1"
+ },
+ "172,10": {
+  "bytes": 4545,
+  "hi": 122,
+  "lo": 112,
+  "sha256": "cf5f3d95d2a2c40dbbc841edbca607649ce1147ee8f953ed0a19e4f038722975",
+  "ub_reason": "Ub(172,10) = 122 is found by considering shortening to: Ub(169,7) = 122 is found by considering truncation to: Ub(168,7) = 121 DM3"
+ },
+ "178,8": {
+  "bytes": 8079,
+  "hi": 128,
+  "lo": 122,
+  "sha256": "6dee08029ef23a56b842a196dbe4c762c3ef04458ecde399c2966965bdb23b90",
+  "ub_reason": "Ub(178,8) = 128 follows by a one-step Griesmer bound from: Ub(49,7) = 32 follows by a one-step Griesmer bound from: Ub(16,6) = 8 follows by a one-step Griesmer bound from: Ub(7"
+ },
+ "179,9": {
+  "bytes": 8718,
+  "hi": 128,
+  "lo": 121,
+  "sha256": "6d4178ec43d22d06c8b1fb90611d134c13e462c0e4c385b3fd150a9c548ddbaa",
+  "ub_reason": "Ub(179,9) = 128 follows by a one-step Griesmer bound from: Ub(50,8) = 32 follows by a one-step Griesmer bound from: Ub(17,7) = 8 follows by a one-step Griesmer bound from: Ub(8"
+ },
+ "187,10": {
+  "bytes": 5333,
+  "hi": 133,
+  "lo": 124,
+  "sha256": "12f51cc4e624aae111d815dfa89712b9daeb97c6d0fe0aa1ee6bdb499e071b85",
+  "ub_reason": "Ub(187,10) = 133 is found by considering shortening to: Ub(184,7) = 133 DM3"
+ },
+ "188,10": {
+  "bytes": 5222,
+  "hi": 133,
+  "lo": 125,
+  "sha256": "e28291cc28623fbb4657ba2362a03b227d7e46f9333169ee70fbf2e713d05fba",
+  "ub_reason": "Ub(188,10) = 133 is found by considering shortening to: Ub(186,8) = 133 Da1"
+ },
+ "191,10": {
+  "bytes": 9288,
+  "hi": 136,
+  "lo": 128,
+  "sha256": "01216bbfabf537cf92b372175cf421dcf90188b5797af7f9223885a44b8312f6",
+  "ub_reason": "Ub(191,10) = 136 follows by a one-step Griesmer bound from: Ub(54,9) = 34 Gur"
+ },
+ "191,11": {
+  "bytes": 9620,
+  "hi": 134,
+  "lo": 127,
+  "sha256": "51b82fe63b3b32997577b70e1ad5005b3b73146592d3dea700422642173cbc37",
+  "ub_reason": "Ub(191,11) = 134 is found by considering truncation to: Ub(188,11) = 131 Da1"
+ },
+ "192,10": {
+  "bytes": 5585,
+  "hi": 136,
+  "lo": 128,
+  "sha256": "a289b211e744305021c3e13ec8a194cc07db03d77f9341bc92a9e321546c8986",
+  "ub_reason": "Ub(192,10) = 136 is found by considering shortening to: Ub(190,8) = 136 Da1"
+ },
+ "192,7": {
+  "bytes": 5666,
+  "hi": 140,
+  "lo": 136,
+  "sha256": "08a50f26b7fc33527f7ea09247ea0c31e3ef3d6db34dd867fb7e23d73e6ad329",
+  "ub_reason": "Ub(192,7) = 140 follows by a one-step Griesmer bound from: Ub(51,6) = 35 follows by a one-step Griesmer bound from: Ub(15,5) = 8 follows by a one-step Griesmer bound from: Ub(6"
+ },
+ "193,19": {
+  "bytes": 3739,
+  "hi": 127,
+  "lo": 108,
+  "sha256": "522b6c9bef7a93bffe7d117f1af57cc04eec6f4620794053b35f5987e8c91cf5",
+  "ub_reason": "Ub(193,19) = 127 is found by considering shortening to: Ub(189,15) = 127 Da1"
+ },
+ "193,7": {
+  "bytes": 5780,
+  "hi": 141,
+  "lo": 136,
+  "sha256": "aee556f8b617d3c3b5789213e8893faa38bfffc388d073f3b249a197a3af0e64",
+  "ub_reason": "Ub(193,7) = 141 follows by a one-step Griesmer bound from: Ub(51,6) = 35 follows by a one-step Griesmer bound from: Ub(15,5) = 8 follows by a one-step Griesmer bound from: Ub(6"
+ },
+ "194,7": {
+  "bytes": 7910,
+  "hi": 142,
+  "lo": 137,
+  "sha256": "812ad984b09f43fa7490ffff7b52f0cc2d31e569133c1f0c992f96f5657955fd",
+  "ub_reason": "Ub(194,7) = 142 follows by a one-step Griesmer bound from: Ub(51,6) = 35 follows by a one-step Griesmer bound from: Ub(15,5) = 8 follows by a one-step Griesmer bound from: Ub(6"
+ },
+ "195,10": {
+  "bytes": 3384,
+  "hi": 139,
+  "lo": 130,
+  "sha256": "89353a79a7fec8cf75d43ed88a29f27a05ca6ac3daa0c576c1289855cf9aef97",
+  "ub_reason": "Ub(195,10) = 139 is found by considering shortening to: Ub(193,8) = 139 is found by considering truncation to: Ub(190,8) = 136 Da1"
+ },
+ "195,7": {
+  "bytes": 7867,
+  "hi": 143,
+  "lo": 138,
+  "sha256": "ed043e9e52d36f0303bed00d2b3e304520387dec100d87f9c703642fcc273888",
+  "ub_reason": "Ub(195,7) = 143 follows by a one-step Griesmer bound from: Ub(51,6) = 35 follows by a one-step Griesmer bound from: Ub(15,5) = 8 follows by a one-step Griesmer bound from: Ub(6"
+ },
+ "196,10": {
+  "bytes": 3294,
+  "hi": 139,
+  "lo": 131,
+  "sha256": "c88ba025fe061a1c73ae91667b7c62af3c3f68f0ef08352026eb821cb45d8626",
+  "ub_reason": "Ub(196,10) = 139 is found by considering shortening to: Ub(194,8) = 139 Da1"
+ },
+ "196,7": {
+  "bytes": 7841,
+  "hi": 143,
+  "lo": 139,
+  "sha256": "7aca129cef183d28f293dcf15d870e19a04ed6a60d559547490822a4ae924eae",
+  "ub_reason": "Ub(196,7) = 143 is found by considering lengthening to: Ub(197,7) = 143 DM3"
+ },
+ "197,7": {
+  "bytes": 7777,
+  "hi": 143,
+  "lo": 140,
+  "sha256": "a8c34b9c4593c9d4904f8de662e2d2c03e17c5ef8e08055555069904c75fa657",
+  "ub_reason": "Ub(197,7) = 143 DM3"
+ },
+ "199,10": {
+  "bytes": 3339,
+  "hi": 142,
+  "lo": 132,
+  "sha256": "e079c3378105cc197127d64d7a4471dcd58ddb28145159ddd4c428b3b324e613",
+  "ub_reason": "Ub(199,10) = 142 is found by considering shortening to: Ub(197,8) = 142 is found by considering truncation to: Ub(194,8) = 139 Da1"
+ },
+ "201,7": {
+  "bytes": 7772,
+  "hi": 147,
+  "lo": 142,
+  "sha256": "e5eaa9ff21f46eddc5883ba3a9d02b044f1ff089f7a1492f2bc8eed69b062292",
+  "ub_reason": "Ub(201,7) = 147 follows by a one-step Griesmer bound from: Ub(53,6) = 36 follows by a one-step Griesmer bound from: Ub(16,5) = 9 follows by a one-step Griesmer bound from: Ub(6"
+ },
+ "202,7": {
+  "bytes": 7677,
+  "hi": 148,
+  "lo": 143,
+  "sha256": "f6de011b25f9470ccbfebc9bf372d742e9fb5123dc6c26b2ae6423b3cf247671",
+  "ub_reason": "Ub(202,7) = 148 follows by the Griesmer bound."
+ },
+ "203,11": {
+  "bytes": 4187,
+  "hi": 143,
+  "lo": 132,
+  "sha256": "68fa0dae9d8edb08ab061542e74454f5124b7760127cefb1f0f8a5d1ef70b1ae",
+  "ub_reason": "Ub(203,11) = 143 is found by considering truncation to: Ub(199,11) = 139 Da1"
+ },
+ "204,11": {
+  "bytes": 10791,
+  "hi": 144,
+  "lo": 133,
+  "sha256": "2dc44f8c78779930c61e1f5f1712e286afe841b48230bbdf7d8b996a31904ee6",
+  "ub_reason": "Ub(204,11) = 144 is found by considering shortening to: Ub(203,10) = 144 DM4"
+ },
+ "204,7": {
+  "bytes": 7874,
+  "hi": 149,
+  "lo": 144,
+  "sha256": "833bb0087b6b9673655de756e635b830ee5a34306452a4c34e8a3d34f5cef65b",
+  "ub_reason": "Ub(204,7) = 149 follows by a one-step Griesmer bound from: Ub(54,6) = 37 follows by a one-step Griesmer bound from: Ub(16,5) = 9 follows by a one-step Griesmer bound from: Ub(6"
+ },
+ "205,7": {
+  "bytes": 8125,
+  "hi": 150,
+  "lo": 145,
+  "sha256": "9103af6c08ea09be3a857a74e88ac0f57d3bd04fe8af9b664ff683c8836abc05",
+  "ub_reason": "Ub(205,7) = 150 follows by a one-step Griesmer bound from: Ub(54,6) = 37 follows by a one-step Griesmer bound from: Ub(16,5) = 9 follows by a one-step Griesmer bound from: Ub(6"
+ },
+ "205,8": {
+  "bytes": 9065,
+  "hi": 148,
+  "lo": 142,
+  "sha256": "c119c338b70df4deb3bb5a5e2f5a59e536ed33b4d20a1eac6597b9058ee22985",
+  "ub_reason": "Ub(205,8) = 148 is found by considering truncation to: Ub(202,8) = 145 DM4"
+ },
+ "206,7": {
+  "bytes": 8354,
+  "hi": 151,
+  "lo": 146,
+  "sha256": "e4730cd517bb811cf3830b5ec37f199d83ee1a4e54626f64a9f8bb260995bb0e",
+  "ub_reason": "Ub(206,7) = 151 follows by a one-step Griesmer bound from: Ub(54,6) = 37 follows by a one-step Griesmer bound from: Ub(16,5) = 9 follows by a one-step Griesmer bound from: Ub(6"
+ },
+ "206,9": {
+  "bytes": 4716,
+  "hi": 148,
+  "lo": 140,
+  "sha256": "f0214793d717b644d490e5add81939f7c159b1e59758f127aad7a12da75e9e4f",
+  "ub_reason": "Ub(206,9) = 148 follows by a one-step Griesmer bound from: Ub(57,8) = 37 follows by a one-step Griesmer bound from: Ub(19,7) = 9 BGV"
+ },
+ "207,11": {
+  "bytes": 11208,
+  "hi": 146,
+  "lo": 135,
+  "sha256": "533e1c61bcf0d91bbb4ee81e5a13bbba5542a35308185bec7585e122b5690174",
+  "ub_reason": "Ub(207,11) = 146 is found by considering truncation to: Ub(205,11) = 144 DM4"
+ },
+ "207,7": {
+  "bytes": 8112,
+  "hi": 152,
+  "lo": 147,
+  "sha256": "7b08cc14aa3aefd4cb51e9db09e1b214be3fcf1df29fb4c467c907151e970f49",
+  "ub_reason": "Ub(207,7) = 152 follows by the Griesmer bound."
+ },
+ "209,7": {
+  "bytes": 8338,
+  "hi": 153,
+  "lo": 148,
+  "sha256": "a7501190b7ae9ee8e5e2263dc37d46a832a78ff2a81fcd37fec6f09e6aebc94e",
+  "ub_reason": "Ub(209,7) = 153 follows by a one-step Griesmer bound from: Ub(55,6) = 38 follows by a one-step Griesmer bound from: Ub(16,5) = 9 follows by a one-step Griesmer bound from: Ub(6"
+ },
+ "210,7": {
+  "bytes": 3279,
+  "hi": 154,
+  "lo": 148,
+  "sha256": "b202ed914a736e30715af8a8b3be0795af6f4cfd8294f047f83d11b5d7eb3482",
+  "ub_reason": "Ub(210,7) = 154 follows by a one-step Griesmer bound from: Ub(55,6) = 38 follows by a one-step Griesmer bound from: Ub(16,5) = 9 follows by a one-step Griesmer bound from: Ub(6"
+ },
+ "211,7": {
+  "bytes": 3241,
+  "hi": 155,
+  "lo": 149,
+  "sha256": "9f1bc165843c57abf04fbdf6db2070077c4a280b8af78af3339744ebc35618db",
+  "ub_reason": "Ub(211,7) = 155 follows by a one-step Griesmer bound from: Ub(55,6) = 38 follows by a one-step Griesmer bound from: Ub(16,5) = 9 follows by a one-step Griesmer bound from: Ub(6"
+ },
+ "212,7": {
+  "bytes": 2996,
+  "hi": 156,
+  "lo": 150,
+  "sha256": "cdfcc83f33e775d277115852ac6dde14777fd0897782e12713cc48c851bf98a5",
+  "ub_reason": "Ub(212,7) = 156 follows by the Griesmer bound."
+ },
+ "213,7": {
+  "bytes": 8249,
+  "hi": 156,
+  "lo": 151,
+  "sha256": "6fbbba56fd8dc2503eb6aa0e8de2d30a41e4b94f5f2c7305ae94ab967583082b",
+  "ub_reason": "Ub(213,7) = 156 follows by a one-step Griesmer bound from: Ub(56,6) = 39 follows by a one-step Griesmer bound from: Ub(16,5) = 9 follows by a one-step Griesmer bound from: Ub(6"
+ },
+ "214,7": {
+  "bytes": 8241,
+  "hi": 157,
+  "lo": 152,
+  "sha256": "8ca82b4642b848072a1f30563952f2a6499751901e69933be759161e9fdce588",
+  "ub_reason": "Ub(214,7) = 157 follows by a one-step Griesmer bound from: Ub(56,6) = 39 follows by a one-step Griesmer bound from: Ub(16,5) = 9 follows by a one-step Griesmer bound from: Ub(6"
+ },
+ "215,15": {
+  "bytes": 3462,
+  "hi": 147,
+  "lo": 134,
+  "sha256": "21524da26429bce12d53f53a88cda9d945336a6f32e0da1bf9b68b5edabd2066",
+  "ub_reason": "Ub(215,15) = 147 is found by considering truncation to: Ub(212,15) = 144 DM4"
+ },
+ "215,7": {
+  "bytes": 3180,
+  "hi": 158,
+  "lo": 152,
+  "sha256": "1104608f170a31e9ef2dc70a6329f01c4b3673055e9b0a617d6c1ef0f83bb062",
+  "ub_reason": "Ub(215,7) = 158 follows by a one-step Griesmer bound from: Ub(56,6) = 39 follows by a one-step Griesmer bound from: Ub(16,5) = 9 follows by a one-step Griesmer bound from: Ub(6"
+ },
+ "216,7": {
+  "bytes": 3446,
+  "hi": 159,
+  "lo": 153,
+  "sha256": "45994ab74bddc97413a61276d4295d7751fbcf44d6c42ff77e89929e9f8ffa67",
+  "ub_reason": "Ub(216,7) = 159 follows by a one-step Griesmer bound from: Ub(56,6) = 39 follows by a one-step Griesmer bound from: Ub(16,5) = 9 follows by a one-step Griesmer bound from: Ub(6"
+ },
+ "217,7": {
+  "bytes": 3201,
+  "hi": 160,
+  "lo": 154,
+  "sha256": "1f09d23aa91797fce6e7883e3916cd567a70e112c84ffdfe5d2e420832398274",
+  "ub_reason": "Ub(217,7) = 160 follows by the Griesmer bound."
+ },
+ "218,7": {
+  "bytes": 8335,
+  "hi": 160,
+  "lo": 155,
+  "sha256": "78f03f101f6d4d940b59d0208195c5f81a0040baac5ff563a3384c6657d1c436",
+  "ub_reason": "Ub(218,7) = 160 follows by the Griesmer bound."
+ },
+ "222,16": {
+  "bytes": 3344,
+  "hi": 151,
+  "lo": 138,
+  "sha256": "6c00020156085d9c949f2d3c67e495e631274acfe5f3d319549a70728ee2e5b8",
+  "ub_reason": "Ub(222,16) = 151 is found by considering shortening to: Ub(221,15) = 151 is found by considering truncation to: Ub(219,15) = 149 DM4"
+ },
+ "223,17": {
+  "bytes": 4294,
+  "hi": 151,
+  "lo": 134,
+  "sha256": "0fee2af61b392c3669a68801090dffafe3e386b2cbb2ce8f4fd7615076140c7d",
+  "ub_reason": "Ub(223,17) = 151 is found by considering shortening to: Ub(221,15) = 151 is found by considering truncation to: Ub(219,15) = 149 DM4"
+ },
+ "228,7": {
+  "bytes": 4773,
+  "hi": 167,
+  "lo": 162,
+  "sha256": "13641deb80bf61b72c4f5f0b2390de3151d4159bc15f4a7bb67c16b3d399eb95",
+  "ub_reason": "Ub(228,7) = 167 follows by a one-step Griesmer bound from: Ub(60,6) = 41 follows by a one-step Griesmer bound from: Ub(18,5) = 10 Liz"
+ },
+ "229,7": {
+  "bytes": 4773,
+  "hi": 168,
+  "lo": 163,
+  "sha256": "eb5a5bf7baf8a6bdfab744d04d34444a05e3b7480df5fb9fe2a962342dd15dc6",
+  "ub_reason": "Ub(229,7) = 168 follows by a one-step Griesmer bound from: Ub(60,6) = 41 follows by a one-step Griesmer bound from: Ub(18,5) = 10 Liz"
+ },
+ "233,7": {
+  "bytes": 4766,
+  "hi": 171,
+  "lo": 167,
+  "sha256": "b24fc35fac0afaab78a38dcd9a8b917e755d1391ded3437846c4921d762a4377",
+  "ub_reason": "Ub(233,7) = 171 follows by a one-step Griesmer bound from: Ub(61,6) = 42 follows by a one-step Griesmer bound from: Ub(18,5) = 10 Liz"
+ },
+ "234,7": {
+  "bytes": 4644,
+  "hi": 172,
+  "lo": 168,
+  "sha256": "22915d43fa8b979e4b5342b654aaa2acb13a3cd1808f82ebc72a7531d54dbb29",
+  "ub_reason": "Ub(234,7) = 172 follows by a one-step Griesmer bound from: Ub(61,6) = 42 follows by a one-step Griesmer bound from: Ub(18,5) = 10 Liz"
+ },
+ "237,7": {
+  "bytes": 9457,
+  "hi": 174,
+  "lo": 170,
+  "sha256": "479665bb33754dbe7a31eb6b06f4ef601fd8e265c6f6b1917f296d81393fb96a",
+  "ub_reason": "Ub(237,7) = 174 follows by a one-step Griesmer bound from: Ub(62,6) = 43 follows by a one-step Griesmer bound from: Ub(18,5) = 10 Liz"
+ },
+ "238,7": {
+  "bytes": 8770,
+  "hi": 175,
+  "lo": 171,
+  "sha256": "b24f7027d8505272483922711949bc6ed3bcd11c038f9166905dc6de955cc4f1",
+  "ub_reason": "Ub(238,7) = 175 follows by a one-step Griesmer bound from: Ub(62,6) = 43 follows by a one-step Griesmer bound from: Ub(18,5) = 10 Liz"
+ },
+ "239,7": {
+  "bytes": 8563,
+  "hi": 176,
+  "lo": 172,
+  "sha256": "e90ff70ec785ba2d0bf4590e709c7c21fe4ecdf508722f889e7edace657ac8ed",
+  "ub_reason": "Ub(239,7) = 176 follows by the Griesmer bound."
+ },
+ "244,8": {
+  "bytes": 9864,
+  "hi": 177,
+  "lo": 172,
+  "sha256": "a1526ef3749354a1354950bc5140657d8ecfcc00afbd15b21b177d0a34659787",
+  "ub_reason": "Ub(244,8) = 177 is found by considering truncation to: Ub(241,8) = 174 DM4"
+ },
+ "247,19": {
+  "bytes": 4702,
+  "hi": 166,
+  "lo": 145,
+  "sha256": "c082c1ad525728cdcc88038c6cf28b4c5368aa19c70b0d6b1a2092fef3dde04e",
+  "ub_reason": "Ub(247,19) = 166 is found by considering shortening to: Ub(244,16) = 166 DM4"
+ },
+ "247,20": {
+  "bytes": 5049,
+  "hi": 165,
+  "lo": 144,
+  "sha256": "7803bca5428ee9bf655adfb93c57f388746f716b162527b219755046323aaca3",
+  "ub_reason": "Ub(247,20) = 165 is found by considering shortening to: Ub(246,19) = 165 is found by considering truncation to: Ub(244,19) = 163 DM4"
+ },
+ "248,8": {
+  "bytes": 9926,
+  "hi": 180,
+  "lo": 175,
+  "sha256": "7ff712666e06280c20eaad102f4c78b1091cd4bdfe22e6bf0ad5c3e86a3e57f1",
+  "ub_reason": "Ub(248,8) = 180 is found by considering truncation to: Ub(245,8) = 177 DM4"
+ },
+ "249,7": {
+  "bytes": 3037,
+  "hi": 183,
+  "lo": 181,
+  "sha256": "b8e1adbb702a7a6da5413ddeb613493e2daa0d994aa40ae5f8a9e05067f671f7",
+  "ub_reason": "Ub(249,7) = 183 follows by a one-step Griesmer bound from: Ub(65,6) = 45 follows by a one-step Griesmer bound from: Ub(19,5) = 11 is found by considering truncation to: Ub(18,5"
+ },
+ "249,9": {
+  "bytes": 2967,
+  "hi": 180,
+  "lo": 172,
+  "sha256": "6890eccace5703c8426bb35069b1fb7f09b37198bb7b75faa1fa4cc6b8fcd62d",
+  "ub_reason": "Ub(249,9) = 180 is found by considering shortening to: Ub(248,8) = 180 is found by considering truncation to: Ub(245,8) = 177 DM4"
+ },
+ "250,10": {
+  "bytes": 3022,
+  "hi": 180,
+  "lo": 171,
+  "sha256": "e8d4611f729f4c25dd36b96808e364c32cf3222715bd90302eddf41536fb2135",
+  "ub_reason": "Ub(250,10) = 180 is found by considering shortening to: Ub(248,8) = 180 is found by considering truncation to: Ub(245,8) = 177 DM4"
+ },
+ "250,7": {
+  "bytes": 3037,
+  "hi": 184,
+  "lo": 182,
+  "sha256": "1942f145c62baa2f75197be103f551693206ded8bd508f88d1f989a128bb6060",
+  "ub_reason": "Ub(250,7) = 184 follows by a one-step Griesmer bound from: Ub(65,6) = 45 follows by a one-step Griesmer bound from: Ub(19,5) = 11 is found by considering truncation to: Ub(18,5"
+ },
+ "251,11": {
+  "bytes": 2968,
+  "hi": 179,
+  "lo": 171,
+  "sha256": "9ef9537b0f3d031ece485e8465e62baf97fd7f5f9223d10eb6587f565ecfd812",
+  "ub_reason": "Ub(251,11) = 179 is found by considering truncation to: Ub(247,11) = 175 DM4"
+ },
+ "251,12": {
+  "bytes": 3120,
+  "hi": 177,
+  "lo": 170,
+  "sha256": "28adb35b5b877874a23d2a31b716509ab7573aa4cf17855f93de415a9f6facf2",
+  "ub_reason": "Ub(251,12) = 177 is found by considering truncation to: Ub(247,12) = 173 DM4"
+ },
+ "251,19": {
+  "bytes": 4751,
+  "hi": 169,
+  "lo": 149,
+  "sha256": "17441da4bd6c278223a4b8177f24b96dd4a40b64b878b9e0cb72524ecb514d50",
+  "ub_reason": "Ub(251,19) = 169 is found by considering shortening to: Ub(248,16) = 169 DM4"
+ },
+ "251,20": {
+  "bytes": 4906,
+  "hi": 168,
+  "lo": 147,
+  "sha256": "a880264b82191959e3ebc2cf50153ce64277eb08c2bc78710249930500ca2425",
+  "ub_reason": "Ub(251,20) = 168 is found by considering shortening to: Ub(250,19) = 168 is found by considering truncation to: Ub(248,19) = 166 DM4"
+ },
+ "252,11": {
+  "bytes": 2967,
+  "hi": 180,
+  "lo": 172,
+  "sha256": "e1190c76ff6c9b2257eb636146eadeeed8177a79a50840abcb13253b42b208f1",
+  "ub_reason": "Ub(252,11) = 180 is found by considering shortening to: Ub(249,8) = 180 DM4"
+ },
+ "252,12": {
+  "bytes": 2968,
+  "hi": 178,
+  "lo": 171,
+  "sha256": "43b73902052cdbb7d4e0737214d2527b0781e60cb6bc21e63545347f03878def",
+  "ub_reason": "Ub(252,12) = 178 is found by considering truncation to: Ub(247,12) = 173 DM4"
+ },
+ "252,13": {
+  "bytes": 3176,
+  "hi": 177,
+  "lo": 170,
+  "sha256": "88e0d8a90597071bf1b856f3a883ae5e456959cf170ac32247d090e59627a6a2",
+  "ub_reason": "Ub(252,13) = 177 is found by considering shortening to: Ub(251,12) = 177 is found by considering truncation to: Ub(247,12) = 173 DM4"
+ },
+ "252,16": {
+  "bytes": 3024,
+  "hi": 173,
+  "lo": 167,
+  "sha256": "ac7c8d8fb8acbf38d04f4fc1eb11da4f761ef2b57c82143f7615cabd4d7e439f",
+  "ub_reason": "Ub(252,16) = 173 is found by considering shortening to: Ub(251,15) = 173 is found by considering truncation to: Ub(250,15) = 172 DM4"
+ },
+ "252,19": {
+  "bytes": 4757,
+  "hi": 170,
+  "lo": 150,
+  "sha256": "8a4c5d0cc399c275256d3cf294bde98e92f6ac124df0da1afdaecf2ed50194c8",
+  "ub_reason": "Ub(252,19) = 170 is found by considering shortening to: Ub(249,16) = 170 is found by considering truncation to: Ub(248,16) = 169 DM4"
+ },
+ "252,20": {
+  "bytes": 4856,
+  "hi": 169,
+  "lo": 148,
+  "sha256": "2069d14fd47baf5fda6e4862093556b439aee97ceed0d1bfc2b3beb533f45d85",
+  "ub_reason": "Ub(252,20) = 169 is found by considering shortening to: Ub(248,16) = 169 DM4"
+ },
+ "252,8": {
+  "bytes": 2941,
+  "hi": 183,
+  "lo": 176,
+  "sha256": "b1586de93c031db78f5a3822f0f0517ca89fa8584123d3cf6aae312bb1e8a01b",
+  "ub_reason": "Ub(252,8) = 183 is found by considering truncation to: Ub(249,8) = 180 DM4"
+ },
+ "253,11": {
+  "bytes": 3022,
+  "hi": 181,
+  "lo": 173,
+  "sha256": "19aa951d657e558096dca1e1d1ab192f90b5f081bff46a629f142393bd822bd1",
+  "ub_reason": "Ub(253,11) = 181 is found by considering shortening to: Ub(250,8) = 181 is found by considering truncation to: Ub(249,8) = 180 DM4"
+ },
+ "253,12": {
+  "bytes": 2968,
+  "hi": 179,
+  "lo": 172,
+  "sha256": "daea2b45cbc737b5f13be5c3f7d8df95d4b32b36e05125a574b2359992e4b887",
+  "ub_reason": "Ub(253,12) = 179 is found by considering truncation to: Ub(247,12) = 173 DM4"
+ },
+ "253,13": {
+  "bytes": 3024,
+  "hi": 178,
+  "lo": 171,
+  "sha256": "7815a7fa7c4e3e29caf9b918cab2b6e334f385eb2989463b662690e232267e56",
+  "ub_reason": "Ub(253,13) = 178 is found by considering shortening to: Ub(252,12) = 178 is found by considering truncation to: Ub(247,12) = 173 DM4"
+ },
+ "253,14": {
+  "bytes": 3176,
+  "hi": 177,
+  "lo": 170,
+  "sha256": "32787e96aa577a49676fccbf297c241dc95d97de7d28469697ce241208810bf6",
+  "ub_reason": "Ub(253,14) = 177 is found by considering shortening to: Ub(251,12) = 177 is found by considering truncation to: Ub(247,12) = 173 DM4"
+ },
+ "253,16": {
+  "bytes": 3024,
+  "hi": 174,
+  "lo": 168,
+  "sha256": "fad4540e806cd3150f5715fefcd0304599ae053d40edae113c091617c9d75d86",
+  "ub_reason": "Ub(253,16) = 174 is found by considering shortening to: Ub(252,15) = 174 is found by considering truncation to: Ub(250,15) = 172 DM4"
+ },
+ "253,17": {
+  "bytes": 4742,
+  "hi": 173,
+  "lo": 155,
+  "sha256": "f05003d2d90a4a1f3131446382a82ba356687d5f9472bf1ec06055e7226c5f44",
+  "ub_reason": "Ub(253,17) = 173 is found by considering shortening to: Ub(251,15) = 173 is found by considering truncation to: Ub(250,15) = 172 DM4"
+ },
+ "253,19": {
+  "bytes": 4757,
+  "hi": 171,
+  "lo": 151,
+  "sha256": "9830836c0370c17d8363fa25052b760dd3ce2a41aa0f71b005a1cb40ffcbb8fa",
+  "ub_reason": "Ub(253,19) = 171 is found by considering shortening to: Ub(250,16) = 171 is found by considering truncation to: Ub(248,16) = 169 DM4"
+ },
+ "253,20": {
+  "bytes": 4957,
+  "hi": 170,
+  "lo": 149,
+  "sha256": "b0760ee97f5cf01373144124ad259459bf7b2f668752d869f86b4aa51148937d",
+  "ub_reason": "Ub(253,20) = 170 is found by considering shortening to: Ub(249,16) = 170 is found by considering truncation to: Ub(248,16) = 169 DM4"
+ },
+ "253,8": {
+  "bytes": 10074,
+  "hi": 184,
+  "lo": 177,
+  "sha256": "838d71878e91aa79c36478e475849913f2cd954a13c1ad78f873a28dedb46b7d",
+  "ub_reason": "Ub(253,8) = 184 is found by considering truncation to: Ub(249,8) = 180 DM4"
+ },
+ "253,9": {
+  "bytes": 3169,
+  "hi": 183,
+  "lo": 175,
+  "sha256": "64611329c1dd55ef2741eac7cc1e52af7edbe4509642d4f5242136132e7b6c4c",
+  "ub_reason": "Ub(253,9) = 183 is found by considering shortening to: Ub(252,8) = 183 is found by considering truncation to: Ub(249,8) = 180 DM4"
+ },
+ "254,10": {
+  "bytes": 3167,
+  "hi": 183,
+  "lo": 175,
+  "sha256": "6c9a8219627066c6bf833216d88363c07cd4a175c4a6ffafcda5a243292ca0cf",
+  "ub_reason": "Ub(254,10) = 183 is found by considering shortening to: Ub(252,8) = 183 is found by considering truncation to: Ub(249,8) = 180 DM4"
+ },
+ "254,11": {
+  "bytes": 3022,
+  "hi": 182,
+  "lo": 174,
+  "sha256": "383ac6cf3de2156d38feec5416d7f8911a4b23e74fd466fb902b813923256b78",
+  "ub_reason": "Ub(254,11) = 182 is found by considering shortening to: Ub(251,8) = 182 is found by considering truncation to: Ub(249,8) = 180 DM4"
+ },
+ "254,12": {
+  "bytes": 3084,
+  "hi": 180,
+  "lo": 172,
+  "sha256": "b621eacf4546443e2ea6f1e503790af938e9835c13d0cfd0a182b9b2502408c7",
+  "ub_reason": "Ub(254,12) = 180 is found by considering truncation to: Ub(247,12) = 173 DM4"
+ },
+ "254,13": {
+  "bytes": 3024,
+  "hi": 179,
+  "lo": 172,
+  "sha256": "5e38fb9994f5b67e724fba06c454a7151c6aba5361ee59b180ecdbefcfa20978",
+  "ub_reason": "Ub(254,13) = 179 is found by considering shortening to: Ub(253,12) = 179 is found by considering truncation to: Ub(247,12) = 173 DM4"
+ },
+ "254,14": {
+  "bytes": 3024,
+  "hi": 178,
+  "lo": 171,
+  "sha256": "69a6f43120847f1cbdb420c2167daddb47c0fb320500ef01952060dc395442b8",
+  "ub_reason": "Ub(254,14) = 178 is found by considering shortening to: Ub(252,12) = 178 is found by considering truncation to: Ub(247,12) = 173 DM4"
+ },
+ "254,15": {
+  "bytes": 3113,
+  "hi": 176,
+  "lo": 170,
+  "sha256": "d10675c1ef3b90b6112fc0344ee36923b85f5ffb5db16baed8b4f3f9d51be2a8",
+  "ub_reason": "Ub(254,15) = 176 is found by considering truncation to: Ub(250,15) = 172 DM4"
+ },
+ "254,16": {
+  "bytes": 3024,
+  "hi": 175,
+  "lo": 169,
+  "sha256": "49c5f78aae482341d9ef4439e6874abcc1c14cb5ff3cda62cc92df0f33da5b48",
+  "ub_reason": "Ub(254,16) = 175 is found by considering shortening to: Ub(253,15) = 175 is found by considering truncation to: Ub(250,15) = 172 DM4"
+ },
+ "254,17": {
+  "bytes": 4662,
+  "hi": 174,
+  "lo": 156,
+  "sha256": "8b0502436103f65c66ccb656368ea6e12c1461c54a85cfa5c9069f394d5510ab",
+  "ub_reason": "Ub(254,17) = 174 is found by considering shortening to: Ub(252,15) = 174 is found by considering truncation to: Ub(250,15) = 172 DM4"
+ },
+ "254,18": {
+  "bytes": 4727,
+  "hi": 173,
+  "lo": 155,
+  "sha256": "43df59a47e8d014e9d9448be00996cab7b6a2327d1172088787be6d34700f285",
+  "ub_reason": "Ub(254,18) = 173 is found by considering shortening to: Ub(251,15) = 173 is found by considering truncation to: Ub(250,15) = 172 DM4"
+ },
+ "254,19": {
+  "bytes": 4694,
+  "hi": 172,
+  "lo": 152,
+  "sha256": "72aaaf144399d6d0f28615966061e8ade86445d33becef0b74e32167376f2b31",
+  "ub_reason": "Ub(254,19) = 172 is found by considering shortening to: Ub(250,15) = 172 DM4"
+ },
+ "254,20": {
+  "bytes": 4899,
+  "hi": 171,
+  "lo": 150,
+  "sha256": "e416ddf46a196698eace7c0db1e1f0f552f00d2e4a4dd34d651ba4c15bc7d0ff",
+  "ub_reason": "Ub(254,20) = 171 is found by considering shortening to: Ub(250,16) = 171 is found by considering truncation to: Ub(248,16) = 169 DM4"
+ },
+ "254,7": {
+  "bytes": 3037,
+  "hi": 187,
+  "lo": 186,
+  "sha256": "88e7adac7be5758f77b2804989ed0431bd3927a1d06d35594e03732d53e962f3",
+  "ub_reason": "Ub(254,7) = 187 follows by a one-step Griesmer bound from: Ub(66,6) = 46 follows by a one-step Griesmer bound from: Ub(19,5) = 11 is found by considering truncation to: Ub(18,5"
+ },
+ "254,8": {
+  "bytes": 10244,
+  "hi": 185,
+  "lo": 178,
+  "sha256": "a3bac4d6237816ba06c6b5de360c104301b2eadf4d00c498a5ce8a8dd18185a0",
+  "ub_reason": "Ub(254,8) = 185 is found by considering truncation to: Ub(249,8) = 180 DM4"
+ },
+ "254,9": {
+  "bytes": 3017,
+  "hi": 184,
+  "lo": 176,
+  "sha256": "eac9ecccfbe8503cf50c9da32c187a29362c170b83d306b792c3dd9efe3d3c50",
+  "ub_reason": "Ub(254,9) = 184 is found by considering shortening to: Ub(253,8) = 184 is found by considering truncation to: Ub(249,8) = 180 DM4"
+ },
+ "255,10": {
+  "bytes": 2954,
+  "hi": 184,
+  "lo": 176,
+  "sha256": "ace3af56ec0bfbdf0ec591f41f15f0ed52bf479a3c7f677f04939c9692890767",
+  "ub_reason": "Ub(255,10) = 184 follows by a one-step Griesmer bound from: Ub(70,9) = 46 Gur"
+ },
+ "255,11": {
+  "bytes": 3043,
+  "hi": 183,
+  "lo": 175,
+  "sha256": "6f99b5574ad9c546c49ae4ae66a1927d1d1f3b77d7baf2eadc39e4fbaa0aff99",
+  "ub_reason": "Ub(255,11) = 183 is found by considering shortening to: Ub(252,8) = 183 is found by considering truncation to: Ub(249,8) = 180 DM4"
+ },
+ "255,12": {
+  "bytes": 3084,
+  "hi": 181,
+  "lo": 172,
+  "sha256": "eb64b04aa399b99f50f60a7a586f7a3896cf89500f00bd7f66d6cccef1e129be",
+  "ub_reason": "Ub(255,12) = 181 is found by considering truncation to: Ub(247,12) = 173 DM4"
+ },
+ "255,13": {
+  "bytes": 3140,
+  "hi": 180,
+  "lo": 172,
+  "sha256": "61857c7c0df650d4f79838c3db2a3d0ef0eaee6ad1d54ce816b84630e33236e8",
+  "ub_reason": "Ub(255,13) = 180 is found by considering shortening to: Ub(254,12) = 180 is found by considering truncation to: Ub(247,12) = 173 DM4"
+ },
+ "255,14": {
+  "bytes": 3024,
+  "hi": 179,
+  "lo": 172,
+  "sha256": "541e313af00d2376919de853a2b4b23d6d1c557586bb7e185ed7bfd3c9e6a166",
+  "ub_reason": "Ub(255,14) = 179 is found by considering shortening to: Ub(253,12) = 179 is found by considering truncation to: Ub(247,12) = 173 DM4"
+ },
+ "255,15": {
+  "bytes": 2968,
+  "hi": 177,
+  "lo": 171,
+  "sha256": "59b7f2947692020bb5a77f46fb7af29d5f86ccd21d524555c0bf2c3cd4d63684",
+  "ub_reason": "Ub(255,15) = 177 is found by considering truncation to: Ub(250,15) = 172 DM4"
+ },
+ "255,16": {
+  "bytes": 3045,
+  "hi": 176,
+  "lo": 170,
+  "sha256": "3180638e83a5c64c5c264ff1c361d28ed601d1804c1848aea420bec8cfc1a87b",
+  "ub_reason": "Ub(255,16) = 176 is found by considering shortening to: Ub(254,15) = 176 is found by considering truncation to: Ub(250,15) = 172 DM4"
+ },
+ "255,17": {
+  "bytes": 4649,
+  "hi": 175,
+  "lo": 157,
+  "sha256": "bb1366a856034878e9f05ebc99aff53da2d3cba5f5905631bbf78aadb9b7e291",
+  "ub_reason": "Ub(255,17) = 175 is found by considering shortening to: Ub(253,15) = 175 is found by considering truncation to: Ub(250,15) = 172 DM4"
+ },
+ "255,18": {
+  "bytes": 4716,
+  "hi": 174,
+  "lo": 156,
+  "sha256": "f0efc8b6b55bb7916deb9f6463863e506e9f1dc49eb2b74f40d16243451d0d6a",
+  "ub_reason": "Ub(255,18) = 174 is found by considering shortening to: Ub(252,15) = 174 is found by considering truncation to: Ub(250,15) = 172 DM4"
+ },
+ "255,19": {
+  "bytes": 4626,
+  "hi": 173,
+  "lo": 153,
+  "sha256": "4a257acf523df0b98f01fc60271be229156e6c122a302d0ff6a0aa0a4cf11d3d",
+  "ub_reason": "Ub(255,19) = 173 is found by considering shortening to: Ub(251,15) = 173 is found by considering truncation to: Ub(250,15) = 172 DM4"
+ },
+ "255,20": {
+  "bytes": 4763,
+  "hi": 172,
+  "lo": 151,
+  "sha256": "4bb33e98775dd92796235955fd8d5eb69cce737ee75c53c0e4826ccb28c84e23",
+  "ub_reason": "Ub(255,20) = 172 is found by considering shortening to: Ub(250,15) = 172 DM4"
+ },
+ "255,7": {
+  "bytes": 3058,
+  "hi": 188,
+  "lo": 187,
+  "sha256": "e66700d2c2107c12d0efd1d7928840281d9aa44b9447687635b32f27894186c6",
+  "ub_reason": "Ub(255,7) = 188 follows by a one-step Griesmer bound from: Ub(66,6) = 46 follows by a one-step Griesmer bound from: Ub(19,5) = 11 is found by considering truncation to: Ub(18,5"
+ },
+ "255,8": {
+  "bytes": 10237,
+  "hi": 186,
+  "lo": 179,
+  "sha256": "89b057747e92b874e241bf589db8cd52de32c6ab46e5962995944456d7aa4fb7",
+  "ub_reason": "Ub(255,8) = 186 is found by considering truncation to: Ub(249,8) = 180 DM4"
+ },
+ "255,9": {
+  "bytes": 3133,
+  "hi": 185,
+  "lo": 176,
+  "sha256": "4407e4273dbd2b376ccc79a60d3fdfff9b4c6209ec383e863905be73939b4edd",
+  "ub_reason": "Ub(255,9) = 185 is found by considering shortening to: Ub(254,8) = 185 is found by considering truncation to: Ub(249,8) = 180 DM4"
+ },
+ "256,10": {
+  "bytes": 2939,
+  "hi": 185,
+  "lo": 176,
+  "sha256": "85f754ca1f266962392cfd43c11d3895107558ec18fe30ebab4b56c7f45f6414",
+  "ub_reason": "Ub(256,10) = 185 follows by a one-step Griesmer bound from: Ub(70,9) = 46 Gur"
+ },
+ "256,11": {
+  "bytes": 2940,
+  "hi": 184,
+  "lo": 176,
+  "sha256": "28308fe04221280ddcac8e880c0a73a8ff41e26ea56e8bca872737a30d8c748c",
+  "ub_reason": "Ub(256,11) = 184 follows by a one-step Griesmer bound from: Ub(71,10) = 46 is found by considering shortening to: Ub(70,9) = 46 Gur"
+ },
+ "256,12": {
+  "bytes": 2953,
+  "hi": 182,
+  "lo": 172,
+  "sha256": "327fcb9131196420e176a08e6c4af43966eb56e2df4ac6dd5f3fd835dc8c8ff3",
+  "ub_reason": "Ub(256,12) = 182 is found by considering truncation to: Ub(247,12) = 173 DM4"
+ },
+ "256,13": {
+  "bytes": 3009,
+  "hi": 181,
+  "lo": 172,
+  "sha256": "dba7569dd9c617928e051f7ad0374822a8b2724a5141f23f5d43ce4134b63fde",
+  "ub_reason": "Ub(256,13) = 181 is found by considering shortening to: Ub(255,12) = 181 is found by considering truncation to: Ub(247,12) = 173 DM4"
+ },
+ "256,14": {
+  "bytes": 3009,
+  "hi": 180,
+  "lo": 172,
+  "sha256": "976f2ba0603a492de2b69b9ce502113b82710a3b49129f7b4a18ef0d20419f24",
+  "ub_reason": "Ub(256,14) = 180 is found by considering shortening to: Ub(254,12) = 180 is found by considering truncation to: Ub(247,12) = 173 DM4"
+ },
+ "256,15": {
+  "bytes": 2900,
+  "hi": 178,
+  "lo": 172,
+  "sha256": "a17aac1df7abe130afc43ba32cec3a3cbd60a6644b0ddf4fc9e329a0ab08d7f4",
+  "ub_reason": "Ub(256,15) = 178 is found by considering truncation to: Ub(250,15) = 172 DM4"
+ },
+ "256,16": {
+  "bytes": 2956,
+  "hi": 177,
+  "lo": 171,
+  "sha256": "f5e7eb5095cc19efc268f948627b7309753a15dc2b7d576b48e2e36ff2ee29f6",
+  "ub_reason": "Ub(256,16) = 177 is found by considering shortening to: Ub(255,15) = 177 is found by considering truncation to: Ub(250,15) = 172 DM4"
+ },
+ "256,17": {
+  "bytes": 6782,
+  "hi": 176,
+  "lo": 158,
+  "sha256": "04335067b096172be4e4ec03cff5f7bbfde89188ef5cac9eb6539dc064ee1a24",
+  "ub_reason": "Ub(256,17) = 176 is found by considering shortening to: Ub(254,15) = 176 is found by considering truncation to: Ub(250,15) = 172 DM4"
+ },
+ "256,18": {
+  "bytes": 4674,
+  "hi": 175,
+  "lo": 156,
+  "sha256": "fe77b7ca983d873cf70554663e81d6c3d07adb09835d1f19b78a536e8af01c22",
+  "ub_reason": "Ub(256,18) = 175 is found by considering shortening to: Ub(253,15) = 175 is found by considering truncation to: Ub(250,15) = 172 DM4"
+ },
+ "256,19": {
+  "bytes": 6707,
+  "hi": 174,
+  "lo": 154,
+  "sha256": "7b51e8ffab23a3039a52bb7f6044512480a48e62d2d5a401743faa1ea11ebc2b",
+  "ub_reason": "Ub(256,19) = 174 is found by considering shortening to: Ub(252,15) = 174 is found by considering truncation to: Ub(250,15) = 172 DM4"
+ },
+ "256,20": {
+  "bytes": 6851,
+  "hi": 173,
+  "lo": 152,
+  "sha256": "06db77ef5b906d1bff15d5f5171761cb23db89d77ee005bba040cedaf3c8e631",
+  "ub_reason": "Ub(256,20) = 173 is found by considering shortening to: Ub(251,15) = 173 is found by considering truncation to: Ub(250,15) = 172 DM4"
+ },
+ "256,8": {
+  "bytes": 10186,
+  "hi": 187,
+  "lo": 180,
+  "sha256": "fd5f7cccf6e21f23edd1c24e43d3800796997e127231b70e1d432f50181e36fa",
+  "ub_reason": "Ub(256,8) = 187 is found by considering truncation to: Ub(249,8) = 180 DM4"
+ },
+ "256,9": {
+  "bytes": 3002,
+  "hi": 186,
+  "lo": 176,
+  "sha256": "a38d1f7dd2f8935f6cc5603592fa9b9235d726ba9ed2a03746916a68b9c635e9",
+  "ub_reason": "Ub(256,9) = 186 is found by considering shortening to: Ub(255,8) = 186 is found by considering truncation to: Ub(249,8) = 180 DM4"
+ },
+ "98,16": {
+  "bytes": 8295,
+  "hi": 61,
+  "lo": 50,
+  "sha256": "675f58742d9a143d16349ffe0bf0f207f9968f7878f1094c0d27fe5b9ae84457",
+  "ub_reason": "Ub(98,16) = 61 is found by considering shortening to: Ub(95,13) = 61 is found by considering truncation to: Ub(94,13) = 60 LP"
+ },
+ "99,16": {
+  "bytes": 3542,
+  "hi": 61,
+  "lo": 51,
+  "sha256": "b8bd900d387bbff2a7f291a99846eb829b2ab9f392274d6807c7c3b71a3d3727",
+  "ub_reason": "Ub(99,16) = 61 LP"
+ }
+}
