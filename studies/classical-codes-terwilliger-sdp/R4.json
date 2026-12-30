@@ -1,0 +1,139 @@
+{
+  "identical_reports": true,
+  "identical_stdout": true,
+  "manifest": "f52091f8807cf3a58ecbf3b5077527ae3566871362e9b41eae98cde6de78ecbd",
+  "matched_fields": [
+    "id",
+    "lp",
+    "bound",
+    "upper",
+    "blocks",
+    "pivots",
+    "positive",
+    "primal_rank",
+    "orbits",
+    "minimum"
+  ],
+  "mutations": 608,
+  "python": "3.14.8",
+  "runs": [
+    {
+      "exit": 0,
+      "mode": [
+        "-I",
+        "-B"
+      ],
+      "report_sha256": "3d199e72f5c0ee3204c88e67c150e785a1bb130edd396916b40938ce884522ec",
+      "script": "verify_classical_terwilliger.py",
+      "stderr_bytes": 0,
+      "stdout": "Verified 101 certificates, 4828 dual blocks, 10464 free orbits, 20 sharp witnesses\n",
+      "stdout_sha256": "6d9c5a217393a5cabc3105bacad6466787e516917c5d722949890b5a353357f1"
+    },
+    {
+      "exit": 0,
+      "mode": [
+        "-I",
+        "-B"
+      ],
+      "report_sha256": "165820b1d68b406f4a1239eda3c88e41276114da73ae778a6c8449be5c666cb2",
+      "script": "independent_recheck.py",
+      "stderr_bytes": 0,
+      "stdout": "Independently checked 101 proofs and 13747 witness words\n",
+      "stdout_sha256": "5807e911d6a6f1afe02987ac0ec5e351184db67c8e234c6077fbbf731f942e57"
+    },
+    {
+      "exit": 0,
+      "mode": [
+        "-I",
+        "-B"
+      ],
+      "report_sha256": "cfc9f6c6a450008bcfc6c90513d9261fa7503484a0c56cb3cba63f1d24e312b5",
+      "script": "mutate_classical_terwilliger.py",
+      "stderr_bytes": 0,
+      "stdout": "Killed 608 of 608 mutations, 0 survivors\n",
+      "stdout_sha256": "b4957016ceabb904c0bfc2cbb34882613c3803682aab220682e1719ca7f7ac95"
+    },
+    {
+      "exit": 0,
+      "mode": [
+        "-I",
+        "-O",
+        "-B"
+      ],
+      "report_sha256": "3d199e72f5c0ee3204c88e67c150e785a1bb130edd396916b40938ce884522ec",
+      "script": "verify_classical_terwilliger.py",
+      "stderr_bytes": 0,
+      "stdout": "Verified 101 certificates, 4828 dual blocks, 10464 free orbits, 20 sharp witnesses\n",
+      "stdout_sha256": "6d9c5a217393a5cabc3105bacad6466787e516917c5d722949890b5a353357f1"
+    },
+    {
+      "exit": 0,
+      "mode": [
+        "-I",
+        "-O",
+        "-B"
+      ],
+      "report_sha256": "165820b1d68b406f4a1239eda3c88e41276114da73ae778a6c8449be5c666cb2",
+      "script": "independent_recheck.py",
+      "stderr_bytes": 0,
+      "stdout": "Independently checked 101 proofs and 13747 witness words\n",
+      "stdout_sha256": "5807e911d6a6f1afe02987ac0ec5e351184db67c8e234c6077fbbf731f942e57"
+    },
+    {
+      "exit": 0,
+      "mode": [
+        "-I",
+        "-O",
+        "-B"
+      ],
+      "report_sha256": "cfc9f6c6a450008bcfc6c90513d9261fa7503484a0c56cb3cba63f1d24e312b5",
+      "script": "mutate_classical_terwilliger.py",
+      "stderr_bytes": 0,
+      "stdout": "Killed 608 of 608 mutations, 0 survivors\n",
+      "stdout_sha256": "b4957016ceabb904c0bfc2cbb34882613c3803682aab220682e1719ca7f7ac95"
+    },
+    {
+      "exit": 0,
+      "mode": [
+        "-I",
+        "-B",
+        "-W",
+        "error"
+      ],
+      "report_sha256": "3d199e72f5c0ee3204c88e67c150e785a1bb130edd396916b40938ce884522ec",
+      "script": "verify_classical_terwilliger.py",
+      "stderr_bytes": 0,
+      "stdout": "Verified 101 certificates, 4828 dual blocks, 10464 free orbits, 20 sharp witnesses\n",
+      "stdout_sha256": "6d9c5a217393a5cabc3105bacad6466787e516917c5d722949890b5a353357f1"
+    },
+    {
+      "exit": 0,
+      "mode": [
+        "-I",
+        "-B",
+        "-W",
+        "error"
+      ],
+      "report_sha256": "165820b1d68b406f4a1239eda3c88e41276114da73ae778a6c8449be5c666cb2",
+      "script": "independent_recheck.py",
+      "stderr_bytes": 0,
+      "stdout": "Independently checked 101 proofs and 13747 witness words\n",
+      "stdout_sha256": "5807e911d6a6f1afe02987ac0ec5e351184db67c8e234c6077fbbf731f942e57"
+    },
+    {
+      "exit": 0,
+      "mode": [
+        "-I",
+        "-B",
+        "-W",
+        "error"
+      ],
+      "report_sha256": "cfc9f6c6a450008bcfc6c90513d9261fa7503484a0c56cb3cba63f1d24e312b5",
+      "script": "mutate_classical_terwilliger.py",
+      "stderr_bytes": 0,
+      "stdout": "Killed 608 of 608 mutations, 0 survivors\n",
+      "stdout_sha256": "b4957016ceabb904c0bfc2cbb34882613c3803682aab220682e1719ca7f7ac95"
+    }
+  ],
+  "verified": 101
+}
