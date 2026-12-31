@@ -1,0 +1,7 @@
+name = "TernaryMod3Farkas"
+version = "0.1.0"
+defaultTargets = ["TernaryMod3Farkas"]
+
+[[lean_lib]]
+name = "TernaryMod3Farkas"
+globs = ["TernaryMod3Farkas"]
