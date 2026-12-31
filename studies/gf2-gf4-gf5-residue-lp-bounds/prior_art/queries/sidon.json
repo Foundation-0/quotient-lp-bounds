@@ -1,0 +1,210 @@
+{
+ "url": "https://api.openalex.org/works?filter=title_and_abstract.search%3A%28%22Sidon+set%22+OR+%22Sidon+sets%22%29+AND+%28%22binary%22+OR+%22characteristic+two%22+OR+%22elementary+abelian%22+OR+%22binary+linear%22+OR+%22APN%22+OR+%22binary+vector+spaces%22%29&select=id%2Ctitle%2Cdoi%2Cpublication_year&per_page=100",
+ "utc": "2026-12-29T18:18:06.410386+00:00",
+ "bytes": 10899,
+ "raw_sha256": "c90d8aa9625153989991ab91a9df3493c46383632431073960b1ba0e6a99a230",
+ "total": 40,
+ "echo": "get works with ((stemmed \"APN\" OR stemmed \"binary linear\" OR stemmed \"binary vector spaces\" OR stemmed \"binary\" OR stemmed \"characteristic two\" OR stemmed \"elementary abelian\") AND (stemmed \"Sidon set\" OR stemmed \"Sidon sets\")) in the title or abstract",
+ "rows": [
+  [
+   2025,
+   "On large Sidon sets",
+   "https://doi.org/10.1016/j.jcta.2025.106129"
+  ],
+  [
+   2022,
+   "On APN Functions Whose Graphs are Maximal Sidon Sets",
+   "https://doi.org/10.1007/978-3-031-20624-5_15"
+  ],
+  [
+   1985,
+   "Sidon Sets in Groups and Induced Subgraphs of Cayley Graphs",
+   "https://doi.org/10.1016/s0195-6698(85)80001-9"
+  ],
+  [
+   2026,
+   "The Distance-One Conjecture for APN Functions and Maximal Sidon Sets",
+   "https://doi.org/10.6084/m9.figshare.35320342"
+  ],
+  [
+   2021,
+   "On the exponents of APN power functions and Sidon sets, sum-free sets, and Dickson polynomials",
+   "https://doi.org/10.3934/amc.2021064"
+  ],
+  [
+   2024,
+   "Uniform exclude distributions of Sidon sets",
+   "https://doi.org/10.48550/arxiv.2407.11783"
+  ],
+  [
+   2026,
+   "The maximum size of a Sidon set in F_2^{11}",
+   "https://doi.org/10.5281/zenodo.25024282"
+  ],
+  [
+   2024,
+   "Sidon sets, thin sets, and the nonlinearity of vectorial Boolean functions",
+   "https://doi.org/10.1016/j.jcta.2024.106001"
+  ],
+  [
+   2026,
+   "Absolute Binary Rigidity of Bose–Chowla Sidon Sets via Möbius Mixing",
+   "https://doi.org/10.5281/zenodo.25181856"
+  ],
+  [
+   2026,
+   "The maximum size of a Sidon set in $\\mathbb F_2^{11}$",
+   "https://doi.org/10.48550/arxiv.2612.35052"
+  ],
+  [
+   2026,
+   "A New Construction of Locally-APN Functions on $$\\mathbb {F}_2^{2m}$$ Using Spreads and Sidon Sets",
+   "https://doi.org/10.1007/978-3-032-27574-5_12"
+  ],
+  [
+   2026,
+   "Local difference patterns and square gaps in cyclic Sidon sets",
+   "https://doi.org/10.5281/zenodo.24765308"
+  ],
+  [
+   2026,
+   "Isolated sums and local patterns in Ruzsa's modular Sidon sets",
+   "https://doi.org/10.5281/zenodo.24765562"
+  ],
+  [
+   2026,
+   "Small maximal Sidon sets in vector spaces of odd characteristic",
+   "https://doi.org/10.5281/zenodo.22779464"
+  ],
+  [
+   2026,
+   "A new upper bound for Sidon sets in $\\mathbb{F}_2^{4k+3}$",
+   "https://doi.org/10.48550/arxiv.2609.27731"
+  ],
+  [
+   2025,
+   "On generalizing cryptographic results to Sidon sets in $\\mathbb{F}_2^n$",
+   "https://doi.org/10.48550/arxiv.2501.11184"
+  ],
+  [
+   2026,
+   "An Explicit Almost Perfect Nonlinear Cube-Map Lower Bound for Binary Sidon Sets in Even Dimensions",
+   "https://doi.org/10.5281/zenodo.25702471"
+  ],
+  [
+   2020,
+   "On those multiplicative subgroups of $${\\mathbb F}_{2^n}^*$$ which are Sidon sets and/or sum-free sets",
+   "https://doi.org/10.1007/s10801-020-00988-7"
+  ],
+  [
+   2026,
+   "Copositive Correlation Inequalities, Poisson Pair Correlations, and Guaranteed Vacancies in Cyclic Sidon Sets",
+   "https://doi.org/10.5281/zenodo.25708431"
+  ],
+  [
+   2026,
+   "Correction: A Sidon-Set Counterexample to the Even-Redundancy Distance-Six Bound and the Surviving Linear-Weight Sieve Algebra",
+   "https://doi.org/10.5281/zenodo.25397586"
+  ],
+  [
+   2026,
+   "Universal-Field Galois Self-Reciprocal Parity, Closed-Form Eisenstein and Gaussian Norm Obstructions, and the Fixed-Degree Lasserre-2 Meta-Barrier for Sidon Sets",
+   "https://doi.org/10.5281/zenodo.25069725"
+  ],
+  [
+   2026,
+   "Binary distance-five codes via affine-fiber extensions of quadratic APN graphs",
+   "https://doi.org/10.48550/arxiv.2612.18678"
+  ],
+  [
+   2026,
+   "The Walsh spectrum of the Dobbertin APN function",
+   "https://doi.org/10.48550/arxiv.2611.18907"
+  ],
+  [
+   2026,
+   "On lower bounds for the distances between APN functions",
+   "https://doi.org/10.1007/s12095-026-00908-9"
+  ],
+  [
+   2018,
+   "On APN exponents, characterizations of differentially uniform functions by the Walsh transform, and related cyclic-difference-set-like structures",
+   "https://doi.org/10.1007/s10623-018-0512-3"
+  ],
+  [
+   2026,
+   "An Explicit Subfield Affine-Fiber Infinite Family of Binary Distance-Five Codes and a Quasi-Perfect [287, 270, 5]_2 Code",
+   "https://doi.org/10.5281/zenodo.25550450"
+  ],
+  [
+   2026,
+   "Sidon and B_h subsets of the binary cube: hidden symmetry, finite-field models and the linear programming bound",
+   "https://doi.org/10.5281/zenodo.25639116"
+  ],
+  [
+   2026,
+   "Data, code and Lean 4 proofs for \"Sidon subsets of the binary cube: a hidden S_{n+1}-symmetry, new bounds for n ≤ 20, and the value a(7) = 24\"",
+   "https://doi.org/10.5281/zenodo.25617445"
+  ],
+  [
+   2026,
+   "Correction: Refutation of the +9 Even-Redundancy Coding Bound and Exact CRT-48 Diophantine Repulsion in the Linear-Weight Cauchy–Schwarz Sieve",
+   "https://doi.org/10.5281/zenodo.25397159"
+  ],
+  [
+   2026,
+   "The Kővari-Sós-Turán theorem for $\\operatorname{GF}(q)$-representable matroids",
+   "https://doi.org/10.48550/arxiv.2607.15226"
+  ],
+  [
+   2026,
+   "Correction and Algebraic Sieve Record for Coset-Floor Cancellation in Linear-Weight Cauchy–Schwarz Sieves",
+   "https://doi.org/10.5281/zenodo.25397191"
+  ],
+  [
+   2026,
+   "A Note on EFX Inapproximability for Chores",
+   "https://doi.org/10.48550/arxiv.2605.21448"
+  ],
+  [
+   2026,
+   "Exponential lower bounds for circuits of unions and XOR-sums",
+   "https://doi.org/10.5281/zenodo.25446062"
+  ],
+  [
+   2019,
+   "Sidon and Kronecker-like sets in compact abelian groups",
+   "https://openalex.org/W2948498409"
+  ],
+  [
+   2026,
+   "nütz / math: Formally Verified Mathematical Bounds, Certificates, and Lean 4 Proofs",
+   "https://doi.org/10.5281/zenodo.24609496"
+  ],
+  [
+   2026,
+   "Orthogonal and unitary signings of cube-like graphs",
+   "https://doi.org/10.48550/arxiv.2609.33819"
+  ],
+  [
+   2026,
+   "Exact certificates for modular Sidon-Ramsey numbers, cyclic lifts and anti-Ramsey partitions",
+   "https://openalex.org/W7254381784"
+  ],
+  [
+   2026,
+   "Homometry and the Reconstruction of Relations: Admissibility, information, and stable reconstruction",
+   "https://doi.org/10.5281/zenodo.24182218"
+  ],
+  [
+   2026,
+   "Local limits along squares and prime values of digital functions",
+   "https://doi.org/10.5281/zenodo.22164901"
+  ],
+  [
+   1970,
+   "Perfect Codes in the Lee Metric and the Packing of Polyominoes",
+   "https://doi.org/10.1137/0118025"
+  ]
+ ]
+}

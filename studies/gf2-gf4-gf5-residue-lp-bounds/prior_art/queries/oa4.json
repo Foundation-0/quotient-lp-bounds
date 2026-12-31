@@ -1,0 +1,75 @@
+{
+ "url": "https://api.openalex.org/works?filter=title_and_abstract.search%3A%22quaternary+linear+codes%22+AND+%28%22nonexistence%22+OR+%22non-existence%22+OR+%22linear+programming%22+OR+%22weight+restrictions%22+OR+%22nonexistence+results%22%29&select=id%2Ctitle%2Cdoi%2Cpublication_year&per_page=100",
+ "utc": "2026-12-29T18:11:11.109641+00:00",
+ "bytes": 4697,
+ "raw_sha256": "4b6d3b91c18a8b8a2c6164b87f844e2093f4538976c74936ba76f05f2b2580b3",
+ "total": 13,
+ "echo": "get works with (stemmed \"quaternary linear codes\" AND (stemmed \"linear programming\" OR stemmed \"non-existence\" OR stemmed \"nonexistence results\" OR stemmed \"nonexistence\" OR stemmed \"weight restrictions\")) in the title or abstract",
+ "rows": [
+  [
+   1995,
+   "Two nonexistence results for quaternary linear codes of dimension five",
+   "https://openalex.org/W7247938991"
+  ],
+  [
+   1995,
+   "The nonexistence of some five-dimensional quaternary linear codes",
+   "https://doi.org/10.1109/18.370155"
+  ],
+  [
+   2001,
+   "The nonexistence of some quaternary linear codes of dimension 5",
+   "https://doi.org/10.1016/s0012-365x(00)00413-1"
+  ],
+  [
+   2002,
+   "The linear programming bound for ternary and quaternary linear codes",
+   "https://openalex.org/W7132642404"
+  ],
+  [
+   1998,
+   "On the nonexistence of some quaternary linear codes meeting the Griesmer bound",
+   "https://doi.org/10.1016/s0378-3758(98)00039-1"
+  ],
+  [
+   1999,
+   "The nonexistence of quaternary linear codes with parameters [243,5,181], [248,5,185]\\ and [240,5,179]",
+   "https://openalex.org/W7248225103"
+  ],
+  [
+   2020,
+   "The non-existence of [383, 5, 286] and [447, 5, 334] quaternary linear codes",
+   "https://openalex.org/W7132198018"
+  ],
+  [
+   2002,
+   "Restrictions on the weight distribution of quaternary linear codes",
+   "https://doi.org/10.1016/s1571-0653(04)00117-9"
+  ],
+  [
+   1999,
+   "On the minimum length of quaternary linear codes of dimension five",
+   "https://doi.org/10.1016/s0012-365x(98)00354-9"
+  ],
+  [
+   1997,
+   "The nonexistence of quaternary linear codes with parameters [243, 5, 181], [248, 5, 185] and [240, 5, 179]",
+   "https://openalex.org/W1547577016"
+  ],
+  [
+   1996,
+   "THE NONEXISTENCE OF SOME QUATERNARY LINEAR CODES MEETING THE GRIESMER BOUND AND THE BOUNDS FOR n_4(5, d), 1 【less than or equal】 d 【less than or equal】 256",
+   "https://openalex.org/W434933716"
+  ],
+  [
+   2026,
+   "Three improved minimum-distance upper bounds for binary and quaternary linear codes",
+   "https://doi.org/10.5281/zenodo.25091871"
+  ],
+  [
+   1996,
+   "On the Nonexistence of Quaternary [51, 4, 37] Codes",
+   "https://doi.org/10.1006/ffta.1996.0007"
+  ]
+ ]
+}

@@ -1,0 +1,225 @@
+{
+ "url": "https://api.openalex.org/works?filter=title_and_abstract.search%3A%28%224-general%22+OR+%22four-general%22%29+AND+%28%22PG%22+OR+%22projective%22%29+AND+%28%22finite%22+OR+%22codes%22%29&select=id%2Ctitle%2Cdoi%2Cpublication_year&per_page=100",
+ "utc": "2026-12-29T18:16:38.260520+00:00",
+ "bytes": 11668,
+ "raw_sha256": "94a6c78d049e6fbeb9fffe8e2dcfbdca5a2728ad1364fb1c230dd68252854076",
+ "total": 43,
+ "echo": "get works with ((stemmed \"4-general\" OR stemmed \"four-general\") AND (stemmed \"PG\" OR stemmed \"projective\") AND (stemmed \"codes\" OR stemmed \"finite\")) in the title or abstract",
+ "rows": [
+  [
+   2025,
+   "On 4-general sets in finite projective spaces",
+   "https://doi.org/10.1007/s10801-025-01383-w"
+  ],
+  [
+   2026,
+   "Maximum four-general sets in PG(5,4) and six-point exchanges",
+   "https://doi.org/10.5281/zenodo.25534488"
+  ],
+  [
+   2026,
+   "The climb problem for $4$-general sets in PG(n,4)",
+   "https://doi.org/10.48550/arxiv.2610.03272"
+  ],
+  [
+   2026,
+   "Explicit Complete 4-General Sets in PG(6, 5), PG(4, 9), and PG(4, 7): New Distance-5 Linear Codes and Strength-4 Orthogonal Arrays",
+   "https://doi.org/10.5281/zenodo.25150069"
+  ],
+  [
+   2002,
+   "Modelling finite geometries on surfaces",
+   "https://doi.org/10.1016/s0012-365x(01)00069-3"
+  ],
+  [
+   2003,
+   "A new method for evaluating the quality of corporated social responsibility codes of conduct",
+   "https://doi.org/10.11575/prism/20088"
+  ],
+  [
+   2025,
+   "Smartpage: A Quality Improvement Project",
+   "https://doi.org/10.1093/bjs/znaf128.572"
+  ],
+  [
+   1991,
+   "Report on task assignment No. 3 for the Waste Package Project; Parts A & B, ASME pressure vessel codes review for waste package application; Part C, Library search for reliability/failure rates data on low temperature low pressure piping, containers, and",
+   "https://doi.org/10.2172/138422"
+  ],
+  [
+   null,
+   "Success Factors in German and Japanese Project Management",
+   "https://doi.org/10.3239/9783832439262"
+  ],
+  [
+   2013,
+   "Commercial/industrial photovoltaic module and array requirement study. Low-cost solar array project engineering area",
+   "https://openalex.org/W3036532356"
+  ],
+  [
+   2008,
+   "A design model for stainless steel box columns in fire",
+   "https://doi.org/10.1016/j.jcsr.2008.05.003"
+  ],
+  [
+   2026,
+   "VerusWeave: A Benchmark for Proof Repair in Concurrent Verus Programs",
+   "https://doi.org/10.48550/arxiv.2611.00287"
+  ],
+  [
+   2020,
+   "ELSI — An open infrastructure for electronic structure solvers",
+   "https://doi.org/10.1016/j.cpc.2020.107459"
+  ],
+  [
+   2024,
+   "Defining “Ethical Mathematical Practice” Through Engagement with Discipline-Adjacent Practice Standards and the Mathematical Community",
+   "https://doi.org/10.1007/s11948-024-00466-4"
+  ],
+  [
+   2011,
+   "Computational thermal, chemical, fluid, and solid mechanics for geosystems management.",
+   "https://doi.org/10.2172/1029788"
+  ],
+  [
+   2011,
+   "Real world research : a resource for users of social research methods in applied settings",
+   "https://openalex.org/W282328519"
+  ],
+  [
+   2023,
+   "prEN 1991-1-4:2021: the draft Second Generation Eurocode on wind actions on structures - a personal view",
+   "https://doi.org/10.12989/was.2023.37.2.079"
+  ],
+  [
+   2000,
+   "CABLE-SUPPORTED BRIDGES AND STRUCTURES: HEALTH AND SAFETY MONITORING AND PROBLEM SOLVING",
+   "https://openalex.org/W758410510"
+  ],
+  [
+   1994,
+   "Landlord Program multi-year program plan fiscal year 1995 WBS 7.5",
+   "https://doi.org/10.2172/10189150"
+  ],
+  [
+   2026,
+   "Supplementary material of Barbier Chabot et al. - Navigating through the high species diversity of wild bees (Hymenoptera: Apoidea) requires more than modern identification keys.",
+   "https://doi.org/10.5281/zenodo.17953002"
+  ],
+  [
+   2022,
+   "Qualitative Interviews with Developers",
+   "https://doi.org/10.1007/978-3-658-34293-7_5"
+  ],
+  [
+   2010,
+   "TU's Middle Clark Fork River Restoration Program",
+   "https://openalex.org/W2624928343"
+  ],
+  [
+   2017,
+   "Perceptions and Attitudes of General and Special Education Teachers toward Collaborative Teaching.",
+   "https://openalex.org/W2755303458"
+  ],
+  [
+   2023,
+   "Augmented reality—The way forward in patient education for intracranial aneurysms? A qualitative exploration of views, expectations and preferences of patients suffering from an unruptured intracranial aneurysm regarding augmented reality in patient education",
+   "https://doi.org/10.3389/fbioe.2023.1204643"
+  ],
+  [
+   2017,
+   "Rural Electrification with Hybrid Mini-Grids: Finding an Efficient and Durable Ownership Model",
+   "https://openalex.org/W2601568059"
+  ],
+  [
+   2026,
+   "Shafarevich's Conjecture Holds for Canonically Polarized Varieties, Calabi-Yau Manifolds, and Non-Quadric Complete Intersections",
+   "https://doi.org/10.5281/zenodo.25236987"
+  ],
+  [
+   2026,
+   "Exploring quality management in Indonesian secondary schools: insights from school managers, teachers and students",
+   "https://doi.org/10.1108/qae-12-2025-0390"
+  ],
+  [
+   2010,
+   "A longitudinal study of the occupational aspirations and perceptions of fifteen to sixteen year-old South African adolescents",
+   "https://openalex.org/W2904653716"
+  ],
+  [
+   2023,
+   "Evaluating the performance of turbulence closure models for tidal stream resource characterization",
+   "https://doi.org/10.36688/ewtec-2023-165"
+  ],
+  [
+   2026,
+   "Separated by Physics: A Permanent Space Settlement Measured Against 1776",
+   "https://doi.org/10.5281/zenodo.23446171"
+  ],
+  [
+   2026,
+   "WIP: A Beginner’s API: Revising the Java API to Support Introductory Programming Students",
+   "https://doi.org/10.1109/fie68827.2026.11807383"
+  ],
+  [
+   2019,
+   "Using self-regulated learning theory to investigate the effectiveness of inclusion for students with visual impairments in a secondary school in Saudi Arabia",
+   "https://doi.org/10.14288/1.0380746"
+  ],
+  [
+   2009,
+   "The Next Step for AF&PA/ASCE 16-95: Performance-Based Design of Wood Structures",
+   "https://doi.org/10.1061/(asce)st.1943-541x.0000038"
+  ],
+  [
+   2026,
+   "The eventual spectrum of regular abelian Steiner 2-designs",
+   "https://doi.org/10.5281/zenodo.24919897"
+  ],
+  [
+   2026,
+   "Multimodal Learning for Psychophysiological Insights in Physical Activity and Sports with Applications in Basketball",
+   "https://doi.org/10.5281/zenodo.24923347"
+  ],
+  [
+   2021,
+   "Resilience of pig producers in Europe",
+   "https://doi.org/10.5281/zenodo.5786154"
+  ],
+  [
+   2025,
+   "Identifying and Prioritizing Strategies for the Development of Olive Cultivation: Toward the Sustainable Agribusiness Development",
+   "https://doi.org/10.61186/jea.11.2.36"
+  ],
+  [
+   2016,
+   "Dynamic Development and Interactions of Complexity, Accuracy, and Fluency in ESL Academic Writing",
+   "https://openalex.org/W2560522086"
+  ],
+  [
+   2022,
+   "The Diagnostic Odyssey in rare diseases; a Task and Finish Group report for the Department of Health and Social Care",
+   "https://doi.org/10.3310/nihropenres.1115171.1"
+  ],
+  [
+   2021,
+   "Genomic evidence for the parallel regression of melatonin synthesis and signaling pathways in placental mammals",
+   "https://doi.org/10.5281/zenodo.4894211"
+  ],
+  [
+   2016,
+   "Abstracts of Scientific Papers and Posters Presented at the Annual Meeting of the Association of Academic Physiatrists",
+   "https://doi.org/10.1097/01.phm.0000481140.15394.33"
+  ],
+  [
+   2004,
+   "Reflections and Visions: 50 Years of Presidential Addresses",
+   "https://doi.org/10.1097/01.mat.0000145899.70630.3e"
+  ],
+  [
+   2022,
+   "Corrigendum: Metagenomic Analysis Reveals Microbial Interactions at the Biocathode of a Bioelectrochemical System Capable of Simultaneous Trichloroethylene and Cr(VI) Reduction",
+   "https://doi.org/10.3389/fmicb.2022.879964"
+  ]
+ ]
+}

@@ -1,0 +1,20 @@
+{
+ "url": "https://api.openalex.org/works?filter=title_and_abstract.search%3A%28%22binary%22+OR+%22GF%282%29%22%29+AND+%28%22code%22+OR+%22codes%22%29+AND+%28%2265%2C9%2C29%22+OR+%2293%2C9%2C44%22+OR+%2235%2C10%2C13%22%29&select=id%2Ctitle%2Cdoi%2Cpublication_year&per_page=100",
+ "utc": "2026-12-29T18:16:38.030396+00:00",
+ "bytes": 2426,
+ "raw_sha256": "eaf611e0d489c47d8660469040db2cf45282dd1b6e2c6dc47430dbf3e4166a30",
+ "total": 2,
+ "echo": "get works with ((stemmed \"35,10,13\" OR stemmed \"65,9,29\" OR stemmed \"93,9,44\") AND (stemmed \"GF(2)\" OR stemmed \"binary\") AND (stemmed \"code\" OR stemmed \"codes\")) in the title or abstract",
+ "rows": [
+  [
+   2026,
+   "There is no binary linear $[65,9,29]$ code",
+   "https://doi.org/10.48550/arxiv.2611.24997"
+  ],
+  [
+   2026,
+   "Optimal Self-Orthogonal Binary Linear Codes",
+   "https://doi.org/10.55630/sjc.2025.19.91-140"
+  ]
+ ]
+}

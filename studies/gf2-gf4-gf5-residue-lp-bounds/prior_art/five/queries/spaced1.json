@@ -1,0 +1,9 @@
+{
+ "url": "https://api.openalex.org/works?filter=title_and_abstract.search%3A%28%22linear+code%22+OR+%22linear+codes%22+OR+%22Griesmer%22+OR+%22arc%22%29+AND+%28%2274%2C+9%2C+53%22+OR+%2275%2C+10%2C+53%22+OR+%22125%2C+10%2C+92%22+OR+%22118%2C+7%2C+90%22+OR+%22119%2C+8%2C+90%22+OR+%22113%2C+6%2C+87%22+OR+%22118%2C+6%2C+91%22+OR+%2259%2C+6%2C+44%22+OR+%22116%2C+12%2C+83%22+OR+%22126%2C+11%2C+92%22+OR+%2275%2C+11%2C+52%22+OR+%2271%2C+12%2C+48%22%29&select=id%2Ctitle%2Cdoi%2Cpublication_year&per_page=100",
+ "utc": "2026-12-29T18:19:23.606875+00:00",
+ "bytes": 3529,
+ "raw_sha256": "f1f536cf3e44e7416c92f1d68945e7cbb27248cdf7ee48693f369690c65e1ec4",
+ "total": 0,
+ "echo": "get works with ((stemmed \"113, 6, 87\" OR stemmed \"116, 12, 83\" OR stemmed \"118, 6, 91\" OR stemmed \"118, 7, 90\" OR stemmed \"119, 8, 90\" OR stemmed \"125, 10, 92\" OR stemmed \"126, 11, 92\" OR stemmed \"59, 6, 44\" OR stemmed \"71, 12, 48\" OR stemmed \"74, 9, 53\" OR stemmed \"75, 10, 53\" OR stemmed \"75, 11, 52\") AND (stemmed \"Griesmer\" OR stemmed \"arc\" OR stemmed \"linear code\" OR stemmed \"linear codes\")) in the title or abstract",
+ "rows": []
+}

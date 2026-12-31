@@ -1,0 +1,9 @@
+{
+ "url": "https://api.openalex.org/works?filter=title_and_abstract.search%3A%28%22quaternary%22+OR+%22GF%284%29%22%29+AND+%28%22code%22+OR+%22codes%22%29+AND+%28%2298%2C30%2C50%22+OR+%2298%2C80%2C12%22+OR+%2298%2C86%2C8%22+OR+%22102%2C9%2C71%22+OR+%22102%2C31%2C52%22+OR+%22102%2C82%2C13%22+OR+%22103%2C82%2C14%22+OR+%22104%2C7%2C74%22+OR+%22105%2C8%2C74%22+OR+%22106%2C9%2C74%22+OR+%22108%2C85%2C15%22+OR+%22109%2C85%2C16%22+OR+%22109%2C86%2C15%22+OR+%22110%2C86%2C16%22+OR+%22112%2C13%2C74%22+OR+%22115%2C11%2C78%22+OR+%22116%2C12%2C78%22+OR+%22119%2C111%2C5%22+OR+%22120%2C111%2C6%22+OR+%22128%2C110%2C11%22+OR+%22129%2C108%2C13%22+OR+%22129%2C110%2C12%22+OR+%22130%2C108%2C14%22%29&select=id%2Ctitle%2Cdoi%2Cpublication_year&per_page=100",
+ "utc": "2026-12-29T18:19:21.861327+00:00",
+ "bytes": 5191,
+ "raw_sha256": "0257ae6962c951a7b983dc1819717a9cccc7e3eb076d90163dbcb5b80d0dd55a",
+ "total": 0,
+ "echo": "get works with ((stemmed \"102,31,52\" OR stemmed \"102,82,13\" OR stemmed \"102,9,71\" OR stemmed \"103,82,14\" OR stemmed \"104,7,74\" OR stemmed \"105,8,74\" OR stemmed \"106,9,74\" OR stemmed \"108,85,15\" OR stemmed \"109,85,16\" OR stemmed \"109,86,15\" OR stemmed \"110,86,16\" OR stemmed \"112,13,74\" OR stemmed \"115,11,78\" OR stemmed \"116,12,78\" OR stemmed \"119,111,5\" OR stemmed \"120,111,6\" OR stemmed \"128,110,11\" OR stemmed \"129,108,13\" OR stemmed \"129,110,12\" OR stemmed \"130,108,14\" OR stemmed \"98,30,50\" OR stemmed \"98,80,12\" OR stemmed \"98,86,8\") AND (stemmed \"GF(4)\" OR stemmed \"quaternary\") AND (stemmed \"code\" OR stemmed \"codes\")) in the title or abstract",
+ "rows": []
+}

@@ -1,0 +1,25 @@
+{
+ "url": "https://api.datacite.org/dois?query=%28titles.title%3A%28%22quaternary+linear%22+OR+%22binary+linear%22+OR+%22Delsarte+LP%22+OR+%22nonexistence+of+a+binary%22+OR+codetables.de%29+OR+descriptions.description%3A%28%22quaternary+linear+codes%22+OR+%22binary+linear+codes%22+OR+codetables.de%29%29+AND+%28titles.title%3A%28upper+OR+nonexistence+OR+%22non-existence%22+OR+bound%29+OR+descriptions.description%3A%28%22upper+bound%22+OR+nonexistence+OR+%22non-existence%22%29%29+AND+publicationYear%3A2024&page%5Bsize%5D=300&fields%5Bdois%5D=doi%2Ctitles%2CpublicationYear",
+ "utc": "2026-12-29T18:16:56.698732+00:00",
+ "bytes": 1370,
+ "raw_sha256": "3f48f0f67174be1d3e21890296bab24c3e17f51d06f0968134e81b249f37351b",
+ "total": 3,
+ "echo": "",
+ "rows": [
+  [
+   2024,
+   "A generic Branch-and-Cut algorithm for bi-objective binary linear programs",
+   "10.48550/arxiv.2410.08722"
+  ],
+  [
+   2024,
+   "On the largest minimum distances of [n,6] LCD codes",
+   "10.48550/arxiv.2406.02065"
+  ],
+  [
+   2024,
+   "A Random Coding Approach to Performance Analysis of the Ordered Statistic Decoding with Local Constraints",
+   "10.48550/arxiv.2401.16709"
+  ]
+ ]
+}
