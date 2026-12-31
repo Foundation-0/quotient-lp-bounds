@@ -1,0 +1,3693 @@
+{
+  "by_type": {
+    "asymmetry": 16,
+    "bad alphabet": 7,
+    "bad dual LP": 16,
+    "bad primal LP": 16,
+    "bool coefficient": 16,
+    "bool denominator": 16,
+    "corrupt constant": 16,
+    "coupled Schur zeros": 16,
+    "coupled zero": 16,
+    "distance violation": 7,
+    "drop orbit": 16,
+    "duplicate witness": 7,
+    "extra orbit": 16,
+    "false advertised slack": 16,
+    "false priority": 16,
+    "false witness label": 16,
+    "id exchange": 16,
+    "id newline": 16,
+    "invalid PSD key": 16,
+    "inventory": 6,
+    "lower upper": 16,
+    "missing PSD": 16,
+    "missing multiplier": 16,
+    "negative advertised slack": 16,
+    "negative cut": 12,
+    "negative zero": 16,
+    "negative zero newline": 16,
+    "pair inequality": 16,
+    "parameter exchange": 16,
+    "parser": 18,
+    "pivot sign": 16,
+    "raise upper": 16,
+    "short witness": 7,
+    "spectral sign": 16,
+    "triple inequality": 16,
+    "truncated row": 16,
+    "unknown cut": 16,
+    "unknown field": 16,
+    "unreduced fraction": 16,
+    "zero denominator": 16,
+    "zero divisor": 16
+  },
+  "cases": [
+    {
+      "id": "lost file",
+      "kind": "inventory",
+      "primary": "rejected"
+    },
+    {
+      "id": "extra file",
+      "kind": "inventory",
+      "primary": "rejected"
+    },
+    {
+      "id": "manifest pin",
+      "kind": "inventory",
+      "primary": "rejected"
+    },
+    {
+      "id": "duplicate record",
+      "kind": "inventory",
+      "primary": "rejected"
+    },
+    {
+      "id": "substituted digest",
+      "kind": "inventory",
+      "primary": "rejected"
+    },
+    {
+      "id": "statement transplant",
+      "kind": "inventory",
+      "primary": "rejected"
+    },
+    {
+      "id": "literal 6",
+      "kind": "parser",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "literal 7",
+      "kind": "parser",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "literal 8",
+      "kind": "parser",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "literal 9",
+      "kind": "parser",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "literal 10",
+      "kind": "parser",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "literal 11",
+      "kind": "parser",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "literal 12",
+      "kind": "parser",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "literal 13",
+      "kind": "parser",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "literal 14",
+      "kind": "parser",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "literal 15",
+      "kind": "parser",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "literal 16",
+      "kind": "parser",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "literal 17",
+      "kind": "parser",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "literal 18",
+      "kind": "parser",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "literal 19",
+      "kind": "parser",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "literal 20",
+      "kind": "parser",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "literal 21",
+      "kind": "parser",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "literal 22",
+      "kind": "parser",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "literal 23",
+      "kind": "parser",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H2-7-3 raise upper",
+      "kind": "raise upper",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H2-7-3 lower upper",
+      "kind": "lower upper",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H2-7-3 id exchange",
+      "kind": "id exchange",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H2-7-3 id newline",
+      "kind": "id newline",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H2-7-3 false priority",
+      "kind": "false priority",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H2-7-3 parameter exchange",
+      "kind": "parameter exchange",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H2-7-3 false witness label",
+      "kind": "false witness label",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H2-7-3 bool denominator",
+      "kind": "bool denominator",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H2-7-3 bool coefficient",
+      "kind": "bool coefficient",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H2-7-3 zero denominator",
+      "kind": "zero denominator",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H2-7-3 unknown field",
+      "kind": "unknown field",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H2-7-3 bad primal LP",
+      "kind": "bad primal LP",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H2-7-3 bad dual LP",
+      "kind": "bad dual LP",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H2-7-3 unreduced fraction",
+      "kind": "unreduced fraction",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H2-7-3 negative zero",
+      "kind": "negative zero",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H2-7-3 negative zero newline",
+      "kind": "negative zero newline",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H2-7-3 zero divisor",
+      "kind": "zero divisor",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H2-7-3 spectral sign",
+      "kind": "spectral sign",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H2-7-3 missing multiplier",
+      "kind": "missing multiplier",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H2-7-3 missing PSD",
+      "kind": "missing PSD",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H2-7-3 invalid PSD key",
+      "kind": "invalid PSD key",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H2-7-3 truncated row",
+      "kind": "truncated row",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H2-7-3 asymmetry",
+      "kind": "asymmetry",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H2-7-3 pivot sign",
+      "kind": "pivot sign",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H2-7-3 coupled Schur zeros",
+      "kind": "coupled Schur zeros",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H2-7-3 coupled zero",
+      "kind": "coupled zero",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H2-7-3 unknown cut",
+      "kind": "unknown cut",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H2-7-3 drop orbit",
+      "kind": "drop orbit",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H2-7-3 extra orbit",
+      "kind": "extra orbit",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H2-7-3 negative advertised slack",
+      "kind": "negative advertised slack",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H2-7-3 false advertised slack",
+      "kind": "false advertised slack",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H2-7-3 corrupt constant",
+      "kind": "corrupt constant",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H2-7-3 pair inequality",
+      "kind": "pair inequality",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H2-7-3 triple inequality",
+      "kind": "triple inequality",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H2-7-3 duplicate witness",
+      "kind": "duplicate witness",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H2-7-3 short witness",
+      "kind": "short witness",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H2-7-3 bad alphabet",
+      "kind": "bad alphabet",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H2-7-3 distance violation",
+      "kind": "distance violation",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H2-11-4-cut raise upper",
+      "kind": "raise upper",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H2-11-4-cut lower upper",
+      "kind": "lower upper",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H2-11-4-cut id exchange",
+      "kind": "id exchange",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H2-11-4-cut id newline",
+      "kind": "id newline",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H2-11-4-cut false priority",
+      "kind": "false priority",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H2-11-4-cut parameter exchange",
+      "kind": "parameter exchange",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H2-11-4-cut false witness label",
+      "kind": "false witness label",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H2-11-4-cut bool denominator",
+      "kind": "bool denominator",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H2-11-4-cut bool coefficient",
+      "kind": "bool coefficient",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H2-11-4-cut zero denominator",
+      "kind": "zero denominator",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H2-11-4-cut unknown field",
+      "kind": "unknown field",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H2-11-4-cut bad primal LP",
+      "kind": "bad primal LP",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H2-11-4-cut bad dual LP",
+      "kind": "bad dual LP",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H2-11-4-cut unreduced fraction",
+      "kind": "unreduced fraction",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H2-11-4-cut negative zero",
+      "kind": "negative zero",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H2-11-4-cut negative zero newline",
+      "kind": "negative zero newline",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H2-11-4-cut zero divisor",
+      "kind": "zero divisor",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H2-11-4-cut spectral sign",
+      "kind": "spectral sign",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H2-11-4-cut missing multiplier",
+      "kind": "missing multiplier",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H2-11-4-cut missing PSD",
+      "kind": "missing PSD",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H2-11-4-cut invalid PSD key",
+      "kind": "invalid PSD key",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H2-11-4-cut truncated row",
+      "kind": "truncated row",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H2-11-4-cut asymmetry",
+      "kind": "asymmetry",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H2-11-4-cut pivot sign",
+      "kind": "pivot sign",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H2-11-4-cut coupled Schur zeros",
+      "kind": "coupled Schur zeros",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H2-11-4-cut coupled zero",
+      "kind": "coupled zero",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H2-11-4-cut unknown cut",
+      "kind": "unknown cut",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H2-11-4-cut negative cut",
+      "kind": "negative cut",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H2-11-4-cut drop orbit",
+      "kind": "drop orbit",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H2-11-4-cut extra orbit",
+      "kind": "extra orbit",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H2-11-4-cut negative advertised slack",
+      "kind": "negative advertised slack",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H2-11-4-cut false advertised slack",
+      "kind": "false advertised slack",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H2-11-4-cut corrupt constant",
+      "kind": "corrupt constant",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H2-11-4-cut pair inequality",
+      "kind": "pair inequality",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H2-11-4-cut triple inequality",
+      "kind": "triple inequality",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H2-13-4 raise upper",
+      "kind": "raise upper",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H2-13-4 lower upper",
+      "kind": "lower upper",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H2-13-4 id exchange",
+      "kind": "id exchange",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H2-13-4 id newline",
+      "kind": "id newline",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H2-13-4 false priority",
+      "kind": "false priority",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H2-13-4 parameter exchange",
+      "kind": "parameter exchange",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H2-13-4 false witness label",
+      "kind": "false witness label",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H2-13-4 bool denominator",
+      "kind": "bool denominator",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H2-13-4 bool coefficient",
+      "kind": "bool coefficient",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H2-13-4 zero denominator",
+      "kind": "zero denominator",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H2-13-4 unknown field",
+      "kind": "unknown field",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H2-13-4 bad primal LP",
+      "kind": "bad primal LP",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H2-13-4 bad dual LP",
+      "kind": "bad dual LP",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H2-13-4 unreduced fraction",
+      "kind": "unreduced fraction",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H2-13-4 negative zero",
+      "kind": "negative zero",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H2-13-4 negative zero newline",
+      "kind": "negative zero newline",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H2-13-4 zero divisor",
+      "kind": "zero divisor",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H2-13-4 spectral sign",
+      "kind": "spectral sign",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H2-13-4 missing multiplier",
+      "kind": "missing multiplier",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H2-13-4 missing PSD",
+      "kind": "missing PSD",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H2-13-4 invalid PSD key",
+      "kind": "invalid PSD key",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H2-13-4 truncated row",
+      "kind": "truncated row",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H2-13-4 asymmetry",
+      "kind": "asymmetry",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H2-13-4 pivot sign",
+      "kind": "pivot sign",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H2-13-4 coupled Schur zeros",
+      "kind": "coupled Schur zeros",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H2-13-4 coupled zero",
+      "kind": "coupled zero",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H2-13-4 unknown cut",
+      "kind": "unknown cut",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H2-13-4 negative cut",
+      "kind": "negative cut",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H2-13-4 drop orbit",
+      "kind": "drop orbit",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H2-13-4 extra orbit",
+      "kind": "extra orbit",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H2-13-4 negative advertised slack",
+      "kind": "negative advertised slack",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H2-13-4 false advertised slack",
+      "kind": "false advertised slack",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H2-13-4 corrupt constant",
+      "kind": "corrupt constant",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H2-13-4 pair inequality",
+      "kind": "pair inequality",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H2-13-4 triple inequality",
+      "kind": "triple inequality",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H2-13-4 duplicate witness",
+      "kind": "duplicate witness",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H2-13-4 short witness",
+      "kind": "short witness",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H2-13-4 bad alphabet",
+      "kind": "bad alphabet",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H2-13-4 distance violation",
+      "kind": "distance violation",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H2-13-6 raise upper",
+      "kind": "raise upper",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H2-13-6 lower upper",
+      "kind": "lower upper",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H2-13-6 id exchange",
+      "kind": "id exchange",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H2-13-6 id newline",
+      "kind": "id newline",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H2-13-6 false priority",
+      "kind": "false priority",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H2-13-6 parameter exchange",
+      "kind": "parameter exchange",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H2-13-6 false witness label",
+      "kind": "false witness label",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H2-13-6 bool denominator",
+      "kind": "bool denominator",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H2-13-6 bool coefficient",
+      "kind": "bool coefficient",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H2-13-6 zero denominator",
+      "kind": "zero denominator",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H2-13-6 unknown field",
+      "kind": "unknown field",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H2-13-6 bad primal LP",
+      "kind": "bad primal LP",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H2-13-6 bad dual LP",
+      "kind": "bad dual LP",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H2-13-6 unreduced fraction",
+      "kind": "unreduced fraction",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H2-13-6 negative zero",
+      "kind": "negative zero",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H2-13-6 negative zero newline",
+      "kind": "negative zero newline",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H2-13-6 zero divisor",
+      "kind": "zero divisor",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H2-13-6 spectral sign",
+      "kind": "spectral sign",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H2-13-6 missing multiplier",
+      "kind": "missing multiplier",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H2-13-6 missing PSD",
+      "kind": "missing PSD",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H2-13-6 invalid PSD key",
+      "kind": "invalid PSD key",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H2-13-6 truncated row",
+      "kind": "truncated row",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H2-13-6 asymmetry",
+      "kind": "asymmetry",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H2-13-6 pivot sign",
+      "kind": "pivot sign",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H2-13-6 coupled Schur zeros",
+      "kind": "coupled Schur zeros",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H2-13-6 coupled zero",
+      "kind": "coupled zero",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H2-13-6 unknown cut",
+      "kind": "unknown cut",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H2-13-6 negative cut",
+      "kind": "negative cut",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H2-13-6 drop orbit",
+      "kind": "drop orbit",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H2-13-6 extra orbit",
+      "kind": "extra orbit",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H2-13-6 negative advertised slack",
+      "kind": "negative advertised slack",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H2-13-6 false advertised slack",
+      "kind": "false advertised slack",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H2-13-6 corrupt constant",
+      "kind": "corrupt constant",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H2-13-6 pair inequality",
+      "kind": "pair inequality",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H2-13-6 triple inequality",
+      "kind": "triple inequality",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H2-13-6 duplicate witness",
+      "kind": "duplicate witness",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H2-13-6 short witness",
+      "kind": "short witness",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H2-13-6 bad alphabet",
+      "kind": "bad alphabet",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H2-13-6 distance violation",
+      "kind": "distance violation",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H2-17-6-cut raise upper",
+      "kind": "raise upper",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H2-17-6-cut lower upper",
+      "kind": "lower upper",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H2-17-6-cut id exchange",
+      "kind": "id exchange",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H2-17-6-cut id newline",
+      "kind": "id newline",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H2-17-6-cut false priority",
+      "kind": "false priority",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H2-17-6-cut parameter exchange",
+      "kind": "parameter exchange",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H2-17-6-cut false witness label",
+      "kind": "false witness label",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H2-17-6-cut bool denominator",
+      "kind": "bool denominator",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H2-17-6-cut bool coefficient",
+      "kind": "bool coefficient",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H2-17-6-cut zero denominator",
+      "kind": "zero denominator",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H2-17-6-cut unknown field",
+      "kind": "unknown field",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H2-17-6-cut bad primal LP",
+      "kind": "bad primal LP",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H2-17-6-cut bad dual LP",
+      "kind": "bad dual LP",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H2-17-6-cut unreduced fraction",
+      "kind": "unreduced fraction",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H2-17-6-cut negative zero",
+      "kind": "negative zero",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H2-17-6-cut negative zero newline",
+      "kind": "negative zero newline",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H2-17-6-cut zero divisor",
+      "kind": "zero divisor",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H2-17-6-cut spectral sign",
+      "kind": "spectral sign",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H2-17-6-cut missing multiplier",
+      "kind": "missing multiplier",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H2-17-6-cut missing PSD",
+      "kind": "missing PSD",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H2-17-6-cut invalid PSD key",
+      "kind": "invalid PSD key",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H2-17-6-cut truncated row",
+      "kind": "truncated row",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H2-17-6-cut asymmetry",
+      "kind": "asymmetry",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H2-17-6-cut pivot sign",
+      "kind": "pivot sign",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H2-17-6-cut coupled Schur zeros",
+      "kind": "coupled Schur zeros",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H2-17-6-cut coupled zero",
+      "kind": "coupled zero",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H2-17-6-cut unknown cut",
+      "kind": "unknown cut",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H2-17-6-cut negative cut",
+      "kind": "negative cut",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H2-17-6-cut drop orbit",
+      "kind": "drop orbit",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H2-17-6-cut extra orbit",
+      "kind": "extra orbit",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H2-17-6-cut negative advertised slack",
+      "kind": "negative advertised slack",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H2-17-6-cut false advertised slack",
+      "kind": "false advertised slack",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H2-17-6-cut corrupt constant",
+      "kind": "corrupt constant",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H2-17-6-cut pair inequality",
+      "kind": "pair inequality",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H2-17-6-cut triple inequality",
+      "kind": "triple inequality",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H2-17-6-odd raise upper",
+      "kind": "raise upper",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H2-17-6-odd lower upper",
+      "kind": "lower upper",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H2-17-6-odd id exchange",
+      "kind": "id exchange",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H2-17-6-odd id newline",
+      "kind": "id newline",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H2-17-6-odd false priority",
+      "kind": "false priority",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H2-17-6-odd parameter exchange",
+      "kind": "parameter exchange",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H2-17-6-odd false witness label",
+      "kind": "false witness label",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H2-17-6-odd bool denominator",
+      "kind": "bool denominator",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H2-17-6-odd bool coefficient",
+      "kind": "bool coefficient",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H2-17-6-odd zero denominator",
+      "kind": "zero denominator",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H2-17-6-odd unknown field",
+      "kind": "unknown field",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H2-17-6-odd bad primal LP",
+      "kind": "bad primal LP",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H2-17-6-odd bad dual LP",
+      "kind": "bad dual LP",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H2-17-6-odd unreduced fraction",
+      "kind": "unreduced fraction",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H2-17-6-odd negative zero",
+      "kind": "negative zero",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H2-17-6-odd negative zero newline",
+      "kind": "negative zero newline",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H2-17-6-odd zero divisor",
+      "kind": "zero divisor",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H2-17-6-odd spectral sign",
+      "kind": "spectral sign",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H2-17-6-odd missing multiplier",
+      "kind": "missing multiplier",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H2-17-6-odd missing PSD",
+      "kind": "missing PSD",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H2-17-6-odd invalid PSD key",
+      "kind": "invalid PSD key",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H2-17-6-odd truncated row",
+      "kind": "truncated row",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H2-17-6-odd asymmetry",
+      "kind": "asymmetry",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H2-17-6-odd pivot sign",
+      "kind": "pivot sign",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H2-17-6-odd coupled Schur zeros",
+      "kind": "coupled Schur zeros",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H2-17-6-odd coupled zero",
+      "kind": "coupled zero",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H2-17-6-odd unknown cut",
+      "kind": "unknown cut",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H2-17-6-odd negative cut",
+      "kind": "negative cut",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H2-17-6-odd drop orbit",
+      "kind": "drop orbit",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H2-17-6-odd extra orbit",
+      "kind": "extra orbit",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H2-17-6-odd negative advertised slack",
+      "kind": "negative advertised slack",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H2-17-6-odd false advertised slack",
+      "kind": "false advertised slack",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H2-17-6-odd corrupt constant",
+      "kind": "corrupt constant",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H2-17-6-odd pair inequality",
+      "kind": "pair inequality",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H2-17-6-odd triple inequality",
+      "kind": "triple inequality",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "J-11-4-4-cut raise upper",
+      "kind": "raise upper",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "J-11-4-4-cut lower upper",
+      "kind": "lower upper",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "J-11-4-4-cut id exchange",
+      "kind": "id exchange",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "J-11-4-4-cut id newline",
+      "kind": "id newline",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "J-11-4-4-cut false priority",
+      "kind": "false priority",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "J-11-4-4-cut parameter exchange",
+      "kind": "parameter exchange",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "J-11-4-4-cut false witness label",
+      "kind": "false witness label",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "J-11-4-4-cut bool denominator",
+      "kind": "bool denominator",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "J-11-4-4-cut bool coefficient",
+      "kind": "bool coefficient",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "J-11-4-4-cut zero denominator",
+      "kind": "zero denominator",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "J-11-4-4-cut unknown field",
+      "kind": "unknown field",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "J-11-4-4-cut bad primal LP",
+      "kind": "bad primal LP",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "J-11-4-4-cut bad dual LP",
+      "kind": "bad dual LP",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "J-11-4-4-cut unreduced fraction",
+      "kind": "unreduced fraction",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "J-11-4-4-cut negative zero",
+      "kind": "negative zero",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "J-11-4-4-cut negative zero newline",
+      "kind": "negative zero newline",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "J-11-4-4-cut zero divisor",
+      "kind": "zero divisor",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "J-11-4-4-cut spectral sign",
+      "kind": "spectral sign",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "J-11-4-4-cut missing multiplier",
+      "kind": "missing multiplier",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "J-11-4-4-cut missing PSD",
+      "kind": "missing PSD",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "J-11-4-4-cut invalid PSD key",
+      "kind": "invalid PSD key",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "J-11-4-4-cut truncated row",
+      "kind": "truncated row",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "J-11-4-4-cut asymmetry",
+      "kind": "asymmetry",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "J-11-4-4-cut pivot sign",
+      "kind": "pivot sign",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "J-11-4-4-cut coupled Schur zeros",
+      "kind": "coupled Schur zeros",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "J-11-4-4-cut coupled zero",
+      "kind": "coupled zero",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "J-11-4-4-cut unknown cut",
+      "kind": "unknown cut",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "J-11-4-4-cut negative cut",
+      "kind": "negative cut",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "J-11-4-4-cut drop orbit",
+      "kind": "drop orbit",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "J-11-4-4-cut extra orbit",
+      "kind": "extra orbit",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "J-11-4-4-cut negative advertised slack",
+      "kind": "negative advertised slack",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "J-11-4-4-cut false advertised slack",
+      "kind": "false advertised slack",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "J-11-4-4-cut corrupt constant",
+      "kind": "corrupt constant",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "J-11-4-4-cut pair inequality",
+      "kind": "pair inequality",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "J-11-4-4-cut triple inequality",
+      "kind": "triple inequality",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "J-11-4-4-cut duplicate witness",
+      "kind": "duplicate witness",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "J-11-4-4-cut short witness",
+      "kind": "short witness",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "J-11-4-4-cut bad alphabet",
+      "kind": "bad alphabet",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "J-11-4-4-cut distance violation",
+      "kind": "distance violation",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "J-10-4-4 raise upper",
+      "kind": "raise upper",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "J-10-4-4 lower upper",
+      "kind": "lower upper",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "J-10-4-4 id exchange",
+      "kind": "id exchange",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "J-10-4-4 id newline",
+      "kind": "id newline",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "J-10-4-4 false priority",
+      "kind": "false priority",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "J-10-4-4 parameter exchange",
+      "kind": "parameter exchange",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "J-10-4-4 false witness label",
+      "kind": "false witness label",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "J-10-4-4 bool denominator",
+      "kind": "bool denominator",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "J-10-4-4 bool coefficient",
+      "kind": "bool coefficient",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "J-10-4-4 zero denominator",
+      "kind": "zero denominator",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "J-10-4-4 unknown field",
+      "kind": "unknown field",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "J-10-4-4 bad primal LP",
+      "kind": "bad primal LP",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "J-10-4-4 bad dual LP",
+      "kind": "bad dual LP",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "J-10-4-4 unreduced fraction",
+      "kind": "unreduced fraction",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "J-10-4-4 negative zero",
+      "kind": "negative zero",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "J-10-4-4 negative zero newline",
+      "kind": "negative zero newline",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "J-10-4-4 zero divisor",
+      "kind": "zero divisor",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "J-10-4-4 spectral sign",
+      "kind": "spectral sign",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "J-10-4-4 missing multiplier",
+      "kind": "missing multiplier",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "J-10-4-4 missing PSD",
+      "kind": "missing PSD",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "J-10-4-4 invalid PSD key",
+      "kind": "invalid PSD key",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "J-10-4-4 truncated row",
+      "kind": "truncated row",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "J-10-4-4 asymmetry",
+      "kind": "asymmetry",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "J-10-4-4 pivot sign",
+      "kind": "pivot sign",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "J-10-4-4 coupled Schur zeros",
+      "kind": "coupled Schur zeros",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "J-10-4-4 coupled zero",
+      "kind": "coupled zero",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "J-10-4-4 unknown cut",
+      "kind": "unknown cut",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "J-10-4-4 drop orbit",
+      "kind": "drop orbit",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "J-10-4-4 extra orbit",
+      "kind": "extra orbit",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "J-10-4-4 negative advertised slack",
+      "kind": "negative advertised slack",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "J-10-4-4 false advertised slack",
+      "kind": "false advertised slack",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "J-10-4-4 corrupt constant",
+      "kind": "corrupt constant",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "J-10-4-4 pair inequality",
+      "kind": "pair inequality",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "J-10-4-4 triple inequality",
+      "kind": "triple inequality",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "J-10-4-4 duplicate witness",
+      "kind": "duplicate witness",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "J-10-4-4 short witness",
+      "kind": "short witness",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "J-10-4-4 bad alphabet",
+      "kind": "bad alphabet",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "J-10-4-4 distance violation",
+      "kind": "distance violation",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "J-12-6-4 raise upper",
+      "kind": "raise upper",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "J-12-6-4 lower upper",
+      "kind": "lower upper",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "J-12-6-4 id exchange",
+      "kind": "id exchange",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "J-12-6-4 id newline",
+      "kind": "id newline",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "J-12-6-4 false priority",
+      "kind": "false priority",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "J-12-6-4 parameter exchange",
+      "kind": "parameter exchange",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "J-12-6-4 false witness label",
+      "kind": "false witness label",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "J-12-6-4 bool denominator",
+      "kind": "bool denominator",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "J-12-6-4 bool coefficient",
+      "kind": "bool coefficient",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "J-12-6-4 zero denominator",
+      "kind": "zero denominator",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "J-12-6-4 unknown field",
+      "kind": "unknown field",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "J-12-6-4 bad primal LP",
+      "kind": "bad primal LP",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "J-12-6-4 bad dual LP",
+      "kind": "bad dual LP",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "J-12-6-4 unreduced fraction",
+      "kind": "unreduced fraction",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "J-12-6-4 negative zero",
+      "kind": "negative zero",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "J-12-6-4 negative zero newline",
+      "kind": "negative zero newline",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "J-12-6-4 zero divisor",
+      "kind": "zero divisor",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "J-12-6-4 spectral sign",
+      "kind": "spectral sign",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "J-12-6-4 missing multiplier",
+      "kind": "missing multiplier",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "J-12-6-4 missing PSD",
+      "kind": "missing PSD",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "J-12-6-4 invalid PSD key",
+      "kind": "invalid PSD key",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "J-12-6-4 truncated row",
+      "kind": "truncated row",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "J-12-6-4 asymmetry",
+      "kind": "asymmetry",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "J-12-6-4 pivot sign",
+      "kind": "pivot sign",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "J-12-6-4 coupled Schur zeros",
+      "kind": "coupled Schur zeros",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "J-12-6-4 coupled zero",
+      "kind": "coupled zero",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "J-12-6-4 unknown cut",
+      "kind": "unknown cut",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "J-12-6-4 drop orbit",
+      "kind": "drop orbit",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "J-12-6-4 extra orbit",
+      "kind": "extra orbit",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "J-12-6-4 negative advertised slack",
+      "kind": "negative advertised slack",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "J-12-6-4 false advertised slack",
+      "kind": "false advertised slack",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "J-12-6-4 corrupt constant",
+      "kind": "corrupt constant",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "J-12-6-4 pair inequality",
+      "kind": "pair inequality",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "J-12-6-4 triple inequality",
+      "kind": "triple inequality",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "J-12-6-4 duplicate witness",
+      "kind": "duplicate witness",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "J-12-6-4 short witness",
+      "kind": "short witness",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "J-12-6-4 bad alphabet",
+      "kind": "bad alphabet",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "J-12-6-4 distance violation",
+      "kind": "distance violation",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "J-17-6-7-cut raise upper",
+      "kind": "raise upper",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "J-17-6-7-cut lower upper",
+      "kind": "lower upper",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "J-17-6-7-cut id exchange",
+      "kind": "id exchange",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "J-17-6-7-cut id newline",
+      "kind": "id newline",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "J-17-6-7-cut false priority",
+      "kind": "false priority",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "J-17-6-7-cut parameter exchange",
+      "kind": "parameter exchange",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "J-17-6-7-cut false witness label",
+      "kind": "false witness label",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "J-17-6-7-cut bool denominator",
+      "kind": "bool denominator",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "J-17-6-7-cut bool coefficient",
+      "kind": "bool coefficient",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "J-17-6-7-cut zero denominator",
+      "kind": "zero denominator",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "J-17-6-7-cut unknown field",
+      "kind": "unknown field",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "J-17-6-7-cut bad primal LP",
+      "kind": "bad primal LP",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "J-17-6-7-cut bad dual LP",
+      "kind": "bad dual LP",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "J-17-6-7-cut unreduced fraction",
+      "kind": "unreduced fraction",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "J-17-6-7-cut negative zero",
+      "kind": "negative zero",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "J-17-6-7-cut negative zero newline",
+      "kind": "negative zero newline",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "J-17-6-7-cut zero divisor",
+      "kind": "zero divisor",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "J-17-6-7-cut spectral sign",
+      "kind": "spectral sign",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "J-17-6-7-cut missing multiplier",
+      "kind": "missing multiplier",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "J-17-6-7-cut missing PSD",
+      "kind": "missing PSD",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "J-17-6-7-cut invalid PSD key",
+      "kind": "invalid PSD key",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "J-17-6-7-cut truncated row",
+      "kind": "truncated row",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "J-17-6-7-cut asymmetry",
+      "kind": "asymmetry",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "J-17-6-7-cut pivot sign",
+      "kind": "pivot sign",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "J-17-6-7-cut coupled Schur zeros",
+      "kind": "coupled Schur zeros",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "J-17-6-7-cut coupled zero",
+      "kind": "coupled zero",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "J-17-6-7-cut unknown cut",
+      "kind": "unknown cut",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "J-17-6-7-cut negative cut",
+      "kind": "negative cut",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "J-17-6-7-cut drop orbit",
+      "kind": "drop orbit",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "J-17-6-7-cut extra orbit",
+      "kind": "extra orbit",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "J-17-6-7-cut negative advertised slack",
+      "kind": "negative advertised slack",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "J-17-6-7-cut false advertised slack",
+      "kind": "false advertised slack",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "J-17-6-7-cut corrupt constant",
+      "kind": "corrupt constant",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "J-17-6-7-cut pair inequality",
+      "kind": "pair inequality",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "J-17-6-7-cut triple inequality",
+      "kind": "triple inequality",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H3-6-3 raise upper",
+      "kind": "raise upper",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H3-6-3 lower upper",
+      "kind": "lower upper",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H3-6-3 id exchange",
+      "kind": "id exchange",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H3-6-3 id newline",
+      "kind": "id newline",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H3-6-3 false priority",
+      "kind": "false priority",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H3-6-3 parameter exchange",
+      "kind": "parameter exchange",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H3-6-3 false witness label",
+      "kind": "false witness label",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H3-6-3 bool denominator",
+      "kind": "bool denominator",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H3-6-3 bool coefficient",
+      "kind": "bool coefficient",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H3-6-3 zero denominator",
+      "kind": "zero denominator",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H3-6-3 unknown field",
+      "kind": "unknown field",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H3-6-3 bad primal LP",
+      "kind": "bad primal LP",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H3-6-3 bad dual LP",
+      "kind": "bad dual LP",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H3-6-3 unreduced fraction",
+      "kind": "unreduced fraction",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H3-6-3 negative zero",
+      "kind": "negative zero",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H3-6-3 negative zero newline",
+      "kind": "negative zero newline",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H3-6-3 zero divisor",
+      "kind": "zero divisor",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H3-6-3 spectral sign",
+      "kind": "spectral sign",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H3-6-3 missing multiplier",
+      "kind": "missing multiplier",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H3-6-3 missing PSD",
+      "kind": "missing PSD",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H3-6-3 invalid PSD key",
+      "kind": "invalid PSD key",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H3-6-3 truncated row",
+      "kind": "truncated row",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H3-6-3 asymmetry",
+      "kind": "asymmetry",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H3-6-3 pivot sign",
+      "kind": "pivot sign",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H3-6-3 coupled Schur zeros",
+      "kind": "coupled Schur zeros",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H3-6-3 coupled zero",
+      "kind": "coupled zero",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H3-6-3 unknown cut",
+      "kind": "unknown cut",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H3-6-3 negative cut",
+      "kind": "negative cut",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H3-6-3 drop orbit",
+      "kind": "drop orbit",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H3-6-3 extra orbit",
+      "kind": "extra orbit",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H3-6-3 negative advertised slack",
+      "kind": "negative advertised slack",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H3-6-3 false advertised slack",
+      "kind": "false advertised slack",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H3-6-3 corrupt constant",
+      "kind": "corrupt constant",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H3-6-3 pair inequality",
+      "kind": "pair inequality",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H3-6-3 triple inequality",
+      "kind": "triple inequality",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H3-7-4 raise upper",
+      "kind": "raise upper",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H3-7-4 lower upper",
+      "kind": "lower upper",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H3-7-4 id exchange",
+      "kind": "id exchange",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H3-7-4 id newline",
+      "kind": "id newline",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H3-7-4 false priority",
+      "kind": "false priority",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H3-7-4 parameter exchange",
+      "kind": "parameter exchange",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H3-7-4 false witness label",
+      "kind": "false witness label",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H3-7-4 bool denominator",
+      "kind": "bool denominator",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H3-7-4 bool coefficient",
+      "kind": "bool coefficient",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H3-7-4 zero denominator",
+      "kind": "zero denominator",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H3-7-4 unknown field",
+      "kind": "unknown field",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H3-7-4 bad primal LP",
+      "kind": "bad primal LP",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H3-7-4 bad dual LP",
+      "kind": "bad dual LP",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H3-7-4 unreduced fraction",
+      "kind": "unreduced fraction",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H3-7-4 negative zero",
+      "kind": "negative zero",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H3-7-4 negative zero newline",
+      "kind": "negative zero newline",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H3-7-4 zero divisor",
+      "kind": "zero divisor",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H3-7-4 spectral sign",
+      "kind": "spectral sign",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H3-7-4 missing multiplier",
+      "kind": "missing multiplier",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H3-7-4 missing PSD",
+      "kind": "missing PSD",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H3-7-4 invalid PSD key",
+      "kind": "invalid PSD key",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H3-7-4 truncated row",
+      "kind": "truncated row",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H3-7-4 asymmetry",
+      "kind": "asymmetry",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H3-7-4 pivot sign",
+      "kind": "pivot sign",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H3-7-4 coupled Schur zeros",
+      "kind": "coupled Schur zeros",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H3-7-4 coupled zero",
+      "kind": "coupled zero",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H3-7-4 unknown cut",
+      "kind": "unknown cut",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H3-7-4 negative cut",
+      "kind": "negative cut",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H3-7-4 drop orbit",
+      "kind": "drop orbit",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H3-7-4 extra orbit",
+      "kind": "extra orbit",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H3-7-4 negative advertised slack",
+      "kind": "negative advertised slack",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H3-7-4 false advertised slack",
+      "kind": "false advertised slack",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H3-7-4 corrupt constant",
+      "kind": "corrupt constant",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H3-7-4 pair inequality",
+      "kind": "pair inequality",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H3-7-4 triple inequality",
+      "kind": "triple inequality",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H3-9-4-cut raise upper",
+      "kind": "raise upper",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H3-9-4-cut lower upper",
+      "kind": "lower upper",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H3-9-4-cut id exchange",
+      "kind": "id exchange",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H3-9-4-cut id newline",
+      "kind": "id newline",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H3-9-4-cut false priority",
+      "kind": "false priority",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H3-9-4-cut parameter exchange",
+      "kind": "parameter exchange",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H3-9-4-cut false witness label",
+      "kind": "false witness label",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H3-9-4-cut bool denominator",
+      "kind": "bool denominator",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H3-9-4-cut bool coefficient",
+      "kind": "bool coefficient",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H3-9-4-cut zero denominator",
+      "kind": "zero denominator",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H3-9-4-cut unknown field",
+      "kind": "unknown field",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H3-9-4-cut bad primal LP",
+      "kind": "bad primal LP",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H3-9-4-cut bad dual LP",
+      "kind": "bad dual LP",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H3-9-4-cut unreduced fraction",
+      "kind": "unreduced fraction",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H3-9-4-cut negative zero",
+      "kind": "negative zero",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H3-9-4-cut negative zero newline",
+      "kind": "negative zero newline",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H3-9-4-cut zero divisor",
+      "kind": "zero divisor",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H3-9-4-cut spectral sign",
+      "kind": "spectral sign",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H3-9-4-cut missing multiplier",
+      "kind": "missing multiplier",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H3-9-4-cut missing PSD",
+      "kind": "missing PSD",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H3-9-4-cut invalid PSD key",
+      "kind": "invalid PSD key",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H3-9-4-cut truncated row",
+      "kind": "truncated row",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H3-9-4-cut asymmetry",
+      "kind": "asymmetry",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H3-9-4-cut pivot sign",
+      "kind": "pivot sign",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H3-9-4-cut coupled Schur zeros",
+      "kind": "coupled Schur zeros",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H3-9-4-cut coupled zero",
+      "kind": "coupled zero",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H3-9-4-cut unknown cut",
+      "kind": "unknown cut",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H3-9-4-cut negative cut",
+      "kind": "negative cut",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H3-9-4-cut drop orbit",
+      "kind": "drop orbit",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H3-9-4-cut extra orbit",
+      "kind": "extra orbit",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H3-9-4-cut negative advertised slack",
+      "kind": "negative advertised slack",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H3-9-4-cut false advertised slack",
+      "kind": "false advertised slack",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H3-9-4-cut corrupt constant",
+      "kind": "corrupt constant",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H3-9-4-cut pair inequality",
+      "kind": "pair inequality",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H3-9-4-cut triple inequality",
+      "kind": "triple inequality",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H4-6-4 raise upper",
+      "kind": "raise upper",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H4-6-4 lower upper",
+      "kind": "lower upper",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H4-6-4 id exchange",
+      "kind": "id exchange",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H4-6-4 id newline",
+      "kind": "id newline",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H4-6-4 false priority",
+      "kind": "false priority",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H4-6-4 parameter exchange",
+      "kind": "parameter exchange",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H4-6-4 false witness label",
+      "kind": "false witness label",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H4-6-4 bool denominator",
+      "kind": "bool denominator",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H4-6-4 bool coefficient",
+      "kind": "bool coefficient",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H4-6-4 zero denominator",
+      "kind": "zero denominator",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H4-6-4 unknown field",
+      "kind": "unknown field",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H4-6-4 bad primal LP",
+      "kind": "bad primal LP",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H4-6-4 bad dual LP",
+      "kind": "bad dual LP",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H4-6-4 unreduced fraction",
+      "kind": "unreduced fraction",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H4-6-4 negative zero",
+      "kind": "negative zero",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H4-6-4 negative zero newline",
+      "kind": "negative zero newline",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H4-6-4 zero divisor",
+      "kind": "zero divisor",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H4-6-4 spectral sign",
+      "kind": "spectral sign",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H4-6-4 missing multiplier",
+      "kind": "missing multiplier",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H4-6-4 missing PSD",
+      "kind": "missing PSD",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H4-6-4 invalid PSD key",
+      "kind": "invalid PSD key",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H4-6-4 truncated row",
+      "kind": "truncated row",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H4-6-4 asymmetry",
+      "kind": "asymmetry",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H4-6-4 pivot sign",
+      "kind": "pivot sign",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H4-6-4 coupled Schur zeros",
+      "kind": "coupled Schur zeros",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H4-6-4 coupled zero",
+      "kind": "coupled zero",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H4-6-4 unknown cut",
+      "kind": "unknown cut",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H4-6-4 drop orbit",
+      "kind": "drop orbit",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H4-6-4 extra orbit",
+      "kind": "extra orbit",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H4-6-4 negative advertised slack",
+      "kind": "negative advertised slack",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H4-6-4 false advertised slack",
+      "kind": "false advertised slack",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H4-6-4 corrupt constant",
+      "kind": "corrupt constant",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H4-6-4 pair inequality",
+      "kind": "pair inequality",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H4-6-4 triple inequality",
+      "kind": "triple inequality",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H4-6-4 duplicate witness",
+      "kind": "duplicate witness",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H4-6-4 short witness",
+      "kind": "short witness",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H4-6-4 bad alphabet",
+      "kind": "bad alphabet",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H4-6-4 distance violation",
+      "kind": "distance violation",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H4-7-4-cut raise upper",
+      "kind": "raise upper",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H4-7-4-cut lower upper",
+      "kind": "lower upper",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H4-7-4-cut id exchange",
+      "kind": "id exchange",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H4-7-4-cut id newline",
+      "kind": "id newline",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H4-7-4-cut false priority",
+      "kind": "false priority",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H4-7-4-cut parameter exchange",
+      "kind": "parameter exchange",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H4-7-4-cut false witness label",
+      "kind": "false witness label",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H4-7-4-cut bool denominator",
+      "kind": "bool denominator",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H4-7-4-cut bool coefficient",
+      "kind": "bool coefficient",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H4-7-4-cut zero denominator",
+      "kind": "zero denominator",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H4-7-4-cut unknown field",
+      "kind": "unknown field",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H4-7-4-cut bad primal LP",
+      "kind": "bad primal LP",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H4-7-4-cut bad dual LP",
+      "kind": "bad dual LP",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H4-7-4-cut unreduced fraction",
+      "kind": "unreduced fraction",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H4-7-4-cut negative zero",
+      "kind": "negative zero",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H4-7-4-cut negative zero newline",
+      "kind": "negative zero newline",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H4-7-4-cut zero divisor",
+      "kind": "zero divisor",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H4-7-4-cut spectral sign",
+      "kind": "spectral sign",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H4-7-4-cut missing multiplier",
+      "kind": "missing multiplier",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H4-7-4-cut missing PSD",
+      "kind": "missing PSD",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H4-7-4-cut invalid PSD key",
+      "kind": "invalid PSD key",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H4-7-4-cut truncated row",
+      "kind": "truncated row",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H4-7-4-cut asymmetry",
+      "kind": "asymmetry",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H4-7-4-cut pivot sign",
+      "kind": "pivot sign",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H4-7-4-cut coupled Schur zeros",
+      "kind": "coupled Schur zeros",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H4-7-4-cut coupled zero",
+      "kind": "coupled zero",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H4-7-4-cut unknown cut",
+      "kind": "unknown cut",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H4-7-4-cut negative cut",
+      "kind": "negative cut",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H4-7-4-cut drop orbit",
+      "kind": "drop orbit",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H4-7-4-cut extra orbit",
+      "kind": "extra orbit",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H4-7-4-cut negative advertised slack",
+      "kind": "negative advertised slack",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H4-7-4-cut false advertised slack",
+      "kind": "false advertised slack",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H4-7-4-cut corrupt constant",
+      "kind": "corrupt constant",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H4-7-4-cut pair inequality",
+      "kind": "pair inequality",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H4-7-4-cut triple inequality",
+      "kind": "triple inequality",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H4-8-5 raise upper",
+      "kind": "raise upper",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H4-8-5 lower upper",
+      "kind": "lower upper",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H4-8-5 id exchange",
+      "kind": "id exchange",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H4-8-5 id newline",
+      "kind": "id newline",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H4-8-5 false priority",
+      "kind": "false priority",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H4-8-5 parameter exchange",
+      "kind": "parameter exchange",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H4-8-5 false witness label",
+      "kind": "false witness label",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H4-8-5 bool denominator",
+      "kind": "bool denominator",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H4-8-5 bool coefficient",
+      "kind": "bool coefficient",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H4-8-5 zero denominator",
+      "kind": "zero denominator",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H4-8-5 unknown field",
+      "kind": "unknown field",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H4-8-5 bad primal LP",
+      "kind": "bad primal LP",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H4-8-5 bad dual LP",
+      "kind": "bad dual LP",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H4-8-5 unreduced fraction",
+      "kind": "unreduced fraction",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H4-8-5 negative zero",
+      "kind": "negative zero",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H4-8-5 negative zero newline",
+      "kind": "negative zero newline",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H4-8-5 zero divisor",
+      "kind": "zero divisor",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H4-8-5 spectral sign",
+      "kind": "spectral sign",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H4-8-5 missing multiplier",
+      "kind": "missing multiplier",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H4-8-5 missing PSD",
+      "kind": "missing PSD",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H4-8-5 invalid PSD key",
+      "kind": "invalid PSD key",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H4-8-5 truncated row",
+      "kind": "truncated row",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H4-8-5 asymmetry",
+      "kind": "asymmetry",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H4-8-5 pivot sign",
+      "kind": "pivot sign",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H4-8-5 coupled Schur zeros",
+      "kind": "coupled Schur zeros",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H4-8-5 coupled zero",
+      "kind": "coupled zero",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H4-8-5 unknown cut",
+      "kind": "unknown cut",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H4-8-5 negative cut",
+      "kind": "negative cut",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H4-8-5 drop orbit",
+      "kind": "drop orbit",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H4-8-5 extra orbit",
+      "kind": "extra orbit",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H4-8-5 negative advertised slack",
+      "kind": "negative advertised slack",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H4-8-5 false advertised slack",
+      "kind": "false advertised slack",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H4-8-5 corrupt constant",
+      "kind": "corrupt constant",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H4-8-5 pair inequality",
+      "kind": "pair inequality",
+      "primary": "rejected",
+      "second": "rejected"
+    },
+    {
+      "id": "H4-8-5 triple inequality",
+      "kind": "triple inequality",
+      "primary": "rejected",
+      "second": "rejected"
+    }
+  ],
+  "killed": 608,
+  "second_checked": 602,
+  "survivors": [],
+  "total": 608
+}
