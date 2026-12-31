@@ -4,7 +4,7 @@ This study asks how well a simple controller can do when an adversary decides wh
 
 ## The idea in plain words
 
-At each step you choose between two moves. The safe move costs 1 and makes 1 unit of progress. The fast move costs more, say `7/4`. It may make up to 4 units of progress, or only 1. You learn which after you have paid. An adversary decides.
+There are three possible moves: safe, full fast, and a cheaper probe. The safe move costs 1 and makes 1 unit of progress. The fast move costs more, say `7/4`. It may make up to 4 units of progress, or only 1. You learn which after you have paid. An adversary decides.
 
 If you always move fast, the adversary makes every fast move fail. You pay `7/4` per unit of progress, forever.
 
@@ -38,7 +38,7 @@ for every controller that tries this often and cannot see the future, however mu
 
 The first term is a failed probe after each safe period. The second is a good probe followed by one failed fast step. The first is the larger exactly when `F (R+1) <= q (R+1) + 2P`.
 
-With `q = 4` and `P = 1` this holds for every `R` when `F <= 4` and fails for every `R >= 2` when `F >= 5`. For `F = 5` and `R = 8` the exact ratio is `23/22`, not `37/36`, and no re-entry level repairs it.
+With `q = 4` and `P = 1` this holds for every `R` when `F <= 4` and fails for every `R >= 2` when `F >= 5`. For `F = 5` and `R = 8` the exact ratio is `23/22`, not `37/36`, for the leaky bucket, and no re-entry level repairs it. This does not make the universal floor unattainable by other controllers.
 
 **Re-entry at `D - 1` is optimal, but it is not the only sharp choice.** At the original weights `D - 2` also reaches the floor, for every `R`. `D - 3` does so only if `R <= 4` or `D = 3`. Anything lower fails.
 
@@ -86,7 +86,7 @@ A controller is any state type, finite or infinite, with a mode for each state a
 | `floor_le` (M) | If at most `R` safe steps ever follow each other and every other step costs at least `m` extra ticks, no ratio below `1 + m / (q (R + 1))` is guaranteed |
 | `floor_le_of_recovers` (M) | The same floor holds if the controller learns nothing from safe steps and always tries a fast step within `R + 1` steps of a good stream |
 | `minimax_value` | The leaky bucket is in this class and has exactly this worst case, provided `0 < P <= F` and `F (R+1) <= q (R+1) + 2P` |
-| `deficit_reaches_floor_iff` | That last condition is necessary as well as sufficient |
+| `deficit_reaches_floor_iff` | For the leaky bucket with entry `D - 1`, that last condition is necessary as well as sufficient |
 | `minimax_std` | At the original weights the floor is `1 + 1/(4R + 4)` for all `D, R >= 1` |
 | `burst_price` (M) | Staying fast through `b` failures forces the additive constant to be at least `b (F - lam)/q` |
 | `tolerates_burst`, `good_recovers` | The leaky bucket stays fast through `b` failures while `b F < D`, and `R + 1` good outcomes bring it back to fast mode from any state |
