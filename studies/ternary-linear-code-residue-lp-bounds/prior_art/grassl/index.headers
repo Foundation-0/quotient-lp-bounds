@@ -1,0 +1,13 @@
+HTTP/1.1 200 OK
+Content-Type: text/html
+Content-Length: 5604
+Connection: keep-alive
+X-WS-Origin: available
+X-WS-RateLimit-Limit: 1000
+X-WS-RateLimit-Remaining: 999
+Date: Tue, 29 Dec 2026 17:28:43 GMT
+Server: Apache
+Last-Modified: Mon, 19 Jan 2026 11:25:07 GMT
+ETag: "15e4-648bbf17595b0"
+Accept-Ranges: bytes
+

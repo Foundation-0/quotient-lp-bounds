@@ -1,0 +1,9 @@
+Cells compared 5088
+MinT minus Grassl on k [(-2, 53), (-1, 315), (0, 4720)]
+Sambale minus Grassl on d (n=1..64) [(-1, 16), (0, 2022), (1, 42)]
+Sambale minus Grassl on k (in scope, n<=64) [(-1, 15), (0, 1518), (1, 42)]
+Additional Maruta limits (n,d,k) [(75, 48, 5), (77, 49, 5), (78, 50, 5), (79, 51, 5), (102, 66, 5), (104, 67, 5)]
+Combined minus Grassl on k [(-2, 53), (-1, 336), (0, 4699)]
+Additional previously published exclusions (n,k,d) [(74, 10, 44)]
+Grouped target scans checked 102
+All supplementary receipt hashes and both CSV files verified.

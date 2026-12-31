@@ -1,0 +1,14 @@
+Ordinary Delsarte sweep
+Residual search
+gauss 13
+fourier 54
+johnson 3
+needed 59 boost 161 primal 27
+MATCH replay/dependencies.json
+MATCH replay/fourier.json
+MATCH replay/frontier.jsonl.gz
+MATCH replay/gauss.json
+MATCH replay/johnson.json
+MATCH replay/lower.json
+MATCH replay/primal.json
+MATCH replay/residual.json

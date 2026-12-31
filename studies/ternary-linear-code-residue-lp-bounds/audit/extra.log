@@ -1,0 +1,34 @@
+Auxiliary 31 24 5 normalized margin 3424777914854593/223181360784821062
+59 ordered nonexistence dependencies checked
+161 residual LP optima checked, 28 strict
+Primal 49 23 18 extension [] table 19 23 upper 22 
+Primal 57 7 35 extension [(58, 7, 36)] table 6 7 upper 6 matches lower
+Primal 58 8 35 extension [(59, 8, 36)] table 6 8 upper 7 
+Primal 64 13 35 extension [(65, 13, 36)] table 9 13 upper 12 
+Primal 67 14 36 extension [] table 10 14 upper 13 
+Primal 68 15 36 extension [] table 10 15 upper 14 
+Primal 73 9 44 extension [(74, 9, 45)] table 7 9 upper 8 
+Primal 74 10 44 extension [(75, 10, 45)] table 7 10 upper 9 
+Primal 76 15 41 extension [] table 11 15 upper 14 
+Primal 77 16 41 extension [] table 12 16 upper 15 
+Primal 78 18 40 extension [] table 14 18 upper 17 
+Primal 79 19 40 extension [] table 15 19 upper 18 
+Primal 90 8 56 extension [(91, 8, 57)] table 6 8 upper 7 
+Primal 93 33 39 extension [] table 20 33 upper 32 
+Primal 94 25 45 extension [] table 16 25 upper 24 
+Primal 95 26 45 extension [] table 16 26 upper 25 
+Primal 99 8 62 extension [(100, 8, 63)] table 7 8 upper 7 matches lower
+Primal 99 14 57 extension [] table 9 14 upper 13 
+Primal 102 25 50 extension [] table 16 25 upper 24 
+Primal 106 9 66 extension [] table 7 9 upper 8 
+Primal 106 23 54 extension [] table 14 23 upper 22 
+Primal 107 24 54 extension [] table 14 24 upper 23 
+Primal 108 8 68 extension [(109, 8, 69)] table 7 8 upper 7 matches lower
+Primal 108 22 56 extension [] table 13 22 upper 21 
+Primal 111 8 70 extension [] table 7 8 upper 7 matches lower
+Primal 112 13 66 extension [] table 9 13 upper 12 
+Primal 113 25 57 extension [] table 14 25 upper 24 
+Johnson 91 62 18 normalized margin 22906254740274388924471565662878711082/437970274626712345683299070352057747657
+Johnson 105 73 19 normalized margin 111911773493977540699690890500415916246/3150727613094701171459809297971650439349
+Johnson 118 87 18 normalized margin 289881811878327516808040406424159439795/7899005354574727106634835243774081910732
+PASS 27 primal, 8 extensions, 3 Johnson. Uses the separately checked PG(4,3) cap lemma.
