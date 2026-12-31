@@ -1,0 +1,6 @@
+{"version": "1.3.0",
+ "packagesDir": ".lake/packages",
+ "packages": [],
+ "name": "hodge_lumpability_coarse_graining",
+ "lakeDir": ".lake",
+ "fixedToolchain": false}
