@@ -1,0 +1,186 @@
+[
+ {
+  "q": "\"constant weight codes\" \"upper\" 2026 new upper bounds 2026 Johnson semidefinite Brouwer",
+  "utc": "2026-12-29 19:14:58 UTC",
+  "urls": [
+   "https://mathworld.wolfram.com/Constant-WeightCode.html",
+   "https://aeb.win.tue.nl/codes/Andw.html",
+   "https://pure.uva.nl/ws/files/224964203/Uniqueness_of_codes_using_semidefinite_programming.pdf#page=5",
+   "https://github.com/elder-plinius/V3R1T4S/blob/main/known-knowns/bigger-codes/README.md",
+   "https://hexagonmath.org/pdf/2612.08592v1#page=16",
+   "https://arxiv.org/abs/2610.24025",
+   "https://cairn-commons.com/problems/constant-weight-codes",
+   "https://arxiv.org/abs/2607.19550",
+   "https://arxiv.cnoctave.top/pdf/2611.00173#page=1",
+   "https://thebenchmarque.com/articles/2026-12-27-three-upper-bounds-binary-constant-weight-codes-lean-4-proof",
+   "https://en.wikipedia.org/wiki/Constant-weight_code",
+   "https://rt.http3.lol/index.php?q=aHR0cHM6Ly9hcnhpdi5vcmcvYWJzLzI2MDMuMjc2Mzk",
+   "https://pure.uvt.nl/ws/portalfiles/portal/82279658/Semidefinite_Programming_Bounds_for_Constant-Weight_Codes.pdf#page=1",
+   "https://pure.uva.nl/ws/files/38868725/Thesis.pdf#page=78",
+   "https://beatarxiv.org/",
+   "https://github.com/elder-plinius/V3R1T4S/blob/main/TROPHY_CASE.md",
+   "https://scispace.com/pdf/semidefinite-programming-bounds-for-constant-weight-codes-1b19qun4a6.pdf#page=3",
+   "https://mathbases.org/d/bounds-binary-constant-weight-codes",
+   "https://zerothesis.com/challenges/constant-weight-codes?tab=brief",
+   "https://www.researchgate.net/publication/315095571_Semidefinite_Programming_Bounds_for_Constant-Weight_Codes"
+  ]
+ },
+ {
+  "q": "site:github.com \"constant-weight\" upper bounds Terwilliger SDP codes 2026",
+  "utc": "2026-12-29 19:15:00 UTC",
+  "urls": [
+   "https://github.com/elder-plinius/V3R1T4S/blob/main/known-knowns/bigger-codes/README.md",
+   "https://github.com/Constructive-Codes/CWBC",
+   "https://github.com/weallen/merfishcodebooks/blob/main/docs/algorithm.md",
+   "https://github.com/ewang26/HorizonMath/blob/main/data/problems_full.json",
+   "https://github.com/elder-plinius/V3R1T4S/blob/main/TROPHY_CASE.md",
+   "https://github.com/EnvCommons/HorizonMath/blob/main/baselines.json",
+   "https://github.com/Chrislysen/Chrislysen",
+   "https://github.com/sagemath/sage/blob/develop/src/sage/coding/delsarte_bounds.py",
+   "https://gist.github.com/Benjins/7d849283780f6e9151057bf0139a2c84",
+   "https://github.com/hybrid-density-system"
+  ]
+ },
+ {
+  "q": "site:zenodo.org \"upper bounds\" \"constant-weight codes\" Brouwer 2026",
+  "utc": "2026-12-29 19:15:02 UTC",
+  "urls": []
+ },
+ {
+  "q": "site:arxiv.org \"upper bounds\" \"constant weight codes\" 2026 SDP A(n,d,w)",
+  "utc": "2026-12-29 19:15:03 UTC",
+  "urls": [
+   "https://arxiv.org/abs/1703.05171",
+   "https://arxiv.org/abs/2401.00733",
+   "https://arxiv.org/abs/2609.23869",
+   "https://arxiv.org/abs/2610.24025",
+   "https://arxiv.org/pdf/1703.05171#page=1",
+   "https://arxiv.org/pdf/1703.05171#page=3",
+   "https://arxiv.org/pdf/1703.05171#page=9",
+   "https://arxiv.org/pdf/1703.05171#page=2",
+   "https://arxiv.org/pdf/1002.3024#page=13",
+   "https://arxiv.org/pdf/1401.0050#page=2"
+  ]
+ },
+ {
+  "q": "Brosch Mobius transform bounds constant weight codes table binary new upper 2025 2026",
+  "utc": "2026-12-29 19:15:05 UTC",
+  "urls": [
+   "https://slides.danielbrosch.com/MoebiusCodes/",
+   "https://aeb.win.tue.nl/codes/Andw.html",
+   "https://mathworld.wolfram.com/Constant-WeightCode.html",
+   "https://aeb.win.tue.nl/codes/Andw.html-old3",
+   "https://aeb.win.tue.nl/codes/Andw.html-old4",
+   "https://codes.se/bounds/cw.html",
+   "https://github.com/elder-plinius/V3R1T4S/blob/main/known-knowns/bigger-codes/README.md",
+   "https://en.wikipedia.org/wiki/Constant-weight_code",
+   "https://codes.se/bounds/",
+   "https://mathbases.org/d/bounds-binary-constant-weight-codes",
+   "https://cairn-commons.com/problems/constant-weight-codes",
+   "https://errorcorrectionzoo.org/c/constant_weight",
+   "https://arxiv.cnoctave.top/pdf/2611.00173#page=1",
+   "https://scispace.com/pdf/a-new-table-of-constant-weight-codes-7mqteex0ei.pdf#page=1",
+   "https://pure.uva.nl/ws/files/38868725/Thesis.pdf#page=87",
+   "https://academ.us/article/2607.19550/",
+   "https://arxiv.org/abs/2610.24025",
+   "https://scispace.com/pdf/a-new-table-of-constant-weight-codes-7mqteex0ei.pdf#page=5"
+  ]
+ },
+ {
+  "q": "upper bound table A(n,d,w) n>28 Polak improvements 34 10 8 constant weight upper bounds",
+  "utc": "2026-12-29 19:15:07 UTC",
+  "urls": [
+   "https://pure.uvt.nl/ws/portalfiles/portal/82279658/Semidefinite_Programming_Bounds_for_Constant-Weight_Codes.pdf#page=1",
+   "https://publications.lib.chalmers.se/records/fulltext/local_14986.pdf#page=2",
+   "https://pure.uvt.nl/ws/portalfiles/portal/82279658/Semidefinite_Programming_Bounds_for_Constant-Weight_Codes.pdf#page=8",
+   "https://scispace.com/pdf/semidefinite-programming-bounds-for-constant-weight-codes-1b19qun4a6.pdf#page=9",
+   "https://publications.lib.chalmers.se/records/fulltext/14987/local_14987.pdf#page=2",
+   "https://pure.uvt.nl/ws/portalfiles/portal/82279658/Semidefinite_Programming_Bounds_for_Constant-Weight_Codes.pdf#page=3",
+   "https://ir.cwi.nl/pub/30362",
+   "https://www.researchgate.net/publication/315095571_Semidefinite_Programming_Bounds_for_Constant-Weight_Codes",
+   "https://research.chalmers.se/en/publication/14986",
+   "https://scispace.com/papers/upper-bounds-for-constant-weight-codes-4mtrudqh7d",
+   "https://research.tilburguniversity.edu/en/publications/semidefinite-programming-bounds-for-constant-weight-codes/",
+   "https://aeb.win.tue.nl/codes/andw.html",
+   "https://www.researchgate.net/publication/319534294_Uniqueness_of_codes_using_semidefinite_programming",
+   "https://cairn-commons.com/problems/constant-weight-codes",
+   "https://www.arxiv.symmetricfunctions.com/author/sven-polak",
+   "https://mathbases.org/d/bounds-binary-constant-weight-codes",
+   "https://www.researchgate.net/publication/2883904_Ternary_Constant_Weight_Codes",
+   "https://aeb.win.tue.nl/codes/Andw.html-old3"
+  ]
+ },
+ {
+  "q": "constant weight code semidefinite table upper bound Kim Toan 2025 improvements exact codes Krawtchouk",
+  "utc": "2026-12-29 19:15:09 UTC",
+  "urls": [
+   "https://arxiv.org/abs/1212.3467",
+   "https://mathworld.wolfram.com/Constant-WeightCode.html",
+   "https://homepages.cwi.nl/~lex/files/codes.pdf#page=1",
+   "https://www.researchgate.net/publication/315095571_Semidefinite_Programming_Bounds_for_Constant-Weight_Codes",
+   "https://pure.uvt.nl/ws/portalfiles/portal/82279658/Semidefinite_Programming_Bounds_for_Constant-Weight_Codes.pdf#page=8",
+   "https://pure.uvt.nl/ws/portalfiles/portal/82279658/Semidefinite_Programming_Bounds_for_Constant-Weight_Codes.pdf#page=1",
+   "https://arxiv.org/pdf/1703.05171#page=1",
+   "https://www.sciencedirect.com/science/article/pii/S0097316524000943",
+   "https://eurekamag.com/research/113/203/113203168.php",
+   "https://scispace.com/pdf/semidefinite-programming-bounds-for-constant-weight-codes-1b19qun4a6.pdf#page=3",
+   "https://ieeexplore.ieee.org/document/8409480/",
+   "https://pure.uva.nl/ws/files/38868725/Thesis.pdf#page=78",
+   "https://www.alphaxiv.org/id/abs/1212.3467",
+   "https://www.arxiv.symmetricfunctions.com/paper/1212.3467v1",
+   "https://ir.cwi.nl/pub/30362",
+   "https://arxiv.org/abs/1703.05171",
+   "https://portal.mardi4nfdi.de/wiki/Improved_Semidefinite_Programming_Bound_on_Sizes_of_Codes",
+   "https://www.sciencedirect.com/science/article/abs/pii/S0097316524000943",
+   "https://dare.uva.nl/id/e187a1bf-7c81-45f8-a729-adddaf9c6738?search_isni=0000000500705817",
+   "https://www.aimsciences.org/article/doi/10.3934/amc.2024007",
+   "https://en.wikipedia.org/wiki/Constant-weight_code"
+  ]
+ },
+ {
+  "q": "constant weight code improved upper bounds 2026 Terwilliger or packing designs LP Chang",
+  "utc": "2026-12-29 19:15:11 UTC",
+  "urls": [
+   "https://mathworld.wolfram.com/Constant-WeightCode.html",
+   "https://homepages.cwi.nl/~lex/files/codes.pdf#page=1",
+   "https://www.researchgate.net/publication/414563003_Envelopes_of_upper_bounds_for_nonbinary_constant-weight_and_constant-composition_codes",
+   "https://keremozdemir.de/discoveries/",
+   "https://cairn-commons.com/problems/constant-weight-codes",
+   "https://publications.lib.chalmers.se/records/fulltext/local_14986.pdf#page=2",
+   "https://academ.us/article/2607.19550/",
+   "https://github.com/elder-plinius/V3R1T4S/blob/main/known-knowns/bigger-codes/README.md",
+   "https://aeb.win.tue.nl/codes/Andw.html",
+   "https://beatarxiv.org/",
+   "https://www.sciencedirect.com/science/article/pii/S0097316524000943",
+   "https://pure.uvt.nl/ws/portalfiles/portal/82279658/Semidefinite_Programming_Bounds_for_Constant-Weight_Codes.pdf#page=1",
+   "https://teorth.github.io/optimizationproblems/progress.html",
+   "https://en.wikipedia.org/wiki/Constant-weight_code",
+   "https://etzion.net.technion.ac.il/files/2016/02/P70.pdf#page=4",
+   "https://pith.science/paper/2607.19550",
+   "https://pure.tue.nl/ws/portalfiles/portal/2409507/256674.pdf#page=52"
+  ]
+ },
+ {
+  "q": "constant weight code upper bounds Github Polak A(19,6,9) Brouwer upper 2026 new bound",
+  "utc": "2026-12-29 19:15:13 UTC",
+  "urls": [
+   "https://mathworld.wolfram.com/Constant-WeightCode.html",
+   "https://pure.uvt.nl/ws/portalfiles/portal/82279658/Semidefinite_Programming_Bounds_for_Constant-Weight_Codes.pdf#page=3",
+   "https://arxiv.org/abs/2610.24025",
+   "https://aeb.win.tue.nl/codes/Andw.html",
+   "https://www.arxiv.symmetricfunctions.com/paper/2611.00173v1",
+   "https://github.com/elder-plinius/V3R1T4S/blob/main/known-knowns/bigger-codes/README.md",
+   "https://zga-arxiv.unionpdf.com/abs/2611.00173",
+   "https://arxiv.cnoctave.top/pdf/2611.00173#page=1",
+   "https://pure.uva.nl/ws/files/224964203/Uniqueness_of_codes_using_semidefinite_programming.pdf#page=5",
+   "https://pure.uvt.nl/ws/portalfiles/portal/82279658/Semidefinite_Programming_Bounds_for_Constant-Weight_Codes.pdf#page=1",
+   "https://pure.uva.nl/ws/files/38868725/Thesis.pdf#page=78",
+   "https://cairn-commons.com/problems/constant-weight-codes",
+   "https://slides.danielbrosch.com/MoebiusCodes/",
+   "https://pure.uva.nl/ws/files/224964203/Uniqueness_of_codes_using_semidefinite_programming.pdf#page=3",
+   "https://en.wikipedia.org/wiki/Constant-weight_code",
+   "https://arxiv.org/abs/2607.19550",
+   "https://thebenchmarque.com/articles/2026-12-27-three-upper-bounds-binary-constant-weight-codes-lean-4-proof"
+  ]
+ }
+]

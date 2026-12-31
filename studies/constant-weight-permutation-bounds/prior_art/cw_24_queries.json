@@ -1,0 +1,80 @@
+{
+  "engine": "Web search",
+  "utc_window": [
+    "2026-12-29T19:27:34Z",
+    "2026-12-29T19:29:46Z"
+  ],
+  "scope": "Targeted queries for the additional A(24,4,9) construction. Empty results are not evidence of absence.",
+  "rows": [
+    {
+      "query": "\"A(24,4,9)\" \"59970\" binary codes lower bound",
+      "urls": [],
+      "outcome": "No search hits"
+    },
+    {
+      "query": "\"A(24,4,9)\" \"59908\" or \"59904\" constant weight codes 2026",
+      "urls": [],
+      "outcome": "No search hits"
+    },
+    {
+      "query": "site:github.com \"24,4,9\" \"constant weight codes\" Brouwer 2026",
+      "urls": [],
+      "outcome": "No search hits"
+    },
+    {
+      "query": "site:arxiv.org \"24,4,9\" constant weight codes improved lower bound 2026",
+      "urls": [],
+      "outcome": "No search hits"
+    },
+    {
+      "query": "site:zenodo.org \"24,4,9\" constant weight lower bounds 2026",
+      "urls": [],
+      "outcome": "No search hits"
+    },
+    {
+      "query": "\"59,970\" \"Brouwer\" weight nine codes 24 4 9",
+      "urls": [
+        "https://www.bridgeaustria.at/archive/ergebnisse/turnier/Loiben-11_Eroeff/Loiben-11_Eroeff_2DG.pdf#page=1",
+        "https://www.idaillinois.org/digital/api/collection/p16614coll90/id/98448/download#page=1"
+      ],
+      "outcome": "No value at least 59970 located in the displayed results"
+    },
+    {
+      "query": "\"A(24, 4, 9)\" improved binary constant weight codes 2026",
+      "urls": [
+        "https://aeb.win.tue.nl/codes/Andw.html",
+        "https://etzion.net.technion.ac.il/files/2016/02/P41.pdf#page=7",
+        "https://aeb.win.tue.nl/codes/Andw.html-old4",
+        "https://aeb.win.tue.nl/codes/Andw.html-old3"
+      ],
+      "outcome": "No value at least 59970 located in the displayed results"
+    },
+    {
+      "query": "site:github.com \"59970\" binary constant weight Johnson 24",
+      "urls": [
+        "https://github.com/Faelayis/MyAnimeList-History",
+        "https://github.com/mastqe/tsplib/blob/master/pla85900.tsp",
+        "https://github.com/vllm-project/vllm/issues/59970",
+        "https://github.com/tensorflow/tensorflow/issues/59970"
+      ],
+      "outcome": "No value at least 59970 located in the displayed results"
+    },
+    {
+      "query": "\"A(24,4,9)\" \"59981\" binary constant weight codes 2026",
+      "urls": [],
+      "outcome": "No search hits"
+    },
+    {
+      "query": "\"59,981\" \"A(24, 4, 9)\" improved Etzion Brouwer",
+      "urls": [
+        "https://www.scribd.com/document/553394933/5-6179165823802803603"
+      ],
+      "outcome": "No equal or larger value located"
+    },
+    {
+      "query": "site:github.com \"59981\" \"constant weight codes\" 24 4 9",
+      "urls": [],
+      "outcome": "No search hits"
+    }
+  ]
+}

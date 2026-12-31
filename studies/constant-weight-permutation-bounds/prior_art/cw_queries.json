@@ -1,0 +1,147 @@
+{
+  "engine": "Web search",
+  "utc_window": [
+    "2026-12-29T19:20:00Z",
+    "2026-12-29T19:21:32Z"
+  ],
+  "scope": "Targeted queries. URLs list at most the first eight parsed result links for reproducibility. Empty search results are not evidence of absence.",
+  "rows": [
+    {
+      "query": "\"A(21,4,9)\" \"17190\" constant weight codes",
+      "urls": [],
+      "outcome": "No search hits"
+    },
+    {
+      "query": "\"A(21, 4, 9)\" \"17177\" Brouwer binary codes improved lower bound",
+      "urls": [
+        "https://www.academia.edu/76682803/Some_new_distance_4_constant_weight_codes",
+        "https://www.academia.edu/114981510/Some_new_distance_4_constant_weight_codes",
+        "https://www.academia.edu/44481513/Perrys_Chemical_Engineers_Handbook",
+        "https://www.scribd.com/document/72248973/shdr-maha02"
+      ],
+      "outcome": "No equal or larger value for either target located in the displayed results"
+    },
+    {
+      "query": "\"17190\" binary \"constant weight codes\" 21 4 9 Etzion",
+      "urls": [
+        "https://www.researchgate.net/publication/341040516_Lifted_codes_and_the_multilevel_construction_for_constant_dimension_codes",
+        "https://www.academia.edu/31270164/Extremal_self_dual_codes_with_an_automorphism_of_order_2",
+        "https://www.researchgate.net/publication/3077687_A_new_upper_bound_on_the_minimal_distance_of_self-dual_codes"
+      ],
+      "outcome": "No equal or larger value for either target located in the displayed results"
+    },
+    {
+      "query": "site:github.com \"21,4,9\" \"constant weight\" Brouwer code",
+      "urls": [],
+      "outcome": "No search hits"
+    },
+    {
+      "query": "site:zenodo.org \"21,4,9\" \"constant weight\" codes",
+      "urls": [],
+      "outcome": "No search hits"
+    },
+    {
+      "query": "\"A(21,4,9)\" Brouwer codes new lower bound d=4 2026",
+      "urls": [
+        "https://eaqecc.codetables.de/qutrit.php",
+        "https://etzion.net.technion.ac.il/files/2016/02/P41.pdf#page=10",
+        "https://www.academia.edu/114981512/On_the_chromatic_number_colorings_and_codes_of_the_Johnson_graph",
+        "https://colorfaq.com/rgb-21_4_9",
+        "https://colorfaq.com/ryb-21_4_9",
+        "https://www.researchgate.net/publication/224249277_Additive_Asymmetric_Quantum_Codes"
+      ],
+      "outcome": "No equal or larger value for either target located in the displayed results"
+    },
+    {
+      "query": "site:arxiv.org \"21,4,9\" \"constant-weight\" \"lower bounds\" 2026",
+      "urls": [],
+      "outcome": "No search hits"
+    },
+    {
+      "query": "site:github.com \"17177\" \"constant weight\" 21 Brouwer",
+      "urls": [],
+      "outcome": "No search hits"
+    },
+    {
+      "query": "site:zenodo.org \"constant-weight\" \"distance 4\" 2026 Brouwer Porto Race",
+      "urls": [],
+      "outcome": "No search hits"
+    },
+    {
+      "query": "site:github.com constant-weight codes Brouwer new lower bounds December 2026",
+      "urls": [
+        "https://github.com/elder-plinius/V3R1T4S/blob/main/known-knowns/bigger-codes/README.md",
+        "https://github.com/Chrislysen/Chrislysen",
+        "https://github.com/ewang26/HorizonMath/blob/main/data/problems_full.json",
+        "https://github.com/elder-plinius/V3R1T4S/blob/main/TROPHY_CASE.md",
+        "https://github.com/spicylemonade/constant/blob/main/README.md",
+        "https://github.com/EnvCommons/HorizonMath/blob/main/baselines.json"
+      ],
+      "outcome": "No equal or larger value for either target located in the displayed results"
+    },
+    {
+      "query": "site:arxiv.org \"constant weight\" \"Etzion\" improved bounds d=4 2026",
+      "urls": [
+        "https://arxiv.org/pdf/1008.1611#page=7",
+        "https://arxiv.org/pdf/1008.1611#page=2",
+        "https://arxiv.org/pdf/1008.1611#page=1",
+        "https://arxiv.org/pdf/0705.0081#page=12",
+        "https://arxiv.org/pdf/2105.04465#page=26",
+        "https://arxiv.org/pdf/1008.1611#page=11"
+      ],
+      "outcome": "No equal or larger value for either target located in the displayed results"
+    },
+    {
+      "query": "\"A(23,4,9)\" 41445 \"constant weight codes\"",
+      "urls": [],
+      "outcome": "No search hits"
+    },
+    {
+      "query": "\"A(23,4,9)\" 41413 binary codes new lower bounds 2026",
+      "urls": [
+        "https://es.catholic.net/catholic_db/archivosWord_db/09-guia_escuelas_lasalle.pdf#page=154",
+        "https://www.researchgate.net/publication/407207275_Asymmetric_entanglement-assisted_quantum_error-correcting_MDS_codes_of_physical_qubits_ps_over_mathbbF_pm",
+        "https://www.lasalle.org/wp-content/uploads/2019/09/024_ce.pdf#page=147",
+        "https://publikationen.badw.de/en/000924308/000924308%5BCC%20BY-NC-ND%5D%7BThLL%20vol.%2005%2C1%20col.%200001%E2%80%930558%20%28d%E2%80%93deopto%29%7D.pdf#page=164",
+        "https://e-archivo.uc3m.es/bitstreams/07c996f7-080a-4a43-a747-2cae2818988e/download#page=36"
+      ],
+      "outcome": "No equal or larger value for either target located in the displayed results"
+    },
+    {
+      "query": "\"41445\" \"constant weight\" \"Brouwer\" binary codes",
+      "urls": [
+        "https://www.researchgate.net/publication/235890405_Improvements_to_MCS_algorithm_for_the_maximum_clique_problem",
+        "https://www.researchgate.net/publication/257588965_Speeding_up_branch_and_bound_algorithms_for_solving_the_maximum_clique_problem"
+      ],
+      "outcome": "No equal or larger value for either target located in the displayed results"
+    },
+    {
+      "query": "site:github.com \"23,4,9\" \"constant weight codes\" improved lower bounds",
+      "urls": [],
+      "outcome": "No search hits"
+    },
+    {
+      "query": "site:zenodo.org \"23,4,9\" \"constant weight\" codes",
+      "urls": [],
+      "outcome": "No search hits"
+    },
+    {
+      "query": "site:arxiv.org \"A(23,4,9)\" binary codes 2026",
+      "urls": [],
+      "outcome": "No search hits"
+    },
+    {
+      "query": "\"17190\" \"41445\" constant weight codes 2026 tables Etzion-Bitan improvements",
+      "urls": [
+        "https://www.numerosamente.it/17189",
+        "https://invotech-mx.com/en/docs/YM158E7G-100.pdf#page=2",
+        "https://fr.numberempire.com/17189",
+        "https://metanumbers.com/fr/17189",
+        "https://metanumbers.com/es/17189",
+        "https://fonctionpublique.gov.mr/sites/default/files/2023-10/%D9%85%D8%AC%D9%85%D9%88%D8%B9%D8%A9%20%D8%A7%D9%84%D9%86%D8%B5%D9%88%D8%B5%20%D8%A7%D9%84%D8%AA%D9%86%D8%B8%D9%8A%D9%85%D8%A9%20%D9%84%D9%82%D8%B7%D8%A7%D8%B9%20%D8%A7%D9%84%D9%88%D8%B8%D9%8A%D9%81%D8%A9%20%D8%A7%D9%84%D8%B9%D9%85%D9%88%D9%85%D9%8A%D8%A9%20%D9%88%D8%A7%D9%84%D8%B9%D9%85%D9%84%20%D8%A5%D8%B5%D8%AF%D8%A7%D8%B1%202021.pdf#page=151",
+        "https://metanumbers.com/nl/17189"
+      ],
+      "outcome": "No equal or larger value for either target located in the displayed results"
+    }
+  ]
+}

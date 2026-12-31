@@ -1,0 +1,297 @@
+{
+  "scope": "Selected web queries on 2026-12-29 UTC and relevant follow-up sources. UTC timestamps and SHA-256 refer to the fetched response bytes. Source keys identify receipts, with no raw documents staged. This is a bounded search.",
+  "web_queries": [
+    {
+      "query": "\"binary codes\" \"A(26,12)\" 65 Ota Harada new 2026 lower bound",
+      "sources": [
+        "ota.pdf",
+        "leaps65.txt"
+      ]
+    },
+    {
+      "query": "\"new\" \"A(24,10)\" binary codes 136 2026 140 144",
+      "sources": [
+        "laak.pdf",
+        "leaps136.txt"
+      ]
+    },
+    {
+      "query": "\"A(25,10)\" OR \"A(26,12)\" Ota 196 GitHub codes 2026 new record Marcin Pajak",
+      "sources": [
+        "ota.pdf",
+        "leaps196.txt"
+      ]
+    },
+    {
+      "query": "site:github.com \"binary codes\" minimum Hamming distance lower bounds Ota permutation 2026",
+      "sources": [
+        "githubtree.json"
+      ]
+    },
+    {
+      "query": "\"Two new nonlinear binary codes\" 384 codewords 26 10 Elssel 2005 cosets code generator construction",
+      "sources": [
+        "gist.html",
+        "leaps384.txt"
+      ]
+    },
+    {
+      "query": "\"A(17,6)\" 260 261 binary codes 2026 GitHub",
+      "sources": [
+        "leaps17.html",
+        "leaps261.txt",
+        "leaps262.txt",
+        "zenodo260.json"
+      ]
+    },
+    {
+      "query": "\"A(26,8)\" 4224 Piñeiro Feick code GitHub",
+      "sources": [
+        "leaps.html"
+      ]
+    },
+    {
+      "query": "\"263\" \"A(17,6)\" \"262\" code binary lower bound 2026 Tiance GitHub",
+      "sources": [
+        "leaps17.html",
+        "leaps262.txt"
+      ]
+    },
+    {
+      "query": "Litjens Polak Schrijver upper bounds binary codes n=17 18 24 25 26 10 12 arxiv",
+      "sources": [
+        "gms.pdf",
+        "lps.pdf",
+        "codes.html"
+      ]
+    },
+    {
+      "query": "arxiv 2026 \"A(17, 6)\" \"A(22, 6)\" Walsh congruences Freitas Hashimoto binary codes upper bounds",
+      "sources": [
+        "zenodo17.json",
+        "zenodo22.json"
+      ]
+    }
+  ],
+  "sources": {
+    "ota.pdf": {
+      "source": "https://arxiv.org/pdf/2610.11609",
+      "effective": "https://arxiv.org/pdf/2610.11609",
+      "utc": "2026-12-29T19:12:48Z",
+      "status": 200,
+      "bytes": 1161340,
+      "sha256": "3d5e0d874da3467b22f4564f638675d8eb87617cbd4d3b7ed9734bae44daf4c3",
+      "finding": "Ota, Osa and Harada, Proposition 3.1 and Section 4. Parity extension gives lower bounds 84, 196, 65 for (23,10), (25,10), (26,12)."
+    },
+    "laak.pdf": {
+      "source": "https://arxiv.org/pdf/1604.06022",
+      "effective": "https://arxiv.org/pdf/1604.06022",
+      "utc": "2026-12-29T19:12:48Z",
+      "status": 200,
+      "bytes": 73400,
+      "sha256": "6dca17d31b9c83d1523e0c99e57a35693c50e3111435c2cde8db74adbdcd22a1",
+      "finding": "Laaksonen and Östergård, Section 3.3. Generators and representatives for 136 words at (24,10)."
+    },
+    "leaps.html": {
+      "source": "https://leapsinbounds.org/families/binary-code/",
+      "effective": "https://leapsinbounds.org/families/binary-code/",
+      "utc": "2026-12-29T19:12:48Z",
+      "status": 200,
+      "bytes": 66739,
+      "sha256": "4573a4faef15a8a4c4cda8cfd93fcb6758a10e976f3d817186de5bfa2377bd52",
+      "finding": "Leaps in Bounds. Extracted values for 17 through 28 and even distances 4 through 12 in bin_comparison.csv. Last improvement shown on the page is 2026-12-28."
+    },
+    "leaps17.html": {
+      "source": "https://leapsinbounds.org/constants/binary-code-17-6/",
+      "effective": "https://leapsinbounds.org/constants/binary-code-17-6/",
+      "utc": "2026-12-29T19:12:48Z",
+      "status": 200,
+      "bytes": 16061,
+      "sha256": "99231e372f968174fe960a12b95d39c08f1d33fe447b31dc52080262f1578a2c",
+      "finding": "Leaps in Bounds history for (17,6). The 261 certificate was submitted by yogiso on 2026-12-08 and 262 by Nijatzz on 2026-12-15."
+    },
+    "leaps262.txt": {
+      "source": "https://raw.githubusercontent.com/daniel-munro/leaps-in-bounds/fbe2d4dacbadde304acbab1dd7565c070fbb5e95/certificates/binary-code/binary-code-17-6-lower-262.txt",
+      "effective": "https://raw.githubusercontent.com/daniel-munro/leaps-in-bounds/fbe2d4dacbadde304acbab1dd7565c070fbb5e95/certificates/binary-code/binary-code-17-6-lower-262.txt",
+      "utc": "2026-12-29T19:16:35Z",
+      "status": 200,
+      "bytes": 4716,
+      "sha256": "360e03c6b90e8205c7d9c2ab064a0b7f6e496cbd9ddc0405fbf9b47aec023410",
+      "finding": "The 262-word construction at (17,6). This is the source of the core, six extras and partial shift hints.",
+      "cardinality": 262,
+      "length": 17,
+      "minimum_distance": 6
+    },
+    "leaps261.txt": {
+      "source": "https://raw.githubusercontent.com/daniel-munro/leaps-in-bounds/main/certificates/binary-code/binary-code-17-6-lower-261.txt",
+      "effective": "https://raw.githubusercontent.com/daniel-munro/leaps-in-bounds/main/certificates/binary-code/binary-code-17-6-lower-261.txt",
+      "utc": "2026-12-29T19:12:48Z",
+      "status": 200,
+      "bytes": 4698,
+      "sha256": "826fde713c94c8b4ba621c1adb66b0de24a0402f4e6cc3a6ea7e2f4db2a5babb",
+      "finding": "The 261-word construction at (17,6).",
+      "cardinality": 261,
+      "length": 17,
+      "minimum_distance": 6
+    },
+    "zenodo17.json": {
+      "source": "https://zenodo.org/api/records/25169749",
+      "effective": "https://zenodo.org/api/records/25169749",
+      "utc": "2026-12-29T19:12:49Z",
+      "status": 200,
+      "bytes": 6568,
+      "sha256": "2a4dcfd8beb181922597858bdd526360d436bcda5ddf3d050bf2da0563da92fa",
+      "finding": "Freitas metadata reports A(17,6) <= 338. This citation records the claim only."
+    },
+    "zenodo22.json": {
+      "source": "https://zenodo.org/api/records/25202448",
+      "effective": "https://zenodo.org/api/records/25202448",
+      "utc": "2026-12-29T19:12:52Z",
+      "status": 200,
+      "bytes": 5255,
+      "sha256": "c2697148cba32a275cb803562bde6ccd538275fc1c49a823724442a54f534cd9",
+      "finding": "Freitas metadata reports A(22,6) <= 6938. This citation records the claim only."
+    },
+    "zenodo260.json": {
+      "source": "https://zenodo.org/api/records/24542886",
+      "effective": "https://zenodo.org/api/records/24542887",
+      "utc": "2026-12-29T19:12:52Z",
+      "status": 200,
+      "bytes": 5541,
+      "sha256": "212bbdd0de2d36e3ba192fd3f860aa72e756dad16c106398d1499af28116c8a8",
+      "finding": "Grauman metadata reports A(16,5) >= 260. Parity extension gives A(17,6) >= 260."
+    },
+    "gist.html": {
+      "source": "https://gist.github.com/Benjins/7d849283780f6e9151057bf0139a2c84",
+      "effective": "https://gist.github.com/Benjins/7d849283780f6e9151057bf0139a2c84",
+      "utc": "2026-12-29T19:12:49Z",
+      "status": 200,
+      "bytes": 249585,
+      "sha256": "c75214527100b89012fcf15641a5c9e9968e73b498a1318282545bea50a1b338",
+      "finding": "Benjins search log includes coset reconstruction and documented local-search attempts."
+    },
+    "githubtree.json": {
+      "source": "https://api.github.com/repos/daniel-munro/leaps-in-bounds/git/trees/main?recursive=1",
+      "effective": "https://api.github.com/repos/daniel-munro/leaps-in-bounds/git/trees/main?recursive=1",
+      "utc": "2026-12-29T19:12:52Z",
+      "status": 200,
+      "bytes": 5068616,
+      "sha256": "fed689d5dfc3e27ae3509ad91d9e008aaba29e8ade90b7d97aaee28509ca2002",
+      "finding": "Leaps in Bounds repository tree at fbe2d4dacbadde304acbab1dd7565c070fbb5e95. Used to locate numerical certificates."
+    },
+    "leaps384.txt": {
+      "source": "https://raw.githubusercontent.com/daniel-munro/leaps-in-bounds/fbe2d4dacbadde304acbab1dd7565c070fbb5e95/certificates/binary-code/binary-code-26-10-lower-384.txt",
+      "effective": "https://raw.githubusercontent.com/daniel-munro/leaps-in-bounds/fbe2d4dacbadde304acbab1dd7565c070fbb5e95/certificates/binary-code/binary-code-26-10-lower-384.txt",
+      "utc": "2026-12-29T19:16:35Z",
+      "status": 200,
+      "bytes": 10368,
+      "sha256": "d2364ebba30facfc7c04d29dadf3f76b365ad2ea5028cb7e1fde7255f8c18409",
+      "finding": "A(26,10) >= 384. The binary translation kernel has order 64 and a basis is in bin_build.py.",
+      "cardinality": 384,
+      "length": 26,
+      "minimum_distance": 10
+    },
+    "leaps52.txt": {
+      "source": "https://raw.githubusercontent.com/daniel-munro/leaps-in-bounds/fbe2d4dacbadde304acbab1dd7565c070fbb5e95/certificates/binary-code/binary-code-25-12-lower-52.txt",
+      "effective": "https://raw.githubusercontent.com/daniel-munro/leaps-in-bounds/fbe2d4dacbadde304acbab1dd7565c070fbb5e95/certificates/binary-code/binary-code-25-12-lower-52.txt",
+      "utc": "2026-12-29T19:16:35Z",
+      "status": 200,
+      "bytes": 1352,
+      "sha256": "5772a9d3a1d2bc46a077f51361ff848c5230736178f32c904d7dfba84e82d678",
+      "finding": "A(25,12) >= 52.",
+      "cardinality": 52,
+      "length": 25,
+      "minimum_distance": 12
+    },
+    "leaps136.txt": {
+      "source": "https://raw.githubusercontent.com/daniel-munro/leaps-in-bounds/fbe2d4dacbadde304acbab1dd7565c070fbb5e95/certificates/binary-code/binary-code-24-10-lower-136.txt",
+      "effective": "https://raw.githubusercontent.com/daniel-munro/leaps-in-bounds/fbe2d4dacbadde304acbab1dd7565c070fbb5e95/certificates/binary-code/binary-code-24-10-lower-136.txt",
+      "utc": "2026-12-29T19:16:35Z",
+      "status": 200,
+      "bytes": 3400,
+      "sha256": "ed0e2f9dd036bd1ce8138267e39b299606accdd5e629a91a3245e0d9e2ef865e",
+      "finding": "A(24,10) >= 136.",
+      "cardinality": 136,
+      "length": 24,
+      "minimum_distance": 10
+    },
+    "leaps196.txt": {
+      "source": "https://raw.githubusercontent.com/daniel-munro/leaps-in-bounds/fbe2d4dacbadde304acbab1dd7565c070fbb5e95/certificates/binary-code/binary-code-25-10-lower-196.txt",
+      "effective": "https://raw.githubusercontent.com/daniel-munro/leaps-in-bounds/fbe2d4dacbadde304acbab1dd7565c070fbb5e95/certificates/binary-code/binary-code-25-10-lower-196.txt",
+      "utc": "2026-12-29T19:16:35Z",
+      "status": 200,
+      "bytes": 5096,
+      "sha256": "d66e6fd01b903bdb35579f1148e4bca9cf7c265024428e30b9b68084c1ca95c6",
+      "finding": "A(25,10) >= 196.",
+      "cardinality": 196,
+      "length": 25,
+      "minimum_distance": 10
+    },
+    "leaps65.txt": {
+      "source": "https://raw.githubusercontent.com/daniel-munro/leaps-in-bounds/fbe2d4dacbadde304acbab1dd7565c070fbb5e95/certificates/binary-code/binary-code-26-12-lower-65.txt",
+      "effective": "https://raw.githubusercontent.com/daniel-munro/leaps-in-bounds/fbe2d4dacbadde304acbab1dd7565c070fbb5e95/certificates/binary-code/binary-code-26-12-lower-65.txt",
+      "utc": "2026-12-29T19:16:35Z",
+      "status": 200,
+      "bytes": 1755,
+      "sha256": "4fc381274a9e47ee2250e3b243f40cfb8c5a2dbced6b32ab2b2f049c11bdfb69",
+      "finding": "A(26,12) >= 65.",
+      "cardinality": 65,
+      "length": 26,
+      "minimum_distance": 12
+    },
+    "gms.pdf": {
+      "source": "https://arxiv.org/pdf/1005.4959",
+      "effective": "https://arxiv.org/pdf/1005.4959",
+      "utc": "2026-12-29T19:19:27Z",
+      "status": 200,
+      "bytes": 196658,
+      "sha256": "31b64332586d65829752a97a87766993f2087e1d5e01fbfbb550b2e4a6af5251",
+      "finding": "Gijswijt, Mittelmann and Schrijver, Table 1 records upper bounds 5421, 268 and 836 for (25,8), (24,10), (26,10)."
+    },
+    "lps.pdf": {
+      "source": "https://arxiv.org/pdf/1602.02531",
+      "effective": "https://arxiv.org/pdf/1602.02531",
+      "utc": "2026-12-29T19:19:27Z",
+      "status": 200,
+      "bytes": 202417,
+      "sha256": "84cbf95323ccd6d5b4ee9ab7fd662e180b27234afe9e6823282cfcaef55fd519",
+      "finding": "Litjens, Polak and Schrijver, introduction. The quadruple method applies to the binary case. New numerical bounds in the abstract concern larger alphabets."
+    },
+    "codes.html": {
+      "source": "https://codes.se/bounds/unr.html",
+      "effective": "https://codes.se/bounds/unr.html",
+      "utc": "2026-12-29T19:19:27Z",
+      "status": 200,
+      "bytes": 7033,
+      "sha256": "6e6fd90ce1916e7e0b9398199814a4e661421d4ecab9894e018f264ccd718e6d",
+      "finding": "Agrell table, unrestricted binary codes. Its lower bounds predate the most recent construction records."
+    },
+    "mil.pdf": {
+      "source": "https://arxiv.org/pdf/2610.23626",
+      "effective": "https://arxiv.org/pdf/2610.23626",
+      "utc": "2026-12-29T19:20:29Z",
+      "status": 200,
+      "bytes": 268365,
+      "sha256": "b9891f369f669b29b9be97c5a8a923422614cca5e5cf53113686696058656a14",
+      "finding": "Milshtein, Table 2. A 192-coset solution of size 3072 at (16,3) gives the parity extension at (17,4)."
+    },
+    "leaps3072.yml": {
+      "source": "https://raw.githubusercontent.com/daniel-munro/leaps-in-bounds/fbe2d4dacbadde304acbab1dd7565c070fbb5e95/certificates/binary-code/binary-code-17-4-lower-3072.yml",
+      "effective": "https://raw.githubusercontent.com/daniel-munro/leaps-in-bounds/fbe2d4dacbadde304acbab1dd7565c070fbb5e95/certificates/binary-code/binary-code-17-4-lower-3072.yml",
+      "utc": "2026-12-29T19:20:47Z",
+      "status": 200,
+      "bytes": 775,
+      "sha256": "9c59530eb8be8006f680ad8db3c4f92b433b61f9d76e2d98c57c2a65bf036a3e",
+      "finding": "Leaps in Bounds symmetry metadata for the parity extension of Milshtein. Four sign-change generators encode the translation vectors 4080, 28680, 33252, 66018."
+    },
+    "leaps3072.txt": {
+      "source": "https://raw.githubusercontent.com/daniel-munro/leaps-in-bounds/fbe2d4dacbadde304acbab1dd7565c070fbb5e95/certificates/binary-code/binary-code-17-4-lower-3072.txt",
+      "effective": "https://raw.githubusercontent.com/daniel-munro/leaps-in-bounds/fbe2d4dacbadde304acbab1dd7565c070fbb5e95/certificates/binary-code/binary-code-17-4-lower-3072.txt",
+      "utc": "2026-12-29T19:20:43Z",
+      "status": 200,
+      "bytes": 3456,
+      "sha256": "6e6d6ffc813e5590a0ff9ee844882ffb6e5b72afc4e607ff279e5389874a96e3",
+      "finding": "Milshtein numerical representatives for (17,4). The 192 leaders are invariant under XOR by 9048, giving a second description with 96 leaders and a kernel of dimension five."
+    }
+  }
+}

@@ -1,0 +1,23 @@
+PASS bin_17_4 size 3072
+PASS bin_17_6 size 262
+PASS bin_24_10 size 136
+PASS bin_25_8 size 4096
+PASS bin_26_10 size 384
+PASS bin_27_12 size 128
+PASS cw_21_4_9 size 17190
+PASS cw_23_4_9 size 41445
+PASS cw_24_4_9 size 59981
+PASS cw_25_10_8 size 51
+PASS cw_31_12_8 size 31
+PASS perm_19_17 size 494
+PASS perm_6_4 size 120
+PASS unordered pairs 2818752237
+PASS actions 17
+PASS characters 55
+PASS incidence 1
+PASS recursion 29
+PASS triple 43
+PASS witness 13
+PASS A(33,10,7) <= 134
+PASS mutations rejected 40
+PASS results.csv sha256 730b7640a5fd71163d3cb9041da39183d3850efe7a790effb3564e23d5994321

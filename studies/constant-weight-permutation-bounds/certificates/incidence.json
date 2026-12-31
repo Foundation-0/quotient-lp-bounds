@@ -1,0 +1,7 @@
+{
+  "family": "cw", "n": 33, "d": 10, "w": 7, "upper": 134,
+  "pair_cap": 6, "exterior_pair_cap": 3, "exterior_point_cap": 18,
+  "shell_cap": 93, "shift": 5, "excess_cap": 45, "saturated_max": 217,
+  "degree_cap": 29, "high_min": 21, "uncovered_at_cap": 61,
+  "saturated_per_high": 13, "saturated_min": 273
+}

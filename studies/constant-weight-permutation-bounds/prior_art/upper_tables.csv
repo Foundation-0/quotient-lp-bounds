@@ -1,0 +1,9 @@
+id,url,status,utc,bytes,sha256
+ek,https://raw.githubusercontent.com/ekrenzke/constant-weight-codes/HEAD/upper-bounds.tsv,200,2026-12-29T19:17:45Z,16040,68d9fef0667c947b445ca941b00cd32067afef81a5c25152a8651ce81ada7c1f
+wille,https://raw.githubusercontent.com/wille614/cw-code-upper-bounds/HEAD/UPDATE.md,200,2026-12-29T19:17:45Z,15033,6089ddf1e66d90ed991f43e332c4e925bba5a356f9577bff6088dd9678e4d3ff
+z24983044,https://zenodo.org/api/records/24983044,200,2026-12-29T19:18:02Z,5071,6f7c52b44bd82800e38769037acfd3efc2fdee04895b8f8a0aa085e0b244278c
+z25034254,https://zenodo.org/api/records/25034254,200,2026-12-29T19:17:49Z,7684,6721e9d6cf2cb5d9e823b0d9cf5c2351cca54a19cec0f617611f4c4847f9558b
+z25045366,https://zenodo.org/api/records/25045366,200,2026-12-29T19:17:54Z,5184,ff6fdf7b548a8e37c61f20427c4a1ca055e52a03488cfd3b559f019f48d063a9
+z25730741,https://zenodo.org/api/records/25730741,200,2026-12-29T19:17:52Z,5363,b5288b18e135eaefe93b7b43ee677592a39bd275afe57f77803cff8f452a89e1
+z25727019,https://zenodo.org/api/records/25727019,200,2026-12-29T19:17:50Z,5397,e3d0a137eb60bb08a9c7e743498d7cc30180e371dc9530a68300c5674a358148
+roam7,https://raw.githubusercontent.com/RoaminS/brouwer-cw-bounds-lean4/HEAD/deliverable/brouwer_updates_v1.csv,200,2026-12-29T19:17:50Z,3695,062cde5eca55a469f5c1e9c2bf54c49cd412be27e656bd4658204648447ebbe5
