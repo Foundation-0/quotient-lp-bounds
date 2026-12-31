@@ -1,6 +1,6 @@
 # Exact upper bounds for binary, quaternary and quinary linear codes
 
-**3,103 strict dimension reductions against Grassl.** The comparison identifies earlier bounds for 2,946 of them. The other **157** improve on all sources located in this audit. Fourteen open intervals close by explicit constructions. **Six of these equalities are N1 candidates**, including at least one over each field. Publication priority remains open.
+**3,095 strict dimension reductions against Grassl.** The comparison identifies earlier bounds for 2,938 of them. The other **157** improve on all sources located in this audit. Fourteen open intervals close by explicit constructions. **Six of these equalities are N1 candidates**, including at least one over each field. Publication priority remains open.
 
 [All claims](certificates/claims.csv) · [Offline verifier](verify_gfq_duals.py) · [Explicit generators](witnesses/core.json) · [Binary and quaternary audit](prior_art/FINDINGS.md) · [Quinary audit](prior_art/five/FINDINGS.md) · [Reproduction](#reproduction) · [Layout](README.md)
 
@@ -11,13 +11,13 @@ Here $k_q(n,d)$ is the largest dimension of a linear subspace of $\mathbb F_q^n$
 | Field | Search length | All $(n,d)$ | Open | Strict | N0 | N1 | Equalities | N1 equalities |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
 | GF(4) | 1–130 | 8,515 | 5,340 | 551 | 502 | 49 | 9 | 3 |
-| GF(5) | 1–130 | 8,515 | 5,911 | 2,462 | 2,438 | 24 | 3 | 1 |
+| GF(5) | 1–130 | 8,515 | 5,911 | 2,454 | 2,430 | 24 | 3 | 1 |
 | GF(2) | 1–128 | 8,256 | 2,980 | 90 | 6 | 84 | 2 | 2 |
-| **Total** | | **25,286** | **14,231** | **3,103** | **2,946** | **157** | **14** | **6** |
+| **Total** | | **25,286** | **14,231** | **3,095** | **2,938** | **157** | **14** | **6** |
 
-We examined all distances $1\le d\le n$ within each search range. The reductions remove 4,055 dimension steps. There are 2,220 drops by one, 814 by two and 69 by three. Each N1 row is one dimension stronger than the prior comparison. The 157 N1 rows use 107 distinct exclusions as proof roots. Some roots themselves have simple implications for others. Counting rows measures table coverage.
+We examined all distances $1\le d\le n$ within each search range. The reductions remove 4,046 dimension steps. There are 2,213 drops by one, 813 by two and 69 by three. Each N1 row is one dimension stronger than the prior comparison. The 157 N1 rows use 107 distinct exclusions as proof roots. Some roots themselves have simple implications for others. Counting rows measures table coverage. The headline closes Grassl's upper-distance endpoints under subcode monotonicity: at fixed n, replace U(n,k) by min_{j≤k} U(n,j) before inversion. Eight N0 quinary rows in the original raw comparison no longer improve the ceiling: (87,32), (87,33), (87,34), (88,34), (88,35), (90,34), (90,35), (90,36). They remain in the certificate archive, with its historical raw count of 3,103 rows and 4,055 steps; the corrected count and step histogram are replayable with `python3 -I -B verification/monotone_counts.py`. No N1 row or certified optimum is affected.
 
-The 11,128 remaining open rows have no improvement claimed here.
+The 11,136 remaining open rows have no improvement claimed here.
 
 ### Exact values
 

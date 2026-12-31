@@ -15,4 +15,5 @@ for program in audit/exhaustive.py audit/split.py witnesses/build.py prior_art/c
 do
     python3 -I -B -W error "$program"
 done
+python3 -I -B -W error verification/monotone_counts.py
 sha256sum -c SHA256SUMS

@@ -1,6 +1,6 @@
 # Exact upper bounds for binary, quaternary and quinary linear codes
 
-This study ships 3,103 strict reductions of the dimension ceiling in the Grassl tables for GF(2), GF(4) and GF(5), each backed by an exact-rational certificate. Of the 3,103, 2,946 independently reproduce earlier reported bounds (tag N0) and 157 are candidates beyond the prior work located (tag N1).
+This study ships 3,095 strict reductions of the dimension ceiling in the Grassl tables for GF(2), GF(4) and GF(5), each backed by an exact-rational certificate. Of the 3,095, 2,938 independently reproduce earlier reported bounds (tag N0) and 157 are candidates beyond the prior work located (tag N1).
 
 Fourteen upper bounds meet explicit constructions, giving exact optimal dimensions with enumerated generator-matrix witnesses. Six of these equalities are N1 candidates, at least one over each field. An independent Python verifier checks every certificate with integer and fraction arithmetic only; no floating point is used.
 
@@ -8,11 +8,11 @@ Fourteen upper bounds meet explicit constructions, giving exact optimal dimensio
 
 | Result | Count | Notes |
 |---|---:|---|
-| Strict ceiling reductions | 3,103 | 2,946 N0 reproduced, 157 N1 candidates |
-| Dimension steps removed | 4,055 | 2,220 drops by one, 814 by two, 69 by three |
+| Strict ceiling reductions | 3,095 | 2,938 N0 reproduced, 157 N1 candidates |
+| Dimension steps removed | 4,046 | 2,213 drops by one, 813 by two, 69 by three |
 | Exact optimal values | 14 | 8 N0 and 6 N1, each with an enumerated witness |
 
-The six N1 exact values are $k_2(124,5)=110$, $k_2(125,6)=110$, $k_4(59,5)=51$, $k_4(81,58)=5$, $k_4(119,5)=110$ and $k_5(59,44)=5$. Per-cell results are in `certificates/claims.csv` and the full technical argument is in `REPORT.md`.
+The six N1 exact values are $k_2(124,5)=110$, $k_2(125,6)=110$, $k_4(59,5)=51$, $k_4(81,58)=5$, $k_4(119,5)=110$ and $k_5(59,44)=5$. The original per-cell archive is in `certificates/claims.csv`; its 3,103 raw-table comparisons include eight N0 GF(5) rows that are implied already by subcode monotonicity. `verification/monotone_counts.py` excludes these eight rows from the corrected counts and the full technical argument is in `REPORT.md`.
 
 ## Verification methodology
 
@@ -40,7 +40,7 @@ python3 -I -B -W error verify_gfq_duals.py
 sh verification/check.sh
 ```
 
-All three interpreter modes must exit zero with byte-identical stdout, matching `verification/r4.txt`. The script `verification/check.sh` runs all modes, replays the independent audits, reconstructs the generators, checks the prior tables and verifies hashes.
+All three interpreter modes must exit zero with byte-identical stdout, matching `verification/r4.txt` (the historical raw-table count, not the corrected headline). The script `verification/check.sh` runs all modes, replays the independent audits, reconstructs the generators, checks the prior tables, checks the monotone-closed headline counts and verifies hashes.
 
 `SHA256SUMS` covers every file in this directory.
 
