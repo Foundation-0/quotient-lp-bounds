@@ -1,0 +1,281 @@
+q,n,R,method,witness,size,misses,comparator_U,status
+3,6,1,tabu,1,72,2,73,MISS
+3,6,1,tabu,2,73,0,73,N0
+3,6,2,tabu,3,16,7,17,MISS
+3,6,2,tabu,4,17,0,17,N0
+3,7,1,tabu,5,183,9,186,MISS
+3,7,1,tabu,6,186,0,186,N0
+3,7,2,tabu,7,33,3,34,MISS
+3,7,2,tabu,8,34,0,34,N0
+3,7,3,tabu,9,11,6,12,MISS
+3,7,3,tabu,10,12,0,12,N0
+3,8,1,tabu,11,483,333,486,MISS
+3,8,2,tabu,12,78,312,81,MISS
+3,8,3,tabu,13,24,45,27,MISS
+3,8,3,tabu,14,26,40,27,MISS
+3,9,1,tabu,15,1266,1527,1269,MISS
+3,9,2,tabu,16,216,684,219,MISS
+3,9,3,tabu,17,51,333,54,MISS
+2,14,2,tabu,18,244,132,248,MISS
+2,14,2,tabu,19,248,192,248,MISS
+2,14,3,tabu,20,62,500,64,MISS
+2,14,4,tabu,21,26,34,28,MISS
+2,14,4,tabu,22,27,76,28,MISS
+2,15,2,tabu,23,380,2320,384,MISS
+2,15,3,tabu,24,96,656,104,MISS
+2,16,3,tabu,25,176,3212,180,MISS
+2,16,4,tabu,26,56,1688,64,MISS
+2,17,2,tabu,27,1528,5224,1536,MISS
+2,18,2,tabu,28,2896,464,2912,MISS
+2,14,2,tabu,29,248,0,248,N0
+3,6,3,tabu,30,6,0,6,N0
+2,14,4,tabu,31,28,0,28,N0
+3,8,1,tabu,32,486,0,486,N0
+2,23,3,binary Golay,1,4096,0,4096,N0
+2,24,3,binary Golay,1,8192,0,8192,N0
+2,25,3,binary Golay,1,16384,0,16384,N0
+2,26,3,binary Golay,1,32768,0,32768,N0
+2,27,3,binary Golay,1,65536,0,65536,N0
+2,28,3,binary Golay,1,131072,0,131072,N0
+2,29,3,binary Golay,1,262144,0,262144,N0
+2,30,3,binary Golay,1,524288,0,524288,N0
+2,31,3,binary Golay,1,1048576,0,524288,WEAKER
+2,32,3,binary Golay,1,2097152,0,1048576,WEAKER
+2,33,3,binary Golay,1,4194304,0,2097152,WEAKER
+2,34,3,binary Golay,1,8388608,0,4194304,WEAKER
+2,35,3,binary Golay,1,16777216,0,8388608,WEAKER
+2,36,3,binary Golay,1,33554432,0,16777216,WEAKER
+2,37,3,binary Golay,1,67108864,0,33554432,WEAKER
+2,38,3,binary Golay,1,134217728,0,67108864,WEAKER
+2,25,4,Golay+Ham3 overlap,2,4096,0,4096,N0
+2,26,4,Golay+Ham3 overlap,2,8192,0,8192,N0
+2,27,4,Golay+Ham3 overlap,2,16384,0,14336,WEAKER
+2,28,4,Golay+Ham3 overlap,2,32768,0,24576,WEAKER
+2,29,4,Golay+Ham3 overlap,2,65536,0,32768,WEAKER
+2,30,4,Golay+Ham3 overlap,2,131072,0,65536,WEAKER
+2,31,4,Golay+Ham3 overlap,2,262144,0,126976,WEAKER
+2,32,4,Golay+Ham3 overlap,2,524288,0,245760,WEAKER
+2,33,4,Golay+Ham3 overlap,2,1048576,0,393216,WEAKER
+2,34,4,Golay+Ham3 overlap,2,2097152,0,786432,WEAKER
+2,35,4,Golay+Ham3 overlap,2,4194304,0,1441792,WEAKER
+2,36,4,Golay+Ham3 overlap,2,8388608,0,2883584,WEAKER
+2,37,4,Golay+Ham3 overlap,2,16777216,0,4194304,WEAKER
+2,38,4,Golay+Ham3 overlap,2,33554432,0,8388608,WEAKER
+2,29,4,Golay+Ham7 overlap,3,32768,0,32768,N0
+2,30,4,Golay+Ham7 overlap,3,65536,0,65536,N0
+2,31,4,Golay+Ham7 overlap,3,131072,0,126976,WEAKER
+2,32,4,Golay+Ham7 overlap,3,262144,0,245760,WEAKER
+2,33,4,Golay+Ham7 overlap,3,524288,0,393216,WEAKER
+2,34,4,Golay+Ham7 overlap,3,1048576,0,786432,WEAKER
+2,35,4,Golay+Ham7 overlap,3,2097152,0,1441792,WEAKER
+2,36,4,Golay+Ham7 overlap,3,4194304,0,2883584,WEAKER
+2,37,4,Golay+Ham7 overlap,3,8388608,0,4194304,WEAKER
+2,38,4,Golay+Ham7 overlap,3,16777216,0,8388608,WEAKER
+2,37,4,Golay+Ham15 overlap,4,4194304,0,4194304,N0
+2,38,4,Golay+Ham15 overlap,4,8388608,0,8388608,N0
+2,23,4,binary Golay,5,4096,0,2048,WEAKER
+2,24,4,binary Golay,5,8192,0,4096,WEAKER
+2,19,2,baseline matrix,6,4096,0,4096,N0
+2,20,2,baseline matrix,6,8192,0,8192,N0
+2,21,2,baseline matrix,6,16384,0,14336,WEAKER
+2,22,2,baseline matrix,6,32768,0,24576,WEAKER
+2,23,2,baseline matrix,6,65536,0,32768,WEAKER
+2,24,2,baseline matrix,6,131072,0,65536,WEAKER
+2,25,2,baseline matrix,6,262144,0,131072,WEAKER
+2,26,2,baseline matrix,6,524288,0,262144,WEAKER
+2,27,2,baseline matrix,6,1048576,0,524288,WEAKER
+2,28,2,baseline matrix,6,2097152,0,1048576,WEAKER
+2,29,2,baseline matrix,6,4194304,0,2097152,WEAKER
+2,30,2,baseline matrix,6,8388608,0,4194304,WEAKER
+2,31,2,baseline matrix,6,16777216,0,8388480,WEAKER
+2,32,2,baseline matrix,6,33554432,0,16776960,WEAKER
+2,33,2,baseline matrix,6,67108864,0,32505856,WEAKER
+2,34,2,baseline matrix,6,134217728,0,65011712,WEAKER
+2,35,2,baseline matrix,6,268435456,0,130023424,WEAKER
+2,36,2,baseline matrix,6,536870912,0,251658240,WEAKER
+2,37,2,baseline matrix,6,1073741824,0,503316480,WEAKER
+2,38,2,baseline matrix,6,2147483648,0,805306368,WEAKER
+2,29,2,Ham15+Ham15 overlap,7,2097152,0,2097152,N0
+2,30,2,Ham15+Ham15 overlap,7,4194304,0,4194304,N0
+2,31,2,Ham15+Ham15 overlap,7,8388608,0,8388480,WEAKER
+2,32,2,Ham15+Ham15 overlap,7,16777216,0,16776960,WEAKER
+2,33,2,Ham15+Ham15 overlap,7,33554432,0,32505856,WEAKER
+2,34,2,Ham15+Ham15 overlap,7,67108864,0,65011712,WEAKER
+2,35,2,Ham15+Ham15 overlap,7,134217728,0,130023424,WEAKER
+2,36,2,Ham15+Ham15 overlap,7,268435456,0,251658240,WEAKER
+2,37,2,Ham15+Ham15 overlap,7,536870912,0,503316480,WEAKER
+2,38,2,Ham15+Ham15 overlap,7,1073741824,0,805306368,WEAKER
+2,14,2,Ham7+Ham7 overlap,8,256,0,248,WEAKER
+2,15,2,Ham7+Ham7 overlap,8,512,0,384,WEAKER
+2,16,2,Ham7+Ham7 overlap,8,1024,0,768,WEAKER
+2,17,2,Ham7+Ham7 overlap,8,2048,0,1536,WEAKER
+2,18,2,Ham7+Ham7 overlap,8,4096,0,2912,WEAKER
+2,15,3,3 Hamming codes overlap,9,128,0,104,WEAKER
+2,16,3,3 Hamming codes overlap,9,256,0,180,WEAKER
+2,17,3,3 Hamming codes overlap,9,512,0,316,WEAKER
+2,18,3,3 Hamming codes overlap,9,1024,0,512,WEAKER
+2,19,3,3 Hamming codes overlap,9,2048,0,1024,WEAKER
+2,20,3,3 Hamming codes overlap,9,4096,0,1984,WEAKER
+2,21,3,3 Hamming codes overlap,9,8192,0,3072,WEAKER
+2,22,3,3 Hamming codes overlap,9,16384,0,4096,WEAKER
+2,19,3,3 Hamming codes overlap,10,1024,0,1024,N0
+2,20,3,3 Hamming codes overlap,10,2048,0,1984,WEAKER
+2,21,3,3 Hamming codes overlap,10,4096,0,3072,WEAKER
+2,22,3,3 Hamming codes overlap,10,8192,0,4096,WEAKER
+2,15,4,3 Hamming codes overlap,11,128,0,32,WEAKER
+2,16,4,3 Hamming codes overlap,11,256,0,64,WEAKER
+2,17,4,3 Hamming codes overlap,11,512,0,104,WEAKER
+2,18,4,3 Hamming codes overlap,11,1024,0,160,WEAKER
+2,19,4,3 Hamming codes overlap,11,2048,0,256,WEAKER
+2,20,4,3 Hamming codes overlap,11,4096,0,512,WEAKER
+2,21,4,3 Hamming codes overlap,11,8192,0,768,WEAKER
+2,22,4,3 Hamming codes overlap,11,16384,0,1408,WEAKER
+2,19,4,3 Hamming codes overlap,12,1024,0,256,WEAKER
+2,20,4,3 Hamming codes overlap,12,2048,0,512,WEAKER
+2,21,4,3 Hamming codes overlap,12,4096,0,768,WEAKER
+2,22,4,3 Hamming codes overlap,12,8192,0,1408,WEAKER
+3,11,2,ternary Golay,13,729,0,729,N0
+3,12,2,ternary Golay,13,2187,0,2187,N0
+3,13,2,ternary Golay,13,6561,0,6561,N0
+3,14,2,ternary Golay,13,19683,0,19683,N0
+3,15,2,ternary Golay,13,59049,0,59049,N0
+3,16,2,ternary Golay,13,177147,0,177147,N0
+3,17,2,ternary Golay,13,531441,0,531441,N0
+3,18,2,ternary Golay,13,1594323,0,1594323,N0
+3,13,1,ternary Hamming 13,14,59049,0,59049,N0
+3,14,1,ternary Hamming 13,14,177147,0,177147,N0
+3,15,1,ternary Hamming 13,14,531441,0,531441,N0
+3,16,1,ternary Hamming 13,14,1594323,0,1594323,N0
+3,17,1,ternary Hamming 13,14,4782969,0,4782969,N0
+3,18,1,ternary Hamming 13,14,14348907,0,14348907,N0
+3,6,1,ternary Hamming 4,15,81,0,73,WEAKER
+3,7,1,ternary Hamming 4,15,243,0,186,WEAKER
+3,8,1,ternary Hamming 4,15,729,0,486,WEAKER
+3,9,1,ternary Hamming 4,15,2187,0,1269,WEAKER
+3,10,1,ternary Hamming 4,15,6561,0,3645,WEAKER
+3,11,1,ternary Hamming 4,15,19683,0,9477,WEAKER
+3,12,1,ternary Hamming 4,15,59049,0,27702,WEAKER
+3,8,2,two ternary Hamming codes,16,81,0,81,N0
+3,9,2,two ternary Hamming codes,16,243,0,219,WEAKER
+3,10,2,two ternary Hamming codes,16,729,0,555,WEAKER
+3,15,3,ternary Golay times Hamming,17,6561,0,6561,N0
+3,16,3,ternary Golay times Hamming,17,19683,0,19683,N0
+3,17,3,ternary Golay times Hamming,17,59049,0,53217,WEAKER
+3,18,3,ternary Golay times Hamming,17,177147,0,135594,WEAKER
+3,11,3,ternary Golay,18,729,0,243,WEAKER
+3,12,3,ternary Golay,18,2187,0,657,WEAKER
+3,13,3,ternary Golay,18,6561,0,1215,WEAKER
+3,14,3,ternary Golay,18,19683,0,2187,WEAKER
+2,14,3,syndrome search 14,19,64,0,64,N0
+2,15,3,syndrome search 14,19,128,0,104,WEAKER
+2,16,3,syndrome search 14,19,256,0,180,WEAKER
+2,17,3,syndrome search 14,19,512,0,316,WEAKER
+2,18,3,syndrome search 14,19,1024,0,512,WEAKER
+2,19,3,syndrome search 14,19,2048,0,1024,WEAKER
+2,20,3,syndrome search 14,19,4096,0,1984,WEAKER
+2,21,3,syndrome search 14,19,8192,0,3072,WEAKER
+2,22,3,syndrome search 14,19,16384,0,4096,WEAKER
+2,23,3,syndrome search 14,19,32768,0,4096,WEAKER
+2,24,3,syndrome search 14,19,65536,0,8192,WEAKER
+2,25,3,syndrome search 14,19,131072,0,16384,WEAKER
+2,26,3,syndrome search 14,19,262144,0,32768,WEAKER
+2,27,3,syndrome search 14,19,524288,0,65536,WEAKER
+2,28,3,syndrome search 14,19,1048576,0,131072,WEAKER
+2,29,3,syndrome search 14,19,2097152,0,262144,WEAKER
+2,30,3,syndrome search 14,19,4194304,0,524288,WEAKER
+2,31,3,syndrome search 14,19,8388608,0,524288,WEAKER
+2,32,3,syndrome search 14,19,16777216,0,1048576,WEAKER
+2,33,3,syndrome search 14,19,33554432,0,2097152,WEAKER
+2,34,3,syndrome search 14,19,67108864,0,4194304,WEAKER
+2,35,3,syndrome search 14,19,134217728,0,8388608,WEAKER
+2,36,3,syndrome search 14,19,268435456,0,16777216,WEAKER
+2,37,3,syndrome search 14,19,536870912,0,33554432,WEAKER
+2,38,3,syndrome search 14,19,1073741824,0,67108864,WEAKER
+2,18,3,syndrome search 18,20,512,0,512,N0
+2,19,3,syndrome search 18,20,1024,0,1024,N0
+2,20,3,syndrome search 18,20,2048,0,1984,WEAKER
+2,21,3,syndrome search 18,20,4096,0,3072,WEAKER
+2,22,3,syndrome search 18,20,8192,0,4096,WEAKER
+2,23,3,syndrome search 18,20,16384,0,4096,WEAKER
+2,24,3,syndrome search 18,20,32768,0,8192,WEAKER
+2,25,3,syndrome search 18,20,65536,0,16384,WEAKER
+2,26,3,syndrome search 18,20,131072,0,32768,WEAKER
+2,27,3,syndrome search 18,20,262144,0,65536,WEAKER
+2,28,3,syndrome search 18,20,524288,0,131072,WEAKER
+2,29,3,syndrome search 18,20,1048576,0,262144,WEAKER
+2,30,3,syndrome search 18,20,2097152,0,524288,WEAKER
+2,31,3,syndrome search 18,20,4194304,0,524288,WEAKER
+2,32,3,syndrome search 18,20,8388608,0,1048576,WEAKER
+2,33,3,syndrome search 18,20,16777216,0,2097152,WEAKER
+2,34,3,syndrome search 18,20,33554432,0,4194304,WEAKER
+2,35,3,syndrome search 18,20,67108864,0,8388608,WEAKER
+2,36,3,syndrome search 18,20,134217728,0,16777216,WEAKER
+2,37,3,syndrome search 18,20,268435456,0,33554432,WEAKER
+2,38,3,syndrome search 18,20,536870912,0,67108864,WEAKER
+2,16,4,syndrome search 16,21,64,0,64,N0
+2,17,4,syndrome search 16,21,128,0,104,WEAKER
+2,18,4,syndrome search 16,21,256,0,160,WEAKER
+2,19,4,syndrome search 16,21,512,0,256,WEAKER
+2,20,4,syndrome search 16,21,1024,0,512,WEAKER
+2,21,4,syndrome search 16,21,2048,0,768,WEAKER
+2,22,4,syndrome search 16,21,4096,0,1408,WEAKER
+2,23,4,syndrome search 16,21,8192,0,2048,WEAKER
+2,24,4,syndrome search 16,21,16384,0,4096,WEAKER
+2,25,4,syndrome search 16,21,32768,0,4096,WEAKER
+2,26,4,syndrome search 16,21,65536,0,8192,WEAKER
+2,27,4,syndrome search 16,21,131072,0,14336,WEAKER
+2,28,4,syndrome search 16,21,262144,0,24576,WEAKER
+2,29,4,syndrome search 16,21,524288,0,32768,WEAKER
+2,30,4,syndrome search 16,21,1048576,0,65536,WEAKER
+2,31,4,syndrome search 16,21,2097152,0,126976,WEAKER
+2,32,4,syndrome search 16,21,4194304,0,245760,WEAKER
+2,33,4,syndrome search 16,21,8388608,0,393216,WEAKER
+2,34,4,syndrome search 16,21,16777216,0,786432,WEAKER
+2,35,4,syndrome search 16,21,33554432,0,1441792,WEAKER
+2,36,4,syndrome search 16,21,67108864,0,2883584,WEAKER
+2,37,4,syndrome search 16,21,134217728,0,4194304,WEAKER
+2,38,4,syndrome search 16,21,268435456,0,8388608,WEAKER
+2,26,2,syndrome search 26,22,262144,0,262144,N0
+2,27,2,syndrome search 26,22,524288,0,524288,N0
+2,28,2,syndrome search 26,22,1048576,0,1048576,N0
+2,29,2,syndrome search 26,22,2097152,0,2097152,N0
+2,30,2,syndrome search 26,22,4194304,0,4194304,N0
+2,31,2,syndrome search 26,22,8388608,0,8388480,WEAKER
+2,32,2,syndrome search 26,22,16777216,0,16776960,WEAKER
+2,33,2,syndrome search 26,22,33554432,0,32505856,WEAKER
+2,34,2,syndrome search 26,22,67108864,0,65011712,WEAKER
+2,35,2,syndrome search 26,22,134217728,0,130023424,WEAKER
+2,36,2,syndrome search 26,22,268435456,0,251658240,WEAKER
+2,37,2,syndrome search 26,22,536870912,0,503316480,WEAKER
+2,38,2,syndrome search 26,22,1073741824,0,805306368,WEAKER
+3,8,3,syndrome search 8,23,27,0,27,N0
+3,9,3,syndrome search 8,23,81,0,54,WEAKER
+3,10,3,syndrome search 8,23,243,0,105,WEAKER
+3,11,3,syndrome search 8,23,729,0,243,WEAKER
+3,12,3,syndrome search 8,23,2187,0,657,WEAKER
+3,13,3,syndrome search 8,23,6561,0,1215,WEAKER
+3,14,3,syndrome search 8,23,19683,0,2187,WEAKER
+3,15,3,syndrome search 8,23,59049,0,6561,WEAKER
+3,16,3,syndrome search 8,23,177147,0,19683,WEAKER
+3,17,3,syndrome search 8,23,531441,0,53217,WEAKER
+3,18,3,syndrome search 8,23,1594323,0,135594,WEAKER
+3,11,3,syndrome search 11,24,243,0,243,N0
+3,12,3,syndrome search 11,24,729,0,657,WEAKER
+3,13,3,syndrome search 11,24,2187,0,1215,WEAKER
+3,14,3,syndrome search 11,24,6561,0,2187,WEAKER
+3,15,3,syndrome search 11,24,19683,0,6561,WEAKER
+3,16,3,syndrome search 11,24,59049,0,19683,WEAKER
+3,17,3,syndrome search 11,24,177147,0,53217,WEAKER
+3,18,3,syndrome search 11,24,531441,0,135594,WEAKER
+3,14,3,syndrome search 14,25,2187,0,2187,N0
+3,15,3,syndrome search 14,25,6561,0,6561,N0
+3,16,3,syndrome search 14,25,19683,0,19683,N0
+3,17,3,syndrome search 14,25,59049,0,53217,WEAKER
+3,18,3,syndrome search 14,25,177147,0,135594,WEAKER
+2,20,3,248 + Hamming overlap at 0,26,1984,0,1984,N0
+2,21,3,248 + Hamming overlap at 0,26,3968,0,3072,WEAKER
+2,22,3,248 + Hamming overlap at 0,26,7936,0,4096,WEAKER
+2,35,4,OW + Golay,1,1441792,0,1441792,N0
+2,36,4,OW + Golay,1,2883584,0,2883584,N0
+3,17,3,tabu times Golay,2,53217,0,53217,N0
+3,18,3,tabu times Golay,6,135594,0,135594,N0

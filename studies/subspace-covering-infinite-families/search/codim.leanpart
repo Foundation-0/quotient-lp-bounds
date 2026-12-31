@@ -1,0 +1,107 @@
+
+namespace Universal
+
+-- Vector dimensions 10 and 4. The section consists of disjoint 3-spaces.
+def points10 (q : Int) : Int :=
+  1 + q + q^2 + q^3 + q^4 + q^5 + q^6 + q^7 + q^8 + q^9
+
+def points4 (q : Int) : Int := 1 + q + q^2 + q^3
+
+def sectionCap (q : Int) : Int := 1 + q^3 + q^6
+
+def kk (q : Int) : Int :=
+  q^12 + q^9 + q^8 + q^6 + q^5 + q^4 + 1
+
+def bound (q : Int) : Int := kk q - 2*q^4*(q-1) + 1
+
+def deficit (q m : Int) : Int := points10 q * sectionCap q - m * points4 q
+
+def scale (q : Int) : Int := 4 * (q + q^2 + q^3)
+
+def gaussian10 (q : Int) : Int :=
+  (1 + q^2 + q^4 + q^6 + q^8) *
+    (1 + q + q^2 + q^3 + q^4 + q^5 + q^6 + q^7 + q^8)
+
+def gaussian6 (q : Int) : Int :=
+  (1 + q^2 + q^4) * (1 + q + q^2 + q^3 + q^4)
+
+def joint (q m Q : Int) : Int :=
+  points10 q * sectionCap q * (sectionCap q - 1) -
+    (2 * sectionCap q - 1) * deficit q m + Q
+
+-- Ordered pair counts in codimension two, with b = q^4 + q.
+def moment (q m Q : Int) : Int :=
+  m * (m - 1) + (q^2 + q) * joint q m Q -
+    2 * (q^4 + q) * m * gaussian6 q +
+    (q^4 + q) * (q^4 + q + 1) * gaussian10 q
+
+def slack (q m Q : Int) : Int :=
+  scale q * deficit q m + (deficit q m - 1)^2 - scale q * Q
+
+private def horner (x : Int) : List Int → Int
+  | [] => 0
+  | c :: cs => c + x * horner x cs
+
+private theorem horner_nonneg {x : Int} (hx : 0 ≤ x) (cs : List Int)
+    (hc : cs.all (fun c => decide (0 ≤ c)) = true) : 0 ≤ horner x cs := by
+  induction cs with
+  | nil => exact Int.le_refl 0
+  | cons c cs ih =>
+    rw [List.all_cons, Bool.and_eq_true_iff] at hc
+    exact Int.add_nonneg (of_decide_eq_true hc.1) (Int.mul_nonneg hx (ih hc.2))
+
+private def tailM : List Int :=
+  [2203686, 3997485, 4405590, 3284106, 1743839, 676117,
+   192804, 40123, 5941, 594, 36, 1]
+
+private def tailGap : List Int :=
+  [65507325, 282166301, 640437077, 925107057, 932046557,
+   689531931, 386159463, 166593727, 55813915, 14523355,
+   2911788, 441828, 49128, 3780, 180, 4]
+
+set_option maxHeartbeats 4000000 in
+private theorem trial_identity (q : Int) :
+    bound q + 1 = 558417 + (q-3) * horner (q-3) tailM := by
+  simp only [bound, kk, tailM, horner]
+  grobner
+
+set_option maxHeartbeats 8000000 in
+private theorem gap_identity (q Q : Int) :
+    scale q * moment q (bound q + 1) Q + (q^2 + q) * slack q (bound q + 1) Q =
+    -(4581252 + (q-3) * horner (q-3) tailGap) := by
+  simp only [scale, moment, joint, slack, deficit, bound, kk,
+    gaussian6, gaussian10, points10, points4, sectionCap, tailGap, horner]
+  grobner
+
+theorem impossible (q Q : Int) (hq : 3 ≤ q)
+    (hMoment : 0 ≤ moment q (bound q + 1) Q)
+    (hSquare : 0 ≤ slack q (bound q + 1) Q) : False := by
+  have hn : 0 ≤ q := Int.le_trans (by decide : (0 : Int) ≤ 3) hq
+  have hx := Int.sub_nonneg_of_le hq
+  have hs : 0 ≤ scale q := Int.mul_nonneg (by decide : (0 : Int) ≤ 4)
+    (Int.add_nonneg (Int.add_nonneg hn (Int.pow_nonneg hn)) (Int.pow_nonneg hn))
+  have hc : 0 ≤ q^2 + q := Int.add_nonneg (Int.pow_nonneg hn) hn
+  have pos : 0 < 4581252 + (q-3) * horner (q-3) tailGap :=
+    Int.add_pos_of_pos_of_nonneg (by decide)
+      (Int.mul_nonneg hx (horner_nonneg hx tailGap (by decide)))
+  have h := Int.add_nonneg (Int.mul_nonneg hs hMoment) (Int.mul_nonneg hc hSquare)
+  rw [gap_identity q Q] at h
+  exact Int.not_le_of_gt (Int.neg_neg_of_pos pos) h
+
+-- A code of larger size can be trimmed. The premises express the two
+-- counting inequalities for every positive trial cardinality up to size.
+theorem ceiling (q size : Int) (hq : 3 ≤ q)
+    (trim : ∀ m : Int, 0 < m → m ≤ size →
+      ∃ Q : Int, 0 ≤ moment q m Q ∧ 0 ≤ slack q m Q) :
+    size ≤ bound q := by
+  have hx := Int.sub_nonneg_of_le hq
+  have hm : 0 < bound q + 1 := by
+    rw [trial_identity]
+    exact Int.add_pos_of_pos_of_nonneg (by decide)
+      (Int.mul_nonneg hx (horner_nonneg hx tailM (by decide)))
+  apply Int.le_of_not_gt
+  intro h
+  obtain ⟨Q, hmom, hsq⟩ := trim (bound q + 1) hm (Int.lt_iff_add_one_le.mp h)
+  exact impossible q Q hq hmom hsq
+
+end Universal

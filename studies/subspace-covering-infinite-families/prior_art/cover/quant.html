@@ -1,0 +1,242 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Binary covering codes: 21 improved upper bounds on K(n,R), each proved in Lean 4 | Quantavane</title>
+<meta name="description" content="Quantavane found explicit binary codes that lower 21 upper bounds on K(n,R) in Gerzson Kéri's Tables for Bounds on Covering Codes, among them K(15,3) ≤ 104 (previously 112, Honkala and Hämäläinen, 1988), K(16,3) ≤ 180 (previously 192, 1995) and K(17,3) ≤ 316 (previously 320).">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+<meta name="theme-color" content="#05080F">
+<link rel="icon" href="/mark.svg" type="image/svg+xml">
+<link rel="canonical" href="https://quantavane.com/results/binary-covering-codes/">
+<link rel="alternate" type="application/json" href="https://quantavane.com/results/records.json" title="Quantavane records">
+<link rel="alternate" type="application/atom+xml" href="https://quantavane.com/results/feed.xml" title="Quantavane: newly listed records">
+<link rel="alternate" type="application/feed+json" href="https://quantavane.com/results/feed.json" title="Quantavane: newly listed records">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Quantavane">
+<meta property="og:title" content="Binary covering codes: 21 improved upper bounds on K(n,R), each proved in Lean 4">
+<meta property="og:description" content="Quantavane found explicit binary codes that lower 21 upper bounds on K(n,R) in Gerzson Kéri's Tables for Bounds on Covering Codes, among them K(15,3) ≤ 104 (previously 112, Honkala and Hämäläinen, 1988), K(16,3) ≤ 180 (previously 192, 1995) and K(17,3) ≤ 316 (previously 320).">
+<meta property="og:url" content="https://quantavane.com/results/binary-covering-codes/">
+<meta property="og:image" content="https://quantavane.com/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@112..125,300..700&family=IBM+Plex+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/styles.css?v=85b3736abb">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://quantavane.com/#org","name":"Quantavane","url":"https://quantavane.com/","founder":{"@type":"Person","name":"Arhan Canli"},"sameAs":["https://github.com/arhancanli/quantavane","https://github.com/arhancanli/quantavane-covering-records","https://github.com/arhancanli/quantavane-ramsey-records"]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Results","item":"https://quantavane.com/results/"},{"@type":"ListItem","position":2,"name":"Binary covering codes","item":"https://quantavane.com/results/binary-covering-codes/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is K(n,R)?","acceptedAnswer":{"@type":"Answer","text":"The least number of words in a binary code of length n with covering radius R: every binary word of length n is within Hamming distance R of some codeword. Gerzson Kéri's Tables for Bounds on Covering Codes give the best known lower and upper bounds."}},{"@type":"Question","name":"What is the best known upper bound on K(15,3)?","acceptedAnswer":{"@type":"Answer","text":"104, by Quantavane's code of 26 cosets of a [15,2] code (12 December 2026), proved in Lean 4; the previous bound was 112 (Honkala and Hämäläinen, 1988)."}},{"@type":"Question","name":"How are the codes checked?","acceptedAnswer":{"@type":"Answer","text":"Each covering property is proved in Lean 4 and checked by the kernel (core Lean, no external library, no compiled evaluation outside the kernel), and checked again by a separately written program. Codes, proofs and checkers are public."}}]},{"@type":"Dataset","@id":"https://quantavane.com/results/binary-covering-codes/#dataset","name":"Improved upper bounds on binary covering codes K(n,R)","description":"Quantavane found explicit binary codes that lower 21 upper bounds on K(n,R) in Gerzson Kéri's Tables for Bounds on Covering Codes, among them K(15,3) ≤ 104 (previously 112, Honkala and Hämäläinen, 1988), K(16,3) ≤ 180 (previously 192, 1995) and K(17,3) ≤ 316 (previously 320).","url":"https://quantavane.com/results/binary-covering-codes/","creator":{"@id":"https://quantavane.com/#org"},"publisher":{"@id":"https://quantavane.com/#org"},"license":"https://creativecommons.org/licenses/by/4.0/","isAccessibleForFree":true,"datePublished":"2026-12-12","dateModified":"2026-12-12","keywords":["covering codes","covering radius","K(n,R)","Kéri tables","Lean 4"],"variableMeasured":["K(15,3) ≤ 104","K(16,3) ≤ 180","K(17,3) ≤ 316","K(17,4) ≤ 104","K(18,4) ≤ 160","K(20,6) ≤ 54","K(21,4) ≤ 768","K(22,4) ≤ 1408","K(22,7) ≤ 48","K(24,8) ≤ 48","K(25,7) ≤ 192","K(26,5) ≤ 3948","K(26,9) ≤ 48","K(27,8) ≤ 192","K(28,6) ≤ 3328","K(28,8) ≤ 256","K(28,10) ≤ 48","K(29,9) ≤ 192","K(30,9) ≤ 256","K(31,10) ≤ 192","K(32,10) ≤ 256"],"citation":[{"@type":"CreativeWork","name":"Gerzson Kéri, Tables for Bounds on Covering Codes","url":"http://old.sztaki.hu/~keri/codes/"}]}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <a class="wordmark" href="/" aria-label="Quantavane home">QUANTAVANE</a>
+  <nav aria-label="Main">
+    <a href="/vision/">Vision</a>
+    <a href="/results/" aria-current="page">Results</a>
+    <a href="/achievements/">Achievements</a>
+    <a href="/fellows/">Fellows</a>
+    <a href="/#faq">FAQ</a>
+    <a class="nav-join" href="/#join">Join<span class="nav-long"> the waitlist</span></a>
+  </nav>
+</header>
+<main class="results" id="main">
+  <nav class="crumbs mono" aria-label="Breadcrumb"><a href="/results/">Results</a> / <span aria-current="page">Binary covering codes</span></nav>
+  <p class="kicker mono">Records · binary covering codes</p>
+  <h1>21 binary covering codes below the best bounds in Kéri's tables, each proved in Lean 4.</h1>
+  <p class="big answer">Quantavane found explicit binary codes that lower 21 upper bounds on K(n,R) in Gerzson Kéri's Tables for Bounds on Covering Codes, among them K(15,3) ≤ 104 (previously 112, Honkala and Hämäläinen, 1988), K(16,3) ≤ 180 (previously 192, 1995) and K(17,3) ≤ 316 (previously 320).</p>
+  <p class="status mono"><span class="pulse" aria-hidden="true"></span>Each bound proved in the Lean 4 proof assistant (core Lean, checked by its kernel) and checked by a separately written program; codes, proofs and checkers public; paper written, not yet peer reviewed.</p>
+
+  <section class="results-block" aria-labelledby="cells">
+    <h2 id="cells">The 21 cells</h2>
+    <p class="big">K(n,R) is the least number of words in a binary code of length n with covering radius R. Each row gives our upper bound, the previous upper bound in Kéri's table with its source, the lower bound there, how the code is built, and the Lean file with the public commit.</p>
+    <div class="table-wrap">
+      <table class="results-table">
+        <caption class="sr-only">Improved upper bounds on K(n,R)</caption>
+        <thead><tr><th scope="col">Cell</th><th scope="col">Ours</th><th scope="col">Previous upper bound</th><th scope="col">Lower bound</th><th scope="col">Construction</th><th scope="col">Lean file</th></tr></thead>
+        <tbody>
+          <tr><td class="ours"><a href="/results/binary-covering-codes/k-15-3/">K(15,3)</a></td><td><strong>≤ 104</strong></td><td class="wrap">112 (I. S. Honkala and H. O. Hämäläinen, IEEE Trans. Inform. Theory 34 (1988))</td><td>70</td><td class="wrap">26 cosets of a [15,2] code</td><td><a href="https://github.com/arhancanli/quantavane-lean-records/commit/c7e4a1b">K15_3</a></td></tr>
+          <tr><td class="ours"><a href="/results/binary-covering-codes/k-16-3/">K(16,3)</a></td><td><strong>≤ 180</strong></td><td class="wrap">192 (H. Hämäläinen, I. Honkala, S. Litsyn and P. R. J. Östergård, SIAM J. Discrete Math. 8 (1995))</td><td>115</td><td class="wrap">a code of 180 words found by the matrix method</td><td><a href="https://github.com/arhancanli/quantavane-lean-records/commit/e7f4133">K16_3E</a></td></tr>
+          <tr><td class="ours"><a href="/results/binary-covering-codes/k-17-3/">K(17,3)</a></td><td><strong>≤ 316</strong></td><td class="wrap">320 (P. R. J. Östergård and M. K. Kaikkonen, Discrete Math. 178 (1998))</td><td>187</td><td class="wrap">79 cosets of a [17,2] code</td><td><a href="https://github.com/arhancanli/quantavane-lean-records/commit/51c394d">K17_3</a></td></tr>
+          <tr><td class="ours"><a href="/results/binary-covering-codes/k-17-4/">K(17,4)</a></td><td><strong>≤ 104</strong></td><td class="wrap">112 (I. S. Honkala and H. O. Hämäläinen, IEEE Trans. Inform. Theory 34 (1988))</td><td>52</td><td class="wrap">built from the K(15,3) code and the repetition code of length 3</td><td><a href="https://github.com/arhancanli/quantavane-lean-records/commit/c7e4a1b">K17_4</a></td></tr>
+          <tr><td class="ours"><a href="/results/binary-covering-codes/k-18-4/">K(18,4)</a></td><td><strong>≤ 160</strong></td><td class="wrap">192 (G. Cohen, I. Honkala, S. Litsyn and A. Lobstein, Covering Codes (North-Holland, 1997))</td><td>83</td><td class="wrap">40 cosets of an [18,2] code</td><td><a href="https://github.com/arhancanli/quantavane-lean-records/commit/51c394d">K18_4</a></td></tr>
+          <tr><td class="ours"><a href="/results/binary-covering-codes/k-20-6/">K(20,6)</a></td><td><strong>≤ 54</strong></td><td class="wrap">64 (no source given in the table)</td><td>24</td><td class="wrap">27 cosets of a [20,1] code</td><td><a href="https://github.com/arhancanli/quantavane-lean-records/commit/51c394d">K20_6</a></td></tr>
+          <tr><td class="ours"><a href="/results/binary-covering-codes/k-21-4/">K(21,4)</a></td><td><strong>≤ 768</strong></td><td class="wrap">896 (I. S. Honkala and H. O. Hämäläinen, IEEE Trans. Inform. Theory 34 (1988))</td><td>336</td><td class="wrap">3 cosets of a [21,8] code</td><td><a href="https://github.com/arhancanli/quantavane-lean-records/commit/51c394d">K21_4</a></td></tr>
+          <tr><td class="ours"><a href="/results/binary-covering-codes/k-22-4/">K(22,4)</a></td><td><strong>≤ 1,408</strong></td><td class="wrap">1,536 (P. R. J. Östergård and M. K. Kaikkonen, Discrete Math. 178 (1998))</td><td>553</td><td class="wrap">11 cosets of a [22,7] code</td><td><a href="https://github.com/arhancanli/quantavane-lean-records/commit/249bd7a">K22_4S_split</a></td></tr>
+          <tr><td class="ours"><a href="/results/binary-covering-codes/k-22-7/">K(22,7)</a></td><td><strong>≤ 48</strong></td><td class="wrap">64 (no source given in the table)</td><td>20</td><td class="wrap">12 cosets of a [22,2] code</td><td><a href="https://github.com/arhancanli/quantavane-lean-records/commit/51c394d">K22_7</a></td></tr>
+          <tr><td class="ours"><a href="/results/binary-covering-codes/k-24-8/">K(24,8)</a></td><td><strong>≤ 48</strong></td><td class="wrap">64 (no source given in the table)</td><td>18</td><td class="wrap">amalgamated direct sum of the K(22,7) code with the repetition code of length 3</td><td><a href="https://github.com/arhancanli/quantavane-lean-records/commit/39e96a9">K24_8A</a></td></tr>
+          <tr><td class="ours"><a href="/results/binary-covering-codes/k-25-7/">K(25,7)</a></td><td><strong>≤ 192</strong></td><td class="wrap">224 (G. J. M. van Wee, IEEE Trans. Inform. Theory 34 (1988))</td><td>60</td><td class="wrap">3 cosets of a [25,6] code</td><td><a href="https://github.com/arhancanli/quantavane-lean-records/commit/39e96a9">K25_7NS</a></td></tr>
+          <tr><td class="ours"><a href="/results/binary-covering-codes/k-26-5/">K(26,5)</a></td><td><strong>≤ 3,948</strong></td><td class="wrap">4,096 (no source given in the table)</td><td>981</td><td class="wrap">amalgamated direct sum of two codes</td><td><a href="https://github.com/arhancanli/quantavane-lean-records/commit/efc69f1">K26_5B</a></td></tr>
+          <tr><td class="ours"><a href="/results/binary-covering-codes/k-26-9/">K(26,9)</a></td><td><strong>≤ 48</strong></td><td class="wrap">56 (P. R. J. Östergård and M. K. Kaikkonen, Discrete Math. 178 (1998))</td><td>16</td><td class="wrap">amalgamated direct sum of the K(22,7) code with the repetition code of length 5</td><td><a href="https://github.com/arhancanli/quantavane-lean-records/commit/39e96a9">K26_9A</a></td></tr>
+          <tr><td class="ours"><a href="/results/binary-covering-codes/k-27-8/">K(27,8)</a></td><td><strong>≤ 192</strong></td><td class="wrap">224 (G. J. M. van Wee, IEEE Trans. Inform. Theory 34 (1988))</td><td>50</td><td class="wrap">amalgamated direct sum of the repetition code of length 3 with the K(25,7) code</td><td><a href="https://github.com/arhancanli/quantavane-lean-records/commit/39e96a9">K27_8A</a></td></tr>
+          <tr><td class="ours"><a href="/results/binary-covering-codes/k-28-6/">K(28,6)</a></td><td><strong>≤ 3,328</strong></td><td class="wrap">3,584 (P. R. J. Östergård and M. K. Kaikkonen, Discrete Math. 178 (1998))</td><td>663</td><td class="wrap">amalgamated direct sum of two codes</td><td><a href="https://github.com/arhancanli/quantavane-lean-records/commit/249bd7a">K28_6A</a></td></tr>
+          <tr><td class="ours"><a href="/results/binary-covering-codes/k-28-8/">K(28,8)</a></td><td><strong>≤ 256</strong></td><td class="wrap">384 (G. J. M. van Wee, IEEE Trans. Inform. Theory 34 (1988))</td><td>73</td><td class="wrap">a coset of a [28,8] code</td><td><a href="https://github.com/arhancanli/quantavane-lean-records/commit/39e96a9">K28_8NS</a></td></tr>
+          <tr><td class="ours"><a href="/results/binary-covering-codes/k-28-10/">K(28,10)</a></td><td><strong>≤ 48</strong></td><td class="wrap">56 (P. R. J. Östergård and M. K. Kaikkonen, Discrete Math. 178 (1998))</td><td>15</td><td class="wrap">amalgamated direct sum of the K(22,7) code with the repetition code of length 7</td><td><a href="https://github.com/arhancanli/quantavane-lean-records/commit/39e96a9">K28_10A</a></td></tr>
+          <tr><td class="ours"><a href="/results/binary-covering-codes/k-29-9/">K(29,9)</a></td><td><strong>≤ 192</strong></td><td class="wrap">224 (G. J. M. van Wee, IEEE Trans. Inform. Theory 34 (1988))</td><td>43</td><td class="wrap">amalgamated direct sum of the repetition code of length 5 with the K(25,7) code</td><td><a href="https://github.com/arhancanli/quantavane-lean-records/commit/39e96a9">K29_9A</a></td></tr>
+          <tr><td class="ours"><a href="/results/binary-covering-codes/k-30-9/">K(30,9)</a></td><td><strong>≤ 256</strong></td><td class="wrap">384 (G. J. M. van Wee, IEEE Trans. Inform. Theory 34 (1988))</td><td>61</td><td class="wrap">amalgamated direct sum of the repetition code of length 3 with the K(28,8) code</td><td><a href="https://github.com/arhancanli/quantavane-lean-records/commit/39e96a9">K30_9A</a></td></tr>
+          <tr><td class="ours"><a href="/results/binary-covering-codes/k-31-10/">K(31,10)</a></td><td><strong>≤ 192</strong></td><td class="wrap">224 (G. J. M. van Wee, IEEE Trans. Inform. Theory 34 (1988))</td><td>37</td><td class="wrap">amalgamated direct sum of the repetition code of length 7 with the K(25,7) code</td><td><a href="https://github.com/arhancanli/quantavane-lean-records/commit/39e96a9">K31_10A</a></td></tr>
+          <tr><td class="ours"><a href="/results/binary-covering-codes/k-32-10/">K(32,10)</a></td><td><strong>≤ 256</strong></td><td class="wrap">384 (G. J. M. van Wee, IEEE Trans. Inform. Theory 34 (1988))</td><td>53</td><td class="wrap">amalgamated direct sum of the repetition code of length 5 with the K(28,8) code</td><td><a href="https://github.com/arhancanli/quantavane-lean-records/commit/39e96a9">K32_10A</a></td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="note">Thirteen codes are new; the other eight cells (24 ≤ n ≤ 32, 8 ≤ R ≤ 10) come from three of them by the amalgamated direct sum, which also gives K(2R+8,R) ≤ 48 and K(2R+11,R) ≤ 192 for all R ≥ 7 and K(2R+12,R) ≤ 256 for all R ≥ 8. Previous bounds as read in Kéri's binary table (version of 15 October 2009). The paper is written (9 pages) and not yet submitted.</p>
+  </section>
+
+  <section class="results-block" aria-labelledby="how">
+    <h2 id="how">How they were found and checked</h2>
+    <p class="big">The codes were found by the matrix method with a weighted tabu search and by amalgamated direct sums. Every bound is certified twice: by a proof checked by the kernel of the Lean 4 proof assistant (core Lean, no external library), with planted wrong codes that the kernel rejects, and by an independent program.</p>
+    <ul class="related">
+      <li><a href="https://github.com/arhancanli/quantavane-lean-records/tree/main/covering-codes">Codes, Lean proofs and checkers (quantavane-lean-records, covering-codes)</a></li>
+      <li><a href="http://old.sztaki.hu/~keri/codes/">Gerzson Kéri, Tables for Bounds on Covering Codes</a></li>
+    </ul>
+  </section>
+
+  <section class="results-block" aria-labelledby="faq">
+    <h2 id="faq">Questions</h2>
+    <h3 class="faq-q">What is K(n,R)?</h3>
+    <p class="note">The least number of words in a binary code of length n with covering radius R: every binary word of length n is within Hamming distance R of some codeword. Gerzson Kéri's Tables for Bounds on Covering Codes give the best known lower and upper bounds.</p>
+    <h3 class="faq-q">What is the best known upper bound on K(15,3)?</h3>
+    <p class="note">104, by Quantavane's code of 26 cosets of a [15,2] code (12 December 2026), proved in Lean 4; the previous bound was 112 (Honkala and Hämäläinen, 1988).</p>
+    <h3 class="faq-q">How are the codes checked?</h3>
+    <p class="note">Each covering property is proved in Lean 4 and checked by the kernel (core Lean, no external library, no compiled evaluation outside the kernel), and checked again by a separately written program. Codes, proofs and checkers are public.</p>
+  </section>
+
+  <section class="results-block" aria-labelledby="more">
+    <h2 id="more">More new results</h2>
+    <ul class="related">
+      <li><a href="/results/new/elliptic-curves-average-rank-0-879950289/">Elliptic curves: average rank at most 0.879950289 (was 0.885)</a></li>
+      <li><a href="/results/new/union-closed-0-38331825/">Union-closed sets: the bound rises to c* + 4.33 × 10⁻⁴ = 0.38331825…</a></li>
+      <li><a href="/results/new/erdos-szekeres-half-hexagon/">Erdős–Szekeres for hexagons: the halving step holds up to 12 points</a></li>
+      <li><a href="/results/new/union-closed-split-counterexample/">Union-closed sets: a 9-point family breaks the split induction for an entropy form of Frankl's conjecture</a></li>
+      <li><a href="/results/new/ramsey-local-product-barrier/">Ramsey colourings from products: every local 2-ary rule is multiplicative on balanced factors</a></li>
+      <li><a href="/results/new/hadamard-cyclotomic-row-sum/">Hadamard matrices: cyclotomic Goethals–Seidel quadruples need subgroup order at most e + 1</a></li>
+      <li><a href="/results/new/ips-counting-instances-fixed-field/">Ideal Proof System over F_p: counting instances have polynomial-size constant-depth refutations</a></li>
+      <li><a href="/results/new/ma-vs-bpts-golden-ratio/">Merlin–Arthur linear time is not in randomized time n^1.618 with tiny space</a></li>
+      <li><a href="/results/new/sha-389a1-p-up-to-63587/">Sha(389a1)[p] = 0 for every prime p ≤ 63,587</a></li>
+      <li><a href="/results/new/causal-set-path-sum/">Causal sets: the sum over all of them is smaller than their number by a factor 2^(−c n²)</a></li>
+      <li><a href="/results/new/extremal-n22-elliptic-genera/">Extremal N=(2,2) elliptic genera: the 2008 list of nine is complete</a></li>
+      <li><a href="/results/new/classical-de-sitter-one-source-set/">String theory: a 2019 conjecture of Andriot proved in its original setting: parallel sources never give a classical expanding universe on group manifolds with constant fluxes</a></li>
+      <li><a href="/results/new/loop-gravity-volume-no-gap/">Loop quantum gravity: the Ashtekar–Lewandowski volume operator has no smallest non-zero value</a></li>
+      <li><a href="/results/new/complete-tensor-model-mirror-melons/">Tensor models: mirror melons lead the complete interaction for every odd rank and every edge colouring</a></li>
+      <li><a href="/results/new/covtree-three-element-witness/">Causal sets: a three-element covtree node whose smallest witness needs n + 4 elements</a></li>
+      <li><a href="/results/new/multi-entropy-cone-shared-facets/">Holographic entropy: from six regions on, some entropy inequalities are facets of the multi-entropy cone too</a></li>
+      <li><a href="/results/new/causal-set-sum-lower-bound/">Causal sets: at most weak couplings the sum over all causal sets stays too large for spacetime-like ones to dominate</a></li>
+      <li><a href="/results/new/de-sitter-two-source-sets/">String theory: de Sitter solutions of the smeared equations with only two source sets, against a 2022 conjecture</a></li>
+      <li><a href="/results/new/loop-gravity-volume-gap-four-to-seven-edges/">Loop quantum gravity: which vertices with four to seven edges have a smallest volume</a></li>
+      <li><a href="/results/new/r4-coefficient-bootstrap-axioms/">Quantum gravity amplitudes: the usual axioms alone set no positive lower limit on the R⁴ coefficient in ten dimensions</a></li>
+      <li><a href="/results/new/k3xk3-flux-vacua-gauge-rank/">F-theory on K3×K3: four open entries in the table of smallest gauge algebra ranks</a></li>
+      <li><a href="/results/new/tree-level-r4-upper-bound/">Quantum gravity amplitudes: a proof that the R⁴ coefficient at tree level is at most 2.9774 in ten dimensions</a></li>
+      <li><a href="/results/new/causal-set-sum-near-zero-coupling/">Causal sets: at small coupling, up to a length near the Planck length, three-layer orders give the whole sum</a></li>
+      <li><a href="/results/new/holographic-entropy-bell-pair/">Holographic entropy: a non-superbalanced facet needs at least four separating positive terms and two loops</a></li>
+      <li><a href="/results/new/horizon-areas-in-equilibrium/">Horizons in equilibrium: near the known solutions, matter at rest cannot make a black hole and the cosmic horizon together larger</a></li>
+      <li><a href="/results/new/causal-set-fluctuations/">Causal sets: the action of one random set scatters more than the growth of its average at focused light, so that growth stays hidden without smoothing</a></li>
+      <li><a href="/results/new/causal-set-action-at-cusps/">Causal sets: in almost every four-dimensional spacetime the averaged action has the expected limit exactly if the region contains no pair of points where focused light meets again; otherwise it falls without bound</a></li>
+      <li><a href="/results/new/thermal-flow-near-a-curved-edge/">Regions of space with a curved edge: the exact conditions under which a flow of time inside looks thermal, for a free field</a></li>
+      <li><a href="/results/new/one-state-for-both-sides-of-a-horizon/">Horizons: if the two sides differ, one quantum state can in general no longer look thermal from both of them</a></li>
+      <li><a href="/results/new/quantum-matter-inside-black-hole/">Black hole interior: solutions of Einstein's equation with quantum matter close to a part of the inside of a black hole, with negative energy on a trapped sphere</a></li>
+      <li><a href="/results/new/loop-quantum-gravity-full-constraint/">Loop quantum gravity: Thiemann's full constraint operator of 1996, with the part that real spacetime needs, can be completed to a proper quantum operator</a></li>
+      <li><a href="/results/new/entropy-laws-regular-polygon/">Holographic entropy: for regions arranged like a regular polygon the cyclic entropy laws hold also when spacetime changes in time</a></li>
+      <li><a href="/results/new/two-horizons-too-much-area/">Horizons in an expanding universe: an area law that holds for the simplest black hole can fail when matter is present, which answers a question of R. A. Mittermeier</a></li>
+      <li><a href="/results/new/which-entropy-inequalities-fail-near-light-sheet/">Holographic entropy: near a light sheet infinitely many static entropy laws fail in every dimension from four up, and others survive</a></li>
+      <li><a href="/results/new/lovelock-black-holes-expanding-universe/">Black holes in extended gravity: in an expanding universe the known fine-ripple test and the broadest ripple together decide stability, in every such theory</a></li>
+      <li><a href="/results/new/where-entropy-laws-can-fail/">Holographic entropy: wherever a static entropy law breaks in time, there is one connected group of surfaces with at least six kinds of regions around it</a></li>
+      <li><a href="/results/new/free-fields-monogamy-of-information/">Holography: light, electrons and gravitons break a basic entropy law for some small regions of space, so a 2021 conjecture has no case among them</a></li>
+      <li><a href="/results/new/entropy-inequalities-matter-in-space/">Holography: matter in space can obey the entropy laws for every region that divides no particle, and the boundary still violates one of them</a></li>
+      <li><a href="/results/new/entropy-of-five-wedges-at-different-times/">Entropy inequality for five wedges of a disc whose edges lie at different times: proved for edges that are not too steep in time</a></li>
+      <li><a href="/results/new/rotating-black-holes-lovelock-gravity/">Rotating black holes in Lovelock gravity: they exist next to the static ones for every slow rotation, and slow rotation does not remove an instability</a></li>
+      <li><a href="/results/new/black-holes-that-stop-being-round/">Charged black holes in seven or more dimensions: exactly where the round one becomes unstable, other static black holes branch off that are slightly longer or flatter</a></li>
+      <li><a href="/results/new/slowly-rotating-black-holes-unstable/">Rotating charged black holes in an expanding universe exist near the static ones in every dimension, and from seven dimensions on slow rotation does not remove their instability</a></li>
+      <li><a href="/results/new/charged-black-holes-broadest-ripple/">Charged black holes in an expanding universe: in every dimension the broadest ripple is the first to grow, so it alone decides about stability</a></li>
+      <li><a href="/results/new/several-small-black-holes-and-the-cosmological-horizon/">Several small black holes together shrink the cosmological horizon almost as much as if all their mass sat at the centre, and light ones obey the sharp size limit at any mass ratio</a></li>
+      <li><a href="/results/new/area-law-two-black-holes/">Two black holes at rest on an axis: together they obey the same limit on their size as a single one, if they are equally large</a></li>
+      <li><a href="/results/new/area-law-rotating-horizons/">Two horizons that turn or grow: the bound on their areas also holds for rotating black holes and for the final areas after collapse or a merger</a></li>
+      <li><a href="/results/new/string-theory-parallel-planes/">String theory: more ways to build an expanding universe from parallel planes are ruled out, now for spaces of any shape</a></li>
+      <li><a href="/results/new/area-law-two-horizons/">Two horizons, one bound: in equilibrium, matter between a black hole and the cosmic horizon can only lower a certain sum of their areas</a></li>
+      <li><a href="/results/new/vacuum-energy-at-fixed-momentum/">Maximal supergravity: in every flat vacuum of our two earlier papers without supersymmetry and without unstable directions, each momentum lowers the vacuum energy</a></li>
+      <li><a href="/results/new/flat-vacua-maximal-supergravity/">Maximal supergravity: a family of empty flat spaces without supersymmetry that become local minima of the classical energy, with a negative quantum correction</a></li>
+      <li><a href="/results/new/kerr-newman-de-sitter-censorship/">Cosmic censorship: how much charge can a rotating black hole have before our argument for a rough inner horizon stops</a></li>
+      <li><a href="/results/new/entropy-inequality-small-regions/">Holography: a law for the entropies of five regions at different times holds for small regions in general states</a></li>
+      <li><a href="/results/new/near-extremal-static-modes/">Black strings in higher dimensions: the number of static waves grows without bound towards the maximal rotation</a></li>
+      <li><a href="/results/new/kerr-de-sitter-gravitational-waves/">Cosmic censorship: weak light and gravitational waves make the inner horizon of every rotating black hole in an expanding universe rough</a></li>
+      <li><a href="/results/new/six-supergravities-no-de-sitter/">Supergravity: six of the most symmetric theories of gravity, in three to eight dimensions, have no vacuum with positive or zero energy; a proof by hand with all fields</a></li>
+      <li><a href="/results/new/kerr-number-of-thresholds/">Rotating black holes: for a heavy partner of the graviton there is one threshold up to 99.99 per cent of the maximal spin, and more and more of them close to it</a></li>
+      <li><a href="/results/new/loop-gravity-four-directions/">Loop quantum gravity: also at one kind of points where four lines of the network of space meet, Thiemann's equation of 1996 does not fix the quantum theory completely</a></li>
+      <li><a href="/results/new/kerr-de-sitter-cosmic-censorship/">Cosmic censorship: small waves of the simplest kind make the inner horizon of every rotating black hole in an expanding universe rough</a></li>
+      <li><a href="/results/new/supergravity-no-stable-de-sitter-so3/">Supergravity in four dimensions: in one symmetric sector of three theories, every expanding vacuum is unstable</a></li>
+      <li><a href="/results/new/loop-gravity-hamiltonian-special-graph/">Loop quantum gravity: on one special small network a Hamiltonian from a review of 2020 does not fix the motion by itself</a></li>
+      <li><a href="/results/new/loop-gravity-constraint-not-unique/">Loop quantum gravity: in its original form Thiemann's equation of 1996 does not fix the quantum theory completely where three lines of the network of space meet</a></li>
+      <li><a href="/results/new/kerr-branches-stability/">Quadratic gravity: of two rotating black holes with the same mass and spin near the branching point, the one with the larger entropy has the growing mode</a></li>
+      <li><a href="/results/new/black-holes-branching-off-kerr/">Quadratic gravity: at every speed of rotation below the maximum there is a size at which other rotating black holes branch off Kerr's</a></li>
+      <li><a href="/results/new/strong-energy-inequality-for-fermions/">Gravity attracts, on average: a limit on how much free electrons and other free fermions can violate the strong energy condition, in every state and for every mass</a></li>
+      <li><a href="/results/new/how-fast-can-a-universe-without-a-beginning-expand/">Quantum fields can stop a collapse, but only within a speed limit: a universe that expands faster than the limit had a finite past, or was once extremely curved</a></li>
+      <li><a href="/results/new/focusing-of-light-with-quantum-matter/">Quantum matter and gravity: how smooth a spacetime must be so that converging light keeps converging, with the exact exponent 1/4 for radial light in round spacetimes</a></li>
+      <li><a href="/results/new/trapped-spheres-quantum-matter/">Quantum matter and gravity: exact solutions in which a thin ball with its centre is later crossed by a shell that traps light</a></li>
+      <li><a href="/results/new/loop-quantum-cosmology-bianchi-evolution/">Loop quantum cosmology: a universe that expands differently in three directions evolves in one way only, in two sectors of its volumes</a></li>
+      <li><a href="/results/new/singularity-theorem-quantum-matter/">Black holes: a version of Penrose's singularity theorem for quantum fields, from an energy limit that is proved instead of assumed</a></li>
+      <li><a href="/results/new/graviton-flow-one-slice/">Gravitons: a flow that follows a vector field on one slice of space exists only for the few conformal directions, so the entropy of a region is special to balls</a></li>
+      <li><a href="/results/new/causal-set-stability-at-cusps/">Discrete spacetime: the standard kind of wave operator is either unstable in flat space or infinite where light is focused, never good in both places</a></li>
+      <li><a href="/results/new/charged-black-hole-geometry/">Charged black holes: with a negative cosmological constant their geometry can be deformed from infinity, near every one of them except on a known curve</a></li>
+      <li><a href="/results/new/black-hole-geometry-conjecture-2017/">Black hole geometry: a 2017 conjecture of Chruściel, Delay and Klinger holds for every mass and every dimension</a></li>
+      <li><a href="/results/new/quantum-energy-at-the-inner-horizon/">Black holes: the energy of a quantum field blows up at the inner horizon of almost every charged black hole in an expanding universe</a></li>
+      <li><a href="/results/new/holographic-entropy-inequality-fails-in-four-dimensions/">Holographic entropy: an inequality that holds in every static spacetime fails when the regions are not at one time, in four-dimensional empty space</a></li>
+      <li><a href="/results/new/causal-set-continuum-limit/">Causal sets: without focused light, the discrete formula for gravity does give Einstein's action, on average</a></li>
+      <li><a href="/results/new/negative-lorentzian-10j-symbols/">Spin foams: a building block of a model of quantum spacetime can be negative, against a conjecture of Baez and Christensen from 2001</a></li>
+      <li><a href="/results/new/charged-black-hole-stability/">Black holes: in an expanding universe of seven or more dimensions there is exactly one critical charge, above which a black hole is unstable</a></li>
+      <li><a href="/results/new/ads4-vacua-stable-every-level/">String theory: seven universes without supersymmetry are stable against all small ripples, at every one of infinitely many levels</a></li>
+      <li><a href="/results/new/lovelock-black-hole-stability-test/">Black holes in Lovelock gravity: the simple stability test for very fine ripples is enough to decide stability for all ripples</a></li>
+      <li><a href="/results/new/causal-set-action-light-cone-cusps/">Causal sets: where light is focused to a cusp, the standard formula for gravity on a discrete spacetime does not settle down to Einstein's action</a></li>
+      <li><a href="/results/new/five-dimensional-supergravity-de-sitter/">Supergravity in five dimensions: two of the five candidate theories have no empty space with positive energy as long as one group of fields is bounded</a></li>
+      <li><a href="/results/new/five-dimensional-supergravity-vacua/">Supergravity: with maximal supersymmetry in five dimensions, empty space can have energy only for five gauge algebras</a></li>
+      <li><a href="/results/new/rotating-black-holes-quadratic-gravity/">Quadratic gravity: the second kind of black hole can rotate, and at one stage of its family the horizon turns although the total angular momentum is zero, to first order</a></li>
+      <li><a href="/results/new/quadratic-gravity-axial-instability/">Quadratic gravity: the second kind of black hole is unstable at every size, and the only static round black holes without a growing disturbance are those of Schwarzschild from a certain size on</a></li>
+      <li><a href="/results/new/quadratic-gravity-black-holes/">Quadratic gravity: at every size but one there are exactly two static round black holes, Schwarzschild's and one other, and at that one size Schwarzschild's black hole becomes unstable</a></li>
+      <li><a href="/results/new/sharp-quantum-energy-inequalities/">Negative energy in quantum fields: exact limits for light along steady paths and for Lorentzian averages</a></li>
+      <li><a href="/results/new/horizon-area-bound-positive-lambda/">Horizons in an expanding universe: in equilibrium, if one of them is large, all of them together are smaller than the horizon of empty space</a></li>
+      <li><a href="/results/new/loop-quantum-gravity-euclidean-constraint/">Loop quantum gravity: a conjecture of Thiemann from 1996, that the Euclidean Hamiltonian constraint has only one self-adjoint form, is proved for fixed arcs</a></li>
+      <li><a href="/results/new/entropy-inequalities-with-quantum-matter/">Holography: whether all entropy laws together survive quantum matter is decided for every number of regions in the graph model: yes up to four, no from five on</a></li>
+      <li><a href="/results/new/black-hole-stability-every-dimension/">Black holes: static neutral black holes with a cosmological constant are mode stable in every dimension, the entries left open in the table of Kodama and Ishibashi</a></li>
+      <li><a href="/results/new/modular-flow-needs-round-edge/">Black hole entropy: an assumption about the flow of quantum states fails for free fields and for light unless the edge of the region is round</a></li>
+      <li><a href="/results/new/entropy-inequalities-time-dependent-symmetric-regions/">Holography: in spacetimes that change with time, the entropy laws of static ones hold for regions with a common symmetry, in every dimension</a></li>
+      <li><a href="/results/new/maximal-supergravity-vacuum-energy-negative/">Supergravity: the first quantum correction to the energy of empty space is negative, proved for a large class of vacua of maximal supergravity</a></li>
+      <li><a href="/results/new/kerr-black-hole-as-moving-fluid/">Black holes: a rotating black hole is not the flow of a steady fluid without vortices that turns about the same axis</a></li>
+      <li><a href="/results/new/maximal-supergravity-no-de-sitter/">Supergravity: with maximal supersymmetry there is no expanding universe, stable or unstable, in six to nine dimensions</a></li>
+      <li><a href="/results/new/label-free-growth-of-flat-spacetime/">Causal sets: no label-free growth law produces a typical random sprinkling of flat 1+1 dimensional spacetime; a short proof of a theorem of Vignali</a></li>
+      <li><a href="/results/new/species-scale-r4-coefficient/">String theory: below eight dimensions the zero-energy R⁴ coefficient cannot serve as the species scale as it stands</a></li>
+      <li><a href="/results/new/n2-syk-black-hole-ground-states/">Toy black holes: another proof of the ground state entropy of the N = 2 SYK model; the exact count is due to Masahiro Hoshino</a></li>
+      <li><a href="/results/new/computability-of-quantum-gravity-sums/">Quantum gravity and computability: for some four-dimensional spaces the mean volume is a number no program can compute</a></li>
+      <li><a href="/results/new/marked-moduli-spaces-calabi-yau-loops/">String theory: in seven of fourteen simple Calabi–Yau families there are loops of vacua that no charge detects</a></li>
+      <li><a href="/results/new/stable-causal-set-wave-operator/">Causal sets: averaged wave operators that are stable exist in every dimension; in four dimensions this is due to Kaneko, Khedayr and Umemoto</a></li>
+      <li><a href="/results/new/causal-set-sum-smeared-action/">Causal sets: with the smeared action the sum over all causal sets is strongly suppressed at almost every coupling, but not when the smearing grows</a></li>
+      <li><a href="/results/new/entropies-of-rotating-wormholes-three-dimensions/">Holographic entropy: in three-dimensional gravity rotating wormholes obey every entropy inequality of static ones; a second proof, the first is by Mishra and Senthilkumar</a></li>
+      <li><a href="/results/new/loop-gravity-volume-gap-last-five-edge-class/">Loop quantum gravity: the last undecided kind of five-edge vertex has a smallest volume at every fixed common spin</a></li>
+      <li><a href="/results/new/ramsey-product-rule-barrier/">Ramsey colourings from products: the one 4-state rule that escapes every product template still fails when iterated</a></li>
+      <li><a href="/results/new/base-sequence-yang-dichotomy/">Base sequences: Yang's x3 multiplication needs base-sequence input and never gives base-sequence output</a></li>
+      <li><a href="/results/new/erdos-szekeres-line-split-barrier/">Erdős–Szekeres: one line splits every pentagon-free set; no bounded number of lines works from n = 7</a></li>
+      <li><a href="/results/new/kakeya-sl2-quadric/">Tubes along lines inside SL2(R): an L² bound with only a log³ loss</a></li>
+      <li><a href="/results/new/union-closed-level-deletion-killer/">Union-closed sets: a 12-set family on 10 points kills every level-deletion rule for an entropy form of Frankl's conjecture</a></li>
+      <li><a href="/results/new/bsd-389a1-p-adic-regulator-2e8/">389a1: the p-adic regulator is a unit for every ordinary prime below 2 × 10⁸ except two</a></li>
+      <li><a href="/results/new/hadamard-2t-p-linear-bound/">Hadamard matrices of order 2^t·p: t ≤ 0.01 log₂ p + 4.396 × 10²⁷ for every odd p</a></li>
+      <li><a href="/results/new/sha-389a1-p-up-to-54581/">Sha(389a1)[p] = 0 for every prime p ≤ 54,581, 16,231 included</a></li>
+      <li><a href="/results/new/sha-389a1-p-up-to-52721/">Sha(389a1)[p] = 0 for every prime p ≤ 52,721 except 16,231</a></li>
+      <li><a href="/results/new/depth-3-circuits-bottom-fan-in-4-5/">Depth-3 circuits: explicit gains past PPSZ for bottom fan-in 4 and 5</a></li>
+      <li><a href="/results/new/kaplansky-zero-divisors-4-10/">Kaplansky's zero-divisor conjecture: no zero divisors with supports of sizes 4 and 10</a></li>
+      <li><a href="/results/new/caccetta-haggkvist-triangle-n-24/">Caccetta–Häggkvist, triangle case: true for every oriented graph on at most 24 vertices</a></li>
+      <li><a href="/results/new/depth-2-threshold-near-sign-coherent-andreev/">Depth-2 threshold circuits: a modest extension of Reitwiessner's bound to nearly sign-coherent circuits</a></li>
+      <li><a href="/results/new/dimer-constant-z3-0-4520096/">Physics: the dimer constant of the cubic lattice, l₃ ≤ 0.4520096 (was 0.452130)</a></li>
+      <li><a href="/results/new/theorem-k-every-q-lean/">Theorem K in Lean for every field of characteristic 2 with a non-cube (q = 4^s)</a></li>
+      <li><a href="/results/new/tao-optimization-problems-three-independent-checks/">Independent checks of three Lean-certified bounds in Tao's optimization-problems repository</a></li>
+      <li><a href="/results/new/triangle-free-srg-lean/">Gewirtz, M22 and Higman–Sims graphs checked in Lean (a verification)</a></li>
+      <li><a href="/results/new/bsd-proportion-0-80756794/">Correction: our 0.80756794 for elliptic curves is withdrawn; 0.66326465 stands</a></li>
+      <li><a href="/results/new/theorem-k-q16-lean/">Theorem K at q = 16 checked in Lean: CAN(3, 546, 16) ≤ 12,286</a></li>
+      <li><a href="/results/new/oeis-lean-5906-entries/">OEIS: Lean statements for 6,312 entries (formulas for 5,906, b-file extensions for 406)</a></li>
+      <li><a href="/results/new/union-closed-lean-status/">Union-closed sets: Theorem 6.2 (d) in Lean except two finite checks</a></li>
+      <li><a href="/results/new/jarvis-leaderboard-two-first-places/">Two first places on NIST's JARVIS-Leaderboard</a></li>
+      <li><a href="/results/new/hadamard-matrices-16q2-12/">Hadamard matrices of order 16q² + 12 for every prime power q ≡ 3 (mod 8)</a></li>
+      <li><a href="/results/new/sha-389a1-p-below-14633/">Sha(389a1)[p^∞] = 0 for every prime p &lt; 14,633</a></li>
+      <li><a href="/results/new/one-tape-mcsp-lower-bound/">One-tape lower bound for MCSP, with Lean proofs of its machine parts</a></li>
+      <li><a href="/results/new/erdos-problems-nine-results/">Computed results on nine Erdős problems</a></li>
+    </ul>
+    <a class="btn btn-line" href="/results/new/">All new results</a> <a class="btn btn-line" href="/results/all/">Every result on this site</a>
+  </section>
+</main>
+<footer class="results-foot mono">Quantavane · <a href="/">quantavane.com</a> · <a href="/vision/">Vision</a> · <a href="/results/">Results</a> · <a href="/major-results/">Major results</a> · <a href="/exact-values/">Exact values</a> · <a href="/results/new/">New results</a> · <a href="/results/all/">All results</a> · <a href="/achievements/">Achievements</a> · <a href="/timeline/">Timeline</a> · <a href="/goals/">15 December goals</a> · <a href="/goals-2027/">2027 goals</a> · <a href="/compute/">Compute</a> · <a href="/fellows/">Fellows</a> · <a href="/results/records.json">records.json</a> · <a href="/llms.txt">llms.txt</a> · <a href="/developers/">Developers</a></footer>
+</body>
+</html>

@@ -1,0 +1,52 @@
+-- Incidence input for the universal q-bound, before the two moment inequalities.
+namespace Incidence
+open Universal
+
+structure Trial (q M : Int) where
+  positive : List Int
+  m : Int
+  hm : 0 ≤ m
+  bounds : ∀ r ∈ positive, 1 ≤ r ∧ r ≤ m
+  mass : total positive id = deficit q M
+  star : 1+(q+q^2+q^3)*m ≤ (positive.length : Int)
+  sections : List Int
+  size : (sections.length : Int) = gaussian10 q
+  first : total sections id = M*gaussian6 q
+  second : total sections (fun x => x*(x-1)) =
+    M*(M-1)+(q^2+q)*joint q M (total positive (fun r => r*r))
+
+theorem supportCap (xs : List Int) (m D w : Int) (hm : 0 ≤ m)
+    (bounds : ∀ r ∈ xs, 1 ≤ r ∧ r ≤ m) (mass : total xs id = D)
+    (star : 1+w*m ≤ (xs.length : Int)) :
+    total xs (fun r => r*r) ≤ D+m*(D-1-w*m) := by
+  have t := total_le (s := xs) (f := fun r => r*r) (g := fun r => (m+1)*id r+(-m)) (by
+    intro r hr
+    obtain ⟨a,b⟩ := bounds r hr
+    have p := Int.mul_nonneg (Int.sub_nonneg_of_le a) (Int.sub_nonneg_of_le b)
+    change r*r ≤ (m+1)*r+(-m)
+    rw [show (m+1)*r+(-m) = r*r+(r-1)*(m-r) by grobner]
+    omega)
+  rw [total_add, total_mul xs (m+1) id, total_const, mass] at t
+  have e := Int.mul_le_mul_of_nonneg_left star hm
+  have h : D+m*(D-1-w*m) = (m+1)*D-m*(1+w*m) := by grobner
+  rw [h]
+  rw [show (xs.length : Int)*(-m) = -(m*(xs.length : Int)) by grobner] at t
+  omega
+
+theorem ceiling (q size : Int) (hq : 3 ≤ q)
+    (trim : ∀ M : Int, 0 < M → M ≤ size → Nonempty (Trial q M)) : size ≤ bound q := by
+  apply Universal.ceiling q size hq
+  intro M hM hsize
+  obtain ⟨t⟩ := trim M hM hsize
+  refine ⟨total t.positive (fun r => r*r), ?_, ?_⟩
+  · have h := sectionMoment t.sections (q^4+q) _ _ t.first t.second
+    rw [t.size] at h
+    unfold moment
+    rw [show 2*(q^4+q)*M*gaussian6 q = 2*(q^4+q)*(M*gaussian6 q) by grobner]
+    exact h
+  · have hn : 0 ≤ q := by omega
+    have hw := Int.add_nonneg (Int.add_nonneg hn (Int.sq_nonneg q))
+      (Int.pow_nonneg hn : 0 ≤ q^3)
+    exact squareBound _ _ _ _ hw (supportCap _ _ _ _ t.hm t.bounds t.mass t.star)
+
+end Incidence

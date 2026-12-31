@@ -1,0 +1,23 @@
+-- The diagonal of the conditional covariance expansion can be bounded
+-- by the residual mass times its largest allowed multiplicity.
+theorem covarianceBound (rs : List Int) (q m R : Int) (hq : 1 ≤ q)
+    (rangeH : ∀ r ∈ rs, 0 ≤ r ∧ r ≤ m) (mass : total rs id = R) :
+    (q-1)*total rs (fun r => r*r) ≤ (q-1)*m*R := by
+  have t := total_le (s := rs) (f := fun r => r*r) (g := fun r => m*id r)
+    (fun r hr => Int.mul_le_mul_of_nonneg_right (rangeH r hr).2 (rangeH r hr).1)
+  rw [total_mul rs m id, mass] at t
+  rw [Int.mul_assoc (q-1) m R]
+  exact Int.mul_le_mul_of_nonneg_left t (by omega)
+
+theorem conditionalExclusion (zs rs : List Int) (q m D V u T cross : Int)
+    (hq : 1 ≤ q) (size : 0 < (zs.length : Int)) (center : total zs id = 0)
+    (residue : ∀ z ∈ zs, ∃ i : Int, z = u+T*i)
+    (rangeH : ∀ r ∈ rs, 0 ≤ r ∧ r ≤ m) (mass : total rs id = D-m*V)
+    (offDiagonal : cross ≤ 0)
+    (expansion : total zs (fun z => z*z) =
+      (zs.length : Int)*((q-1)*total rs (fun r => r*r)) + cross)
+    (gap : (q-1)*m*(D-m*V) < u*(T-u)) : False := by
+  refine maximumDeficit zs u T q m D V size center residue ?_ gap
+  have t := Int.mul_le_mul_of_nonneg_left (covarianceBound rs q m _ hq rangeH mass)
+    (show 0 ≤ (zs.length : Int) by omega)
+  omega
