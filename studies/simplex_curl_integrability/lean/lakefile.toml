@@ -1,0 +1,7 @@
+name = "simplex_curl"
+version = "0.1.0"
+defaultTargets = ["SimplexCurl"]
+
+[[lean_lib]]
+name = "SimplexCurl"
+globs = ["SimplexCurl", "SimplexCurl.*"]
