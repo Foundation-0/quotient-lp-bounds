@@ -1,0 +1,758 @@
+<?xml version="1.0" encoding="UTF-8"?> <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+        "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en" lang="en"> 
+<head>   
+<title>Vedran Krcadinac - Steiner 2-designs</title>   
+<link href="style.css" rel="stylesheet" type="text/css" />   
+<meta http-equiv="Content-type" content="text/html; charset=UTF-8" />
+</head> 
+<body> 
+
+<hr />
+
+<h2 id="steiner">Steiner 2-designs</h2>
+
+<p>
+This page contains information about Steiner 2-designs for selected small 
+parameters S(2,<i>k</i>,<i>v</i>), including the know examples in 
+<a href="https://gap-packages.github.io/design/">GAP Design package</a>
+format. The selection of parameters is by no means complete. For example,
+it does not include S(2,3,19) designs, which were classified by
+Kaski and Ostergaard&nbsp;[<a href="#KO04">1</a>]. There are exactly 
+11084874829 of these designs and they can be accessed 
+<a href="https://pottonen.kapsi.fi/sts19/">here</a>. Besides, this page 
+does not include affine or projective planes, except as ambient spaces 
+of unitals. In our range of parameters the only examples would be 
+the classical planes. You should build them in 
+<a href="https://www.gap-system.org/">GAP</a> using finite fields 
+instead of downloading them from the internet. Seriously, this is easy, 
+fun, and you will learn much more!
+</p>
+
+<p>
+Most designs on this page have been constructed by computational
+methods relying on prescribed automorphism groups. They come with
+pre-computed full automorphism groups and can be analyzed in 
+GAP. The designs are intended as a testing ground for 
+algorithms and to get ideas for new constructions, e.g. 
+by looking at their groups. If you use them in a published
+work, please cite this web page. Please also consider 
+writing me an e-mail as I would most likely be interested.
+</p>
+
+<hr />
+
+<h3>Designs S(2,3,13)</h3>
+
+<p>
+There are <a href="steiner/2-13-3-1.des">two</a> S(2,3,13) designs. 
+The first one has full automorphism group of order 39, and the 
+second one of order 6.
+</p> 
+
+<h3>Designs S(2,3,15)</h3>
+
+<p>
+There are <a href="steiner/2-15-3-1.des">80</a> designs S(2,3,15).
+They were classified by Hall and Swift&nbsp;[<a href="#HS55">2</a>]
+using computers as early as 1955. The following table contains the 
+distribution of the designs by orders of full automorphism groups.
+</p>
+
+<table border="1" style="text-align: center; margin-left:auto; margin-right:auto">
+<tr>
+<td>&nbsp;&nbsp;|Aut|&nbsp;&nbsp;</td>
+<td>&nbsp; Freq. &nbsp;</td>
+<td>&nbsp;&nbsp;|Aut|&nbsp;&nbsp;</td>
+<td>&nbsp; Freq. &nbsp;</td>
+<td>&nbsp;&nbsp;|Aut|&nbsp;&nbsp;</td>
+<td>&nbsp; Freq. &nbsp;</td>
+</tr><tr>
+<td>20160</td><td>1</td><td>36</td><td>1</td><td>6</td><td>1</td>
+</tr><tr> 
+<td>288</td><td>1</td><td>32</td><td>1</td><td>5</td><td>1</td>
+</tr><tr>  
+<td>192</td><td>1</td><td>24</td><td>2</td><td>4</td><td>8</td>
+</tr><tr> 
+<td>168</td><td>1</td><td>21</td><td>1</td><td>3</td><td>12</td>
+</tr><tr>  
+<td>96</td><td>1</td><td>12</td><td>3</td><td>2</td><td>6</td>
+</tr><tr> 
+<td>60</td><td>1</td><td>8</td><td>2</td><td>1</td><td>36</td>
+</tr> 
+</table>
+
+<hr /> 
+
+<h3>Designs S(2,4,25)</h3>
+
+<p>
+The S(2,4,25) designs were classified by 
+Spence&nbsp;[<a href="#ES96">3</a>]. There are 
+<a href="steiner/2-25-4-1.des">18</a> examples and they 
+have the following full automorphism group orders.
+</p>
+
+<table border="1" style="text-align: center; margin-left:auto; margin-right:auto">
+<tr>
+<td>&nbsp;&nbsp;|Aut|&nbsp;&nbsp;</td>
+<td>&nbsp; Freq. &nbsp;</td>
+<td>&nbsp;&nbsp;|Aut|&nbsp;&nbsp;</td>
+<td>&nbsp; Freq. &nbsp;</td>
+</tr><tr>
+<td>504</td><td>1</td><td>9</td><td>3</td>
+</tr><tr>
+<td>150</td><td>1</td><td>6</td><td>1</td>
+</tr><tr>
+<td>63</td><td>1</td><td>3</td><td>8</td>
+</tr><tr>
+<td>21</td><td>1</td><td>1</td><td>2</td>
+</tr>
+</table>
+
+<h3>Designs S(2,4,28) with nontrivial automorphisms</h3>
+
+<p>
+There are <a href="steiner/2-28-4-1.des.gz">4466</a> designs S(2,4,28) 
+with nontrivial automorphism groups. They were classified 
+in&nbsp;[<a href="#VK02">4</a>]. Many more S(2,4,28) designs with trivial full 
+automorphism groups appear in [<a href="#BBT03">5</a>, <a href="#ABB14">6</a>, 
+<a href="#TW22">7</a>]. Here is the distribution of the designs with 
+nontrivial groups:
+</p>
+
+<table border="1" style="text-align: center; margin-left:auto; margin-right:auto">
+<tr>
+<td>&nbsp;&nbsp;|Aut|&nbsp;&nbsp;</td>
+<td>&nbsp; Freq. &nbsp;</td>
+<td>&nbsp;&nbsp;|Aut|&nbsp;&nbsp;</td>
+<td>&nbsp; Freq. &nbsp;</td>
+<td>&nbsp;&nbsp;|Aut|&nbsp;&nbsp;</td>
+<td>&nbsp; Freq. &nbsp;</td>
+<td>&nbsp;&nbsp;|Aut|&nbsp;&nbsp;</td>
+<td>&nbsp; Freq. &nbsp;</td>
+</tr>
+<tr>
+<td>12096</td>
+<td>1</td>
+<td>48</td>
+<td>12</td>
+<td>18</td>
+<td>1</td>
+<td>6</td>
+<td>60</td>
+</tr>
+<tr>
+<td>1512</td>
+<td>1</td>
+<td>42</td>
+<td>1</td>
+<td>16</td>
+<td>10</td>
+<td>4</td>
+<td>374</td>
+</tr>
+<tr>
+<td>216</td>
+<td>1</td>
+<td>32</td>
+<td>2</td>
+<td>12</td>
+<td>12</td>
+<td>3</td>
+<td>1849</td>
+</tr>
+<tr>
+<td>192</td>
+<td>2</td>
+<td>27</td>
+<td>1</td>
+<td>9</td>
+<td>18</td>
+<td>2</td>
+<td>2028</td>
+</tr>
+<tr>
+<td>72</td>
+<td>1</td>
+<td>24</td>
+<td>12</td>
+<td>8</td>
+<td>71</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+</tr>
+<tr>
+<td>64</td>
+<td>1</td>
+<td>21</td>
+<td>6</td>
+<td>7</td>
+<td>2</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+</tr>
+</table>
+
+<p>
+Designs with these parameters are unitals of order&nbsp;3. Some of them
+can be embedded in projective planes of order 9. The embedded S(2,4,28)
+designs were classified by Pentilla and Royle&nbsp;[<a href="#PR95">8</a>].
+We repeated the calculation and got the same numbes of inequivalent unitals:
+</p>
+
+<ul>
+<li><a href="uni9/pg29.uni">2 unitals in PG(2,9)</a></li>
+<li><a href="uni9/hall9.uni">4 unitals in the Hall plane of order 9</a></li>
+<li><a href="uni9/dhall9.uni">4 unitals in the dual Hall plane of order 9</a></li>
+<li><a href="uni9/hughes9.uni">8 unitals in the Hughes plane of order 9</a></li>
+</ul>
+
+<p>
+One of the unitals in the Hall plane is self-dual, so the total number of
+embeddable S(2,4,28) designs is 17.
+</p>
+
+<h3>Designs S(2,4,37)</h3>
+
+<p>
+There are two S(2,4,37) designs with automorphisms of order 37 and
+284 designs with automorphisms of order 11. Automorphisms of order 2 
+and 3 were studied and used to find many more examples 
+in&nbsp;[<a href="#VK06">9</a>]. A list of 
+<a href="steiner/2-37-4-1.des.gz">51402</a> non-isomorphic S(2,4,37) 
+designs is available. Some of them contain S(2,3,9) subdesigns, 
+closing a gap in the embedding spectrum of S(2,3,9) into S(2,4,<i>v</i>) 
+(see&nbsp;[<a href="#MR04">10</a>]). Below is the distribution by full 
+automorphism group orders.
+</p>
+
+<table border="1" style="text-align: center; margin-left:auto; margin-right:auto">
+<tr><td>&nbsp;&nbsp;|Aut|&nbsp;&nbsp;</td><td>&nbsp; Freq. &nbsp;</td>
+<td>&nbsp;&nbsp;|Aut|&nbsp;&nbsp;</td><td>&nbsp; Freq. &nbsp;</td></tr>
+<tr><td>111</td><td>1</td><td>18</td><td>7</td></tr>
+<tr><td>54</td><td>4</td><td>11</td><td>280</td></tr>
+<tr><td>37</td><td>1</td><td>9</td><td>203</td></tr>
+<tr><td>33</td><td>4</td><td>3</td><td>1748</td></tr>
+<tr><td>27</td><td>2</td><td>2</td><td>49152</td></tr>
+</table>
+
+<p>
+Involutory automorphisms with the maximum number of fixed points
+are particularly prolific. The corresponding orbit matrices contain 
+a linear space with 13 points and 23 lines as the fixed part, and 
+2-(12,3,2) designs as the non-fixed part. There are at least 
+<a href="p2d.os.gz">5000</a> such orbit matrices. They can be indexed 
+to more than 12 million incidence matrices of S(2,4,37) designs. Most 
+of them are probably non-isomorphic, but we verified this only for 
+the designs arising from a dozen of orbit matrices. These are the 49152 
+designs with |Aut|=2.
+</p>
+
+<hr />
+
+<h3>Designs S(2,5,41)</h3>
+
+<p>
+Mathon and Rosa classified S(2,5,41) designs with 
+automorphisms of order&nbsp;5. Four designs were found and another one 
+with full automorphism group of order 24 was obtained by applying a 
+transformation. In&nbsp;[<a href="#VK02b">11</a>], the S(2,5,41) 
+designs with automorphisms of order&nbsp;3 were classified. There 
+are 12 such designs, 9 of which were previously unknown. Subsequently, 
+I also classified S(2,5,41) designs with automorphisms of order 4, but 
+all these designs were already known. However, the search produced a 
+new design with a single involution. Thus, there are at least 
+<a href="steiner/2-41-5-1.des">15</a> non-isomorphic S(2,5,41) 
+designs, with the following distribution by size of full automorphism 
+group.
+</p>
+
+<table border="1" style="text-align: center; margin-left:auto; margin-right:auto">
+<tr><td>&nbsp;&nbsp;|Aut|&nbsp;&nbsp;</td><td>&nbsp; Freq. &nbsp; </td>
+<td>&nbsp;&nbsp;|Aut|&nbsp;&nbsp;</td><td>&nbsp; Freq. &nbsp; </td></tr>
+<tr><td>205</td><td>1</td><td>12</td><td>1</td></tr>
+<tr><td>120</td><td>2</td><td>9</td><td>1</td></tr>
+<tr><td>24</td><td>2</td><td>6</td><td>2</td></tr>
+<tr><td>20</td><td>1</td><td>2</td><td>1</td></tr>
+<tr><td>18</td><td>4</td><td></td><td></td></tr>
+</table>
+
+<h3>Designs S(2,5,45)</h3>
+
+<p>
+Designs S(2,5,45) with prescribed automorphism groups were
+constructed in [<a href="#MR85">12</a>, <a href="#CC99">13</a>,
+<a href="#VK04">14</a>, <a href="#DDD14">15</a>, <a href="#CDDRS19">16</a>]. 
+More examples can be constructed by so-called paramodifications, including 
+some with trivial full automorphism groups; see&nbsp;[<a href="#MN21">17</a>].
+Together there are at least <a href="steiner/2-45-5-1.des">30</a> 
+non-isomorphic S(2,5,45) designs. Here is the distribution by order of full 
+automorphism group and 2-rank:
+</p>
+
+<table border="1" style="text-align: center; margin-left:auto; margin-right:auto">
+<tr><td>&nbsp;&nbsp;|Aut|&nbsp;&nbsp;</td><td>&nbsp;&nbsp;2-rank&nbsp;&nbsp;</td><td>&nbsp; Freq &nbsp; </td>
+<td>&nbsp;&nbsp;|Aut|&nbsp;&nbsp;</td><td>&nbsp;&nbsp;2-rank&nbsp;&nbsp;</td><td>&nbsp; Freq &nbsp; </td>
+<td>&nbsp;&nbsp;|Aut|&nbsp;&nbsp;</td><td>&nbsp;&nbsp;2-rank&nbsp;&nbsp;</td><td>&nbsp; Freq &nbsp; </td></tr>
+<tr><td>360</td><td>45</td><td>1</td><td>32</td><td>36</td><td>1</td><td>4</td><td>37</td><td>6</td></tr>
+<tr><td>160</td><td>36</td><td>1</td><td>24</td><td>38</td><td>3</td><td>2</td><td>37</td><td>2</td></tr> 
+<tr><td>72</td><td>45</td><td>3</td><td>8</td><td>45</td><td>1</td><td>1</td><td>37</td><td>4</td></tr> 
+<tr><td>72</td><td>37</td><td>3</td><td>8</td><td>37</td><td>2</td><td></td><td></td><td></td></tr> 
+<tr><td>40</td><td>45</td><td>1</td><td>6</td><td>37</td><td>2</td><td></td><td></td><td></td></tr> 
+</table>
+
+<h3>Designs S(2,5,65)</h3>
+
+<p>
+Designs with parameters S(2,5,65) are unitals of order&nbsp;4. Stoichev and 
+Tonchev&nbsp;[<a href="#ST00">18</a>] performed a nonexhaustive search for 
+unitals in projective planes of order&nbsp;16. From their data 73 non-isomorphic 
+S(2,5,65) designs can be obtained. Two further ones with cyclic automorphism
+groups of order 65 are known. In&nbsp;[<a href="#KNP11">19</a>], S(2,5,65) designs 
+with a non-abelian group of order 39 were classified (there are 1284) and more examples
+were constructed by prescribing other automorphism groups. The total number of 
+non-isomorphic S(2,5,65) designs is at least <a href="steiner/2-65-5-1.des.gz">1777</a>. 
+The following table contains the distribution by full automorphism group size.
+</p>
+
+<table border="1" style="text-align: center; margin-left:auto; margin-right:auto">
+<tr>
+<td>&nbsp;&nbsp;|Aut|&nbsp;&nbsp;</td>
+<td>&nbsp; Freq. &nbsp;</td>
+<td>&nbsp;&nbsp;|Aut|&nbsp;&nbsp;</td>
+<td>&nbsp; Freq. &nbsp;</td>
+<td>&nbsp;&nbsp;|Aut|&nbsp;&nbsp;</td>
+<td>&nbsp; Freq. &nbsp;</td>
+<td>&nbsp;&nbsp;|Aut|&nbsp;&nbsp;</td>
+<td>&nbsp; Freq. &nbsp;</td>
+<td>&nbsp;&nbsp;|Aut|&nbsp;&nbsp;</td>
+<td>&nbsp; Freq. &nbsp;</td>
+</tr>
+<tr>
+<td>249600</td> <td>1</td> <td>300</td> <td>10</td> <td>150</td> 
+<td>2</td> <td>64</td> <td>67</td> <td>20</td> <td>2</td>
+</tr> 
+<tr>
+<td>1200</td> <td>1</td> <td>260</td> <td>1</td> <td>128</td> 
+<td>82</td> <td>50</td> <td>24</td> <td>16</td> <td>12</td>
+</tr>
+<tr>
+<td>780</td> <td>1</td> <td>256</td> <td>12</td> <td>100</td> 
+<td>89</td> <td>48</td> <td>7</td> <td>13</td> <td>62</td>
+</tr> 
+<tr>
+<td>768</td> <td>3</td> <td>200</td> <td>17</td> <td>96</td> 
+<td>5</td> <td>39</td> <td>1277</td> <td>12</td> <td>2</td>
+</tr> 
+<tr>
+<td>600</td> <td>3</td> <td>192</td> <td>8</td> <td>80</td> 
+<td>2</td> <td>32</td> <td>57</td> <td>8</td> <td>12</td></tr> 
+<tr>
+<td>384</td> <td>1</td> <td>156</td> <td>1</td> <td>78</td> <td>4</td> 
+<td>24</td> <td>8</td> <td>4</td> <td>4</td>
+</tr>
+</table>
+
+<p>
+Here are some S(2,5,65) designs embedded as unitals in the known projective
+planes of order 16. Most of them are from Stoichev and Tonchev's paper.
+More such unitals have been found in&nbsp;[<a href="#SG21">20</a>].  
+</p>
+
+<ul>
+<li><a href="uni16/pg216.uni">2 unitals in PG(2,16)</a></li>
+<li><a href="uni16/semi2.uni">3 unitals in SEMI2</a></li>
+<li><a href="uni16/semi4.uni">2 unitals in SEMI4</a></li>
+<li><a href="uni16/hall16.uni">6 unitals in HALL</a></li>
+<li><a href="uni16/lmrh.uni">2 unitals in LMRH</a></li>
+<li><a href="uni16/jowk.uni">4 unitals in JOWK</a></li>
+<li><a href="uni16/dsfp.uni">2 unitals in DSFP</a></li>
+<li><a href="uni16/demp.uni">2 unitals in DEMP</a></li>
+<li><a href="uni16/bbh1.uni">3 unitals in BBH1</a></li>
+<li><a href="uni16/bbh2.uni">6 unitals in BBH2</a></li>
+<li><a href="uni16/john.uni">5 unitals in JOHN</a></li>
+<li><a href="uni16/bbs4.uni">1 unital in BBS4</a></li>
+<li><a href="uni16/math.uni">4 unitals in MATH</a></li>
+</ul>
+
+<hr />
+
+<h3>Designs S(2,6,66)</h3>
+
+<p>
+Denniston&nbsp;[<a href="#RHFD80">21</a>] found the first
+S(2,6,66) design. I did a full classification of S(2,6,66) 
+designs with automorphisms of order 13 in&nbsp;[<a href="#VK04">14</a>] 
+and found <a href="steiner/2-66-6-1.des">three</a> examples. 
+Their full automorphism groups are of order 39. The three 
+designs can be distinguished by numbers of complete quadrilaterals:
+53053, 52884, and 53729. Complete quadrilaterals are sets 
+of 4 lines intersecting in 6 points. These three designs are 
+not resolvable; it is not known whether resolvable S(2,6,66) 
+designs exist. In&nbsp;[<a href="#GK24">34</a>] it was noticed 
+that the block graphs of these designs have maximum cliques that
+are neither pencils nor subdesigns. 
+</p>
+
+<h3>Designs S(2,6,76)</h3>
+
+<p>
+Mills&nbsp;[<a href="#WHM79">22</a>] found a S(2,6,76)
+design with a nonabelian automorphism group of order 57.
+A full classification of such designs revealed that there
+are in fact <a href="steiner/2-76-6-1.des">two</a> 
+non-isomorphic examples.
+</p>
+
+<h3>Designs S(2,6,91)</h3>
+
+<p>
+Four cyclic S(2,6,91) designs were constructed by
+Mills&nbsp;[<a href="#WHM75">23</a>] and the
+Colbourns&nbsp;[<a href="#CC80">24</a>, <a href="#CC82">25</a>].
+For a long time these were the only known examples, although
+there have been attempts to construct more. Recently we
+did a classification with prescribed automorphism groups
+of order 84 and found 23 more designs&nbsp;[<a href="#KKTVWpre">26</a>]. 
+So there are at least <a href="steiner/2-91-6-1.des">27</a> 
+non-isomorphic S(2,6,91) designs with the following full 
+automorphism group orders.
+</p>
+
+<table border="1" style="text-align: center; margin-left:auto; margin-right:auto">
+<tr>
+<td>&nbsp;&nbsp;|Aut|&nbsp;&nbsp;</td><td>&nbsp; Freq. &nbsp;</td></tr>
+<tr><td>1092</td><td>1</td></tr>
+<tr><td>364</td><td>1</td></tr>
+<tr><td>273</td><td>1</td></tr>
+<tr><td>91</td><td>1</td></tr>
+<tr><td>84</td><td>23</td></tr>
+</table>
+
+<h3>Designs S(2,6,96)</h3>
+
+<p>
+Mills&nbsp;[<a href="#WHM78">27</a>] found <a href="steiner/2-96-6-1.des">one</a>
+S(2,6,96) design with full automorphism group of order 48.
+</p>
+
+<h3>Designs S(2,6,106)</h3>
+
+<p>
+Mills&nbsp;[<a href="#WHM75b">28</a>] also found <a href="steiner/2-106-6-1.des">one</a>
+S(2,6,106) design with full automorphism group of order 53.
+</p>
+
+<h3>Designs S(2,6,111)</h3>
+
+<p>
+Guess who&nbsp;[<a href="#WHM78">27</a>] found <a href="steiner/2-111-6-1.des">one</a>
+S(2,6,111) design with full automorphism group of order 111?
+</p>
+
+<hr />  
+
+<h3>Designs S(2,7,91)</h3>
+
+<p>
+There are <a href="steiner/2-91-7-1.des">two</a> S(2,7,91) designs
+with full automorphism groups of order 1092. The two groups are not 
+isomorphic. The designs were found in&nbsp;[<a href="#BNKKS83">29</a>].
+</p>
+
+<h3>Designs S(2,7,175)</h3>
+
+<p>
+Janko and Tonchev&nbsp;[<a href="#JT98">30</a>] constructed a S(2,7,175) design 
+with full automorphism group of order 4200. There is another such design with 
+a subgroup of order 1050 as full automorphism group. Here are the 
+<a href="steiner/2-175-7-1.des">two</a> designs.
+</p>
+
+<h3>Designs S(2,7,217)</h3>
+
+<p>
+Designs S(2,7,217) are unitals of order&nbsp;6. An example with
+full automorphism group of order 6510 was constructed by 
+Mathon&nbsp;[<a href="#RM87">31</a>] and Bagchi and 
+Bagchi&nbsp;[<a href="#BB89">32</a>]. Three more examples
+with full automorphism groups of orders 1302 were constructed
+in&nbsp;[<a href="#KV16">33</a>]. Thus, there are at least
+<a href="steiner/2-217-7-1.des">four</a> non-isomorphic 
+unitals of order&nbsp;6. These are the only known unitals 
+of non-prime power order.
+</p>
+
+<hr />
+
+<h3>References</h3>
+
+<ol>
+<li><div id="KO04">
+P.&nbsp;Kaski, P.&nbsp;R.&nbsp;J.&nbsp;Ostergaard, 
+<em>The Steiner triple systems of order 19</em>,
+Math. Comp. 73 (2004), no. 248, 2075-2092.
+<a href="http://doi.org/10.1090/S0025-5718-04-01626-6">
+http://doi.org/10.1090/S0025-5718-04-01626-6</a>
+</div></li>
+
+<li><div id="HS55">
+M.&nbsp;Hall, Jr., J.&nbsp;D.&nbsp;Swift,
+<em>Determination of Steiner triple systems of order 15</em>,
+Math. Tables Aids Comput. 9 (1955), 146-152.
+</div></li>
+
+<li><div id="ES96">
+E.&nbsp;Spence,
+<em>The complete classification of Steiner systems S(2,4,25)</em>,
+J. Combin. Des. 4 (1996), no. 4, 295-300.
+<a href="https://doi.org/10.1002/(SICI)1520-6610(1996)4:4&lt;295::AID-JCD6&gt;3.0.CO;2-A">
+https://doi.org/10.1002/(SICI)1520-6610(1996)4:4&lt;295::AID-JCD6&gt;3.0.CO;2-A</a>
+</div></li>
+
+<li><div id="VK02">
+V.&nbsp;Krcadinac,
+<em>Steiner 2-designs S(2,4,28) with nontrivial automorphisms</em>,
+Glas. Mat. Ser. III 37(57) (2002), no. 2, 259-268.
+<a href="https://web.math.pmf.unizg.hr/glasnik/EasyTracker.php?id=37203">
+https://web.math.pmf.unizg.hr/glasnik/EasyTracker.php?id=37203</a>
+</div></li>
+
+<li><div id="BBT03">
+A.&nbsp;Betten, D.&nbsp;Betten, V.&nbsp;D.&nbsp;Tonchev, 
+<em>Unitals and codes</em>,
+Discrete Math. 267 (2003), no. 1-3, 23-33.
+<a href="https://doi.org/10.1016/S0012-365X(02)00600-3">
+https://doi.org/10.1016/S0012-365X(02)00600-3</a>
+</div></li>
+
+<li><div id="ABB14">
+A.&nbsp;Al-Azemi, A.&nbsp;Betten, D.&nbsp;Betten,
+<em>Unital designs with blocking sets</em>,
+Discrete Appl. Math. 163 (2014), 102-112.
+<a href="https://doi.org/10.1016/j.dam.2013.02.023">
+https://doi.org/10.1016/j.dam.2013.02.023</a>
+</div></li>
+
+<li><div id="TW22">
+V.&nbsp;Tonchev, A.&nbsp;Wassermann,
+<em>On the classification of unitals on 28 points of low rank</em>,
+Appl. Algebra Engrg. Comm. Comput. 33 (2022), no. 6, 903-913.
+<a href="https://doi.org/10.1007/s00200-022-00541-y">
+https://doi.org/10.1007/s00200-022-00541-y</a>
+</div></li>
+
+<li><div id="PR95">
+T.&nbsp;Penttila, G.&nbsp;Royle,
+<em>Sets of type (m,n) in the affine and projective planes of order nine</em>,
+Des. Codes Cryptogr. 6 (1995), no. 3, 229-245.
+<a href="https://doi.org/10.1007/BF01388477">
+https://doi.org/10.1007/BF01388477</a>
+</div></li>
+
+<li><div id="VK06">
+V.&nbsp;Krcadinac,
+<em>Some new Steiner 2-designs S(2,4,37)</em>,
+Ars Combin. 78 (2006), 127-135.
+<a href="http://web.math.hr/~krcko/pub/s4-37.pdf">
+http://web.math.hr/~krcko/pub/s4-37.pdf</a>
+</div></li>
+
+<li><div id="MR04">
+M.&nbsp;Meszka, A.&nbsp;Rosa,
+<em>Embedding Steiner triple systems into Steiner systems S(2,4,v)</em>,
+Discrete Math. 274 (2004), no. 1-3, 199-212.
+<a href="https://doi.org/10.1016/S0012-365X(03)00089-X">
+https://doi.org/10.1016/S0012-365X(03)00089-X</a>
+</div></li>
+
+<li><div id="VK02b">
+V.&nbsp;Krcadinac,
+<em>Steiner 2-designs S(2,5,41) with automorphisms of order 3</em>,
+J. Combin. Math. Combin. Comput. 43 (2002), 83-99.
+<a href="http://web.math.hr/~krcko/pub/s5-41.pdf">
+http://web.math.hr/~krcko/pub/s5-41.pdf</a>
+</div></li>
+
+<li><div id="MR85">
+R.&nbsp;Mathon, A.&nbsp;Rosa, 
+<em>Some results on the existence and enumeration of BIBDs</em>, 
+Tech. Report Math. 125-Dec-1985, McMaster University, Hamilton ON, 1985.
+</div></li>
+
+<li><div id="CC99">
+C.&nbsp;Colbourn,
+<em>A Steiner 2-design with an automorphism fixing exactly r+2 points</em>,
+J. Combin. Des. 7 (1999), no. 5, 375-380.
+<a href="https://doi.org/10.1002/(SICI)1520-6610(1999)7:5%3C375::AID-JCD6%3E3.0.CO;2-K">
+https://doi.org/10.1002/(SICI)1520-6610(1999)7:5%3C375::AID-JCD6%3E3.0.CO;2-K</a>
+</div></li>
+
+<li><div id="VK04">
+V.&nbsp;Krcadinac, 
+<em>Construction and classification of finite structures by computer</em>, 
+PhD thesis (in Croatian), University of Zagreb, 2004.
+<a href="https://web.math.hr/~krcko/radovi/dis.pdf">
+https://web.math.hr/~krcko/radovi/dis.pdf</a>
+</div></li>
+
+<li><div id="DDD14">
+D.&nbsp;Dumicic Danilovic, 
+<em>Generalization and refinement of some algorithms for construction and 
+substructures investigation of block designs</em>, 
+PhD thesis (in Croatian), University of Zagreb, 2014.
+<a href="https://repozitorij.pmf.unizg.hr/islandora/object/pmf:5730">
+https://repozitorij.pmf.unizg.hr/islandora/object/pmf:5730</a>
+</div></li>
+
+<li><div id="CDDRS19">
+D.&nbsp;Crnkovic, D.&nbsp;Dumicic Danilovic, S.&nbsp;Rukavina, 
+M.&nbsp;Simac, <em>On some new Steiner 2-designs S(2,5,45)</em>,
+Util. Math. 111 (2019), 281-308.
+</div></li>
+
+<li><div id="MN21">
+D.&nbsp;Mezofi, G.&nbsp;P.&nbsp;Nagy, 
+<em>New Steiner 2-designs from old ones by paramodifications</em>,
+Discrete Appl. Math. 288 (2021), 114-122.
+<a href="https://doi.org/10.1016/j.dam.2020.08.026">
+https://doi.org/10.1016/j.dam.2020.08.026</a>
+</div></li>
+
+<li><div id="ST00">
+S.&nbsp;Stoichev, V.&nbsp;D.&nbsp;Tonchev,
+<em>Unital designs in planes of order 16</em>,
+Discrete Appl. Math. 102 (2000), no. 1-2, 151-158.
+<a href="https://doi.org/10.1016/S0166-218X(99)00236-X">
+https://doi.org/10.1016/S0166-218X(99)00236-X</a>
+</div></li>
+
+<li><div id="KNP11">
+V.&nbsp;Krcadinac, A.&nbsp;Nakic, M.&nbsp;O.&nbsp;Pavcevic, 
+<em>The Kramer-Mesner method with tactical decompositions: 
+some new unitals on 65 points</em>, J. Combin. Des. 19 
+(2011), no. 4, 290-303.
+<a href="https://doi.org/10.1002/jcd.20277">
+https://doi.org/10.1002/jcd.20277</a>
+</div></li>
+
+<li><div id="SG21">
+S.&nbsp;D.&nbsp;Stoichev, M.&nbsp;Gezek, 
+<em>Unitals in projective planes of order 16</em>,
+Turkish J. Math. 45 (2021), no. 2, 1001-1014, 1-15 (appendix).
+<a href="https://doi.org/10.3906/mat-2008-46">
+https://doi.org/10.3906/mat-2008-46</a>
+</div></li>
+
+<li><div id="RHFD80">
+R.&nbsp;H.&nbsp;F.&nbsp;Denniston, 
+<em>A Steiner system with a maximal arc</em>,
+Ars Combin. 9 (1980), 247-248.
+</div></li>
+
+<li><div id="WHM79">
+W.&nbsp;H.&nbsp;Mills,
+<em>The construction of balanced incomplete block designs</em>, 
+Congress. Numer. 23 (1979), 73-86.
+</div></li>
+
+<li><div id="WHM75">
+W.&nbsp;H.&nbsp;Mills, <em>Two new block designs</em>,
+Utilitas Math. 7 (1975), 73-75.
+</div></li>
+
+<li><div id="CC80">
+M.&nbsp;J.&nbsp;Colbourn, C.&nbsp;J.&nbsp;Colbourn,
+<em>Cyclic Steiner systems having multiplier automorphisms</em>,
+Utilitas Math. 17 (1980), 127-149.
+</div></li>
+
+<li><div id="CC82">
+C.&nbsp;J.&nbsp;Colbourn, M.&nbsp;J.&nbsp;Colbourn,
+<em>On cyclic Steiner systems S(2,6,91)</em>,
+Abstracts Amer. Math. Soc. 2 (1982), no. 5(12), 463.
+</div></li>
+
+<li><div id="KKTVWpre">
+M.&nbsp;Kiermaier, V.&nbsp;Krcadinac, V.&nbsp;D.&nbsp;Tonchev, 
+R.&nbsp;Vlahovic Kruc, A.&nbsp;Wassermann,
+<em>Some new Steiner designs S(2,6,91)</em>,
+preprint, 2025.
+<a href="https://arxiv.org/abs/2504.04293">
+https://arxiv.org/abs/2504.04293</a>
+</div></li>
+
+<li><div id="WHM78">
+W.&nbsp;H.&nbsp;Mills, 
+<em>The construction of balanced incomplete block designs with &lambda;=1</em>,
+Congress. Numer. 20 (1978), 131-148.
+</div></li>
+
+<li><div id="WHM75b">
+W.&nbsp;H.&nbsp;Mills, <em>A new block design</em>, 
+Congress. Numer. 14 (1975) 461-465.
+</div></li>
+
+<li><div id="BNKKS83">
+V.&nbsp;N.&nbsp;Bhat-Nayak, V.&nbsp;D.&nbsp;Kane, 
+W.&nbsp;L.&nbsp;Kocay, R.&nbsp;G.&nbsp;Stanton,
+<em>Settling some BIBD conjectures</em>,
+Ars Combin. 16 (1983), 229–234.
+</div></li>
+
+<li><div id="JT98">
+Z.&nbsp;Janko, V.&nbsp;D.&nbsp;Tonchev,
+<em>New designs with block size 7</em>,
+J. Combin. Theory Ser. A 83 (1998), no. 1, 152-157.
+<a href="https://doi.org/10.1006/jcta.1997.2859">
+https://doi.org/10.1006/jcta.1997.2859</a>
+</div></li>
+
+<li><div id="RM87">
+R.&nbsp;Mathon,
+<em>Constructions for cyclic Steiner 2-designs</em>, 
+in: Combinatorial design theory (eds. C.&nbsp;J.&nbsp;Colbourn,
+R.&nbsp;Mathon), North-Holland Publishing Co., Amsterdam, 1987,
+353-362.
+</div></li>
+
+<li><div id="BB89">
+S.&nbsp;Bagchi, B.&nbsp;Bagchi,
+<em>Designs from pairs of finite fields. I. A cyclic unital U(6) and other 
+regular Steiner 2-designs</em>,
+J. Combin. Theory Ser. A 52 (1989), no. 1, 51-61.
+<a href="https://doi.org/10.1016/0097-3165(89)90061-7">
+https://doi.org/10.1016/0097-3165(89)90061-7</a>
+</div></li>
+
+<li><div id="KV16">
+V.&nbsp;Krcadinac, R.&nbsp;Vlahovic, 
+<em>New quasi-symmetric designs by the Kramer-Mesner method</em>,
+Discrete Math. 339 (2016), no. 12, 2884-2890.
+<a href="https://doi.org/10.1016/j.disc.2016.05.030">
+https://doi.org/10.1016/j.disc.2016.05.030</a>
+</div></li>
+
+<li><div id="GK24">
+S.&nbsp;Goryainov, E.&nbsp;V.&nbsp;Konstantinova,
+<em>Non-canonical maximum cliques without a design structure in the block 
+graphs of 2-designs</em>, Des. Codes Cryptogr. 92 (2024), no. 11, 3665-3675.
+<a href="https://doi.org/10.1007/s10623-024-01459-x">
+https://doi.org/10.1007/s10623-024-01459-x</a>
+</div></li>
+
+</ol>
+
+<hr />
+
+<p>Vedran Krcadinac, <script type="text/javascript">           
+lastmod=new Date (document.lastModified);           
+dan=lastmod.getDate();           
+mjesec=lastmod.getMonth()+1;           
+godina=lastmod.getFullYear();           
+document.write(dan, ".", mjesec, ".", godina, "."); 
+</script></p>  
+
+</body> 
+</html> 

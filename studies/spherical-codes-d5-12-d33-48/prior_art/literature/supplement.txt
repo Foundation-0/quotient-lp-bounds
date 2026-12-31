@@ -1,0 +1,10 @@
+Sloane file pair checks 139 recorded dot products only
+Crawford 306
+Meadows 1860
+Smolen 1199
+Endres 90
+Nyam-Osor 105
+Olivier 3
+Sloane 139
+Additional sources 3702 rows for 7985 targets
+Full tick gains against Cohn 0

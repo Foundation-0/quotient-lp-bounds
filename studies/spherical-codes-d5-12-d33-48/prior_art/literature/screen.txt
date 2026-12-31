@@ -1,0 +1,8 @@
+Checked archived response bodies 27
+Kissing rows 44 including 39 cross-checks with Kravatskiy
+Archive rows coverage gap>=tick 0<gap<tick gap<=0
+Vahteristo 8056 8056 0 494 7562
+Canli 463 3330 0 6 3324
+Kremer 707 7934 0 0 7934
+Historical rows in d=5..12 9226 distinct targets 8056
+Historical rows and Cohn table rows in d=33..48 0

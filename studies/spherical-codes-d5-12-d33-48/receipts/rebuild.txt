@@ -1,0 +1,6 @@
+CPU offline regeneration with replay.sh
+Python 3.14.8
+CUDA_VISIBLE_DEVICES=""
+551 square certificates
+Accepted 462/462. Measures 351.
+PASS. All 371 regenerated files matched byte for byte.
