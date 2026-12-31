@@ -1,0 +1,18 @@
+Tue Dec 29 20:17:26 UTC 2026
+curl: (28) Connection timed out after 12001 milliseconds
+000 http://subspacecodes.uni-bayreuth.de/api/3/10/6/4/ 0
+Tue Dec 29 20:17:38 UTC 2026
+curl: (28) Connection timed out after 12001 milliseconds
+000 http://subspacecodes.uni-bayreuth.de/api/4/10/6/4/ 0
+Tue Dec 29 20:17:50 UTC 2026
+curl: (28) Connection timed out after 12001 milliseconds
+000 http://subspacecodes.uni-bayreuth.de/api/5/10/6/4/ 0
+Tue Dec 29 20:18:02 UTC 2026
+curl: (28) Connection timed out after 12001 milliseconds
+000 https://subspacecodes.uni-bayreuth.de/api/3/10/6/4/ 0
+Tue Dec 29 20:18:14 UTC 2026
+curl: (28) Connection timed out after 12001 milliseconds
+000 https://subspacecodes.uni-bayreuth.de/api/4/10/6/4/ 0
+Tue Dec 29 20:18:26 UTC 2026
+curl: (28) Connection timed out after 12001 milliseconds
+000 https://subspacecodes.uni-bayreuth.de/api/5/10/6/4/ 0

@@ -1,0 +1,114 @@
+Subspace and covering exact replay
+Grassmann duals 164 including 36 sections, covering duals 159
+cover_2_10_1.json size=120 covered=1024/1024
+cover_2_10_2.json size=30 covered=1024/1024
+cover_2_11_2.json size=44 covered=2048/2048
+cover_2_11_3.json size=16 covered=2048/2048
+cover_2_12_2.json size=78 covered=4096/4096
+cover_2_12_4.json size=12 covered=4096/4096
+cover_2_13_1.json size=704 covered=8192/8192
+cover_2_13_2.json size=128 covered=8192/8192
+cover_2_13_3.json size=42 covered=8192/8192
+cover_2_13_4.json size=16 covered=8192/8192
+cover_2_14_1.json size=1408 covered=16384/16384
+cover_2_14_2.json size=248 covered=16384/16384
+cover_2_15_1.json size=2048 covered=32768/32768
+cover_2_15_4.json size=32 covered=32768/32768
+cover_2_16_1.json size=4096 covered=65536/65536
+cover_2_16_4.json size=64 covered=65536/65536
+cover_2_17_1.json size=8192 covered=131072/131072
+cover_2_18_2.json size=2912 covered=262144/262144
+cover_2_19_2.json size=4096 covered=524288/524288
+cover_2_20_3.json size=1984 covered=1048576/1048576
+cover_2_7_1.json size=16 covered=128/128
+cover_2_9_1.json size=62 covered=512/512
+cover_3_11_2.json size=729 covered=177147/177147
+cover_3_4_1.json size=9 covered=81/81
+cover_3_6_1.json size=73 covered=729/729
+cover_3_6_2.json size=17 covered=729/729
+cover_3_7_1.json size=186 covered=2187/2187
+cover_3_7_2.json size=34 covered=2187/2187
+cover_3_8_1.json size=486 covered=6561/6561
+cover_3_8_2.json size=81 covered=6561/6561
+cover_3_9_1.json size=1269 covered=19683/19683
+sub_2_06_4_3.json size=77 pairs_by_intersection_dimension=[840, 2086, 0, 0]
+sub_2_06_4_4.json size=21 pairs_by_intersection_dimension=[0, 0, 210, 0, 0]
+sub_2_06_6_3.json size=9 pairs_by_intersection_dimension=[36, 0, 0, 0]
+sub_2_07_6_3.json size=17 pairs_by_intersection_dimension=[136, 0, 0, 0]
+sub_2_07_6_4.json size=17 pairs_by_intersection_dimension=[0, 136, 0, 0, 0]
+sub_2_08_4_3.json size=1275 pairs_by_intersection_dimension=[660450, 151725, 0, 0]
+sub_2_08_4_4.json size=5021 pairs_by_intersection_dimension=[4218560, 6974280, 1409870, 0, 0]
+sub_2_08_6_3.json size=34 pairs_by_intersection_dimension=[561, 0, 0, 0]
+sub_2_08_6_4.json size=257 pairs_by_intersection_dimension=[4096, 28800, 0, 0, 0]
+sub_2_09_4_3.json size=5694 pairs_by_intersection_dimension=[14673438, 1534533, 0, 0]
+sub_2_09_6_3.json size=73 pairs_by_intersection_dimension=[2628, 0, 0, 0]
+sub_2_09_6_4.json size=1033 pairs_by_intersection_dimension=[292608, 240420, 0, 0, 0]
+sub_2_10_6_3.json size=145 pairs_by_intersection_dimension=[10440, 0, 0, 0]
+sub_2_10_6_4.json size=4173 pairs_by_intersection_dimension=[6727844, 1977034, 0, 0, 0]
+sub_2_11_6_3.json size=290 pairs_by_intersection_dimension=[41905, 0, 0, 0]
+sub_2_12_6_3.json size=585 pairs_by_intersection_dimension=[170820, 0, 0, 0]
+sub_2_13_6_3.json size=1169 pairs_by_intersection_dimension=[682696, 0, 0, 0]
+sub_3_06_4_3.json size=754 pairs_by_intersection_dimension=[154089, 129792, 0, 0]
+sub_3_06_4_4.json size=91 pairs_by_intersection_dimension=[0, 0, 4095, 0, 0]
+sub_3_06_6_3.json size=28 pairs_by_intersection_dimension=[378, 0, 0, 0]
+sub_3_07_4_3.json size=6995 pairs_by_intersection_dimension=[20719164, 3742351, 0, 0]
+sub_3_07_6_3.json size=82 pairs_by_intersection_dimension=[3321, 0, 0, 0]
+sub_3_07_6_4.json size=82 pairs_by_intersection_dimension=[0, 3321, 0, 0, 0]
+sub_3_08_6_3.json size=244 pairs_by_intersection_dimension=[29646, 0, 0, 0]
+sub_3_09_6_3.json size=757 pairs_by_intersection_dimension=[286146, 0, 0, 0]
+sub_4_06_4_4.json size=273 pairs_by_intersection_dimension=[0, 0, 37128, 0, 0]
+sub_4_06_6_3.json size=65 pairs_by_intersection_dimension=[2080, 0, 0, 0]
+sub_4_07_6_3.json size=257 pairs_by_intersection_dimension=[32896, 0, 0, 0]
+sub_4_07_6_4.json size=257 pairs_by_intersection_dimension=[0, 32896, 0, 0, 0]
+sub_4_08_6_3.json size=1025 pairs_by_intersection_dimension=[524800, 0, 0, 0]
+sub_5_06_4_4.json size=651 pairs_by_intersection_dimension=[0, 0, 211575, 0, 0]
+sub_5_06_6_3.json size=126 pairs_by_intersection_dimension=[7875, 0, 0, 0]
+sub_5_07_6_3.json size=626 pairs_by_intersection_dimension=[195625, 0, 0, 0]
+sub_5_07_6_4.json size=626 pairs_by_intersection_dimension=[0, 195625, 0, 0, 0]
+Subspace witnesses 34, matrices 32829, unordered pairs 66118955
+Covering witnesses 31, vectors 2459065, uncovered 0
+REJECT drop q=2 center and resize (uncovered vector)
+REJECT drop q=3 center and resize (uncovered vector)
+REJECT duplicate center (duplicate center)
+REJECT out-of-domain center (word domain)
+REJECT cover size (cardinality)
+REJECT invalid radius (integer domain)
+REJECT unknown field (cover grid)
+REJECT non-integral word (integer domain)
+REJECT dependent row (rank or leading pivot)
+REJECT pivot column (pivot column)
+REJECT perturb nonpivot entry, preserve RREF (pair distance)
+REJECT duplicate plane (pair distance)
+REJECT short row (generator length)
+REJECT bad GF(4) symbol (field element)
+REJECT generator count (cardinality)
+REJECT weaken Grassmann dual (Delsarte sign)
+REJECT negative Grassmann dual (noncanonical or negative rational)
+REJECT section cap (section bound)
+REJECT omitted deficit case (deficit range)
+REJECT wrong lattice gap (conditional variance)
+REJECT wrong cubic minimum (cubic line inequality)
+REJECT stronger unrestricted claim (excluded mass)
+REJECT stronger LMRD claim (restricted LMRD)
+REJECT adic digit (expansion)
+REJECT hole gap (conditional variance)
+REJECT weaken cover dual (cover dual identity)
+REJECT overlap shell (overlap parameters)
+REJECT negative multiplier (noncanonical or negative rational)
+REJECT remove Krawtchouk term (cover dual identity)
+REJECT wrong T (cover dual identity)
+REJECT cover rounding (cover rounding)
+REJECT cyclic cut (cut dependency)
+REJECT invalid pair intercept (unproved pair slope)
+Mutations rejected 33/33
+A lower [('N0-match', 32), ('N0-weaker', 2)]
+A upper [('N0-match', 123), ('N0-weaker', 2), ('N1', 3)]
+A equal proved endpoints 23
+Strict vs pinned sources A 3 10 6 4 532195 558739 558731 N1
+Strict vs pinned sources A 4 10 6 4 16781353 17110273 17110259 N1
+Strict vs pinned sources A 5 10 6 4 244141251 246503751 246503728 N1
+K lower [('N0-match', 46), ('N0-weaker', 112), ('N1', 1)]
+K upper [('N0-match', 31)]
+K equal proved endpoints 5
+Strict vs pinned sources K 2 27 2 380496 524288 380673 N1
+PASS 287 benchmark cells, matching results.csv
