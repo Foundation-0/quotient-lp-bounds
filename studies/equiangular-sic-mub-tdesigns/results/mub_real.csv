@@ -1,0 +1,13 @@
+dimension,lower_N0,upper_OBSTRUCTION,upper_proof
+4,3,3,modulo four
+8,2,2,square gap
+12,2,2,square gap
+16,9,9,traceless symmetric dimension
+20,2,2,square gap
+24,2,2,square gap
+28,2,2,square gap
+32,2,2,square gap
+36,3,3,modulo four
+40,2,2,square gap
+44,2,2,square gap
+48,2,2,square gap

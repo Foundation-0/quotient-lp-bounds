@@ -1,0 +1,12 @@
+{
+  "absolute_sum": "11602101452/27",
+  "auxiliary_equations": 8,
+  "blocks": 18,
+  "constant": "-10553936998963/30",
+  "max_auxiliary_order": 6,
+  "positive_pivots": 271,
+  "remaining_moments": 2291,
+  "scope": "No seven complex MUBs in dimension six",
+  "status": "OBSTRUCTION",
+  "upper": "-94869411976147/270"
+}
