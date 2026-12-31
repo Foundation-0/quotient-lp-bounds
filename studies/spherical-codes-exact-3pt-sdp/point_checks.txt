@@ -1,0 +1,64 @@
+chart 3-14 max dot <= 563950300361/1000000000000
+chart 3-15 max dot <= 296302951463/500000000000
+chart 3-16 max dot <= 612294616483/1000000000000
+chart 3-17 max dot <= 628094415071/1000000000000
+chart 3-26 max dot <= 754278177121/1000000000000
+chart 3-28 max dot <= 386615131169/500000000000
+chart 4-12 max dot <= 250000000001/1000000000000
+chart 4-13 max dot <= 153647826991/500000000000
+chart 4-15 max dot <= 175496087973/500000000000
+chart 4-16 max dot <= 387628177123/1000000000000
+chart 4-19 max dot <= 434258545911/1000000000000
+chart 4-20 max dot <= 434258545911/1000000000000
+chart 4-21 max dot <= 117845214627/250000000000
+chart 5-32 max dot <= 55228842991/125000000000
+chart 5-35 max dot <= 239218964533/500000000000
+chart 6-50 max dot <= 446739131277/1000000000000
+chart 6-57 max dot <= 959581643/2000000000
+chart 7-78 max dot <= 107142857143/250000000000
+chart 7-92 max dot <= 239787475451/500000000000
+ico 12 points 66 pairs 220 triples. Sharp quadratic LP equality on all pairs.
+ico distinct tests 137 67 OK
+cell24 points 24 pairs 276 triples 2024
+cell24 distinct tests 145 75 OK
+e8 points 240 pairs 28680 triples 2275280
+e8 distinct tests 140 77 OK
+t15 cosine bracket width <= 9802951463/500000000000
+t15 points 14 pairs 91 triples 364
+t15 distinct tests 236 431 OK
+t16 cosine bracket width <= 14294616483/1000000000000
+t16 points 15 pairs 105 triples 455
+t16 distinct tests 249 522 OK
+t17 cosine bracket width <= 9094415071/1000000000000
+t17 points 16 pairs 120 triples 560
+t17 distinct tests 267 627 OK
+t28 cosine bracket width <= 8115131169/500000000000
+t28 points 26 pairs 325 triples 2600
+t28 distinct tests 468 2667 OK
+s13 cosine bracket width <= 18647826991/500000000000
+s13 points 12 pairs 66 triples 220
+s13 distinct tests 177 241 OK
+s16 cosine bracket width <= 27628177123/1000000000000
+s16 points 15 pairs 105 triples 455
+s16 distinct tests 246 522 OK
+s19 cosine bracket width <= 29258545911/1000000000000
+s19 points 16 pairs 120 triples 560
+s19 distinct tests 259 627 OK
+s21 cosine bracket width <= 6595214627/250000000000
+s21 points 20 pairs 190 triples 1140
+s21 distinct tests 229 592 OK
+b4 points 21 pairs 210 triples 1330
+b4 distinct tests 347 1397 OK
+b5 points 32 pairs 496 triples 220
+b5 distinct tests 634 287 OK
+b52 points 35 pairs 595 triples 220
+b52 distinct tests 730 287 OK
+b6 points 50 pairs 1225 triples 220
+b6 distinct tests 1356 287 OK
+b62 points 57 pairs 1596 triples 220
+b62 distinct tests 1735 287 OK
+b7 points 78 pairs 3003 triples 220
+b7 distinct tests 145 68 OK
+b72 points 92 pairs 4186 triples 220
+b72 distinct tests 4318 287 OK
+PASS 18 certificates. 64 sampled triples each. Zero violations.
