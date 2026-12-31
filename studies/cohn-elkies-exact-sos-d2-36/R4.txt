@@ -1,0 +1,55 @@
+PASS packing d=02 degree=131 density=exact
+PASS packing d=03 degree=127 density=100-place interval
+PASS packing d=04 degree=255 density=exact
+PASS packing d=05 degree=255 density=100-place interval
+PASS packing d=06 degree=255 density=exact
+PASS packing d=07 degree=255 density=100-place interval
+PASS packing d=08 degree=255 density=exact
+PASS packing d=09 degree=255 density=100-place interval
+PASS packing d=10 degree=255 density=exact
+PASS packing d=11 degree=255 density=100-place interval
+PASS packing d=12 degree=255 density=exact
+PASS packing d=16 degree=255 density=exact
+PASS packing d=20 degree=255 density=exact
+PASS packing d=24 degree=255 density=exact
+PASS packing d=32 degree=255 density=exact
+PASS packing d=36 degree=255 density=exact
+PASS 16 atlas rows, 9 extra witnesses, 3 strictly decreasing threshold sequences
+PASS record and named excess intervals, CE03 and numerical AJ20 conversions
+PASS energy d=02 degree=159 alpha=1/2,1,2 exact lower bounds
+PASS energy d=08 degree=159 alpha=1/2,1,2 exact lower bounds
+PASS energy d=24 degree=159 alpha=1/2,1,2 exact lower bounds
+REJECT Laguerre +1e-30 (P expansion)
+REJECT Laguerre sign flip (P expansion)
+REJECT threshold -1e-12 (-P SOS)
+REJECT threshold zero (threshold)
+REJECT P coefficient (P expansion)
+REJECT Q coefficient (Q expansion)
+REJECT mismatched origins (normalization)
+REJECT zero origins (normalization)
+REJECT Q_sos.plain negative weight (weight)
+REJECT Q_sos.plain polynomial (Q SOS)
+REJECT Q_sos.plain positive weight (Q SOS)
+REJECT Q_sos.shifted negative weight (weight)
+REJECT Q_sos.shifted polynomial (Q SOS)
+REJECT Q_sos.shifted positive weight (Q SOS)
+REJECT minus_P_sos.plain negative weight (weight)
+REJECT minus_P_sos.plain polynomial (-P SOS)
+REJECT minus_P_sos.plain positive weight (-P SOS)
+REJECT minus_P_sos.shifted negative weight (weight)
+REJECT minus_P_sos.shifted polynomial (-P SOS)
+REJECT minus_P_sos.shifted positive weight (-P SOS)
+REJECT zero weight (weight)
+REJECT overdegree square (square degree)
+REJECT even density (density)
+REJECT odd lower endpoint (odd density)
+REJECT odd upper endpoint (odd density)
+REJECT dimension (dimension)
+REJECT degree (degree)
+REJECT noncanonical fraction (unreduced rational)
+REJECT Gaussian alpha (potential)
+REJECT Taylor truncation (Taylor order)
+REJECT energy gap (energy gap)
+REJECT dual energy bound (energy bound)
+PASS 32/32 adversarial mutations rejected
+PASS 34 certificates, integer and Fraction verification complete
