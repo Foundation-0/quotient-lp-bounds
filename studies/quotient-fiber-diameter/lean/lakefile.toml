@@ -1,0 +1,14 @@
+name = "quotient_fiber_diameter"
+version = "0.1.0"
+defaultTargets = ["QuotientFiberDiameter"]
+
+[leanOptions]
+autoImplicit = false
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.33.1"
+
+[[lean_lib]]
+name = "QuotientFiberDiameter"
