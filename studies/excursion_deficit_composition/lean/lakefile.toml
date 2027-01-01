@@ -1,0 +1,7 @@
+name = "excursion_deficit"
+version = "0.1.0"
+defaultTargets = ["ExcursionDeficit"]
+
+[[lean_lib]]
+name = "ExcursionDeficit"
+globs = ["ExcursionDeficit", "ExcursionDeficit.*"]

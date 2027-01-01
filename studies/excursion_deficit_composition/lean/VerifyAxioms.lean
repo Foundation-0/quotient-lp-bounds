@@ -1,0 +1,31 @@
+import ExcursionDeficit
+
+#print axioms ExcursionDeficit.potential_le_walk
+#print axioms ExcursionDeficit.potential_or_negCycle
+#print axioms ExcursionDeficit.excursionBounded_iff
+#print axioms ExcursionDeficit.length_liftList_le
+#print axioms ExcursionDeficit.excursion_walk_bound
+#print axioms ExcursionDeficit.excursion_dichotomy
+#print axioms ExcursionDeficit.infeasible_iff_short_refutingCycle
+#print axioms ExcursionDeficit.excursion_bound_attained
+#print axioms ExcursionDeficit.excursionPotential_antitone
+#print axioms ExcursionDeficit.zero_horizon_feasible
+#print axioms ExcursionDeficit.excursionBounded_zero_iff
+#print axioms ExcursionDeficit.long_excursion_closes_cycle
+#print axioms ExcursionDeficit.potential_iff_of_covered
+#print axioms ExcursionDeficit.potential_iff_long_horizon
+#print axioms ExcursionDeficit.refutingCycle_defeats_bound
+#print axioms ExcursionDeficit.uniformBound_iff_potential
+#print axioms ExcursionDeficit.no_uniformBound_iff_refutingCycle
+#print axioms ExcursionDeficit.negArchimedean_int
+#print axioms ExcursionDeficit.negArchimedean_rat
+#print axioms ExcursionDeficit.excursion_deficit_composition
+#print axioms ExcursionDeficit.zeroSelfLoop_deficit_composition
+#print axioms ExcursionDeficit.refutingCycle_length_tight
+#print axioms ExcursionDeficit.dipPotential_ok
+#print axioms ExcursionDeficit.dip_no_potential
+#print axioms ExcursionDeficit.dip_bound
+#print axioms ExcursionDeficit.dip_attained
+#print axioms ExcursionDeficit.badTriangle_refutes
+#print axioms ExcursionDeficit.badTriangle_infeasible
+#print axioms ExcursionDeficit.badTriangle_unbounded
