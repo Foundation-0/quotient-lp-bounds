@@ -1,0 +1,12 @@
+name = "f4_hermitian_bounds"
+version = "0.1.0"
+defaultTargets = ["F4HermitianBounds"]
+
+[leanOptions]
+warningAsError = true
+autoImplicit = false
+maxHeartbeats = 400000
+
+[[lean_lib]]
+name = "F4HermitianBounds"
+roots = ["F4HermitianBounds"]
