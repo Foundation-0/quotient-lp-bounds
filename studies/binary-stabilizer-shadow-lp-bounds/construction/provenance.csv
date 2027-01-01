@@ -1,0 +1,137 @@
+n,k,d,lo,hi,method,zenodo,details
+14,3,4,4,5,orbit,,"11,11,13,3,3 7 7 at 1806 (16 commuting)"
+17,5,5,4,5,published,23303035,code_17_5_5.txt
+17,6,4,4,5,projection,23303035,17 sites kernel 3194
+18,3,6,5,6,published,23481970,code_18_3_6.txt
+19,3,6,5,6,published,23303035,code_19_3_6.txt
+19,10,4,3,4,orbit,,"73,3,3,3 9 9 1 at 45015 (465 commuting)"
+20,7,5,4,5,published,23481970,code_20_7_5.txt
+20,11,4,3,4,orbit,,1023 10 10 at 15457 (965 commuting)
+21,8,5,4,5,published,23303035,code_21_8_5.txt
+21,12,4,3,4,published,23295497,q21_12_4.txt
+22,9,5,4,5,omar,,omar.txt baseline_22_9_5
+22,13,4,3,4,published,23295497,q22_13_4.txt
+23,3,7,6,8,published,23303035,code_23_3_7.txt
+23,9,5,4,6,published,23303035,code_23_9_5.txt
+23,10,5,4,5,published,23303035,code_23_10_5.txt
+24,4,7,6,8,published,23303035,code_24_4_7.txt
+24,7,6,5,7,published,23303035,code_24_7_6.txt
+24,8,6,5,6,published,23303035,code_24_8_6.txt
+24,15,4,3,4,published,23295497,q24_15_4.txt
+25,7,6,5,7,published,23303035,code_25_7_6.txt
+25,8,6,5,7,chain,23303035,from 24 8 add 0 checks then 1 frozen sites
+25,13,4,4,5,orbit,,"31,31,3,3,3,3 5 5 5 5 5 at 258340 (20 commuting)"
+26,14,4,4,5,orbit,,8191 13 13 at 22 (1 commuting)
+28,19,4,3,4,published,23295497,q28_19_4.txt
+31,10,7,6,8,published,25748558,code_31_10_7.txt
+33,11,7,6,8,quasitwisted,,33 11 7 1 3720901 1316 4181119 3281127
+34,11,7,6,9,chain,,from 33 11 add 0 checks then 1 frozen sites
+34,12,7,6,8,published,23481970,code_34_12_7.txt
+36,26,4,3,4,cap,,arXiv 0905.1059
+37,26,4,3,4,restriction,23295497,65 sites keep 0x1fcffffe9f4f at 170
+38,14,7,6,9,published,23303035,code_38_14_7.txt
+38,28,4,3,4,cap,,arXiv 0905.1059
+39,28,4,3,4,restriction,23295497,65 sites keep 0x7fde6ebcff773 at 5451
+40,16,7,6,9,published,23481970,code_40_16_7.txt
+41,16,7,6,9,published,23481970,code_41_16_7.txt
+41,17,7,6,9,omar,,omar.txt q2_p7_41_17_7
+43,23,6,5,7,published,23481970,code_43_23_6.txt
+43,32,4,3,4,orbit,,"1237,3 21 21 1 at 37826 (6652 commuting)"
+45,34,4,3,4,published,23295497,q45_34_4.txt
+47,36,4,3,4,published,23295497,q47_36_4.txt
+48,29,6,5,6,published,25748558,code_48_29_6.txt
+49,29,6,5,7,omar,,omar.txt q2_p7_49_29_6
+49,38,4,3,4,published,23295497,q49_38_4.txt
+50,29,6,5,7,chain,25748558,from 48 29 add 0 checks then 2 frozen sites
+50,30,6,5,7,omar,,omar.txt q2_p7_50_30_6
+51,30,6,5,7,chain,,from 50 30 add 0 checks then 1 frozen sites
+51,40,4,3,4,published,23295497,q51_40_4.txt
+52,30,6,5,8,published,23481970,code_52_30_6.txt
+52,31,6,5,7,chain,,from 52 32 add 1 checks then 0 frozen sites
+52,32,6,5,7,omar,,omar.txt q2_p7_52_32_6
+52,41,4,3,4,published,23295497,q52_41_4.txt
+53,30,6,5,8,published,23481970,code_53_30_6.txt
+53,31,6,5,8,published,23481970,code_53_31_6.txt
+53,32,6,5,7,chain,,from 52 32 add 0 checks then 1 frozen sites
+53,37,5,4,6,published,23481970,code_53_37_5.txt
+53,42,4,3,4,restriction,23295497,65 sites keep 0x371bbddeffffffff at 9942709
+54,43,4,3,4,published,23295497,q54_43_4.txt
+55,33,6,5,8,published,23481970,code_55_33_6.txt
+55,44,4,3,4,published,23295497,q55_44_4.txt
+56,35,6,5,7,chain,,from 56 36 add 1 checks then 0 frozen sites
+56,36,6,5,7,omar,,omar10.txt rec_56_36_6
+57,35,6,5,8,published,23481970,code_57_35_6.txt
+57,36,6,5,7,chain,,from 56 36 add 0 checks then 1 frozen sites
+57,46,4,3,4,restriction,23295497,65 sites keep 0x7b3dbfdfffffffff at 21538474
+58,36,6,5,8,published,23481970,code_58_36_6.txt
+58,47,4,3,4,published,25751214,n58_k47_d4.txt
+59,36,6,5,8,published,23481970,code_59_36_6.txt
+59,37,6,5,8,published,23481970,code_59_37_6.txt
+59,48,4,3,4,published,25751214,n59_k48_d4.txt
+60,39,6,5,7,chain,,from 60 40 add 1 checks then 0 frozen sites
+60,40,6,5,6,omar,,omar10.txt rec_60_40_6
+60,49,4,3,4,published,23481970,code_60_49_4.txt
+61,39,6,5,7,omar,,omar.txt q2_p7_61_39_6
+61,40,6,5,7,chain,,from 60 40 add 0 checks then 1 frozen sites
+63,52,4,3,4,published,23481970,code_63_52_4.txt
+65,54,4,3,4,published,23295497,q65_54_4.txt
+68,46,6,5,7,published,25748558,code_68_46_6.txt
+69,46,6,5,8,chain,25748558,from 68 46 add 0 checks then 1 frozen sites
+78,56,6,5,7,omar,,omar10.txt rec_78_56_6
+79,56,6,5,7,chain,,from 78 56 add 0 checks then 1 frozen sites
+80,58,6,5,7,omar,,omar10.txt rec_80_58_6
+81,58,6,5,7,chain,,from 80 58 add 0 checks then 1 frozen sites
+107,95,4,3,4,published,25751214,n107_k95_d4.txt
+109,97,4,3,4,published,25751214,n109_k97_d4.txt
+122,109,4,3,4,published,25751214,n122_k109_d4.txt
+123,110,4,3,4,published,25751214,n123_k110_d4.txt
+124,111,4,3,4,published,25751214,n124_k111_d4.txt
+125,112,4,3,4,published,25751214,n125_k112_d4.txt
+128,115,4,3,4,published,25751214,n128_k115_d4.txt
+129,116,4,3,4,published,25751214,n129_k116_d4.txt
+130,117,4,3,4,published,25751214,n130_k117_d4.txt
+131,118,4,3,4,published,25751214,n131_k118_d4.txt
+132,119,4,3,4,published,25751214,n132_k119_d4.txt
+133,120,4,3,4,published,25751214,n133_k120_d4.txt
+134,121,4,3,4,published,25751214,n134_k121_d4.txt
+135,115,5,4,6,omar,,omar9.txt rec_135_115_5
+135,122,4,3,4,published,25751214,n135_k122_d4.txt
+136,123,4,3,4,published,25751214,n136_k123_d4.txt
+137,124,4,3,4,published,25751214,n137_k124_d4.txt
+138,125,4,3,4,published,25751214,n138_k125_d4.txt
+139,126,4,3,4,published,25751214,n139_k126_d4.txt
+140,127,4,3,4,published,25751214,n140_k127_d4.txt
+141,128,4,3,4,published,25751214,n141_k128_d4.txt
+142,129,4,3,4,published,25751214,n142_k129_d4.txt
+143,130,4,3,4,published,25751214,n143_k130_d4.txt
+144,131,4,3,4,published,25751214,n144_k131_d4.txt
+145,132,4,3,4,published,25751214,n145_k132_d4.txt
+146,133,4,3,4,published,25751214,n146_k133_d4.txt
+147,134,4,3,4,published,25751214,n147_k134_d4.txt
+148,135,4,3,4,published,25751214,n148_k135_d4.txt
+149,136,4,3,4,published,25751214,n149_k136_d4.txt
+150,137,4,3,4,published,25751214,n150_k137_d4.txt
+151,138,4,3,4,published,25751214,n151_k138_d4.txt
+152,139,4,3,4,published,25751214,n152_k139_d4.txt
+153,140,4,3,4,published,25751214,n153_k140_d4.txt
+154,141,4,3,4,published,25751214,n154_k141_d4.txt
+155,142,4,3,4,published,25751214,n155_k142_d4.txt
+156,143,4,3,4,published,25751214,n156_k143_d4.txt
+157,144,4,3,4,published,25751214,n157_k144_d4.txt
+158,145,4,3,4,published,25751214,n158_k145_d4.txt
+159,146,4,3,4,published,25751214,n159_k146_d4.txt
+160,147,4,3,4,published,25751214,n160_k147_d4.txt
+161,148,4,3,4,published,25751214,n161_k148_d4.txt
+162,149,4,3,4,published,25751214,n162_k149_d4.txt
+163,150,4,3,4,published,25751214,n163_k150_d4.txt
+164,151,4,3,4,published,25751214,n164_k151_d4.txt
+165,152,4,3,4,published,25751214,n165_k152_d4.txt
+166,153,4,3,4,published,25751214,n166_k153_d4.txt
+167,154,4,3,4,published,25751214,n167_k154_d4.txt
+168,155,4,3,4,published,25751214,n168_k155_d4.txt
+169,156,4,3,4,published,25751214,n169_k156_d4.txt
+170,157,4,3,4,published,25751214,n170_k157_d4.txt
+207,185,5,4,6,omar,,omar9.txt rec_207_185_5
+210,188,5,4,6,omar,,omar9.txt rec_210_188_5
+217,195,5,4,6,omar,,omar9.txt rec_217_195_5
+218,196,5,4,6,omar,,omar9.txt rec_218_196_5

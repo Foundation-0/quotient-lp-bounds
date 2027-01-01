@@ -1,0 +1,9 @@
+Fixtures 11 published rays 399 published consequences 1355
+Table 33152 open 29459 positive-k 29228
+Direct frontier 74 local proofs 99 shadow splits 34
+Strict upper 1430 N0 1363 N1 candidates 67 gain 3456
+Strict lower 132 N0 132 N1 candidates 0 gain 132
+Two-sided closures 137 N0 91 N1 candidates 46
+Changed cells 1562 open remaining 29322
+Adversarial mutations rejected 23 of 23
+PASS exact binary stabilizer verification
