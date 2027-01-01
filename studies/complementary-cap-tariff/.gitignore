@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+r4-default.txt
+r4-optimized.txt
+r4-warnings.txt
+VERIFICATION.txt

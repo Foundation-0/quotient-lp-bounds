@@ -1,0 +1,5 @@
+instance	remaining	blocks	optimum	delta	full_ns	presolve_solve_lift_ns
+soko_iii14_transmutation_repair	40	0	155	0	1523970	2742698
+hardin_strip_w4_antidiag_edit_bound	48	0	717/2	0	2769819	4485285
+multi_agent_cyclic_switch_partition	32	0	80	0	1526869	2541729
+deep_zero_weight_chain_2000	1998	1	0	0	34232492	73726741
