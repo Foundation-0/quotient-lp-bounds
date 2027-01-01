@@ -1,0 +1,4 @@
+PASS 2 [('binary bias', 11289), ('elementary residual', 2), ('exact LP', 11307), ('models', 11301)]
+PASS 7 [('elementary residual', 16), ('exact LP', 3627), ('line price', 1), ('models', 3623)]
+PASS 8 [('elementary residual', 8), ('exact LP', 6501), ('models', 6477)]
+PASS 9 [('elementary residual', 24), ('exact LP', 6650), ('line price', 1), ('models', 6631), ('subfield support', 5)]
