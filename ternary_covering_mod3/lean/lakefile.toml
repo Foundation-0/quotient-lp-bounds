@@ -1,0 +1,5 @@
+name = "TernaryCoveringMod3"
+defaultTargets = ["TernaryCoveringMod3"]
+
+[[lean_lib]]
+name = "TernaryCoveringMod3"
