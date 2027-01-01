@@ -1,0 +1,435 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Quotient LP bounds: exact proofs from folded problems</title>
+<meta name="description" content="How symmetry folds a large linear program into a small one, with exact certificates for codes, sphere packings and graphs that anyone can recheck.">
+<link rel="canonical" href="https://foundation-0.github.io/quotient-lp-bounds/">
+<meta name="theme-color" content="#0b2733">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Quotient LP bounds">
+<meta property="og:title" content="Fold the problem. Keep the proof.">
+<meta property="og:description" content="How symmetry folds a large linear program into a small one, with exact certificates for codes, sphere packings and graphs that anyone can recheck.">
+<meta property="og:url" content="https://foundation-0.github.io/quotient-lp-bounds/">
+<meta property="og:image" content="https://foundation-0.github.io/quotient-lp-bounds/assets/card.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Fold the problem. Keep the proof. The 64 corners of a six-dimensional cube above the seven classes they fold into.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Fold the problem. Keep the proof.">
+<meta name="twitter:description" content="How symmetry folds a large linear program into a small one, with exact certificates for codes, sphere packings and graphs that anyone can recheck.">
+<meta name="twitter:image" content="https://foundation-0.github.io/quotient-lp-bounds/assets/card.png">
+<meta name="twitter:image:alt" content="Fold the problem. Keep the proof. The 64 corners of a six-dimensional cube above the seven classes they fold into.">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/stix-two-text.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/hanken-grotesk.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/site.css">
+<script>document.documentElement.classList.add("js")</script>
+<script src="assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <div class="wrap">
+    <a class="mark" href="#top" aria-label="Quotient LP bounds, top of page">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M5 7L16 16L5 25M5 16H27" fill="none" stroke="#7fb4c5" stroke-width="1.8"/><circle cx="5" cy="7" r="3" fill="#cfe6ee"/><circle cx="5" cy="16" r="3" fill="#cfe6ee"/><circle cx="5" cy="25" r="3" fill="#cfe6ee"/><circle cx="26" cy="16" r="5" fill="#f39a6b"/></svg>
+      Quotient LP bounds
+    </a>
+    <button class="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav class="nav" id="nav" aria-label="Page">
+      <ul>
+        <li><a href="#example">Example</a></li>
+        <li><a href="#results">Results</a></li>
+        <li><a href="#certificates">Certificates</a></li>
+        <li><a href="#open">Open questions</a></li>
+        <li><a href="#studies">Studies</a></li>
+        <li><a href="https://github.com/Foundation-0/quotient-lp-bounds">GitHub</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+<div class="hero" id="top">
+  <div class="wrap">
+    <div>
+      <h1><span>Fold the problem.</span> <span>Keep the proof.</span></h1>
+      <p class="lede">A linear program can bound things nobody can list one by one. When many of its states play the same role, they fold into a single class and the program becomes small. This repository collects bounds found this way and by related exact methods, each with a proof a short program can recheck.</p>
+      <p class="acts"><a class="btn main" href="#example">Work through an example</a><a class="btn" href="#results">See the results</a></p>
+    </div>
+    <figure class="fold">
+      <svg id="fold-svg" viewBox="0 0 760 440" role="img" aria-label="The 64 corners of a six-dimensional cube in seven columns of 1, 6, 15, 20, 15, 6 and 1. Folding draws each column together into one class."><text x="380" y="220" style="fill:#a9c6d1">1, 6, 15, 20, 15, 6, 1</text></svg>
+      <div class="foldctl">
+        <label for="fold-range">Fold</label>
+        <input id="fold-range" type="range" min="0" max="100" step="1" value="0">
+        <output id="fold-out" for="fold-range">64 states</output>
+      </div>
+      <figcaption>The 64 corners of a six-dimensional cube, grouped by distance from one corner.</figcaption>
+    </figure>
+  </div>
+</div>
+
+<section id="example" aria-labelledby="h-ex">
+  <div class="wrap">
+    <h2 id="h-ex">Sixteen states, five classes</h2>
+    <p class="intro">Take all sixteen words of four bits. One step flips one bit and costs 1. How cheaply can you get from 1111 to 0000? <strong>The answer is clearly 4.</strong> What matters here is how a linear program proves it, and how folding makes the proof shorter.</p>
+
+    <div class="steps" role="tablist" aria-label="Steps of the example">
+      <button type="button" role="tab" id="t1" aria-controls="p1" aria-selected="true"><b>1</b>Write it down</button>
+      <button type="button" role="tab" id="t2" aria-controls="p2" aria-selected="false" tabindex="-1"><b>2</b>Find the symmetry</button>
+      <button type="button" role="tab" id="t3" aria-controls="p3" aria-selected="false" tabindex="-1"><b>3</b>Fold</button>
+      <button type="button" role="tab" id="t4" aria-controls="p4" aria-selected="false" tabindex="-1"><b>4</b>Certify</button>
+    </div>
+    <div class="two stage">
+      <div>
+        <div class="panel" role="tabpanel" id="p1" aria-labelledby="t1" tabindex="0">
+          <h3>Give every word a height</h3>
+          <p>Fix the height of 0000 at 0. Along any step from <em class="v">u</em> to <em class="v">v</em>, let the height drop by at most the cost: <span class="math"><i>h</i>(<i>u</i>) − <i>h</i>(<i>v</i>) ≤ 1</span>.</p>
+          <p>Any heights that obey this rule give a lower bound: the height of 1111 can’t exceed the true cost. The linear program looks for the tallest 1111.</p>
+          <dl class="count"><div><dt>heights</dt><dd>16</dd></div><div><dt>inequalities</dt><dd>64</dd></div></dl>
+          <p class="row"><button type="button" class="btn" data-next="1">Next: find the symmetry</button></p>
+        </div>
+        <div class="panel" role="tabpanel" id="p2" aria-labelledby="t2" tabindex="0">
+          <h3>Shuffle the bit positions</h3>
+          <p>Reordering the four positions sends steps to steps and leaves 0000 and 1111 alone. There are 24 reorderings. Try two of them and watch which words can trade places.</p>
+          <p class="row"><button type="button" class="btn" id="swap">Swap bits 1 and 2</button><button type="button" class="btn" id="turn">Move bit 1 to the end</button></p>
+          <p class="src" id="perm-note" role="status" style="min-height:3.2em"></p>
+          <p>A word never leaves its row. Each row holds the words with the same number of 1s, and that is one class.</p>
+          <p class="row"><button type="button" class="btn" data-next="2">Next: fold</button></p>
+        </div>
+        <div class="panel" role="tabpanel" id="p3" aria-labelledby="t3" tabindex="0">
+          <h3>One height per row is enough</h3>
+          <p>Take any valid heights and average them over all 24 reorderings. The average still obeys every inequality, and 1111 keeps its height. It is also the same across each row.</p>
+          <p>So restricting to one height per row loses nothing. That is the whole idea of symmetry reduction.</p>
+          <dl class="count"><div><dt>heights</dt><dd>5</dd></div><div><dt>inequalities</dt><dd>8</dd></div></dl>
+          <p class="row"><button type="button" class="btn" data-next="3">Next: certify</button></p>
+        </div>
+        <div class="panel" role="tabpanel" id="p4" aria-labelledby="t4" tabindex="0">
+          <h3>Two lists of numbers finish it</h3>
+          <p>The heights 0, 1, 2, 3, 4 obey every inequality, so the cost is <strong>at least 4</strong>. One unit of flow down the chain costs 4, so no valid heights can reach <strong>above 4</strong>.</p>
+          <p>The totals agree, so both are optimal. A reader needs only to check the inequalities and add. To unfold, set <span class="math"><i>h</i>(<i>w</i>)</span> to the number of 1s in <em class="v">w</em>.</p>
+          <dl class="count"><div><dt>best height</dt><dd>4</dd></div><div><dt>cost of the flow</dt><dd>4</dd></div></dl>
+          <p class="row"><a class="btn" href="#codes">Next: bound a code</a></p>
+        </div>
+        <noscript><p class="src">The four steps are shown together because JavaScript is off. The picture needs it.</p></noscript>
+      </div>
+      <figure class="cube">
+        <svg id="cube-svg" viewBox="0 0 400 430" role="img" aria-labelledby="cube-desc"></svg>
+        <figcaption class="vh" id="cube-desc">Sixteen four-bit words in five rows by number of ones.</figcaption>
+      </figure>
+    </div>
+
+    <div class="aside">
+      <h3>When the grouping isn’t a symmetry</h3>
+      <p>Any grouping still gives a valid lower bound if every real step maps to a step in the small graph that costs no more, or stays inside one class. The bound can be weaker, though. In one 79-state puzzle room with true cost 19, the best single grouping proves 8. Using four groupings one after another proves as much as 15, depending on the order. <span class="src"><a href="https://github.com/Foundation-0/quotient-lp-bounds/blob/abc7ebd26f697d02d82811146b106bbb61c562be/PROOF.md">Proof, section 1</a> and <a href="https://github.com/Foundation-0/quotient-lp-bounds/blob/abc7ebd26f697d02d82811146b106bbb61c562be/studies/expedition-farkas-peeling/README.md">puzzle-room benchmark</a></span></p>
+    </div>
+  </div>
+</section>
+
+<section id="codes" aria-labelledby="h-codes">
+  <div class="wrap">
+    <h2 id="h-codes">The same fold limits the size of a code</h2>
+    <p class="intro">Now collect as many of the sixteen words as you can, with one rule: any two must differ in at least two positions. In the picture, <strong>no two chosen words may share a line.</strong></p>
+    <div class="two">
+      <figure>
+        <div class="board" id="board" role="group" aria-label="Four-bit words. Select words to build a code."><svg viewBox="0 0 400 430" aria-hidden="true"></svg></div>
+      </figure>
+      <div>
+        <p class="tally"><strong id="size">0</strong> words chosen, ceiling 8</p>
+        <div class="meter" id="meter" aria-hidden="true"></div>
+        <p class="verdict" id="verdict" role="status">Pick words in the picture. Two words joined by a line are too close.</p>
+        <p class="row"><button type="button" class="btn" id="even">Show eight that work</button><button type="button" class="btn" id="clear">Clear</button></p>
+        <div class="scroll small" tabindex="0" role="region" aria-label="Distance table">
+          <table>
+            <caption>Average number of chosen words at each distance from a chosen word, counting itself</caption>
+            <thead><tr><th scope="col">Distance</th><th scope="col" class="num">0</th><th scope="col" class="num">1</th><th scope="col" class="num">2</th><th scope="col" class="num">3</th><th scope="col" class="num">4</th><th scope="col" class="num">Total</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Average</th><td class="num" id="a0">0</td><td class="num" id="a1">0</td><td class="num" id="a2">0</td><td class="num" id="a3">0</td><td class="num" id="a4">0</td><td></td></tr>
+              <tr><th scope="row">Weight</th><td class="num">8</td><td class="num">3</td><td class="num">0</td><td class="num">−1</td><td class="num">0</td><td></td></tr>
+              <tr><th scope="row">Product</th><td class="num" id="pr0">0</td><td class="num" id="pr1">0</td><td class="num" id="pr2">0</td><td class="num" id="pr3">0</td><td class="num" id="pr4">0</td><td class="num"><strong id="ptotal">0</strong></td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+    <div class="aside">
+      <h3>Why 8 is the ceiling</h3>
+      <div>
+        <p>Every pair of words folds to one number, its distance, so a code becomes five averages. Philippe Delsarte showed in 1973 that certain weighted sums of these averages are sums of squares and can’t be negative. Here they combine into the weights <span class="math">(2 − <i>i</i>)(4 − <i>i</i>)</span> at distance <em class="v">i</em>. The total of the products is then always at least the size of the code.</p>
+        <p style="margin-top:.9rem">If no two words are at distance 1, the only positive term is the first, which is 8. So no valid code has more than 8 words, and eight words reach it.</p>
+        <p class="src" style="margin-top:.9rem">This small case is for teaching. The repository certifies the same pattern at lengths 8, 12, 16 and 20, with ceilings 16, 24, 32 and 40: <a href="https://github.com/Foundation-0/quotient-lp-bounds/blob/abc7ebd26f697d02d82811146b106bbb61c562be/studies/exact_farkas_delsarte_bench/REPORT.md">Delsarte benchmark, section 2.1</a>.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="results" aria-labelledby="h-res">
+  <div class="wrap">
+    <h2 id="h-res">What the certificates establish</h2>
+    <p class="intro">The results come in three kinds: values that are fully settled, bounds that leave a gap, and candidate improvements. They are listed in that order, from the most established to the least.</p>
+
+    <div class="sub">
+      <h3>Settled values, proved again exactly</h3>
+      <p>In each row an upper bound meets a known construction, so the value is exact. All of these were known before. What the repository adds is a certificate in exact arithmetic.</p>
+      <div class="scroll" style="overflow-x:visible">
+        <table class="stack">
+          <thead><tr><th scope="col">Quantity</th><th scope="col" class="num">Exact value</th><th scope="col">Nothing larger</th><th scope="col">Reached by</th><th scope="col">Source</th></tr></thead>
+          <tbody>
+          <tr><th scope="row"><span class="math"><i>A</i>(4, ½)</span><br>Most points on the sphere in 4 dimensions, at least 60° apart</th><td class="num big" data-l="Exact value">24</td><td data-l="Nothing larger"><span>Three-point bound 24.74, rounded down</span></td><td data-l="Reached by"><span>The 24-cell</span></td><td data-l="Source"><a href="https://github.com/Foundation-0/quotient-lp-bounds/blob/abc7ebd26f697d02d82811146b106bbb61c562be/studies/spherical-codes-exact-3pt-sdp/REPORT.md">Three-point study</a></td></tr>
+          <tr><th scope="row"><span class="math"><i>A</i>(8, ½)</span><br>The same question in 8 dimensions</th><td class="num big" data-l="Exact value">240</td><td data-l="Nothing larger"><span>Linear-programming bound, exactly 240</span></td><td data-l="Reached by"><span>The E<sub>8</sub> roots</span></td><td data-l="Source"><a href="https://github.com/Foundation-0/quotient-lp-bounds/blob/abc7ebd26f697d02d82811146b106bbb61c562be/studies/spherical-codes-exact-3pt-sdp/certificates/e8.json">Certificate e8</a></td></tr>
+          <tr><th scope="row"><span class="math"><i>A</i>(24, 8, 8)</span><br>Words of length 24 with eight 1s, differing in at least 8 places</th><td class="num big" data-l="Exact value">759</td><td data-l="Nothing larger"><span>Certified upper bound</span></td><td data-l="Reached by"><span>The Witt design blocks</span></td><td data-l="Source"><a href="https://github.com/Foundation-0/quotient-lp-bounds/blob/abc7ebd26f697d02d82811146b106bbb61c562be/studies/classical-codes-terwilliger-sdp/CLASSICAL_TERWILLIGER_REPORT.md">Classical codes report</a></td></tr>
+          <tr><th scope="row"><span class="math"><i>A</i>(24, 8)</span><br>Binary words of length 24 differing in at least 8 places</th><td class="num big" data-l="Exact value">4096</td><td data-l="Nothing larger"><span>Certified upper bound</span></td><td data-l="Reached by"><span>The extended Golay code</span></td><td data-l="Source"><a href="https://github.com/Foundation-0/quotient-lp-bounds/blob/abc7ebd26f697d02d82811146b106bbb61c562be/studies/classical-codes-terwilliger-sdp/certificates/H2-24-8.json">Certificate H2-24-8</a></td></tr>
+          <tr><th scope="row"><span class="math"><i>A</i><sub>3</sub>(12, 6)</span><br>Three-letter words of length 12 differing in at least 6 places</th><td class="num big" data-l="Exact value">729</td><td data-l="Nothing larger"><span>Certified upper bound</span></td><td data-l="Reached by"><span>The extended ternary Golay code</span></td><td data-l="Source"><a href="https://github.com/Foundation-0/quotient-lp-bounds/blob/abc7ebd26f697d02d82811146b106bbb61c562be/studies/classical-codes-terwilliger-sdp/certificates/H3-12-6.json">Certificate H3-12-6</a></td></tr>
+          <tr><th scope="row"><span class="math"><i>A</i>(16, 8)</span><br>Binary words of length 16 differing in at least 8 places</th><td class="num big" data-l="Exact value">32</td><td data-l="Nothing larger"><span>Linear-programming bound, zero gap</span></td><td data-l="Reached by"><span>The Reed–Muller code RM(1,&nbsp;4)</span></td><td data-l="Source"><a href="https://github.com/Foundation-0/quotient-lp-bounds/blob/abc7ebd26f697d02d82811146b106bbb61c562be/studies/exact_farkas_delsarte_bench/REPORT.md">Delsarte benchmark</a></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <div class="sub">
+      <h3>Sphere packing: tight in three dimensions, loose in others</h3>
+      <p>The Cohn–Elkies linear program limits how densely equal spheres can fill space. The chart divides each certified bound by the density of the best packing on record. At 1× they agree.</p>
+      <p class="legend" aria-hidden="true"><span><i></i>Bound meets the record</span><span><i class="b"></i>Bound is above the record</span></p>
+      <div class="chart" id="pack-chart"></div>
+      <p class="src">The scale doubles at each line. A gap here doesn’t mean the question is open: in dimension 3 the packing is settled by <a href="https://arxiv.org/abs/1501.02155">a different proof</a>, and this method still leaves 5.3%. Source: <a href="https://github.com/Foundation-0/quotient-lp-bounds/blob/abc7ebd26f697d02d82811146b106bbb61c562be/studies/cohn-elkies-exact-sos-d2-36/REPORT.md">packing report</a> and <a href="https://github.com/Foundation-0/quotient-lp-bounds/blob/abc7ebd26f697d02d82811146b106bbb61c562be/studies/cohn-elkies-exact-sos-d2-36/results/sphere_packing_atlas.csv">data</a>.</p>
+      <details>
+        <summary>Packing values as a table</summary>
+        <div class="scroll small" tabindex="0" role="region" aria-label="Packing values">
+          <table id="pack-table">
+            <caption>Densities are rounded for display. Each dimension links to its certificate.</caption>
+            <thead><tr><th scope="col">Dimension</th><th scope="col">Record packing</th><th scope="col" class="num">Record density</th><th scope="col" class="num">Certified bound</th><th scope="col" class="num">Bound over record</th></tr></thead>
+            <tbody>
+            <tr data-d="2" data-e="8.01075e-75" data-met="1" data-rec="A2" data-show="1 part in 10^74"><th scope="row"><a href="https://github.com/Foundation-0/quotient-lp-bounds/blob/abc7ebd26f697d02d82811146b106bbb61c562be/studies/cohn-elkies-exact-sos-d2-36/certificates/d02.json">2</a></th><td>A2</td><td class="num">0.9069</td><td class="num">0.9069</td><td class="num">below 10<sup>−74</sup></td></tr>
+            <tr data-d="3" data-e="0.0530281" data-met="0" data-rec="D3" data-show=""><th scope="row"><a href="https://github.com/Foundation-0/quotient-lp-bounds/blob/abc7ebd26f697d02d82811146b106bbb61c562be/studies/cohn-elkies-exact-sos-d2-36/certificates/d03.json">3</a></th><td>D3</td><td class="num">0.7405</td><td class="num">0.7797</td><td class="num">5.3%</td></tr>
+            <tr data-d="4" data-e="0.0500197" data-met="0" data-rec="D4" data-show=""><th scope="row"><a href="https://github.com/Foundation-0/quotient-lp-bounds/blob/abc7ebd26f697d02d82811146b106bbb61c562be/studies/cohn-elkies-exact-sos-d2-36/certificates/d04.json">4</a></th><td>D4</td><td class="num">0.6169</td><td class="num">0.6477</td><td class="num">5.0%</td></tr>
+            <tr data-d="5" data-e="0.128364" data-met="0" data-rec="D5" data-show=""><th scope="row"><a href="https://github.com/Foundation-0/quotient-lp-bounds/blob/abc7ebd26f697d02d82811146b106bbb61c562be/studies/cohn-elkies-exact-sos-d2-36/certificates/d05.json">5</a></th><td>D5</td><td class="num">0.4653</td><td class="num">0.525</td><td class="num">12.8%</td></tr>
+            <tr data-d="6" data-e="0.119925" data-met="0" data-rec="E6" data-show=""><th scope="row"><a href="https://github.com/Foundation-0/quotient-lp-bounds/blob/abc7ebd26f697d02d82811146b106bbb61c562be/studies/cohn-elkies-exact-sos-d2-36/certificates/d06.json">6</a></th><td>E6</td><td class="num">0.3729</td><td class="num">0.4177</td><td class="num">12.0%</td></tr>
+            <tr data-d="7" data-e="0.108899" data-met="0" data-rec="E7" data-show=""><th scope="row"><a href="https://github.com/Foundation-0/quotient-lp-bounds/blob/abc7ebd26f697d02d82811146b106bbb61c562be/studies/cohn-elkies-exact-sos-d2-36/certificates/d07.json">7</a></th><td>E7</td><td class="num">0.2953</td><td class="num">0.3275</td><td class="num">10.9%</td></tr>
+            <tr data-d="8" data-e="2.49469e-19" data-met="1" data-rec="E8" data-show="1 part in 10^18"><th scope="row"><a href="https://github.com/Foundation-0/quotient-lp-bounds/blob/abc7ebd26f697d02d82811146b106bbb61c562be/studies/cohn-elkies-exact-sos-d2-36/certificates/d08.json">8</a></th><td>E8</td><td class="num">0.2537</td><td class="num">0.2537</td><td class="num">below 10<sup>−18</sup></td></tr>
+            <tr data-d="9" data-e="0.334629" data-met="0" data-rec="Λ9" data-show=""><th scope="row"><a href="https://github.com/Foundation-0/quotient-lp-bounds/blob/abc7ebd26f697d02d82811146b106bbb61c562be/studies/cohn-elkies-exact-sos-d2-36/certificates/d09.json">9</a></th><td>Λ9</td><td class="num">0.1458</td><td class="num">0.1946</td><td class="num">33.5%</td></tr>
+            <tr data-d="10" data-e="0.485241" data-met="0" data-rec="Best P10" data-show=""><th scope="row"><a href="https://github.com/Foundation-0/quotient-lp-bounds/blob/abc7ebd26f697d02d82811146b106bbb61c562be/studies/cohn-elkies-exact-sos-d2-36/certificates/d10.json">10</a></th><td>Best P10</td><td class="num">0.09962</td><td class="num">0.148</td><td class="num">48.5%</td></tr>
+            <tr data-d="11" data-e="0.683281" data-met="0" data-rec="Cohn (577)" data-show=""><th scope="row"><a href="https://github.com/Foundation-0/quotient-lp-bounds/blob/abc7ebd26f697d02d82811146b106bbb61c562be/studies/cohn-elkies-exact-sos-d2-36/certificates/d11.json">11</a></th><td>Cohn (577)</td><td class="num">0.06635</td><td class="num">0.1117</td><td class="num">68.3%</td></tr>
+            <tr data-d="12" data-e="0.694009" data-met="0" data-rec="Coxeter-Todd K12" data-show=""><th scope="row"><a href="https://github.com/Foundation-0/quotient-lp-bounds/blob/abc7ebd26f697d02d82811146b106bbb61c562be/studies/cohn-elkies-exact-sos-d2-36/certificates/d12.json">12</a></th><td>Coxeter-Todd K12</td><td class="num">0.04945</td><td class="num">0.08378</td><td class="num">69.4%</td></tr>
+            <tr data-d="16" data-e="0.712935" data-met="0" data-rec="BW16" data-show=""><th scope="row"><a href="https://github.com/Foundation-0/quotient-lp-bounds/blob/abc7ebd26f697d02d82811146b106bbb61c562be/studies/cohn-elkies-exact-sos-d2-36/certificates/d16.json">16</a></th><td>BW16</td><td class="num">0.01471</td><td class="num">0.02519</td><td class="num">71.3%</td></tr>
+            <tr data-d="20" data-e="0.771064" data-met="0" data-rec="Chen et al." data-show=""><th scope="row"><a href="https://github.com/Foundation-0/quotient-lp-bounds/blob/abc7ebd26f697d02d82811146b106bbb61c562be/studies/cohn-elkies-exact-sos-d2-36/certificates/d20.json">20</a></th><td>Chen et al.</td><td class="num">0.004024</td><td class="num">0.007127</td><td class="num">77.1%</td></tr>
+            <tr data-d="24" data-e="3.6367e-14" data-met="1" data-rec="Λ24" data-show="1 part in 10^13"><th scope="row"><a href="https://github.com/Foundation-0/quotient-lp-bounds/blob/abc7ebd26f697d02d82811146b106bbb61c562be/studies/cohn-elkies-exact-sos-d2-36/certificates/d24.json">24</a></th><td>Λ24</td><td class="num">0.00193</td><td class="num">0.00193</td><td class="num">below 10<sup>−13</sup></td></tr>
+            <tr data-d="32" data-e="10.6698" data-met="0" data-rec="Quebbemann Q32" data-show=""><th scope="row"><a href="https://github.com/Foundation-0/quotient-lp-bounds/blob/abc7ebd26f697d02d82811146b106bbb61c562be/studies/cohn-elkies-exact-sos-d2-36/certificates/d32.json">32</a></th><td>Quebbemann Q32</td><td class="num">1.104 × 10<sup>−5</sup></td><td class="num">0.0001288</td><td class="num">11.7×</td></tr>
+            <tr data-d="36" data-e="27.9585" data-met="0" data-rec="Kravatskiy" data-show=""><th scope="row"><a href="https://github.com/Foundation-0/quotient-lp-bounds/blob/abc7ebd26f697d02d82811146b106bbb61c562be/studies/cohn-elkies-exact-sos-d2-36/certificates/d36.json">36</a></th><td>Kravatskiy</td><td class="num">1.11 × 10<sup>−6</sup></td><td class="num">3.215 × 10<sup>−5</sup></td><td class="num">29.0×</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </details>
+    </div>
+
+    <div class="sub">
+      <h3>Spherical codes: narrower, not closed</h3>
+      <p>How many points fit on a sphere if the cosine between any two is at most <em class="v">s</em>? Looking at triples of points instead of pairs gives a lower ceiling than the linear program can. An interval remains in all seven cases.</p>
+      <p class="legend" aria-hidden="true"><span><i></i>Code that exists</span><span><i class="b"></i>Certified ceiling</span><span><i class="l"></i>Printed linear bound, 1995</span></p>
+      <div class="chart" id="cap-chart"></div>
+      <p class="src">The seven ceilings are tagged provisional improvements in the study. Source: <a href="https://github.com/Foundation-0/quotient-lp-bounds/blob/abc7ebd26f697d02d82811146b106bbb61c562be/studies/spherical-codes-exact-3pt-sdp/REPORT.md">three-point report</a> and <a href="https://github.com/Foundation-0/quotient-lp-bounds/blob/abc7ebd26f697d02d82811146b106bbb61c562be/studies/spherical-codes-exact-3pt-sdp/PRIOR_ART_SPHERICAL_CODES.md">comparison with earlier work</a>.</p>
+      <details>
+        <summary>Spherical code values as a table</summary>
+        <div class="scroll small" tabindex="0" role="region" aria-label="Spherical code values">
+          <table id="cap-table">
+            <caption>Each dimension links to its certificate. Where the located 1995 value has been beaten by other work, the report says so.</caption>
+            <thead><tr><th scope="col">Dimension</th><th scope="col" class="num">Cosine at most</th><th scope="col" class="num">Known code</th><th scope="col" class="num">Ceiling</th><th scope="col" class="num">Exact bound</th><th scope="col" class="num">Linear bound</th></tr></thead>
+            <tbody>
+            <tr data-d="4" data-s="0.48" data-lo="21" data-hi="22" data-lp="24.15"><th scope="row"><a href="https://github.com/Foundation-0/quotient-lp-bounds/blob/abc7ebd26f697d02d82811146b106bbb61c562be/studies/spherical-codes-exact-3pt-sdp/certificates/b4.json">4</a></th><td class="num">0.48</td><td class="num">21</td><td class="num">22</td><td class="num">22917/1000</td><td class="num">24.15</td></tr>
+            <tr data-d="5" data-s="0.45" data-lo="32" data-hi="35" data-lp="38.0423"><th scope="row"><a href="https://github.com/Foundation-0/quotient-lp-bounds/blob/abc7ebd26f697d02d82811146b106bbb61c562be/studies/spherical-codes-exact-3pt-sdp/certificates/b5.json">5</a></th><td class="num">0.45</td><td class="num">32</td><td class="num">35</td><td class="num">179447/5000</td><td class="num">38.0423</td></tr>
+            <tr data-d="5" data-s="0.48" data-lo="35" data-hi="40" data-lp="42.447"><th scope="row"><a href="https://github.com/Foundation-0/quotient-lp-bounds/blob/abc7ebd26f697d02d82811146b106bbb61c562be/studies/spherical-codes-exact-3pt-sdp/certificates/b52.json">5</a></th><td class="num">0.48</td><td class="num">35</td><td class="num">40</td><td class="num">3259/80</td><td class="num">42.447</td></tr>
+            <tr data-d="6" data-s="0.45" data-lo="50" data-hi="59" data-lp="62.004"><th scope="row"><a href="https://github.com/Foundation-0/quotient-lp-bounds/blob/abc7ebd26f697d02d82811146b106bbb61c562be/studies/spherical-codes-exact-3pt-sdp/certificates/b6.json">6</a></th><td class="num">0.45</td><td class="num">50</td><td class="num">59</td><td class="num">598469/10000</td><td class="num">62.004</td></tr>
+            <tr data-d="6" data-s="0.48" data-lo="57" data-hi="70" data-lp="72.6399"><th scope="row"><a href="https://github.com/Foundation-0/quotient-lp-bounds/blob/abc7ebd26f697d02d82811146b106bbb61c562be/studies/spherical-codes-exact-3pt-sdp/certificates/b62.json">6</a></th><td class="num">0.48</td><td class="num">57</td><td class="num">70</td><td class="num">708551/10000</td><td class="num">72.6399</td></tr>
+            <tr data-d="7" data-s="0.45" data-lo="78" data-hi="97" data-lp="99.4735"><th scope="row"><a href="https://github.com/Foundation-0/quotient-lp-bounds/blob/abc7ebd26f697d02d82811146b106bbb61c562be/studies/spherical-codes-exact-3pt-sdp/certificates/b7.json">7</a></th><td class="num">0.45</td><td class="num">78</td><td class="num">97</td><td class="num">978041/10000</td><td class="num">99.4735</td></tr>
+            <tr data-d="7" data-s="0.48" data-lo="92" data-hi="118" data-lp="124.0729"><th scope="row"><a href="https://github.com/Foundation-0/quotient-lp-bounds/blob/abc7ebd26f697d02d82811146b106bbb61c562be/studies/spherical-codes-exact-3pt-sdp/certificates/b72.json">7</a></th><td class="num">0.48</td><td class="num">92</td><td class="num">118</td><td class="num">1189847/10000</td><td class="num">124.0729</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </details>
+    </div>
+
+    <div class="sub">
+      <h3>Candidate improvements</h3>
+      <p>Each of these inequalities has an exact certificate or a written proof. Whether they are <em>new</em> is a separate question: each was compared with the tables and papers the authors could find on 29 and 30 December 2026. An unpublished or overlooked result could still match them, and no table maintainer has confirmed them.</p>
+      <div class="row"><div class="seg" id="cand-seg" role="group" aria-label="Filter candidates">
+        <button type="button" data-v="all" aria-pressed="true">All</button><button type="button" data-v="u" aria-pressed="false">Upper bounds</button><button type="button" data-v="l" aria-pressed="false">Lower bounds</button>
+      </div></div>
+      <p class="status" id="cand-status" role="status"></p>
+      <div class="scroll" style="overflow-x:visible;margin-top:.5rem">
+        <table class="stack" id="cand">
+          <thead><tr><th scope="col">Quantity</th><th scope="col">Direction</th><th scope="col" class="num">Best located</th><th scope="col" class="num">Certified</th><th scope="col">Source</th></tr></thead>
+          <tbody>
+          <tr data-k="u"><th scope="row"><span class="math"><i>A</i><sub>3</sub>(10, 6; 4)</span><br>Subspace codes over 3 elements</th><td data-l="Direction">No more than</td><td class="num" data-l="Best located">558,739</td><td class="num" data-l="Certified"><strong>558,370</strong></td><td data-l="Source"><a href="https://github.com/Foundation-0/quotient-lp-bounds/blob/abc7ebd26f697d02d82811146b106bbb61c562be/studies/subspace-covering-infinite-families/results/subspace_n1_table.csv">Infinite families</a></td></tr>
+          <tr data-k="u"><th scope="row"><span class="math"><i>A</i><sub>4</sub>(10, 6; 4)</span><br>Subspace codes over 4 elements</th><td data-l="Direction">No more than</td><td class="num" data-l="Best located">17,110,273</td><td class="num" data-l="Certified"><strong>17,108,359</strong></td><td data-l="Source"><a href="https://github.com/Foundation-0/quotient-lp-bounds/blob/abc7ebd26f697d02d82811146b106bbb61c562be/studies/subspace-covering-infinite-families/results/subspace_n1_table.csv">Infinite families</a></td></tr>
+          <tr data-k="u"><th scope="row"><span class="math"><i>A</i>(33, 10, 7)</span><br>Binary words of length 33 with seven 1s</th><td data-l="Direction">No more than</td><td class="num" data-l="Best located">136</td><td class="num" data-l="Certified"><strong>134</strong></td><td data-l="Source"><a href="https://github.com/Foundation-0/quotient-lp-bounds/blob/abc7ebd26f697d02d82811146b106bbb61c562be/studies/constant-weight-permutation-bounds/REPORT.md">Constant-weight codes</a></td></tr>
+          <tr data-k="u"><th scope="row"><span class="math"><i>d</i><sub>3</sub>(192, 8)</span><br>Distance of a ternary linear code; one of seven such rows</th><td data-l="Direction">No more than</td><td class="num" data-l="Best located">124</td><td class="num" data-l="Certified"><strong>123</strong></td><td data-l="Source"><a href="https://github.com/Foundation-0/quotient-lp-bounds/blob/abc7ebd26f697d02d82811146b106bbb61c562be/studies/ternary-linear-code-mod3-farkas-bounds/REPORT.md">Ternary codes</a></td></tr>
+          <tr data-k="u"><th scope="row"><span class="math"><i>k</i><sub>2</sub>(124, 5)</span><br>Dimension of a binary linear code; matched by a construction, so 110 is exact</th><td data-l="Direction">No more than</td><td class="num" data-l="Best located">111</td><td class="num" data-l="Certified"><strong>110</strong></td><td data-l="Source"><a href="https://github.com/Foundation-0/quotient-lp-bounds/blob/abc7ebd26f697d02d82811146b106bbb61c562be/studies/gf2-gf4-gf5-residue-lp-bounds/REPORT.md">Linear codes</a></td></tr>
+          <tr data-k="u"><th scope="row"><span class="math"><i>A</i>(7, 0.48)</span><br>Spherical code in 7 dimensions; one of eleven such rows</th><td data-l="Direction">No more than</td><td class="num" data-l="Best located">124</td><td class="num" data-l="Certified"><strong>118</strong></td><td data-l="Source"><a href="https://github.com/Foundation-0/quotient-lp-bounds/blob/abc7ebd26f697d02d82811146b106bbb61c562be/studies/spherical-codes-exact-3pt-sdp/PRIOR_ART_SPHERICAL_CODES.md">Three-point study</a></td></tr>
+          <tr data-k="l"><th scope="row"><span class="math"><i>K</i><sub>2</sub>(27, 2)</span><br>Words needed to cover all binary words of length 27 within distance 2</th><td data-l="Direction">At least</td><td class="num" data-l="Best located">380,496</td><td class="num" data-l="Certified"><strong>380,750</strong></td><td data-l="Source"><a href="https://github.com/Foundation-0/quotient-lp-bounds/blob/abc7ebd26f697d02d82811146b106bbb61c562be/studies/subspace-covering-infinite-families/results/covering_n1_table.csv">Infinite families</a></td></tr>
+          <tr data-k="l"><th scope="row"><span class="math"><i>K</i><sub>4</sub>(8, 1)</span><br>The same over four letters, length 8, distance 1</th><td data-l="Direction">At least</td><td class="num" data-l="Best located">2,731</td><td class="num" data-l="Certified"><strong>2,737</strong></td><td data-l="Source"><a href="https://github.com/Foundation-0/quotient-lp-bounds/blob/abc7ebd26f697d02d82811146b106bbb61c562be/studies/subspace-covering-infinite-families/results/covering_n1_table.csv">Infinite families</a></td></tr>
+          <tr data-k="l"><th scope="row"><span class="math"><i>M</i>(19, 17)</span><br>Permutations of 19 letters that differ in at least 17 places</th><td data-l="Direction">At least</td><td class="num" data-l="Best located">361</td><td class="num" data-l="Certified"><strong>494</strong></td><td data-l="Source"><a href="https://github.com/Foundation-0/quotient-lp-bounds/blob/abc7ebd26f697d02d82811146b106bbb61c562be/studies/constant-weight-permutation-bounds/REPORT.md">Permutation codes</a></td></tr>
+          <tr data-k="l"><th scope="row"><span class="math"><i>A</i>(24, 4, 9)</span><br>Binary words of length 24 with nine 1s</th><td data-l="Direction">At least</td><td class="num" data-l="Best located">59,908</td><td class="num" data-l="Certified"><strong>59,981</strong></td><td data-l="Source"><a href="https://github.com/Foundation-0/quotient-lp-bounds/blob/abc7ebd26f697d02d82811146b106bbb61c562be/studies/constant-weight-permutation-bounds/REPORT.md">Constant-weight codes</a></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="src">This is a selection. The full tables are in the linked reports.</p>
+    </div>
+  </div>
+</section>
+
+<section id="certificates" aria-labelledby="h-cert">
+  <div class="wrap">
+    <h2 id="h-cert">Check a certificate yourself</h2>
+    <p class="intro">These are the three benchmark certificates from the root of the repository, in the format of the four-bit example: heights, and a flow that matches them. Your browser does the checking, in exact fractions.</p>
+    <div class="two">
+      <div>
+        <div class="seg" id="inst" role="group" aria-label="Certificate">
+          <button type="button" data-v="0" aria-pressed="true">Puzzle boundary, 40 states</button><button type="button" data-v="1" aria-pressed="false">Width-4 strip, 48 states</button><button type="button" data-v="2" aria-pressed="false">Two agents, 32 states</button>
+        </div>
+        <p class="row"><button type="button" class="btn main" id="run">Check it</button><button type="button" class="btn" id="bump">Damage it, then check</button></p>
+        <p class="sum" id="check-sum" role="status">Ready to check.</p>
+        <p class="src">The checks follow <a href="https://github.com/Foundation-0/quotient-lp-bounds/blob/abc7ebd26f697d02d82811146b106bbb61c562be/verify_independent.py">verify_independent.py</a> on an unchanged copy of <a href="https://github.com/Foundation-0/quotient-lp-bounds/blob/abc7ebd26f697d02d82811146b106bbb61c562be/certificate.json">certificate.json</a>. That checker also tests the first instance’s extra deficit condition, which this page does not repeat.</p>
+      </div>
+      <ul class="lab-checks" id="checks" aria-label="Checks">
+        <li><span class="s" aria-hidden="true">·</span><span>Goal heights are 0, no height is negative</span><span class="d"></span></li>
+        <li><span class="s" aria-hidden="true">·</span><span>No edge drops by more than its cost</span><span class="d"></span></li>
+        <li><span class="s" aria-hidden="true">·</span><span>Every multiplier is non-negative</span><span class="d"></span></li>
+        <li><span class="s" aria-hidden="true">·</span><span>Flow covers the weight of every non-goal state</span><span class="d"></span></li>
+        <li><span class="s" aria-hidden="true">·</span><span>The two totals are equal</span><span class="d"></span></li>
+      </ul>
+    </div>
+
+    <div class="sub two">
+      <div>
+        <h3>Checking is cheaper than solving</h3>
+        <p style="margin-top:.6rem;color:var(--ink-2)">Time for five runs on one 48-state quotient program with 240 edges. The check only reads the flow along each edge, so it beats solving the system again by a factor of 33.9.</p>
+        <p style="margin-top:.9rem;color:var(--ink-2)">On a 6-state program the order flips. Building and checking a full certificate took 21.2 times as long as computing the distances directly.</p>
+        <p class="src" style="margin-top:.9rem">Timings are the repository’s recorded single-thread laptop run, not remeasured here: <a href="https://github.com/Foundation-0/quotient-lp-bounds/blob/abc7ebd26f697d02d82811146b106bbb61c562be/studies/exact_farkas_delsarte_bench/wallclock_benchmark_receipt.json">receipt</a>, <a href="https://github.com/Foundation-0/quotient-lp-bounds/blob/abc7ebd26f697d02d82811146b106bbb61c562be/studies/exact_farkas_delsarte_bench/REPORT.md">report, section 3</a>.</p>
+      </div>
+      <dl class="bars" aria-label="Recorded times in milliseconds">
+        <div><dt class="t"><span>Solve with ordinary fractions</span><b>188.14 ms</b></dt><dd class="b"><i style="width:100%"></i></dd></div>
+        <div><dt class="t"><span>Check with the full matrix</span><b>142.51 ms</b></dt><dd class="b"><i style="width:75.75%"></i></dd></div>
+        <div><dt class="t"><span>Solve without fractions</span><b>51.35 ms</b></dt><dd class="b"><i style="width:27.29%"></i></dd></div>
+        <div class="win"><dt class="t"><span>Check along the edges</span><b>5.54 ms</b></dt><dd class="b"><i style="width:2.95%"></i></dd></div>
+      </dl>
+    </div>
+
+    <div class="sub">
+      <h3>What was rerun for this page</h3>
+      <p>The repository’s own Python checkers were run on a clean copy of commit <code>abc7ebd</code> with Python 3.13 on 1 January 2027. All of them passed. The Lean proofs were not rebuilt for this page; their results are as the studies report them.</p>
+      <details>
+        <summary>Checkers and outcomes</summary>
+        <div class="scroll small" tabindex="0" role="region" aria-label="Checkers and outcomes">
+          <table><thead><tr><th scope="col">Checker</th><th scope="col">Outcome</th></tr></thead><tbody>
+            <tr><th scope="row"><a href="https://github.com/Foundation-0/quotient-lp-bounds/blob/abc7ebd26f697d02d82811146b106bbb61c562be/verify.py">Quotient LP certificates, both checkers and 39 tests</a></th><td>3 certificates; 38 tests passed, 1 skipped</td></tr>
+            <tr><th scope="row"><a href="https://github.com/Foundation-0/quotient-lp-bounds/blob/abc7ebd26f697d02d82811146b106bbb61c562be/studies/classical-codes-terwilliger-sdp/verify_classical_terwilliger.py">Classical codes, primary checker</a></th><td>101 certificates</td></tr>
+            <tr><th scope="row"><a href="https://github.com/Foundation-0/quotient-lp-bounds/blob/abc7ebd26f697d02d82811146b106bbb61c562be/studies/classical-codes-terwilliger-sdp/independent_recheck.py">Classical codes, second checker</a></th><td>101 proofs, 13,747 words</td></tr>
+            <tr><th scope="row"><a href="https://github.com/Foundation-0/quotient-lp-bounds/blob/abc7ebd26f697d02d82811146b106bbb61c562be/studies/spherical-codes-exact-3pt-sdp/verify_spherical_codes.py">Three-point bounds</a></th><td>18 certificates</td></tr>
+            <tr><th scope="row"><a href="https://github.com/Foundation-0/quotient-lp-bounds/blob/abc7ebd26f697d02d82811146b106bbb61c562be/studies/cohn-elkies-exact-sos-d2-36/verify_cohn_elkies_exact.py">Sphere packing</a></th><td>34 certificates, 32 planted faults rejected</td></tr>
+            <tr><th scope="row"><a href="https://github.com/Foundation-0/quotient-lp-bounds/blob/abc7ebd26f697d02d82811146b106bbb61c562be/studies/gf2-gf4-gf5-residue-lp-bounds/verify_gfq_duals.py">Linear codes over 2, 4 and 5 elements</a></th><td>passed</td></tr>
+            <tr><th scope="row"><a href="https://github.com/Foundation-0/quotient-lp-bounds/blob/abc7ebd26f697d02d82811146b106bbb61c562be/studies/ternary-linear-code-mod3-farkas-bounds/verify_ternary_mod3_farkas.py">Ternary linear codes</a></th><td>8 duals, 25 faults rejected</td></tr>
+            <tr><th scope="row"><a href="https://github.com/Foundation-0/quotient-lp-bounds/blob/abc7ebd26f697d02d82811146b106bbb61c562be/studies/constant-weight-permutation-bounds/verify_exact.py">Constant-weight and permutation codes</a></th><td>passed</td></tr>
+            <tr><th scope="row"><a href="https://github.com/Foundation-0/quotient-lp-bounds/blob/abc7ebd26f697d02d82811146b106bbb61c562be/studies/subspace-and-covering-bounds/verify_subspace_covering_exact.py">Subspace and covering codes</a></th><td>passed</td></tr>
+            <tr><th scope="row"><a href="https://github.com/Foundation-0/quotient-lp-bounds/blob/abc7ebd26f697d02d82811146b106bbb61c562be/studies/subspace-covering-infinite-families/verify_subspace_covering_wave2_exact.py">Subspace and covering families</a></th><td>passed</td></tr>
+            <tr><th scope="row"><a href="https://github.com/Foundation-0/quotient-lp-bounds/blob/abc7ebd26f697d02d82811146b106bbb61c562be/studies/spherical-codes-d5-12-d33-48/verify_spherical.py">Spherical codes, dimensions 5–12 and 33–48</a></th><td>passed</td></tr>
+            <tr><th scope="row"><a href="https://github.com/Foundation-0/quotient-lp-bounds/blob/abc7ebd26f697d02d82811146b106bbb61c562be/studies/spherical-codes-21-exact-constructions/check.sh">Spherical codes, dimensions 22 and 23</a></th><td>passed in three modes</td></tr>
+            <tr><th scope="row"><a href="https://github.com/Foundation-0/quotient-lp-bounds/blob/abc7ebd26f697d02d82811146b106bbb61c562be/studies/spherical-designs-high-strength/verify_spherical_designs_exact.py">Spherical designs</a></th><td>passed</td></tr>
+            <tr><th scope="row"><a href="https://github.com/Foundation-0/quotient-lp-bounds/blob/abc7ebd26f697d02d82811146b106bbb61c562be/studies/equiangular-sic-mub-tdesigns/verify_equiangular_exact.py">Equiangular lines</a></th><td>passed</td></tr>
+            <tr><th scope="row"><a href="https://github.com/Foundation-0/quotient-lp-bounds/blob/abc7ebd26f697d02d82811146b106bbb61c562be/studies/exact_farkas_delsarte_bench/verify_exact_farkas_delsarte.py">Delsarte benchmark</a></th><td>certificate passed; timings not remeasured</td></tr>
+            <tr><th scope="row"><a href="https://github.com/Foundation-0/quotient-lp-bounds/blob/abc7ebd26f697d02d82811146b106bbb61c562be/studies/reciprocal_scaling_sparse_farkas/verify_reciprocal_farkas.py">Scaling and sparse certificates</a></th><td>passed</td></tr>
+            <tr><th scope="row"><a href="https://github.com/Foundation-0/quotient-lp-bounds/blob/abc7ebd26f697d02d82811146b106bbb61c562be/studies/expedition-farkas-peeling/soko_peeling_separation_benchmark.py">Repeated quotients on puzzle rooms</a></th><td>passed</td></tr>
+            <tr><th scope="row"><a href="https://github.com/Foundation-0/quotient-lp-bounds/blob/abc7ebd26f697d02d82811146b106bbb61c562be/timecut_duality/verify_timecut_duality.py">Time-cut duality</a></th><td>passed; Lean part not rebuilt</td></tr>
+          </tbody></table>
+        </div>
+      </details>
+      <p>To run the root check yourself, with Python 3.10 or later and nothing to install:</p>
+      <pre tabindex="0" aria-label="Commands"><code>git clone https://github.com/Foundation-0/quotient-lp-bounds.git
+cd quotient-lp-bounds
+python3 -O -B verify.py
+python3 -O -B verify_independent.py</code></pre>
+      <p class="src" style="margin-top:1rem">The root files name four Lean theorems in a module called <code>Mcproof.Spec</code>. Its source is not in this repository, so this page relies on the written proofs in <a href="https://github.com/Foundation-0/quotient-lp-bounds/blob/abc7ebd26f697d02d82811146b106bbb61c562be/PROOF.md">PROOF.md</a> and on the checkers.</p>
+    </div>
+  </div>
+</section>
+
+<section id="open" aria-labelledby="h-open">
+  <div class="wrap">
+    <h2 id="h-open">What is known, what is open</h2>
+    <p class="intro">An upper bound says nothing larger exists. It doesn’t say anything that large exists. Until a construction meets the bound, the true value is somewhere in between.</p>
+    <ul class="pairs">
+        <li><h3>Improved code bounds</h3><p class="k"><b>Known</b>Each candidate is an inequality with an exact certificate or proof. That does not depend on whether someone found it first.</p><p class="o"><b>Open</b>Whether codes exist at most of these new ceilings. Of the 157 linear-code candidates, six are matched by an explicit code. <a href="https://github.com/Foundation-0/quotient-lp-bounds/blob/abc7ebd26f697d02d82811146b106bbb61c562be/studies/gf2-gf4-gf5-residue-lp-bounds/REPORT.md">Linear codes, scope</a></p></li>
+        <li><h3>Dense sphere packings</h3><p class="k"><b>Known</b>In dimensions 2, 8 and 24 the best packing is settled by earlier theorems, and the certified bounds land almost exactly on it.</p><p class="o"><b>Open</b>In dimension 36 the bound is about 29 times the record density. The bound alone does not say how much of that gap is real. <a href="https://github.com/Foundation-0/quotient-lp-bounds/blob/abc7ebd26f697d02d82811146b106bbb61c562be/studies/cohn-elkies-exact-sos-d2-36/REPORT.md">Packing report</a></p></li>
+        <li><h3>Equiangular lines in dimension 42</h3><p class="k"><b>Known</b>The maximum is between 276 and 288. Inside one fixed family of 344 lines, the best section has 248.</p><p class="o"><b>Open</b>The maximum with no restriction to that family. <a href="https://github.com/Foundation-0/quotient-lp-bounds/blob/abc7ebd26f697d02d82811146b106bbb61c562be/studies/equiangular-sic-mub-tdesigns/REPORT.md">Lines report</a></p></li>
+        <li><h3>Unbiased bases in dimension 6</h3><p class="k"><b>Known</b>The local proofs give at least 3 and at most 5. A 2026 preprint reports that 3 is the maximum.</p><p class="o"><b>Open</b>This repository did not replay that preprint’s global step, so it lists the question as open. <a href="https://github.com/Foundation-0/quotient-lp-bounds/blob/abc7ebd26f697d02d82811146b106bbb61c562be/studies/equiangular-sic-mub-tdesigns/REPORT.md">Bases report</a></p></li>
+        <li><h3>Spherical codes in dimension 11</h3><p class="k"><b>Known</b>With largest cosine 0.458504915837, the best size is at least 316 and at most 631.</p><p class="o"><b>Open</b>Where in that range the true value lies. <a href="https://github.com/Foundation-0/quotient-lp-bounds/blob/abc7ebd26f697d02d82811146b106bbb61c562be/studies/spherical-codes-d5-12-d33-48/REPORT.md">Spherical codes report</a></p></li>
+    </ul>
+  </div>
+</section>
+
+<section id="studies" aria-labelledby="h-st">
+  <div class="wrap">
+    <h2 id="h-st">Study index</h2>
+    <p class="intro">Everything merged on the main branch at commit <code>abc7ebd</code>. Work in open pull requests is not included.</p>
+    <div class="tools">
+      <div class="find"><label for="q">Search studies</label><input id="q" type="search" autocomplete="off" spellcheck="false"></div>
+      <div class="seg" id="index-seg" role="group" aria-label="Filter by area">
+        <button type="button" data-v="all" aria-pressed="true">All</button><button type="button" data-v="f" aria-pressed="false">Duality and quotients</button><button type="button" data-v="c" aria-pressed="false">Codes</button><button type="button" data-v="s" aria-pressed="false">Spheres and lines</button><button type="button" data-v="k" aria-pressed="false">Markov chains</button><button type="button" data-v="o" aria-pressed="false">Other</button>
+      </div>
+    </div>
+    <p class="status" id="index-status" role="status">24 studies.</p>
+    <ul class="index" id="index">
+        <li data-a="f"><h3><a href="https://github.com/Foundation-0/quotient-lp-bounds/blob/abc7ebd26f697d02d82811146b106bbb61c562be/README.md">Quotient LP certificates</a></h3><p>The root package. Largest consistent heights on a grouped graph, with a matching flow that proves them optimal. Three benchmark instances.</p><p class="kind"><b>Exact certificates</b>Two Python checkers</p></li>
+        <li data-a="f"><h3><a href="https://github.com/Foundation-0/quotient-lp-bounds/tree/abc7ebd26f697d02d82811146b106bbb61c562be/studies/exact_farkas_delsarte_bench">Delsarte and flow benchmark</a></h3><p>Exact code bounds at lengths 8, 12, 16 and 20, a 48-state quotient program, and measured running times, including a case where certifying is slower.</p><p class="kind"><b>Known values</b>Python</p></li>
+        <li data-a="f"><h3><a href="https://github.com/Foundation-0/quotient-lp-bounds/tree/abc7ebd26f697d02d82811146b106bbb61c562be/studies/expedition-farkas-peeling">Repeated quotients</a></h3><p>Solving one grouping after another and passing on the leftover costs. Tested on two puzzle rooms with known true costs.</p><p class="kind"><b>Exact benchmark</b>Python</p></li>
+        <li data-a="f"><h3><a href="https://github.com/Foundation-0/quotient-lp-bounds/tree/abc7ebd26f697d02d82811146b106bbb61c562be/studies/reciprocal_scaling_sparse_farkas">Scaling and sparse certificates</a></h3><p>Rescaling that keeps exact solutions, and shrinking a proof to fewer multipliers. Includes the 240-point bound in dimension 8.</p><p class="kind"><b>Exact benchmark</b>Python</p></li>
+        <li data-a="f"><h3><a href="https://github.com/Foundation-0/quotient-lp-bounds/tree/abc7ebd26f697d02d82811146b106bbb61c562be/timecut_duality">Time-cut duality</a></h3><p>A packing program on intervals. At horizon 18 the optimum is 107/3, above the best tree value 35.</p><p class="kind"><b>Theorem, finite range</b>Lean and Python</p></li>
+        <li data-a="f"><h3><a href="https://github.com/Foundation-0/quotient-lp-bounds/tree/abc7ebd26f697d02d82811146b106bbb61c562be/studies/flag_dual_soundness_census">Dual soundness lemmas</a></h3><p>General lemmas for sum-of-squares and Farkas proofs. The study states that it verifies no Ramsey bound.</p><p class="kind"><b>General lemmas</b>Lean and Python</p></li>
+        <li data-a="c"><h3><a href="https://github.com/Foundation-0/quotient-lp-bounds/tree/abc7ebd26f697d02d82811146b106bbb61c562be/studies/classical-codes-terwilliger-sdp">Classical codes, three-point bounds</a></h3><p>101 certificates for 71 parameter sets. In 53 sets they improve on the linear bound. Explicit codes meet 20 of the certificates, and none beats the best published bound.</p><p class="kind"><b>Known bounds</b>Two Python checkers</p></li>
+        <li data-a="c"><h3><a href="https://github.com/Foundation-0/quotient-lp-bounds/tree/abc7ebd26f697d02d82811146b106bbb61c562be/studies/gf2-gf4-gf5-residue-lp-bounds">Linear codes over 2, 4 and 5 elements</a></h3><p>3,095 reductions against one public table. 2,938 reproduce earlier reports and 157 are candidates beyond the sources located.</p><p class="kind"><b>Mostly known, some candidates</b>Python</p></li>
+        <li data-a="c"><h3><a href="https://github.com/Foundation-0/quotient-lp-bounds/tree/abc7ebd26f697d02d82811146b106bbb61c562be/studies/ternary-linear-code-mod3-farkas-bounds">Ternary linear codes</a></h3><p>Seven upper bounds on distance, each one lower than the two tables checked. None closes its interval.</p><p class="kind"><b>Candidates</b>Lean and Python</p></li>
+        <li data-a="c"><h3><a href="https://github.com/Foundation-0/quotient-lp-bounds/tree/abc7ebd26f697d02d82811146b106bbb61c562be/studies/constant-weight-permutation-bounds">Constant-weight and permutation codes</a></h3><p>Upper bounds from counting and duality, and explicit codebooks, including 494 permutations of 19 letters.</p><p class="kind"><b>Candidates</b>Python</p></li>
+        <li data-a="c"><h3><a href="https://github.com/Foundation-0/quotient-lp-bounds/tree/abc7ebd26f697d02d82811146b106bbb61c562be/studies/subspace-and-covering-bounds">Subspace and covering codes</a></h3><p>287 parameter cells checked. Four go beyond the located comparisons. The families study below sharpens all four.</p><p class="kind"><b>Candidates</b>Python</p></li>
+        <li data-a="c"><h3><a href="https://github.com/Foundation-0/quotient-lp-bounds/tree/abc7ebd26f697d02d82811146b106bbb61c562be/studies/subspace-covering-infinite-families">Subspace and covering families</a></h3><p>Two bounds that hold for infinitely many field sizes, plus finite tables and covering bounds.</p><p class="kind"><b>Candidates</b>Lean and Python</p></li>
+        <li data-a="s"><h3><a href="https://github.com/Foundation-0/quotient-lp-bounds/tree/abc7ebd26f697d02d82811146b106bbb61c562be/studies/cohn-elkies-exact-sos-d2-36">Sphere packing, dimensions 2 to 36</a></h3><p>Exact Cohn–Elkies density bounds in 16 dimensions and nine Gaussian energy bounds. No new packing record is claimed.</p><p class="kind"><b>Known method, exact bounds</b>Lean and Python</p></li>
+        <li data-a="s"><h3><a href="https://github.com/Foundation-0/quotient-lp-bounds/tree/abc7ebd26f697d02d82811146b106bbb61c562be/studies/spherical-codes-exact-3pt-sdp">Spherical codes, three-point bounds</a></h3><p>18 upper bounds. Seven are known results proved again. Eleven are provisional improvements that no degree of the two-point linear method can reach.</p><p class="kind"><b>Known values and candidates</b>Python</p></li>
+        <li data-a="s"><h3><a href="https://github.com/Foundation-0/quotient-lp-bounds/tree/abc7ebd26f697d02d82811146b106bbb61c562be/studies/spherical-codes-d5-12-d33-48">Spherical codes, dimensions 5–12 and 33–48</a></h3><p>Explicit point sets with exact coordinates, 1,057 linear-programming duals and 44 kissing-number ceilings. The higher range had no table to compare with.</p><p class="kind"><b>Candidates</b>Python</p></li>
+        <li data-a="s"><h3><a href="https://github.com/Foundation-0/quotient-lp-bounds/tree/abc7ebd26f697d02d82811146b106bbb61c562be/studies/spherical-codes-21-exact-constructions">Spherical codes, dimensions 22 and 23</a></h3><p>21 explicit point sets with a smaller largest cosine than the table entry they were compared with.</p><p class="kind"><b>Candidates</b>Python</p></li>
+        <li data-a="s"><h3><a href="https://github.com/Foundation-0/quotient-lp-bounds/tree/abc7ebd26f697d02d82811146b106bbb61c562be/studies/spherical-designs-high-strength">Spherical designs and SICs</a></h3><p>51 equal-weight designs with fewer nodes than the located tables, and five exact quantum measurement sets.</p><p class="kind"><b>Candidates and known values</b>Lean and Python</p></li>
+        <li data-a="s"><h3><a href="https://github.com/Foundation-0/quotient-lp-bounds/tree/abc7ebd26f697d02d82811146b106bbb61c562be/studies/equiangular-sic-mub-tdesigns">Equiangular lines, frames and bases</a></h3><p>Exact checks of line systems, 22 quantum measurement vectors and unbiased bases, with five smaller spherical designs.</p><p class="kind"><b>Mostly known, some candidates</b>Lean and Python</p></li>
+        <li data-a="k"><h3><a href="https://github.com/Foundation-0/quotient-lp-bounds/tree/abc7ebd26f697d02d82811146b106bbb61c562be/studies/simplex_curl_integrability">When a shared score exists</a></h3><p>Exact tests for when a table of pairwise influences comes from one potential.</p><p class="kind"><b>Theorems</b>Lean</p></li>
+        <li data-a="k"><h3><a href="https://github.com/Foundation-0/quotient-lp-bounds/tree/abc7ebd26f697d02d82811146b106bbb61c562be/certificates/grand_braid_tropical_gauge">Mixing two balanced tables</a></h3><p>What breaks when two balanced tables are added or maximised, with exact thresholds and counterexamples.</p><p class="kind"><b>Theorems</b>Lean</p></li>
+        <li data-a="k"><h3><a href="https://github.com/Foundation-0/quotient-lp-bounds/tree/abc7ebd26f697d02d82811146b106bbb61c562be/certificates/hodge_lumpability_coarse_graining">Grouping the states of a Markov chain</a></h3><p>An exact formula for what grouping states loses after two steps or more.</p><p class="kind"><b>Theorems</b>Lean</p></li>
+        <li data-a="k"><h3><a href="https://github.com/Foundation-0/quotient-lp-bounds/tree/abc7ebd26f697d02d82811146b106bbb61c562be/certificates/reversible_mixture_polytope">Averages of reversible chains</a></h3><p>Exactly which transition tables are averages of reversible Markov chains, or limits of them.</p><p class="kind"><b>Theorems</b>Lean</p></li>
+        <li data-a="o"><h3><a href="https://github.com/Foundation-0/quotient-lp-bounds/tree/abc7ebd26f697d02d82811146b106bbb61c562be/studies/ring-loading-ssw-uncrossing">Ring loading</a></h3><p>One local exchange step on a cycle, and bounds for signed cuts. The global routing form is outside the proof.</p><p class="kind"><b>Theorems, local step</b>Lean and Python</p></li>
+        <li data-a="o"><h3><a href="https://github.com/Foundation-0/quotient-lp-bounds/tree/abc7ebd26f697d02d82811146b106bbb61c562be/studies/erdos142_sa_4n7_bounds">Sets without three-term progressions</a></h3><p>A 4N/7 upper bound at small N. Lean covers N = 11, 12 and 14; the exact Python check covers 11 to 18 and 21.</p><p class="kind"><b>Finite cases</b>Lean and Python</p></li>
+    </ul>
+    <div class="sub">
+      <h3>How to read the labels</h3>
+      <dl class="terms">
+        <div><dt>Known</dt><dd>The result matches or is weaker than something already published. The studies tag these N0.</dd></div>
+        <div><dt>Candidate</dt><dd>Better than every source the study located by its stated date. The studies tag these N1, or N2 provisional. It is not a claim of being first.</dd></div>
+        <div><dt>Certificate</dt><dd>A list of exact numbers that proves a bound once simple conditions are checked. How it was found doesn’t matter.</dd></div>
+        <div><dt>Lean</dt><dd>A proof assistant. Each study says which statements its Lean files cover and which rest on the written proof.</dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>
+      <p>This page summarises public material merged in Foundation-0/quotient-lp-bounds at commit <a href="https://github.com/Foundation-0/quotient-lp-bounds/commit/abc7ebd26f697d02d82811146b106bbb61c562be">abc7ebd</a>. Source links point to that commit, so they stay as they were when the page was written.</p>
+      <p>Code is under the <a href="https://github.com/Foundation-0/quotient-lp-bounds/blob/abc7ebd26f697d02d82811146b106bbb61c562be/LICENSE">Apache License 2.0</a>. The fonts STIX Two Text and Hanken Grotesk are under the <a href="assets/fonts/OFL-STIX-Two-Text.txt">SIL Open Font License</a>.</p>
+    </div>
+    <ul>
+      <li><a href="https://github.com/Foundation-0/quotient-lp-bounds">Repository</a></li>
+      <li><a href="https://github.com/Foundation-0/quotient-lp-bounds/tree/main/studies">Latest studies on main</a></li>
+      <li><a href="https://github.com/Foundation-0/quotient-lp-bounds/issues">Report an error</a></li>
+    </ul>
+  </div>
+</footer>
+<div class="tip" id="tip" hidden></div>
+</body>
+</html>
