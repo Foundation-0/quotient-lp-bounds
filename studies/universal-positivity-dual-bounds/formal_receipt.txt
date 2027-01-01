@@ -1,0 +1,6 @@
+toolchain leanprover/lean4:v4.37.1
+lake build: Build completed successfully (5 jobs)
+lake env leanchecker --fresh UniversalPositivityDual: exit 0
+negative control (nonexistent module): exit 1, "Could not find any oleans"
+0 sorry/admit/axiom/native_decide/unsafe; imports: Init only
+bfdd08a5a77ed777b36bcbb2610973210f8792b1d8f8a9d7380f03e9e74f33f3  UniversalPositivityDual.lean

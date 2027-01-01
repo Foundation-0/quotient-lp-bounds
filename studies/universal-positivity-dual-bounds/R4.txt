@@ -1,0 +1,23 @@
+family 2 4 4950 4947
+family 2 5 72054 72045
+family 2 7 17176990 17176922
+family 3 4 558502 558434
+family 3 5 43763555 43763202
+family 3 7 282946831346 282946821806
+family 4 4 17109256 17108791
+family 4 5 4316016691 4316012971
+family 4 7 281560897554751 281560897316671
+positive coefficients 140 176 300 532 new univariate gap 330728970 1802637469 4117642155 5192734849 4150509047 2273628761 893694269 258741125 55852553 8993087 1067427 90840 5252 185 3
+all-degree envelope 862203052761/25000000000 34488145977/1000000000 width 74583/3125000000 switch floors at scale 10^16 13029662752144389 16374870898572595 17220985386159219 17364467407710789 17374699539892307 17376976136195545 17379197323213394 17732893715049115
+regular orbit screens 75966 octahedral modes 59
+S^4 LP optima 30 and positive root of x^2+5x-5600; smooth mass 73; cardinalities >=34,74
+dimension 8 degree 23 Fourier signs and both ray identities
+ternary rank gap 13122; quinary split -315500; order nine 76 signs; pair counts 273 > 217
+stabilizer margins -7920432 -1607419520; shell 4 -> 3; triangles 6545 -> 6552
+exact covering floors 380750 2737 35031
+rejections: proof, comparison and parsing 1440 wire 5800
+exact audit passed
+-I -B exit 0 stderr empty sha256 5647d0a5a873f7eeb5c73ead9344ab2e1161462e96ff1e9d6f98dce3c0ab444b
+-I -O -B exit 0 stderr empty sha256 5647d0a5a873f7eeb5c73ead9344ab2e1161462e96ff1e9d6f98dce3c0ab444b
+-I -B -W error exit 0 stderr empty sha256 5647d0a5a873f7eeb5c73ead9344ab2e1161462e96ff1e9d6f98dce3c0ab444b
+No assertion statements or floating literals. Three matching outputs.
